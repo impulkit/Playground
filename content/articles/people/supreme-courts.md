@@ -29,9 +29,9 @@ links:
 - to: civil-rights
   type: evidence
   why: How did a court case help end school segregation?
-- to: delhi
-  type: home
-  why: How many cities have stood where Delhi is?
+- to: judges-chosen
+  type: deeper
+  why: Who picks the judges of India's top courts?
 - to: ambedkar
   type: surprise
   why: Which right did Ambedkar call the heart of the Constitution?
@@ -91,7 +91,7 @@ Cases about prisoners, bonded labourers and polluted rivers reached the court th
 
 ## How the courts are run
 
-India's Supreme Court can have up to 34 judges, who retire at 65. They usually hear cases in small groups called benches. Senior judges have a big say in choosing new ones, through a group called the collegium. The court has a huge backlog, with tens of thousands of cases waiting.
+India's Supreme Court can have up to 34 judges, who retire at 65. They usually hear cases in small groups called benches. Senior judges have a big say in choosing new ones, through a group called [the collegium](judges-chosen). The court has a huge backlog, with tens of thousands of cases waiting.
 
 The US court has nine justices, who serve for life. The president nominates them and the Senate must approve. They hear only around 60 cases a year, chosen from thousands of requests.
 

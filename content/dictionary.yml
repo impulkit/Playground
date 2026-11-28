@@ -495,6 +495,11 @@
   meaning: A tough, stringy protein that holds skin, bones and muscles together. Slow cooking turns it into soft gelatin.
   icon: ''
   see: bbq
+- id: collegium
+  word: collegium
+  meaning: In India, the small group of the most senior judges that chooses new judges for the Supreme Court and the High Courts.
+  icon: ''
+  see: judges-chosen
 - id: colonial
   word: colonial
   meaning: To do with a time when one country ruled another country far away.
@@ -1289,6 +1294,11 @@
   word: isotope
   meaning: One of the forms of an element whose atoms have different weights.
   icon: ''
+- id: judiciary
+  word: judiciary
+  meaning: All of a country's courts and judges together, the part of government that decides what the law means.
+  icon: ''
+  see: judges-chosen
 - id: karst
   word: karst
   meaning: A landscape of caves, sinkholes and rock pillars, carved when rainwater slowly dissolves limestone.
