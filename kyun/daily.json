@@ -3,6 +3,15 @@
  "site": "https://impulkit.github.io/Playground/kyun/",
  "items": [
   {
+   "id": "judges-chosen",
+   "date": "2026-11-29",
+   "title": "How are India's judges chosen?",
+   "headline": "Former Chief Justice Gavai wrote to the President alleging bias in how judges are picked",
+   "news": "On 27 November 2026, former Chief Justice of India B.R. Gavai, who led the court from May to November 2025, wrote to President Droupadi Murmu, with copies to Prime Minister Narendra Modi and Law Minister Arjun Ram Meghwal. He wrote that collegium picks showed a \"disturbing disregard\" for merit, diversity and inclusivity, and were driven by an attempt to \"appease and reward a single community\", which he did not name. He said a group making up under 5% of the population had held over 40% of Supreme Court places in the recent past. He cited government figures given in the Rajya Sabha in March 2025: of 715 High Court judges appointed since 2018, 22 were from Scheduled Castes, 16 from Scheduled Tribes, 89 from Other Backward Classes and 37 from minorities. He questioned some transfers of High Court chief justices, said he had been part of some decisions he was questioning, and invoked Article 124(2), writing that collegium recommendations do not free the President from responsibility. By 28 November, no public reply from the government or the Supreme Court had been reported; this entry explains how India's top judges are chosen and why the system is argued over.",
+   "hook": "India's Constitution says the President appoints the country's top judges. In practice, a group of five senior judges decides which names reach the President's desk.",
+   "url": "https://impulkit.github.io/Playground/kyun/#s=judges-chosen"
+  },
+  {
    "id": "parliament-size",
    "date": "2026-11-28",
    "title": "How big should a parliament be?",
@@ -118,15 +127,6 @@
    "news": "On 12 November 2026, Nvidia, the American company whose chips power much of the world's artificial intelligence, said its co-founder Jensen Huang had resigned as chief executive and left its board, with immediate effect, giving no reason. US news reports linked his exit to a board investigation, still unfinished, into reports about his private life and whether a foreign spy had targeted him; The Wall Street Journal had reported that the board was preparing to remove him. Colette Kress, the company's finance chief, now leads Nvidia as interim chief executive while the board looks for a permanent one. News reports said Nvidia was worth about 5.8 trillion dollars at its record in early October, and about 3.9 trillion dollars by 13 November, partly because AI shares were falling everywhere. Nvidia reports its results for the latest three months on 17 November. This entry explains how a company's value can rise and fall so fast.",
    "hook": "In 2026, the chipmaker Nvidia was worth more than every company on India's stock market put together. Within weeks, more than a trillion dollars of that value vanished, yet the company still had its factories, its chips and its customers.",
    "url": "https://impulkit.github.io/Playground/kyun/#s=market-value"
-  },
-  {
-   "id": "strait-of-hormuz",
-   "date": "2026-11-15",
-   "title": "Why does the narrow Strait of Hormuz matter so much to the world?",
-   "headline": "Iran's Revolutionary Guards say three oil tankers hit mines in the Strait of Hormuz",
-   "news": "On 14 November 2026, Iran's state news agency IRNA quoted the navy of Iran's Revolutionary Guards as saying three oil tankers caught fire after hitting sea mines in the Strait of Hormuz. It said the ships were trying to use a route Iran has banned. Reuters said it could not check the claim. A day earlier, the Revolutionary Guard said it had struck a US early warning radar in Bahrain. The US military said this was not true. It said it shot down two Iranian drones flying towards Bahrain, and that nothing was damaged and no one was hurt. Far fewer ships than normal have used the strait since the USA and Israel began strikes on Iran on 28 February 2026 and Iran hit back. A barrel of Brent crude cost about 96 dollars in mid-November, against about 73 dollars just before the war. In early November, a senior Iranian lawmaker said ships from India could pass, and that they would pay a fee. This entry explains why one narrow strip of sea can move petrol and gas prices in Indian homes.",
-   "hook": "Between Iran and Oman lies a strip of sea less than 40 km wide. In normal times, about one in every five barrels of oil the world burns sails through it, and so does much of the cooking gas in Indian kitchens.",
-   "url": "https://impulkit.github.io/Playground/kyun/#s=strait-of-hormuz"
   }
  ]
 }
