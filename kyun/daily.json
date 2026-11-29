@@ -3,6 +3,15 @@
  "site": "https://impulkit.github.io/Playground/kyun/",
  "items": [
   {
+   "id": "gadget-prices",
+   "date": "2026-11-30",
+   "title": "Why do phones and laptops get costlier?",
+   "headline": "Shortage of memory chips pushed up the prices of phones and laptops in India, said the Finance Ministry",
+   "news": "On Sunday 29 November 2026, the ANI news agency reported on the Monthly Economic Review for November from the Finance Ministry's Department of Economic Affairs. The review said inflation for \"information and communication equipment\", such as smartphones, laptops, tablets and TVs, rose to 7.75% in October, from 4.94% in September. In April, prices in this group had been falling, by 0.66%. The review linked the rise to a worldwide shortage of DRAM memory chips, as supply was diverted to the fast-growing AI data centres. It said DRAM spot prices were about 112% higher than a year before as of 16 November. It also cited industry estimates that memory prices would stay high, because big makers are putting the more profitable AI data-centre chips first. India's overall retail inflation was 6.09% in October. This entry explains how memory chips, and the factories that make them, shape what gadgets cost.",
+   "hook": "Most of the memory inside the world's phones comes from just three companies. When giant computer centres start buying more of it, your next phone can cost more.",
+   "url": "https://impulkit.github.io/Playground/kyun/#s=gadget-prices"
+  },
+  {
    "id": "judges-chosen",
    "date": "2026-11-29",
    "title": "How are India's judges chosen?",
@@ -118,15 +127,6 @@
    "news": "Ramayana, a big-budget film of the ancient epic directed by Nitesh Tiwari, with Ranbir Kapoor as Ram and Yash as Ravana, opened in cinemas on 5 November 2026, in the week of Diwali. Its makers planned a release on about 59,000 screens around the world. On Monday 9 November, early estimates from the tracking site Sacnilk said it earned more in India than any Indian film had ever earned on a first Monday. By its tenth day, trade trackers estimated it had made more than 1,200 crore rupees worldwide, about 820 crore of it in India and the rest abroad. These are estimates from the film trade, not official figures. This entry explains what those big box office numbers really count, and how much of the money a film's makers actually get.",
    "hook": "When a headline says a film \"made 1,000 crore\", that money does not land in one pocket. The government, the cinema and the film's makers all take a piece, and the makers usually get well under half.",
    "url": "https://impulkit.github.io/Playground/kyun/#s=box-office"
-  },
-  {
-   "id": "market-value",
-   "date": "2026-11-16",
-   "title": "How can a company lose a trillion dollars in a week?",
-   "headline": "Nvidia says Jensen Huang has stepped down as its boss, and finance chief Colette Kress is leading it for now",
-   "news": "On 12 November 2026, Nvidia, the American company whose chips power much of the world's artificial intelligence, said its co-founder Jensen Huang had resigned as chief executive and left its board, with immediate effect, giving no reason. US news reports linked his exit to a board investigation, still unfinished, into reports about his private life and whether a foreign spy had targeted him; The Wall Street Journal had reported that the board was preparing to remove him. Colette Kress, the company's finance chief, now leads Nvidia as interim chief executive while the board looks for a permanent one. News reports said Nvidia was worth about 5.8 trillion dollars at its record in early October, and about 3.9 trillion dollars by 13 November, partly because AI shares were falling everywhere. Nvidia reports its results for the latest three months on 17 November. This entry explains how a company's value can rise and fall so fast.",
-   "hook": "In 2026, the chipmaker Nvidia was worth more than every company on India's stock market put together. Within weeks, more than a trillion dollars of that value vanished, yet the company still had its factories, its chips and its customers.",
-   "url": "https://impulkit.github.io/Playground/kyun/#s=market-value"
   }
  ]
 }
