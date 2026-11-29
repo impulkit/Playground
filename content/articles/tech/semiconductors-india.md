@@ -32,6 +32,9 @@ links:
 - to: smartphones
   type: home
   why: What's inside a smartphone?
+- to: gadget-prices
+  type: surprise
+  why: Why do phones and laptops get costlier?
 sources:
 - India Semiconductor Mission, Ministry of Electronics and Information Technology, Government of India.
 - Semi-Conductor Laboratory (SCL), Department of Space, Government of India.
@@ -74,7 +77,7 @@ The world's most advanced chips are made mainly in Taiwan, by a company called T
 
 ## The plants being built
 
-In 2023 the American memory-chip maker Micron announced a plant at Sanand in Gujarat, near [Ahmedabad](ahmedabad). It doesn't make chips from scratch. It assembles and tests them, a step called packaging. Several other packaging plants have been announced in Gujarat and Assam.
+In 2023 the American [memory-chip](gadget-prices) maker Micron announced a plant at Sanand in Gujarat, near [Ahmedabad](ahmedabad). It doesn't make chips from scratch. It assembles and tests them, a step called packaging. Several other packaging plants have been announced in Gujarat and Assam.
 
 In 2024, Tata Electronics announced India's first large commercial fab at Dholera in Gujarat, working with PSMC, a chip company from Taiwan. It is planned to make chips for cars, phones and power equipment, not the very smallest kind.
 
