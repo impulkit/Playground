@@ -22,3 +22,15 @@
   bucket: government, law and elections
   score: 29
   use_by: 2026-11-30
+- date: 2026-11-30
+  headline: "India's unemployment rate eased to 4.9% in October, with more women in the workforce (PLFS monthly survey)"
+  angle: "How does India count who has a job? (PLFS, monthly vs yearly surveys, labour force participation; opened only a headline list (Observer Voice, 1 Dec 2026): open the PIB/MoSPI release before writing)"
+  bucket: economy and money
+  score: 25
+  use_by: 2026-12-07
+- date: 2026-12-01
+  headline: "Lok Sabha scheduled to vote at 4 pm on 1 December on the Constitution (132nd Amendment) and Delimitation Bills (seat increase + women's quota)"
+  angle: "Same story as the 28 Nov entry parliament-size (one topic). Not yet happened at 00:00 IST 1 Dec. If it passes with two-thirds, add a second news: item to parliament-size (or a new angle only if truly historic and not already answered, e.g. 'How does a bill become law?' if missing). Opened LiveLaw alerts 30 Nov 2026."
+  bucket: government, law and elections
+  score: 33
+  use_by: 2026-12-08

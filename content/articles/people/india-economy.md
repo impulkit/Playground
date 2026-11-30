@@ -35,6 +35,9 @@ links:
 - to: population
   type: surprise
   why: How many people live in India now?
+- to: gdp-growth
+  type: deeper
+  why: How is a country's growth measured?
 sources:
 - International Monetary Fund, World Economic Outlook database (April 2026).
 - Ministry of Statistics and Programme Implementation, Government of India, national accounts and Periodic Labour Force Survey.
@@ -84,6 +87,6 @@ In 1991 India faced a crisis and nearly ran out of money to pay for imports. The
 
 ## Ranks and rupees
 
-In 2025, many reports said India had passed Japan to become the fourth-largest economy. Then, in April 2026, the IMF's new figures put it sixth. Nothing had shrunk. The rupee had weakened against the dollar, so the same economy looked smaller when converted. India had also updated how it measures GDP, which lowered some past figures.
+In 2025, many reports said India had passed Japan to become the fourth-largest economy. Then, in April 2026, the IMF's new figures put it sixth. Nothing had shrunk. The rupee had weakened against the dollar, so the same economy looked smaller when converted. India had also updated [how it measures GDP](gdp-growth), which lowered some past figures.
 
 The IMF expects India to climb back up in the next few years, since it is growing faster than most large economies. Rankings make good headlines. For most families, though, what matters more is whether jobs, wages and prices are moving the right way.
