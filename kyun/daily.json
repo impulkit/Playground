@@ -3,6 +3,15 @@
  "site": "https://impulkit.github.io/Playground/kyun/",
  "items": [
   {
+   "id": "india-nuclear-push",
+   "date": "2026-12-02",
+   "title": "Why does India want more nuclear power?",
+   "headline": "A new 700 MW Indian-designed reactor in Rajasthan started its chain reaction",
+   "news": "On Monday 30 November 2026, Unit 8 of the Rajasthan Atomic Power Project at Rawatbhata reached first criticality, meaning its nuclear chain reaction began to keep itself going. Prime Minister Narendra Modi announced it on X that night, and the Department of Atomic Energy called it the start of a controlled nuclear chain reaction. The 700 MW pressurised heavy water reactor, run by the Nuclear Power Corporation of India, is the fourth of 16 planned reactors of this Indian design. It is not yet sending electricity to the grid and must pass more tests and safety checks first. Mr Modi said it brings India a step closer to its goal of 100 GW of nuclear power by 2047. This entry explains why India wants more nuclear power and how its reactors work.",
+   "hook": "India has huge piles of thorium in its beach sands but little uranium. Since the 1950s, its nuclear plan has been built around that one problem.",
+   "url": "https://impulkit.github.io/Playground/kyun/#s=india-nuclear-push"
+  },
+  {
    "id": "gdp-growth",
    "date": "2026-12-01",
    "title": "How is a country's growth measured?",
@@ -10,6 +19,15 @@
    "news": "On Monday 30 November 2026, India's National Statistics Office released figures showing the economy grew 7.9% in July to September 2026, compared with the same months a year earlier. Growth had been 7.8% in April to June. Manufacturing grew 9.3% and services 8.8%, while farming grew only 2.1%. Before taking out price rises, the economy's size for the quarter was ₹89.84 lakh crore, 12.5% more than a year earlier. Prime Minister Narendra Modi called the growth \"momentous\", while Congress leader Jairam Ramesh said headline GDP numbers \"always conceal more than they reveal\", pointing to prices, jobs and inequality. This entry explains how a growth number like this is worked out.",
    "hook": "Every three months, India adds up everything made and sold across the country, from rice to haircuts, and turns it into a single number.",
    "url": "https://impulkit.github.io/Playground/kyun/#s=gdp-growth"
+  },
+  {
+   "id": "parliament-size",
+   "date": "2026-12-01",
+   "title": "How big should a parliament be?",
+   "headline": "The Lok Sabha passed the bills to enlarge Parliament and start women's reservation",
+   "news": "On Tuesday, 1 December 2026, the Lok Sabha passed the Constitution (132nd Amendment) Bill and two linked bills, with 363 members voting for, 166 against and 1 abstaining. The plan raises the most seats the Lok Sabha can have from 550 to 850, gives every state and union territory 50% more seats, and keeps each state's share frozen until 2051. It also lets the one-third reservation of seats for women begin after the next redrawing of constituencies, without waiting for a new census. Because it changes the Constitution, it next needed a two-thirds vote in the Rajya Sabha, which was to take it up on 2 December, then approval by at least half of the state legislatures and the President's signature. An earlier version had failed in the Lok Sabha in April 2026. This entry explains why a country might grow its parliament, and what it gains and gives up.",
+   "hook": "A British MP speaks for about 1 lakh people. With 543 seats, an Indian MP in the Lok Sabha speaks for more than 25 lakh. So how many MPs is right?",
+   "url": "https://impulkit.github.io/Playground/kyun/#s=parliament-size"
   },
   {
    "id": "gadget-prices",
@@ -28,15 +46,6 @@
    "news": "On 27 November 2026, former Chief Justice of India B.R. Gavai, who led the court from May to November 2025, wrote to President Droupadi Murmu, with copies to Prime Minister Narendra Modi and Law Minister Arjun Ram Meghwal. He wrote that collegium picks showed a \"disturbing disregard\" for merit, diversity and inclusivity, and were driven by an attempt to \"appease and reward a single community\", which he did not name. He said a group making up under 5% of the population had held over 40% of Supreme Court places in the recent past. He cited government figures given in the Rajya Sabha in March 2025: of 715 High Court judges appointed since 2018, 22 were from Scheduled Castes, 16 from Scheduled Tribes, 89 from Other Backward Classes and 37 from minorities. He questioned some transfers of High Court chief justices, said he had been part of some decisions he was questioning, and invoked Article 124(2), writing that collegium recommendations do not free the President from responsibility. By 28 November, no public reply from the government or the Supreme Court had been reported; this entry explains how India's top judges are chosen and why the system is argued over.",
    "hook": "India's Constitution says the President appoints the country's top judges. In practice, a group of five senior judges decides which names reach the President's desk.",
    "url": "https://impulkit.github.io/Playground/kyun/#s=judges-chosen"
-  },
-  {
-   "id": "parliament-size",
-   "date": "2026-11-28",
-   "title": "How big should a parliament be?",
-   "headline": "The Union Cabinet approved a plan to raise every state's Lok Sabha seats by half",
-   "news": "On Friday, 27 November 2026, the Union Cabinet approved a plan to raise every state's Lok Sabha seats by the same 50%, news reports said, so Uttar Pradesh would go from 80 to 120 and Bihar from 40 to 60. The House would grow from 543 to about 815 seats, and each state's share, based on the 1971 census, would stay frozen until 2051. The plan is linked to starting the 2023 law that keeps a third of seats for women. Parliament was called for a special sitting from 30 November to 3 December; the bill has not been passed, and as a change to the Constitution it needs two-thirds of members voting in each House. An earlier version failed in April 2026 with 298 votes when 352 were needed, and DMK chief M.K. Stalin had said Tamil Nadu's 7.18% share must not fall. This entry explains why a country might grow its parliament, and what it gains and gives up.",
-   "hook": "A British MP speaks for about 1 lakh people. With 543 seats, an Indian MP in the Lok Sabha speaks for more than 25 lakh. So how many MPs is right?",
-   "url": "https://impulkit.github.io/Playground/kyun/#s=parliament-size"
   },
   {
    "id": "food-warning-labels",
@@ -118,15 +127,6 @@
    "news": "On 17 November 2026, a US fighter jet struck a missile launch site of Iran's Revolutionary Guards on Qeshm Island, in the Strait of Hormuz, after Iran attacked a US radar in Bahrain earlier that day. Early on 18 November, Iran targeted Ali Al Salem Air Base in Kuwait, which US forces use, and launched several attacks on Bahrain, home to the US Navy's 5th Fleet; both countries said their air defences intercepted the attacks. On 16 November, the gas tanker Tara Gas, with 24 Indian sailors on board, was attacked in the Strait of Hormuz, in what Indian officials called a missile attack; 21 were taken safely to Khasab in Oman, two went to hospital and one was missing. On 18 November, another tanker, Navig8 Messi, with three Indians on board, was hit near Hormuz, and India's shipping minister said all its crew were safe. India's Ministry of External Affairs called the attacks on ships \"deeply worrisome\" and asked for them to stop. This entry explains how a quarrel that began more than 70 years ago turned into this war.",
    "hook": "For about 25 years after 1953, the USA and Iran were close friends. Since 1979 they have been rivals, and in 2026 that rivalry became a war that reached Indian kitchens, airports and ships.",
    "url": "https://impulkit.github.io/Playground/kyun/#s=us-iran-conflict"
-  },
-  {
-   "id": "great-captain",
-   "date": "2026-11-18",
-   "title": "What makes a great captain?",
-   "headline": "MS Dhoni retires from the IPL and becomes Chennai Super Kings' team mentor",
-   "news": "On Tuesday 17 November 2026, it was announced that MS Dhoni had retired as a player from the Indian Premier League. He will stay with Chennai Super Kings as the team's mentor from the 2027 season. The news came on the day IPL teams had to name the players they were keeping for 2027. Dhoni, now 45, first played for Chennai in the very first IPL season in 2008, captained them to five titles, and did not play in the 2026 season. He retired from international cricket in August 2020. This entry explains the skill his career is most remembered for, leading a team under pressure.",
-   "hook": "A captain cannot bat for everyone or bowl every ball. Yet one quiet decision, like who bowls the last over, can win or lose a World Cup.",
-   "url": "https://impulkit.github.io/Playground/kyun/#s=great-captain"
   }
  ]
 }
