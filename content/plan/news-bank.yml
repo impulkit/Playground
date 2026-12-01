@@ -1,27 +1,9 @@
-- date: 2026-11-22
-  headline: Nepal's Prime Minister Balendra Shah began his first visit to India
-  angle: "Why are India and Nepal so closely tied? (open-border history, 1950 treaty, trade, rivers; world bucket was full on 23 Nov; open The Hindu/MEA pages before writing, only an aggregator headline list was seen)"
-  bucket: world and geopolitics
-  score: 23
-  use_by: 2026-11-29
-- date: 2026-11-23
-  headline: FSSAI sanctioned prosecution against Bisleri and four other food businesses after a water sample was found unsafe; Bisleri disputed the finding
-  angle: "How does India check that packaged food and water are safe? (FSSAI, sampling, labs, licences; library already has 'Is bottled water better than tap water?', so take the food-safety-system angle; opened only search results on 24 Nov: open The Week / Business Standard pages before writing)"
-  bucket: science, space and health
-  score: 28
-  use_by: 2026-11-30
 - date: 2026-11-23
   headline: "The Supreme Court said it wants only BS-VI vehicles allowed in Delhi, possibly the whole NCR, while hearing the air-pollution case"
   angle: "What does BS-VI on a vehicle mean? (Bharat Stage norms, why each stage cuts pollution; a bench remark, not yet an order: wait for an actual order if possible; environment bucket full on 25 Nov; opened Millennium Post 24 Nov 2026)"
   bucket: environment and weather
   score: 31
   use_by: 2026-12-02
-- date: 2026-11-23
-  headline: "A Centre-commissioned study found 13.2% of households getting free grain under PMGKAY were ineligible"
-  angle: "How does India's free ration system work? (NFSA 2013, PDS, ration cards, inclusion and exclusion errors; Indian Express front page 23 Nov per NextIAS; open the Indian Express / PIB page before writing)"
-  bucket: government, law and elections
-  score: 29
-  use_by: 2026-11-30
 - date: 2026-11-30
   headline: "India's unemployment rate eased to 4.9% in October, with more women in the workforce (PLFS monthly survey)"
   angle: "How does India count who has a job? (PLFS, monthly vs yearly surveys, labour force participation; opened only a headline list (Observer Voice, 1 Dec 2026): open the PIB/MoSPI release before writing)"
@@ -29,8 +11,20 @@
   score: 25
   use_by: 2026-12-07
 - date: 2026-12-01
-  headline: "Lok Sabha scheduled to vote at 4 pm on 1 December on the Constitution (132nd Amendment) and Delimitation Bills (seat increase + women's quota)"
-  angle: "Same story as the 28 Nov entry parliament-size (one topic). Not yet happened at 00:00 IST 1 Dec. If it passes with two-thirds, add a second news: item to parliament-size (or a new angle only if truly historic and not already answered, e.g. 'How does a bill become law?' if missing). Opened LiveLaw alerts 30 Nov 2026."
+  headline: "The Lok Sabha passed the Constitution (132nd Amendment) and Delimitation bills, 363 for and 166 against; Rajya Sabha vote due 2 December, then ratification by half the states"
+  angle: "Same ongoing story as parliament-size (28 Nov); added a 1 Dec news item there. If Parliament finally passes it, consider only a truly new angle the library lacks, e.g. 'Why reserve seats for women in Parliament?' (no entry yet; women's quota), and only if the government bucket has room or it is truly historic. Opened Outlook India and ETV Bharat, 1 Dec 2026."
   bucket: government, law and elections
-  score: 33
+  score: 35
+  use_by: 2026-12-09
+- date: 2026-11-30
+  headline: Maharashtra banned the use of drinking water for construction, gardening and vehicle washing until the next monsoon, amid drought
+  angle: "Why do Indian cities run short of water? (dams, reservoirs, groundwater, rationing; library has droughts, groundwater, el-nino; seen only search results (Free Press Journal, The Hans India): open them before writing)"
+  bucket: environment and weather
+  score: 28
+  use_by: 2026-12-07
+- date: 2026-12-01
+  headline: Oil jumped nearly 5% (Brent about $95) after Iran's Revolutionary Guards said three tankers hit mines near Hormuz (unverified claims)
+  angle: "Who decides the price of oil? (OPEC+, futures, risk premium, how it reaches Indian petrol pumps; Iran war is one ongoing topic, last daily 19 Nov; economy bucket was full on 2 Dec; opened The National, 1 Dec 2026)"
+  bucket: economy and money
+  score: 27
   use_by: 2026-12-08

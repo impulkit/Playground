@@ -35,9 +35,9 @@ links:
 - to: electricity-made
   type: deeper
   why: How do power stations make electricity?
-- to: hydrogen-fuel
-  type: surprise
-  why: Could hydrogen power cars and trains?
+- to: india-nuclear-push
+  type: home
+  why: Why does India want more nuclear power?
 sources:
 - US Department of Energy, Office of Nuclear Energy, Nuclear 101.
 - Department of Atomic Energy and Nuclear Power Corporation of India Limited, Government of India.

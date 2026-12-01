@@ -57,7 +57,13 @@ sources:
 - Constitution of India, Article 368 (constitutionofindia.net).
 - Constitution (Ninety-first Amendment) Act, 2003 (india.gov.in).
 news:
-  date: 2026-11-28
+- date: 2026-12-01
+  headline: The Lok Sabha passed the bills to enlarge Parliament and start women's reservation
+  text: "On Tuesday, 1 December 2026, the Lok Sabha passed the Constitution (132nd Amendment) Bill and two linked bills, with 363 members voting for, 166 against and 1 abstaining. The plan raises the most seats the Lok Sabha can have from 550 to 850, gives every state and union territory 50% more seats, and keeps each state's share frozen until 2051. It also lets the one-third reservation of seats for women begin after the next redrawing of constituencies, without waiting for a new census. Because it changes the Constitution, it next needed a two-thirds vote in the Rajya Sabha, which was to take it up on 2 December, then approval by at least half of the state legislatures and the President's signature. An earlier version had failed in the Lok Sabha in April 2026. This entry explains why a country might grow its parliament, and what it gains and gives up."
+  sources:
+  - Outlook India, 1 December 2026
+  - ETV Bharat, 1 December 2026
+- date: 2026-11-28
   headline: The Union Cabinet approved a plan to raise every state's Lok Sabha seats by half
   text: On Friday, 27 November 2026, the Union Cabinet approved a plan to raise every state's Lok Sabha seats by the same 50%, news reports said, so Uttar Pradesh would go from 80 to 120 and Bihar from 40 to 60. The House would grow from 543 to about 815 seats, and each state's share, based on the 1971 census, would stay frozen until 2051. The plan is linked to starting the 2023 law that keeps a third of seats for women. Parliament was called for a special sitting from 30 November to 3 December; the bill has not been passed, and as a change to the Constitution it needs two-thirds of members voting in each House. An earlier version failed in April 2026 with 298 votes when 352 were needed, and DMK chief M.K. Stalin had said Tamil Nadu's 7.18% share must not fall. This entry explains why a country might grow its parliament, and what it gains and gives up.
   sources:

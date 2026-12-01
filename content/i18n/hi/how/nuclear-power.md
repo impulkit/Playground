@@ -35,9 +35,9 @@ links:
 - to: electricity-made
   type: deeper
   why: बिजलीघर बिजली कैसे बनाते हैं?
-- to: hydrogen-fuel
-  type: surprise
-  why: क्या हाइड्रोजन से कारें और ट्रेनें चल सकती हैं?
+- to: india-nuclear-push
+  type: home
+  why: भारत को ज़्यादा परमाणु बिजली क्यों चाहिए?
 sources:
 - US Department of Energy, Office of Nuclear Energy, Nuclear 101.
 - Department of Atomic Energy and Nuclear Power Corporation of India Limited, Government of India.
