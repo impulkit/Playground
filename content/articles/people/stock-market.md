@@ -43,6 +43,9 @@ links:
 - to: market-value
   type: deeper
   why: How can a company lose a trillion dollars in a week?
+- to: buffett-investing
+  type: surprise
+  why: How did one patient investor turn a failing textile mill into a fortune?
 sources:
 - BSE Ltd, history of the Bombay Stock Exchange.
 - Securities and Exchange Board of India (SEBI), investor education.

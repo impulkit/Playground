@@ -43,6 +43,9 @@ links:
 - to: market-value
   type: deeper
   why: एक कंपनी एक हफ़्ते में एक लाख करोड़ डॉलर कैसे गँवा सकती है?
+- to: buffett-investing
+  type: surprise
+  why: सब्र रखने वाले एक निवेशक ने डूबती कपड़ा मिल को बड़ी दौलत में कैसे बदल दिया?
 sources:
 - BSE Ltd, history of the Bombay Stock Exchange.
 - Securities and Exchange Board of India (SEBI), investor education.
