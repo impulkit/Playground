@@ -3,6 +3,15 @@
  "site": "https://impulkit.github.io/Playground/kyun/",
  "items": [
   {
+   "id": "buffett-investing",
+   "date": "2026-12-03",
+   "title": "How did Warren Buffett get so rich?",
+   "headline": "Warren Buffett, the investor who built Berkshire Hathaway, died at 96",
+   "news": "On Tuesday 1 December 2026, Berkshire Hathaway announced from Omaha that Warren Buffett, its chairman emeritus, had \"passed away peacefully\" at the age of 96. He had stepped down as chief executive at the end of 2025, handing over to Greg Abel, and in September 2026 he stepped down as chairman; his son Howard Buffett was chairman of Berkshire's board. Abel wrote that \"History will record Warren as the greatest investor of all time.\" Under Buffett, Berkshire grew from a textile mill he took over in 1965 into a group of close to 200 businesses. He gave more than US$76 billion of Berkshire shares to charities, and his remaining Berkshire stock is to go to charity through his three children. This entry explains how he built his fortune and what his ideas changed for ordinary savers.",
+   "hook": "As a boy in Omaha, Warren Buffett sold bottles of Coca-Cola door to door for a few cents each. Decades later, his company owned a big slice of Coca-Cola itself.",
+   "url": "https://impulkit.github.io/Playground/kyun/#s=buffett-investing"
+  },
+  {
    "id": "india-nuclear-push",
    "date": "2026-12-02",
    "title": "Why does India want more nuclear power?",
@@ -118,15 +127,6 @@
    "news": "On 19 November 2026, the India Meteorological Department said Severe Cyclonic Storm Akvan, over the west-central Bay of Bengal, was expected to bring winds of 90–100 km/h gusting to 110 km/h. It forecast that Akvan would cross the north Andhra Pradesh and south Odisha coast between Narsapur and Puri, close to Gopalpur, on Friday 20 November. Odisha moved tens of thousands of people from risky areas, including landslide-prone hills, to shelters; reports of the total ranged from about 72,000 to more than 1 lakh. Schools and anganwadi centres in six Odisha districts were shut from 19 to 21 November. The storm had not yet reached land when this entry was written. This entry explains how forecasters work out where and when a cyclone will reach the coast, days before it gets there.",
    "hook": "A cyclone far out at sea cannot be seen from any beach. Yet forecasters can often name the stretch of coast it will cross, days before it arrives.",
    "url": "https://impulkit.github.io/Playground/kyun/#s=cyclone-track"
-  },
-  {
-   "id": "us-iran-conflict",
-   "date": "2026-11-19",
-   "title": "Why are the USA and Iran fighting?",
-   "headline": "Iran strikes at a US air base in Kuwait and at Bahrain, as tankers with Indian crews are hit near Hormuz",
-   "news": "On 17 November 2026, a US fighter jet struck a missile launch site of Iran's Revolutionary Guards on Qeshm Island, in the Strait of Hormuz, after Iran attacked a US radar in Bahrain earlier that day. Early on 18 November, Iran targeted Ali Al Salem Air Base in Kuwait, which US forces use, and launched several attacks on Bahrain, home to the US Navy's 5th Fleet; both countries said their air defences intercepted the attacks. On 16 November, the gas tanker Tara Gas, with 24 Indian sailors on board, was attacked in the Strait of Hormuz, in what Indian officials called a missile attack; 21 were taken safely to Khasab in Oman, two went to hospital and one was missing. On 18 November, another tanker, Navig8 Messi, with three Indians on board, was hit near Hormuz, and India's shipping minister said all its crew were safe. India's Ministry of External Affairs called the attacks on ships \"deeply worrisome\" and asked for them to stop. This entry explains how a quarrel that began more than 70 years ago turned into this war.",
-   "hook": "For about 25 years after 1953, the USA and Iran were close friends. Since 1979 they have been rivals, and in 2026 that rivalry became a war that reached Indian kitchens, airports and ships.",
-   "url": "https://impulkit.github.io/Playground/kyun/#s=us-iran-conflict"
   }
  ]
 }
