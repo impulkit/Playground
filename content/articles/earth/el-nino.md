@@ -34,9 +34,9 @@ links:
 - to: hurricanes
   type: deeper
   why: Why do some years have more hurricanes?
-- to: fishing-boats
-  type: surprise
-  why: How do fishing boats find fish?
+- to: super-el-nino
+  type: deeper
+  why: How strong can an El Niño get?
 sources:
 - NOAA Climate.gov, ENSO blog and "What is El Niño?".
 - India Meteorological Department, ENSO and the Indian monsoon.
@@ -90,4 +90,4 @@ El Niño can bring drought and bushfires to Australia and Indonesia, and floods 
 
 Today, NOAA and other agencies watch the Pacific with a network of floating buoys, ocean robots and [satellites](satellites-help). They measure water temperatures and winds every day. [Computer models](supercomputers) use this data to forecast El Niño or La Niña several months ahead, which helps farmers in India decide what and when to plant.
 
-El Niño also nudges the whole planet warmer for a while, because [heat stored in the ocean](ocean-and-climate) escapes into the air. Strong El Niños helped make 2016 and 2023 two of the hottest years ever recorded, on top of long-term warming.
+El Niño also nudges the whole planet warmer for a while, because [heat stored in the ocean](ocean-and-climate) escapes into the air. [Strong El Niños](super-el-nino) helped make 2016 and 2023 two of the hottest years ever recorded, on top of long-term warming.

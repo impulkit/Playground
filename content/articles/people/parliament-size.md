@@ -57,6 +57,12 @@ sources:
 - Constitution of India, Article 368 (constitutionofindia.net).
 - Constitution (Ninety-first Amendment) Act, 2003 (india.gov.in).
 news:
+- date: 2026-12-03
+  headline: Parliament passed the bills to enlarge the Lok Sabha and start women's reservation
+  text: "On Thursday, 3 December 2026, the Rajya Sabha passed the Constitution (132nd Amendment) Bill by 177 votes to 65, with no abstentions, two days after the Lok Sabha had passed it by 363 to 166. Parliament also passed the two linked bills. The package raises the most seats the Lok Sabha can have to 850, gives every state the same 50% rise so each keeps its share until 2051, raises seats reserved for Scheduled Castes and Scheduled Tribes by half, and reserves a third of seats in the Lok Sabha and state assemblies for women. Home Minister Amit Shah told the House that southern states would not lose representation; opposition leaders said the bills were pushed through without consensus, and Kapil Sibal called it a \"men's reservation bill\". Before the President can sign it, at least half of the state legislatures must approve it. This entry explains why a country might grow its parliament, and what it gains and gives up."
+  sources:
+  - Outlook India, 3 December 2026
+  - National Herald, 3 December 2026
 - date: 2026-12-01
   headline: The Lok Sabha passed the bills to enlarge Parliament and start women's reservation
   text: "On Tuesday, 1 December 2026, the Lok Sabha passed the Constitution (132nd Amendment) Bill and two linked bills, with 363 members voting for, 166 against and 1 abstaining. The plan raises the most seats the Lok Sabha can have from 550 to 850, gives every state and union territory 50% more seats, and keeps each state's share frozen until 2051. It also lets the one-third reservation of seats for women begin after the next redrawing of constituencies, without waiting for a new census. Because it changes the Constitution, it next needed a two-thirds vote in the Rajya Sabha, which was to take it up on 2 December, then approval by at least half of the state legislatures and the President's signature. An earlier version had failed in the Lok Sabha in April 2026. This entry explains why a country might grow its parliament, and what it gains and gives up."

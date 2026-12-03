@@ -112,6 +112,11 @@
   meaning: A person or animal from long ago that you are descended from.
   icon: ''
   auto: false
+- id: anomaly
+  word: anomaly
+  meaning: How far something is from its normal or usual value. Weather scientists use it to say how much warmer or colder than normal it is.
+  icon: ''
+  see: super-el-nino
 - id: antibiotic
   word: antibiotic
   meaning: A medicine that kills bacteria or stops them growing. It does not work on viruses.
@@ -947,6 +952,10 @@
   meaning: A system in which power is shared between a national government and the governments of states or provinces.
   icon: ''
   see: states-india
+- id: feedback-loop
+  word: feedback loop
+  meaning: A chain of events where the result feeds back into the start, making the change bigger (or smaller) each time round.
+  icon: ''
 - id: fermentation
   word: fermentation
   meaning: When tiny living things like yeast change sugars into gas, acid or alcohol.

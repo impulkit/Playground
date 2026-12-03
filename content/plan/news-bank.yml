@@ -4,12 +4,6 @@
   bucket: economy and money
   score: 25
   use_by: 2026-12-07
-- date: 2026-12-01
-  headline: "The Lok Sabha passed the Constitution (132nd Amendment) and Delimitation bills, 363 for and 166 against; Rajya Sabha vote due 2 December, then ratification by half the states"
-  angle: "Same ongoing story as parliament-size (28 Nov); added a 1 Dec news item there. If Parliament finally passes it, consider only a truly new angle the library lacks, e.g. 'Why reserve seats for women in Parliament?' (no entry yet; women's quota), and only if the government bucket has room or it is truly historic. Opened Outlook India and ETV Bharat, 1 Dec 2026."
-  bucket: government, law and elections
-  score: 35
-  use_by: 2026-12-09
 - date: 2026-11-30
   headline: Maharashtra banned the use of drinking water for construction, gardening and vehicle washing until the next monsoon, amid drought
   angle: "Why do Indian cities run short of water? (dams, reservoirs, groundwater, rationing; library has droughts, groundwater, el-nino; seen only search results (Free Press Journal, The Hans India): open them before writing)"
@@ -28,3 +22,15 @@
   bucket: environment and weather
   score: 26
   use_by: 2026-12-16
+- date: 2026-12-02
+  headline: "Oxford University Press named 'slopaganda' (AI-made propaganda) its Word of the Year 2026"
+  angle: "What is AI slop, and why is it everywhere? (library has dictionaries, words-made-up, slang; seen only search results (Deccan Herald, Gizmodo, The Next Web): open them before writing)"
+  bucket: society, culture and sport
+  score: 25
+  use_by: 2026-12-11
+- date: 2026-12-02
+  headline: "India and the US ended three days of trade talks in New Delhi (30 Nov to 2 Dec) without announcing an interim deal"
+  angle: "How does a trade deal get made? (tariffs, negotiating rounds, what India gains and gives; seen only search results and an AI-written digest (Indian Opinion, Bloomberg Law headline): open a Hindu/Express/Reuters report before writing)"
+  bucket: economy and money
+  score: 24
+  use_by: 2026-12-11
