@@ -3,6 +3,15 @@
  "site": "https://impulkit.github.io/Playground/kyun/",
  "items": [
   {
+   "id": "super-el-nino",
+   "date": "2026-12-04",
+   "title": "What is a super El Niño?",
+   "headline": "UN weather agency said the El Niño under way had become the strongest on record",
+   "news": "On Thursday 3 December 2026, the World Meteorological Organization (WMO), the United Nations' weather agency, said the El Niño in the Pacific Ocean had become the strongest since modern records began in 1950. It said sea temperatures in the central and eastern Pacific were forecast to average a record 3.6 °C above normal from December to February, that the event would peak in December and January, and that it was almost certain to last until at least March 2027. The US agency NOAA said that by its own analysis the event still fell short of a record, and reports noted that such comparisons depend on which measure is used. Days earlier, on 30 November, the India Meteorological Department said winter nights were likely to be warmer than normal over most of India, with shorter cold-wave spells over large parts of the northwest, and noted that very strong El Niño conditions were present in the Pacific. This entry explains how scientists measure an El Niño's strength, and why experts can disagree about a record.",
+   "hook": "A stretch of the Pacific Ocean about twice the size of India warms by just 2 °C. That small number can shift rain, heat and food prices across the world.",
+   "url": "https://impulkit.github.io/Playground/kyun/#s=super-el-nino"
+  },
+  {
    "id": "buffett-investing",
    "date": "2026-12-03",
    "title": "How did Warren Buffett get so rich?",
@@ -10,6 +19,15 @@
    "news": "On Tuesday 1 December 2026, Berkshire Hathaway announced from Omaha that Warren Buffett, its chairman emeritus, had \"passed away peacefully\" at the age of 96. He had stepped down as chief executive at the end of 2025, handing over to Greg Abel, and in September 2026 he stepped down as chairman; his son Howard Buffett was chairman of Berkshire's board. Abel wrote that \"History will record Warren as the greatest investor of all time.\" Under Buffett, Berkshire grew from a textile mill he took over in 1965 into a group of close to 200 businesses. He gave more than US$76 billion of Berkshire shares to charities, and his remaining Berkshire stock is to go to charity through his three children. This entry explains how he built his fortune and what his ideas changed for ordinary savers.",
    "hook": "As a boy in Omaha, Warren Buffett sold bottles of Coca-Cola door to door for a few cents each. Decades later, his company owned a big slice of Coca-Cola itself.",
    "url": "https://impulkit.github.io/Playground/kyun/#s=buffett-investing"
+  },
+  {
+   "id": "parliament-size",
+   "date": "2026-12-03",
+   "title": "How big should a parliament be?",
+   "headline": "Parliament passed the bills to enlarge the Lok Sabha and start women's reservation",
+   "news": "On Thursday, 3 December 2026, the Rajya Sabha passed the Constitution (132nd Amendment) Bill by 177 votes to 65, with no abstentions, two days after the Lok Sabha had passed it by 363 to 166. Parliament also passed the two linked bills. The package raises the most seats the Lok Sabha can have to 850, gives every state the same 50% rise so each keeps its share until 2051, raises seats reserved for Scheduled Castes and Scheduled Tribes by half, and reserves a third of seats in the Lok Sabha and state assemblies for women. Home Minister Amit Shah told the House that southern states would not lose representation; opposition leaders said the bills were pushed through without consensus, and Kapil Sibal called it a \"men's reservation bill\". Before the President can sign it, at least half of the state legislatures must approve it. This entry explains why a country might grow its parliament, and what it gains and gives up.",
+   "hook": "A British MP speaks for about 1 lakh people. With 543 seats, an Indian MP in the Lok Sabha speaks for more than 25 lakh. So how many MPs is right?",
+   "url": "https://impulkit.github.io/Playground/kyun/#s=parliament-size"
   },
   {
    "id": "india-nuclear-push",
@@ -28,15 +46,6 @@
    "news": "On Monday 30 November 2026, India's National Statistics Office released figures showing the economy grew 7.9% in July to September 2026, compared with the same months a year earlier. Growth had been 7.8% in April to June. Manufacturing grew 9.3% and services 8.8%, while farming grew only 2.1%. Before taking out price rises, the economy's size for the quarter was ₹89.84 lakh crore, 12.5% more than a year earlier. Prime Minister Narendra Modi called the growth \"momentous\", while Congress leader Jairam Ramesh said headline GDP numbers \"always conceal more than they reveal\", pointing to prices, jobs and inequality. This entry explains how a growth number like this is worked out.",
    "hook": "Every three months, India adds up everything made and sold across the country, from rice to haircuts, and turns it into a single number.",
    "url": "https://impulkit.github.io/Playground/kyun/#s=gdp-growth"
-  },
-  {
-   "id": "parliament-size",
-   "date": "2026-12-01",
-   "title": "How big should a parliament be?",
-   "headline": "The Lok Sabha passed the bills to enlarge Parliament and start women's reservation",
-   "news": "On Tuesday, 1 December 2026, the Lok Sabha passed the Constitution (132nd Amendment) Bill and two linked bills, with 363 members voting for, 166 against and 1 abstaining. The plan raises the most seats the Lok Sabha can have from 550 to 850, gives every state and union territory 50% more seats, and keeps each state's share frozen until 2051. It also lets the one-third reservation of seats for women begin after the next redrawing of constituencies, without waiting for a new census. Because it changes the Constitution, it next needed a two-thirds vote in the Rajya Sabha, which was to take it up on 2 December, then approval by at least half of the state legislatures and the President's signature. An earlier version had failed in the Lok Sabha in April 2026. This entry explains why a country might grow its parliament, and what it gains and gives up.",
-   "hook": "A British MP speaks for about 1 lakh people. With 543 seats, an Indian MP in the Lok Sabha speaks for more than 25 lakh. So how many MPs is right?",
-   "url": "https://impulkit.github.io/Playground/kyun/#s=parliament-size"
   },
   {
    "id": "gadget-prices",
@@ -118,15 +127,6 @@
    "news": "On Thursday 19 November 2026, the International Court of Justice in The Hague ruled that Myanmar had committed genocide against the Rohingya people during army operations in Rakhine State in 2017. The judges decided nine votes to six, in a case The Gambia brought in 2019 under the Genocide Convention. It was the first time the court had found a country itself responsible for genocide. The court ordered Myanmar to investigate and prosecute those suspected, to make the safe and voluntary return of Rohingya refugees possible, and to report back within two years on repairing the harm. Myanmar had long denied genocide, saying its forces were responding to attacks by an armed group. The ruling was final and could not be appealed. This entry explains how such a case works, from the first application to the final vote.",
    "hook": "The world's top court has no army, no police and no jail. Yet countries send their best lawyers to The Hague to argue in front of it.",
    "url": "https://impulkit.github.io/Playground/kyun/#s=world-court"
-  },
-  {
-   "id": "cyclone-track",
-   "date": "2026-11-20",
-   "title": "How do scientists know where a cyclone will hit?",
-   "headline": "Cyclone Akvan was forecast to cross the Odisha–Andhra coast; tens of thousands moved to safety",
-   "news": "On 19 November 2026, the India Meteorological Department said Severe Cyclonic Storm Akvan, over the west-central Bay of Bengal, was expected to bring winds of 90–100 km/h gusting to 110 km/h. It forecast that Akvan would cross the north Andhra Pradesh and south Odisha coast between Narsapur and Puri, close to Gopalpur, on Friday 20 November. Odisha moved tens of thousands of people from risky areas, including landslide-prone hills, to shelters; reports of the total ranged from about 72,000 to more than 1 lakh. Schools and anganwadi centres in six Odisha districts were shut from 19 to 21 November. The storm had not yet reached land when this entry was written. This entry explains how forecasters work out where and when a cyclone will reach the coast, days before it gets there.",
-   "hook": "A cyclone far out at sea cannot be seen from any beach. Yet forecasters can often name the stretch of coast it will cross, days before it arrives.",
-   "url": "https://impulkit.github.io/Playground/kyun/#s=cyclone-track"
   }
  ]
 }
