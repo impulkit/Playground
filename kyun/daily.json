@@ -3,6 +3,15 @@
  "site": "https://impulkit.github.io/Playground/kyun/",
  "items": [
   {
+   "id": "toxic-liquor",
+   "date": "2026-12-06",
+   "title": "Why can illegal liquor be deadly?",
+   "headline": "Odisha ordered a judicial inquiry after toxic liquor deaths in Balasore",
+   "news": "On Saturday 5 December 2026, Odisha Chief Minister Mohan Charan Majhi ordered a judicial inquiry, to be led by a retired High Court judge, into deaths from spurious liquor in the Simulia area of Balasore district. He also announced a mobile app for people to report illegal liquor trade. Many people in the Ada and Ishwarpur areas fell ill after drinking country liquor on the night of Wednesday 2 December; by Saturday, officials and news reports put the deaths at between 34 and 37, and about 95 people were still in hospital. Doctors treated patients for suspected methanol poisoning, and the state brought in the antidote fomepizole from outside Odisha. Police arrested several people, excise officials were suspended for negligence, the Crime Branch took over the investigation and police stepped up raids on illegal liquor in several districts. This entry explains why illegal liquor can be so dangerous, and why getting to hospital fast matters.",
+   "hook": "A glass of illegal liquor can look exactly like the real thing. The danger is a different alcohol hiding inside, one the body turns into poison.",
+   "url": "https://impulkit.github.io/Playground/kyun/#s=toxic-liquor"
+  },
+  {
    "id": "loan-emi",
    "date": "2026-12-05",
    "title": "Why do loan EMIs go up?",
@@ -118,15 +127,6 @@
    "news": "The COP31 climate summit in Antalya, Türkiye, ended on Sunday 22 November 2026 without adopting its main agreement, after two days of overtime. COP31 President Murat Kurum said: \"I understand that there is no agreement on this text. For that reason, these decisions have not been adopted.\" The European Union objected because the final text left out any mention of fossil fuels, and Panama and the Marshall Islands also refused to back it. An early draft from Australia, which led the talks, had called for a faster phase-out of fossil fuels, but a later draft dropped every mention after Saudi Arabia and other oil and gas producers objected. UN Secretary-General António Guterres said: \"There may be no consensus in the negotiating room. There is no ambiguity in the science.\" This entry explains why the world finds it so hard to agree on giving up coal, oil and gas.",
    "hook": "Coal, oil and gas still give the world about four of every five units of its energy. Giving them up means some countries giving up their biggest earner.",
    "url": "https://impulkit.github.io/Playground/kyun/#s=fossil-fuel-phaseout"
-  },
-  {
-   "id": "superpower-summits",
-   "date": "2026-11-22",
-   "title": "Why do superpower meetings matter?",
-   "headline": "Trump, Xi and Putin held their first three-way meeting and issued a joint statement on nuclear risks",
-   "news": "On Thursday 19 November 2026, US President Donald Trump, China's Xi Jinping and Russia's Vladimir Putin met for about an hour and a half in Shenzhen, China. It was the first meeting of just these three leaders, held beside the summit of APEC, a group of 21 Pacific economies. Their joint statement, released by Russia and China and shared by the White House, said a nuclear war cannot be won and promised talks on cutting nuclear risks. They also agreed to raise oil and fuel supplies, back reform of the United Nations and warn the International Criminal Court not to abuse its powers. Radio Free Europe/Radio Liberty called it a historic meeting with few concrete commitments, noting that the statement did not name the Iran war and that Ukraine was not on the agenda. India is not an APEC member and was not part of the meeting; this entry explains what such meetings can and cannot do.",
-   "hook": "When the leaders of the world's most powerful countries sit at one table, everyone else watches. Sometimes a handshake changes history. Often, nothing much happens at all.",
-   "url": "https://impulkit.github.io/Playground/kyun/#s=superpower-summits"
   }
  ]
 }
