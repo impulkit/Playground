@@ -3,6 +3,15 @@
  "site": "https://impulkit.github.io/Playground/kyun/",
  "items": [
   {
+   "id": "loan-emi",
+   "date": "2026-12-05",
+   "title": "Why do loan EMIs go up?",
+   "headline": "The RBI raised its main interest rate by half a percentage point, to 6%",
+   "news": "On Friday 4 December 2026, the Reserve Bank of India's Monetary Policy Committee raised the repo rate, the rate at which the RBI lends to banks, by 0.50 percentage points, from 5.50% to 6.00%. It was the second rise in a row, after a 0.25-point rise in October, and the biggest single rise since September 2022. Five of the six members voted for the bigger rise, while one member, Nagesh Kumar, wanted a smaller rise of 0.25 points. Governor Sanjay Malhotra said retail inflation had crossed the 6% upper limit, reaching 6.1% in October, and was expected to stay close to or above 6% for the next three quarters, so the committee had to \"act decisively\". The committee said the economy was still growing strongly, and it put its growth forecast for 2026-27 at 7.5%. This entry explains how a rise in the repo rate reaches the monthly loan payments families make, and the interest savers earn.",
+   "hook": "The RBI never sends your family a bill. Yet when it changes one number in Mumbai, the monthly payment on a home loan can change within a few months.",
+   "url": "https://impulkit.github.io/Playground/kyun/#s=loan-emi"
+  },
+  {
    "id": "super-el-nino",
    "date": "2026-12-04",
    "title": "What is a super El Niño?",
@@ -118,15 +127,6 @@
    "news": "On Thursday 19 November 2026, US President Donald Trump, China's Xi Jinping and Russia's Vladimir Putin met for about an hour and a half in Shenzhen, China. It was the first meeting of just these three leaders, held beside the summit of APEC, a group of 21 Pacific economies. Their joint statement, released by Russia and China and shared by the White House, said a nuclear war cannot be won and promised talks on cutting nuclear risks. They also agreed to raise oil and fuel supplies, back reform of the United Nations and warn the International Criminal Court not to abuse its powers. Radio Free Europe/Radio Liberty called it a historic meeting with few concrete commitments, noting that the statement did not name the Iran war and that Ukraine was not on the agenda. India is not an APEC member and was not part of the meeting; this entry explains what such meetings can and cannot do.",
    "hook": "When the leaders of the world's most powerful countries sit at one table, everyone else watches. Sometimes a handshake changes history. Often, nothing much happens at all.",
    "url": "https://impulkit.github.io/Playground/kyun/#s=superpower-summits"
-  },
-  {
-   "id": "world-court",
-   "date": "2026-11-21",
-   "title": "What is genocide?",
-   "headline": "The world's top court ruled that Myanmar committed genocide against the Rohingya",
-   "news": "On Thursday 19 November 2026, the International Court of Justice in The Hague ruled that Myanmar had committed genocide against the Rohingya people during army operations in Rakhine State in 2017. The judges decided nine votes to six, in a case The Gambia brought in 2019 under the Genocide Convention. It was the first time the court had found a country itself responsible for genocide. The court ordered Myanmar to investigate and prosecute those suspected, to make the safe and voluntary return of Rohingya refugees possible, and to report back within two years on repairing the harm. Myanmar had long denied genocide, saying its forces were responding to attacks by an armed group. The ruling was final and could not be appealed. This entry explains how such a case works, from the first application to the final vote.",
-   "hook": "The world's top court has no army, no police and no jail. Yet countries send their best lawyers to The Hague to argue in front of it.",
-   "url": "https://impulkit.github.io/Playground/kyun/#s=world-court"
   }
  ]
 }
