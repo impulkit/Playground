@@ -240,6 +240,17 @@
   meaning: A dark, hard rock that forms when lava cools.
   icon: ''
   see: ellora-kailasa
+- id: basis-point
+  word: basis point
+  meaning: One-hundredth of a percentage point. A rise of 50 basis points takes an interest rate from 8% to 8.5%.
+  icon: ''
+  see: loan-emi
+- id: benchmark
+  word: benchmark
+  meaning: A standard that other things are measured against. Many loan rates are set as a benchmark rate plus a fixed extra amount.
+  icon: ''
+  see: loan-emi
+  auto: false
 - id: bhakti
   word: bhakti
   meaning: Loving devotion to God. The Bhakti movement taught that anyone could reach God through love, whatever their caste.
@@ -1939,6 +1950,12 @@
   meaning: How hard something presses on an area. Deep in the ocean, the weight of all the water above pushes very hard.
   icon: sub
   see: ocean-zones
+  auto: false
+- id: principal
+  word: principal
+  meaning: The amount of money borrowed in a loan, not counting the interest charged on it.
+  icon: ''
+  see: loan-emi
   auto: false
 - id: prism
   word: prism

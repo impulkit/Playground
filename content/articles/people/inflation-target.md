@@ -33,6 +33,9 @@ links:
 - to: supply-demand
   type: surprise
   why: Why do mangoes cost more in some months?
+- to: loan-emi
+  type: deeper
+  why: How does a rate rise reach a family's home loan?
 sources:
 - ThePrint (PTI), 'Retail inflation rises to two-year high of 6.09 pc in Oct, breaches RBI's upper limit', 12 November 2026.
 - Down To Earth, 'India's retail inflation hits two-year high of 6.09% as food prices rise', 12 November 2026.
@@ -131,6 +134,6 @@ There is also debate about the target itself. Some think 4% is right for India. 
 
 ## What it means for you
 
-Inflation decides how much your family's money can buy. If your pocket money stays the same but prices rise 6%, you can buy a little less each year. When the RBI raises rates, a family with a home loan may pay a bigger monthly instalment, while savers may earn more on fixed deposits.
+Inflation decides how much your family's money can buy. If your pocket money stays the same but prices rise 6%, you can buy a little less each year. When the RBI raises rates, a family with a home loan may pay [a bigger monthly instalment](loan-emi), while savers may earn more on fixed deposits.
 
 Learning how [money grows with interest](maths-money-compound) and [what banks do with your money](money-banks) helps you see why one number, announced each month, is watched by everyone from shopkeepers to the government.

@@ -34,3 +34,9 @@
   bucket: economy and money
   score: 24
   use_by: 2026-12-11
+- date: 2026-12-04
+  headline: "Bitcoin fell to a two-year low (near $51,000-56,000) after a US NSA warning that AI-driven discoveries threaten today's cryptography; about $200 billion wiped off crypto markets"
+  angle: "Could AI or quantum computers break the codes that protect money? (library has encryption, cryptography-maths, quantum computer; no crypto/bitcoin entry; seen only search results (Bloomberg, Euronews, ITV, 3-4 Dec 2026): open them before writing)"
+  bucket: business and technology
+  score: 29
+  use_by: 2026-12-11

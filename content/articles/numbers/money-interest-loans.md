@@ -80,7 +80,7 @@ A handy shortcut called the Rule of 72 estimates how long money takes to double.
 
 ## EMIs and credit cards
 
-Most home and car loans in India are repaid through EMIs, or equated monthly instalments. Each month you pay the same amount. Early on, most of it is interest. Later, more of it pays off the principal. A 20-year home loan can end up costing well over the price of the house once all the interest is added.
+Most home and car loans in India are repaid through [EMIs](loan-emi), or equated monthly instalments. Each month you pay the same amount. Early on, most of it is interest. Later, more of it pays off the principal. A 20-year home loan can end up costing well over the price of the house once all the interest is added.
 
 Credit cards are short-term loans. If you pay the full bill on time, there is usually no interest. If you don't, the interest rate is often very high, frequently above 30% a year in India, and around 20% or more in the United States.
 
