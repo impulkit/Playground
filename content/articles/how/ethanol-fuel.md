@@ -34,6 +34,9 @@ links:
 - to: corn-maize
   type: surprise
   why: How did maize become a world crop?
+- to: toxic-liquor
+  type: surprise
+  why: Why is ethanol's close cousin, methanol, so dangerous to drink?
 sources:
 - News On AIR (Prasar Bharati), 'Government allows E100 ethanol fuel in vehicles designed for flexible fuel', 26 October 2026.
 - SCC Online Blog, 'What changes for E100 fuel and flex-fuel vehicles as Centre amends Central Motor Vehicles Rules', 30 October 2026.

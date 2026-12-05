@@ -34,6 +34,9 @@ links:
 - to: corn-maize
   type: surprise
   why: मक्का पूरी दुनिया की फ़सल कैसे बना?
+- to: toxic-liquor
+  type: surprise
+  why: एथेनॉल का क़रीबी भाई मेथनॉल पीने पर इतना ख़तरनाक क्यों है?
 sources:
 - News On AIR (Prasar Bharati), 'Government allows E100 ethanol fuel in vehicles designed for flexible fuel', 26 October 2026.
 - SCC Online Blog, 'What changes for E100 fuel and flex-fuel vehicles as Centre amends Central Motor Vehicles Rules', 30 October 2026.

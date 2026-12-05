@@ -70,7 +70,7 @@ It also holds stocks of vitamin A, vitamin D, vitamin B12 and iron. Some of thes
 
 ## The cleaning plant
 
-Many substances that enter the body need to be made safe before they can leave. The liver changes them, using [enzymes](?enzyme), into forms that can go out in bile or be passed to the [kidneys](kidneys) and leave in urine.
+Many substances that enter the body need to be made safe before they can leave. The liver changes them, using [enzymes](?enzyme), into forms that can go out in bile or be passed to the [kidneys](kidneys) and leave in urine. This clean-up can backfire: the liver turns [methanol](toxic-liquor), a poisonous alcohol sometimes found in illegal liquor, into chemicals far more harmful than the methanol itself.
 
 When red blood cells wear out, after about four months, the liver helps handle the yellow pigment left over. If this pigment builds up, the skin and the whites of the eyes turn yellow. This is called jaundice. Many newborn babies get mild jaundice in their first week, because their livers are still getting started. Doctors watch it, and it usually clears by itself or with a simple light treatment.
 

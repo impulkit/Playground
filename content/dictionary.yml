@@ -127,6 +127,11 @@
   meaning: A Y-shaped protein made by the immune system that sticks to one particular germ and marks it for destruction.
   icon: ''
   see: immune-system
+- id: antidote
+  word: antidote
+  meaning: A medicine that stops a poison from doing harm, or undoes its effects.
+  icon: ''
+  see: toxic-liquor
 - id: antigen
   word: antigen
   meaning: A marker on the surface of a cell or germ that the body's defences can recognise.
@@ -700,6 +705,11 @@
   meaning: A local form of a language, with some of its own words, sounds or grammar.
   icon: ''
   see: languages-india
+- id: dialysis
+  word: dialysis
+  meaning: Cleaning the blood with a machine, doing the job of the kidneys when they cannot, or removing a poison quickly.
+  icon: ''
+  see: toxic-liquor
 - id: diameter
   word: diameter
   meaning: A straight line across a circle through its middle.
@@ -1504,6 +1514,11 @@
   meaning: A space rock that lands on the ground.
   icon: ''
   see: meteorites
+- id: methanol
+  word: methanol
+  meaning: The simplest alcohol, also called wood alcohol. It is used in factories and fuels, and it is poisonous to drink.
+  icon: ''
+  see: toxic-liquor
 - id: microbe
   word: microbe
   meaning: A living thing too small to see without a microscope, such as a bacterium or a yeast.
