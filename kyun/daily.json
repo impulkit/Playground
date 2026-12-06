@@ -3,6 +3,15 @@
  "site": "https://impulkit.github.io/Playground/kyun/",
  "items": [
   {
+   "id": "airline-bust",
+   "date": "2026-12-07",
+   "title": "Why do airlines go bust?",
+   "headline": "SpiceJet said it would pause all its scheduled flights from 5 to 10 December amid a cash crunch",
+   "news": "On Friday 4 December 2026, SpiceJet said it had asked the government for permission to pause all its scheduled passenger flights from Saturday 5 December to 10 December, while still running some charter flights. It had flown no scheduled flights at all on Thursday 3 December, and news reports said it had only about six aircraft in working order. The airline said fuel costs linked to the West Asia crisis had more than doubled, said it was in active talks with possible investors, and said it hoped to restart on a revised schedule on 11 December, adding flights step by step. Earlier, the regulator DGCA had cut its approved flights from 66 to 20 a day. On 2 December a UK court ruled for aircraft leasing companies over unpaid rent and other dues on seven Boeing 737s; news reports put their claim at more than 100 million US dollars. Delhi airport told passengers to check with the airline before travelling, and some ticket holders said refunds were slow or unclear. This entry explains why airlines so often run short of money, and what passengers can do.",
+   "hook": "An airline can fill every seat on every flight and still run out of money. Selling seats in the sky is one of the hardest ways to make a profit.",
+   "url": "https://impulkit.github.io/Playground/kyun/#s=airline-bust"
+  },
+  {
    "id": "toxic-liquor",
    "date": "2026-12-06",
    "title": "Why can illegal liquor be deadly?",
@@ -118,15 +127,6 @@
    "news": "On Monday 23 November 2026, the board of Nvidia, the American company whose chips power much of the world's artificial intelligence, voted unanimously to reinstate co-founder Jensen Huang as chief executive. Huang had resigned on 12 November after, NPR reported, telling the board about personal behaviour that went against the company's code of conduct. On 17 November the board's chair, Harvey Jones, said it did not intend to bring him back. The board said a committee of independent directors was still investigating reports about Huang, and that Colette Kress, interim chief executive since his exit, would carry on as finance chief. Reuters reported that his return followed pressure from US President Donald Trump, and that Nvidia's shares rose more than 31% before the US market opened, lifting other chip shares. This entry explains what a company's board is and how it can remove, and bring back, even a founder.",
    "hook": "Even the person who started a company can lose their job there. A small group called the board has the power to hire and fire the boss.",
    "url": "https://impulkit.github.io/Playground/kyun/#s=company-board"
-  },
-  {
-   "id": "fossil-fuel-phaseout",
-   "date": "2026-11-23",
-   "title": "Why can't we quit fossil fuels?",
-   "headline": "UN climate summit COP31 ends without its main deal after a fight over fossil fuels",
-   "news": "The COP31 climate summit in Antalya, Türkiye, ended on Sunday 22 November 2026 without adopting its main agreement, after two days of overtime. COP31 President Murat Kurum said: \"I understand that there is no agreement on this text. For that reason, these decisions have not been adopted.\" The European Union objected because the final text left out any mention of fossil fuels, and Panama and the Marshall Islands also refused to back it. An early draft from Australia, which led the talks, had called for a faster phase-out of fossil fuels, but a later draft dropped every mention after Saudi Arabia and other oil and gas producers objected. UN Secretary-General António Guterres said: \"There may be no consensus in the negotiating room. There is no ambiguity in the science.\" This entry explains why the world finds it so hard to agree on giving up coal, oil and gas.",
-   "hook": "Coal, oil and gas still give the world about four of every five units of its energy. Giving them up means some countries giving up their biggest earner.",
-   "url": "https://impulkit.github.io/Playground/kyun/#s=fossil-fuel-phaseout"
   }
  ]
 }
