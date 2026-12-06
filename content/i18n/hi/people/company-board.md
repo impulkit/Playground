@@ -34,6 +34,9 @@ links:
 - to: startups-entrepreneurs
   type: deeper
   why: नई कंपनियाँ शुरू कैसे होती हैं?
+- to: airline-bust
+  type: surprise
+  why: भरे हुए हवाई जहाज़ों वाली एयरलाइन के पास भी पैसे क्यों ख़त्म हो सकते हैं?
 sources:
 - NVIDIA, 'NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director', press release filed with the US Securities and Exchange Commission, 23 November 2026.
 - Reuters via The Business Standard, 'Nvidia shares surge 31.5% after Jensen Huang reinstated as CEO', 23 November 2026.

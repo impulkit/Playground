@@ -231,6 +231,11 @@
   meaning: Tiny living things made of a single cell. Some cause illness, but most are harmless and many are helpful.
   icon: ''
   see: microbes-friendly
+- id: bailout
+  word: bailout
+  meaning: Money or help given, often by a government, to rescue a company or bank that is about to fail.
+  icon: ''
+  see: airline-bust
 - id: ballast
   word: ballast
   meaning: Weight, often water, carried by a ship or submarine to control how it sits or sinks in the water.
@@ -789,6 +794,11 @@
   icon: ''
   see: overcapacity
   auto: false
+- id: duopoly
+  word: duopoly
+  meaning: A market where just two big companies sell most of something, so they face little competition.
+  icon: ''
+  see: airline-bust
 - id: dynasty
   word: dynasty
   meaning: A family of rulers in which power passes from parents to children, often for many generations.
@@ -1282,6 +1292,11 @@
   word: inscription
   meaning: Words carved or written on stone, metal or another hard surface.
   icon: ''
+- id: insolvency
+  word: insolvency
+  meaning: When a person or company cannot pay its debts. There is a legal process to decide what happens next.
+  icon: ''
+  see: airline-bust
 - id: insulator
   word: insulator
   meaning: A material that stops heat or electricity passing through easily, like plastic.
@@ -1397,6 +1412,11 @@
   meaning: A curved piece of glass or plastic that bends light, used in glasses and cameras.
   icon: ''
   auto: false
+- id: lessor
+  word: lessor
+  meaning: A person or company that rents out something it owns, such as a building or a plane, to someone else.
+  icon: ''
+  see: airline-bust
 - id: lever
   word: lever
   meaning: A bar that turns on a fixed point to help lift or move things.
@@ -1981,6 +2001,11 @@
   meaning: How likely something is to happen.
   icon: ''
   see: probability
+- id: profit-margin
+  word: profit margin
+  meaning: The share of the money a business earns that it keeps as profit after paying all its costs.
+  icon: ''
+  see: airline-bust
 - id: projection
   word: projection
   meaning: A way of drawing the round Earth on a flat map. Every projection stretches something.
