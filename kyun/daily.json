@@ -3,6 +3,15 @@
  "site": "https://impulkit.github.io/Playground/kyun/",
  "items": [
   {
+   "id": "bitcoin-price",
+   "date": "2026-12-08",
+   "title": "Why does Bitcoin's price swing so wildly?",
+   "headline": "Bitcoin's price fell to its lowest in more than two years",
+   "news": "On Friday 4 December 2026, Bitcoin's price fell as much as 6.8% to about 50,000 US dollars, its lowest in more than two years, and all cryptocurrencies together became worth less than 2 trillion dollars, Bloomberg reported. It linked the slide to fears that AI and quantum computing could threaten the codes that protect digital money. Later that day it dipped below 49,000 dollars, nearly 18% down in a week, and more than 1 billion dollars of borrowed bets were forcibly closed within 24 hours, The Block reported. The Block said the fall came after the US National Security Agency, on 2 December, urged national-security computer systems to speed up their move to post-quantum cryptography, and after nine Bitcoin developers said adding post-quantum signatures to Bitcoin was their \"top priority\". Over the weekend Bitcoin slid to about 41,000 dollars before climbing back above 48,000 dollars on Monday 7 December, still less than half its October 2025 record of more than 126,000 dollars, International Business Times reported. In India, one bitcoin was priced at about ₹44 lakh on Monday morning, The Sunday Guardian reported. This entry explains what gives Bitcoin a price at all, and why that price can crash and soar so hard.",
+   "hook": "Bitcoin has no company, no factory and no boss. Its price is simply whatever the next buyer will pay, and that can change by thousands of dollars in a day.",
+   "url": "https://impulkit.github.io/Playground/kyun/#s=bitcoin-price"
+  },
+  {
    "id": "airline-bust",
    "date": "2026-12-07",
    "title": "Why do airlines go bust?",
@@ -118,15 +127,6 @@
    "news": "On Monday 23 November 2026, the Indian Council of Medical Research (ICMR) released the anaemia results of SAMPADA, a nutrition survey carried out from 2023 to 2025 that ICMR called one of the largest in the world. It covered more than 2 lakh people in over 81,000 homes, across 183 districts in 35 states and Union Territories. It found anaemia in about 42% of young children aged 1 to 4, 46% of girls aged 10 to 19 and 56% of women of child-bearing age. About half of these cases were mild, and severe anaemia was below 2% in most age groups. The figures were lower than earlier national surveys, which tested a drop of blood from a finger, while SAMPADA took blood from a vein and tested it with lab machines. This entry explains what anaemia is and why so many Indians have it.",
    "hook": "Every red blood cell carries tiny specks of iron. When there are too few, you feel tired and breathless, and millions of Indians do.",
    "url": "https://impulkit.github.io/Playground/kyun/#s=anaemia"
-  },
-  {
-   "id": "company-board",
-   "date": "2026-11-24",
-   "title": "What does a company's board do?",
-   "headline": "Nvidia's board reinstates Jensen Huang as chief executive, and its shares jump",
-   "news": "On Monday 23 November 2026, the board of Nvidia, the American company whose chips power much of the world's artificial intelligence, voted unanimously to reinstate co-founder Jensen Huang as chief executive. Huang had resigned on 12 November after, NPR reported, telling the board about personal behaviour that went against the company's code of conduct. On 17 November the board's chair, Harvey Jones, said it did not intend to bring him back. The board said a committee of independent directors was still investigating reports about Huang, and that Colette Kress, interim chief executive since his exit, would carry on as finance chief. Reuters reported that his return followed pressure from US President Donald Trump, and that Nvidia's shares rose more than 31% before the US market opened, lifting other chip shares. This entry explains what a company's board is and how it can remove, and bring back, even a founder.",
-   "hook": "Even the person who started a company can lose their job there. A small group called the board has the power to hire and fire the boss.",
-   "url": "https://impulkit.github.io/Playground/kyun/#s=company-board"
   }
  ]
 }
