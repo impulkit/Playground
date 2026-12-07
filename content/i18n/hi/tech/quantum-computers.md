@@ -35,6 +35,9 @@ links:
 - to: future-teleport
   type: surprise
   why: क्या क्वांटम भौतिकी किसी चीज़ को टेलीपोर्ट कर सकती है?
+- to: bitcoin-price
+  type: surprise
+  why: भविष्य का क्वांटम कंप्यूटर बिटकॉइन की क़ीमत को क्यों हिला सकता है?
 sources:
 - IBM, What is quantum computing?
 - Department of Science and Technology, Government of India, National Quantum Mission.

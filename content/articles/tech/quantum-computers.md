@@ -35,6 +35,9 @@ links:
 - to: future-teleport
   type: surprise
   why: Can quantum physics teleport anything?
+- to: bitcoin-price
+  type: surprise
+  why: Why could a future quantum computer shake Bitcoin's price?
 sources:
 - IBM, What is quantum computing?
 - Department of Science and Technology, Government of India, National Quantum Mission.

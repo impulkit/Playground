@@ -1,21 +1,3 @@
-- date: 2026-11-30
-  headline: "India's unemployment rate eased to 4.9% in October, with more women in the workforce (PLFS monthly survey)"
-  angle: "How does India count who has a job? (PLFS, monthly vs yearly surveys, labour force participation; opened only a headline list (Observer Voice, 1 Dec 2026): open the PIB/MoSPI release before writing)"
-  bucket: economy and money
-  score: 25
-  use_by: 2026-12-07
-- date: 2026-11-30
-  headline: Maharashtra banned the use of drinking water for construction, gardening and vehicle washing until the next monsoon, amid drought
-  angle: "Why do Indian cities run short of water? (dams, reservoirs, groundwater, rationing; library has droughts, groundwater, el-nino; seen only search results (Free Press Journal, The Hans India): open them before writing)"
-  bucket: environment and weather
-  score: 28
-  use_by: 2026-12-07
-- date: 2026-12-01
-  headline: Oil jumped nearly 5% (Brent about $95) after Iran's Revolutionary Guards said three tankers hit mines near Hormuz (unverified claims)
-  angle: "Who decides the price of oil? (OPEC+, futures, risk premium, how it reaches Indian petrol pumps; Iran war is one ongoing topic, last daily 19 Nov; economy bucket was full on 2 Dec; opened The National, 1 Dec 2026)"
-  bucket: economy and money
-  score: 27
-  use_by: 2026-12-08
 - date: 2026-12-02
   headline: "A Supreme Court-appointed expert committee recommended against the 100-metre height rule for defining the Aravalli hills, saying it would strip protection from 14,148 of 14,992 mapped Aravalli landforms (94.4%)"
   angle: "What counts as a hill, and why do the Aravallis matter? (legal definitions, mining, groundwater, Thar desert barrier; library mentions Aravallis only in passing; a recommendation, not yet a court order; opened only the Indian Express live blog reprint on KioskNews, 2 Dec 2026: open a Hindu/Express/Down To Earth report before writing)"
@@ -34,15 +16,15 @@
   bucket: economy and money
   score: 24
   use_by: 2026-12-11
-- date: 2026-12-04
-  headline: "Bitcoin fell to a two-year low (near $51,000-56,000) after a US NSA warning that AI-driven discoveries threaten today's cryptography; about $200 billion wiped off crypto markets"
-  angle: "Could AI or quantum computers break the codes that protect money? (library has encryption, cryptography-maths, quantum computer; no crypto/bitcoin entry; seen only search results (Bloomberg, Euronews, ITV, 3-4 Dec 2026): open them before writing)"
-  bucket: business and technology
-  score: 29
-  use_by: 2026-12-11
 - date: 2026-12-05
   headline: "Iran's forces said five oil tankers caught fire after hitting mines while using 'unauthorised' routes through the Strait of Hormuz (Iranian claims; Hormuz effectively shut for months)"
   angle: "Why does one narrow strait matter so much for oil? (chokepoints, how much oil passes, mines, insurance, India's imports; Iran war is one ongoing topic, last daily 19 Nov; seen only search results (Business Standard 6 Dec, Interesting Engineering, Gulf News): open them before writing)"
   bucket: world and geopolitics
   score: 27
   use_by: 2026-12-12
+- date: 2026-12-06
+  headline: "US envoy to the UN Mike Waltz said Iran was responsible for killing Indian seafarers in Hormuz; India told the UN Security Council on 3-4 Dec that 20 Indian seafarers had been killed in attacks on shipping this year (15 in West Asia, 5 in the Black Sea)"
+  angle: "Why are so many of the world's sailors Indian, and who keeps them safe? (Iran war is one ongoing topic, last daily 19 Nov; library has strait-of-hormuz; opened Millennium Post 7 Dec 2026 and NewsBytes 4 Dec 2026; open a Hindu/Express/MEA page before writing)"
+  bucket: world and geopolitics
+  score: 26
+  use_by: 2026-12-13

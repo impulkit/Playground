@@ -931,6 +931,11 @@
   word: estuary
   meaning: Where a river meets the sea and fresh water mixes with salt water.
   icon: ''
+- id: etf
+  word: ETF
+  meaning: Short for exchange-traded fund. A fund that holds things like shares, gold or bitcoin, and whose own shares people can buy and sell on a stock market.
+  icon: ''
+  see: bitcoin-price
 - id: ethics
   word: ethics
   meaning: The study of right and wrong, and of how people should treat each other.
@@ -1191,6 +1196,12 @@
   meaning: The time it takes for half of a group of unstable atoms to change into another kind.
   icon: atom
   see: half-life
+- id: halving
+  word: halving
+  meaning: The moment, about every four years, when the number of new bitcoins paid out for each new block is cut in half.
+  icon: ''
+  see: bitcoin-price
+  auto: false
 - id: hemisphere
   word: hemisphere
   meaning: One half of a round thing. Your brain has a left and a right hemisphere.
@@ -1412,6 +1423,12 @@
   meaning: A curved piece of glass or plastic that bends light, used in glasses and cameras.
   icon: ''
   auto: false
+- id: leverage
+  word: leverage
+  meaning: Using borrowed money to make a bigger bet than your own money allows. It makes gains bigger, and losses bigger too.
+  icon: ''
+  see: bitcoin-price
+  auto: false
 - id: lessor
   word: lessor
   meaning: A person or company that rents out something it owns, such as a building or a plane, to someone else.
@@ -1442,6 +1459,12 @@
   meaning: 'The distance light travels in one year: about 9.5 trillion kilometres. It measures distance, not time!'
   icon: star
   see: light-years
+- id: liquidation
+  word: liquidation
+  meaning: When a lender forcibly sells what a borrower bought with borrowed money, because its price fell so far that the loan is at risk.
+  icon: ''
+  see: bitcoin-price
+  auto: false
 - id: lithograph
   word: lithograph
   meaning: A print made by drawing on a flat stone or metal plate with greasy ink, then pressing paper onto it.

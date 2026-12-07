@@ -81,7 +81,7 @@ Each block stores the hash of the block before it. If someone alters an old bloc
 
 In 2008 someone calling themselves Satoshi Nakamoto published a nine-page paper describing Bitcoin. The first block was created on 3 January 2009. Satoshi stopped posting online in 2011, and nobody has proved who they are.
 
-Early on, bitcoins were worth almost nothing. On 22 May 2010 a programmer named Laszlo Hanyecz paid 10,000 of them for two pizzas delivered in Florida. It was one of the first times bitcoins bought real goods. Fans still celebrate Bitcoin Pizza Day each year.
+Early on, [bitcoins were worth almost nothing](bitcoin-price). On 22 May 2010 a programmer named Laszlo Hanyecz paid 10,000 of them for two pizzas delivered in Florida. It was one of the first times bitcoins bought real goods. Fans still celebrate Bitcoin Pizza Day each year.
 
 ## The energy problem
 
