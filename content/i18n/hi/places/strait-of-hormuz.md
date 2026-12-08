@@ -38,6 +38,9 @@ links:
 - to: us-iran-conflict
   type: deeper
   why: अमेरिका और ईरान आपस में क्यों लड़ रहे हैं?
+- to: indian-seafarers
+  type: home
+  why: इन जहाज़ों पर काम करने वाले इतने सारे नाविक भारत से क्यों आते हैं?
 sources:
 - Reuters via Investing.com, 'Iran's navy says three tankers on fire after hitting mines in Hormuz', 14 November 2026.
 - AP via ABC News, 'Iran's Revolutionary Guard says it destroyed a US radar in Bahrain, and other Mideast news', 13 November 2026.

@@ -38,6 +38,9 @@ links:
 - to: us-iran-conflict
   type: deeper
   why: Why are the USA and Iran fighting?
+- to: indian-seafarers
+  type: home
+  why: Why do so many of the sailors on these ships come from India?
 sources:
 - Reuters via Investing.com, 'Iran's navy says three tankers on fire after hitting mines in Hormuz', 14 November 2026.
 - AP via ABC News, 'Iran's Revolutionary Guard says it destroyed a US radar in Bahrain, and other Mideast news', 13 November 2026.

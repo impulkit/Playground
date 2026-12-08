@@ -1,5 +1,11 @@
 # Dictionary: words that open a 'What does this mean?' card when tapped in an article.
 # auto: false = never linked automatically (the word has another everyday meaning); link it by hand as [word](?id).
+- id: abandonment
+  word: abandonment
+  meaning: When a shipowner stops paying a crew and leaves them stuck on a ship, often far from home, with little food or money.
+  icon: ''
+  see: indian-seafarers
+  auto: false
 - id: abstract
   word: abstract
   meaning: Art that uses shapes, colours and lines instead of showing things as they look.
@@ -324,6 +330,11 @@
   meaning: A support built against a wall to stop it being pushed outwards.
   icon: ''
   see: gothic-cathedrals
+- id: cadet
+  word: cadet
+  meaning: A young trainee learning to become an officer, for example on a ship, in the army or in the police.
+  icon: ''
+  see: indian-seafarers
 - id: caldera
   word: caldera
   meaning: A huge bowl-shaped hollow left when the top of a volcano collapses after an eruption.
@@ -1015,6 +1026,11 @@
   meaning: An animal that eats by sieving tiny bits of food out of the water.
   icon: ''
   see: manta-rays
+- id: flag-of-convenience
+  word: flag of convenience
+  meaning: The flag of a country where a shipowner registers a ship because fees are low and rules are easy, even though the owner and crew are from somewhere else.
+  icon: ''
+  see: indian-seafarers
 - id: foley
   word: Foley
   meaning: Everyday sounds, like footsteps and rustling clothes, recorded in a studio and added to a film.
@@ -2148,6 +2164,11 @@
   meaning: An official body that makes and enforces the rules for one area of business, such as banks or the stock market.
   icon: ''
   see: stock-market
+- id: remittance
+  word: remittance
+  meaning: Money that someone working far away, often in another country, sends home to their family.
+  icon: ''
+  see: indian-seafarers
 - id: renewable
   word: renewable
   meaning: Energy, like sunlight or wind, that does not run out.
