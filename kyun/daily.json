@@ -3,6 +3,15 @@
  "site": "https://impulkit.github.io/Playground/kyun/",
  "items": [
   {
+   "id": "indian-seafarers",
+   "date": "2026-12-09",
+   "title": "Why are so many sailors Indian?",
+   "headline": "India told the UN Security Council that 20 Indian sailors had been killed in attacks on ships this year",
+   "news": "On Thursday 3 December 2026, India's ambassador to the United Nations, Parvathaneni Harish, told a UN Security Council debate on safety at sea that 20 Indian sailors had been killed in attacks on merchant ships this year: 15 in West Asia and 5 in the Black Sea. Two more were missing in the Black Sea. He condemned attacks that week on two Liberian-flagged tankers in the Strait of Hormuz, MT Glasgow and MT Leader, which together had 12 Indian crew on board, and said attacks on shipping must stop at once. He said nearly 4,000 Indian seafarers had been brought home from the Gulf region and that India had set up a control room that runs 24 hours a day. The same day, a register kept by the International Maritime Organization counted 151 incidents involving ships and 26 seafarer deaths around Hormuz since the war involving Iran began on 28 February. Earlier that week, Iran's naval forces said several tankers had caught fire after hitting mines in the strait. This entry explains why so many of the world's sailors come from India, and who is meant to keep them safe.",
+   "hook": "A ship can belong to a Greek company and fly the flag of Liberia. Yet there is a good chance someone steering it or running its engines grew up in India.",
+   "url": "https://impulkit.github.io/Playground/kyun/#s=indian-seafarers"
+  },
+  {
    "id": "bitcoin-price",
    "date": "2026-12-08",
    "title": "Why does Bitcoin's price swing so wildly?",
@@ -118,15 +127,6 @@
    "news": "On 25 November 2026, the office of the US Trade Representative announced the results of investigations it began in March 2026. It said 14 of the 16 economies it had looked at, including India, China, the European Union and Japan, have practices that create \"structural excess capacity\" in manufacturing, naming sectors such as steel, solar and medicines for India. It proposed an extra tariff of up to 25% on most Indian goods, which would be lowered to 17% if India signs a trade deal with the US. This is only a proposal, with written comments due by 5 January 2027 and public hearings from 25 January 2027. India's Department of Commerce said India \"does not have structural excess capacity in any sector\", that the notice was under examination, and that trade concerns should be settled in the trade deal it is negotiating with the US. This entry explains what overcapacity means and why countries argue over it.",
    "hook": "When a market is flooded with mangoes, prices crash and some farmers lose money. The same thing can happen with steel, solar panels and cars, but across the whole world.",
    "url": "https://impulkit.github.io/Playground/kyun/#s=overcapacity"
-  },
-  {
-   "id": "anaemia",
-   "date": "2026-11-25",
-   "title": "Why are so many Indians anaemic?",
-   "headline": "A huge national blood survey finds less anaemia in India than earlier counts",
-   "news": "On Monday 23 November 2026, the Indian Council of Medical Research (ICMR) released the anaemia results of SAMPADA, a nutrition survey carried out from 2023 to 2025 that ICMR called one of the largest in the world. It covered more than 2 lakh people in over 81,000 homes, across 183 districts in 35 states and Union Territories. It found anaemia in about 42% of young children aged 1 to 4, 46% of girls aged 10 to 19 and 56% of women of child-bearing age. About half of these cases were mild, and severe anaemia was below 2% in most age groups. The figures were lower than earlier national surveys, which tested a drop of blood from a finger, while SAMPADA took blood from a vein and tested it with lab machines. This entry explains what anaemia is and why so many Indians have it.",
-   "hook": "Every red blood cell carries tiny specks of iron. When there are too few, you feel tired and breathless, and millions of Indians do.",
-   "url": "https://impulkit.github.io/Playground/kyun/#s=anaemia"
   }
  ]
 }
