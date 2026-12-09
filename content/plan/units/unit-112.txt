@@ -1,0 +1,10 @@
+NEW|numbers|maths-al-khwarizmi|How did al-Khwarizmi give us the word "algorithm"?
+NEW|numbers|maths-fermat|What is Fermat's Last Theorem?
+NEW|numbers|maths-gauss-sum|How did young Gauss add 1 to 100 so fast?
+NEW|numbers|maths-benford|Why do so many real-life numbers start with 1?
+NEW|numbers|maths-gamblers-fallacy|Is a coin due for heads after five tails?
+NEW|numbers|maths-random|Can a computer pick a truly random number?
+NEW|numbers|maths-catenary|What shape does a hanging chain make?
+NEW|numbers|maths-fastest-slide|What is the fastest shape for a slide?
+NEW|numbers|maths-orange-stacking|Why are oranges stacked in pyramids?
+NEW|numbers|maths-negative-times|Why does minus times minus make plus?

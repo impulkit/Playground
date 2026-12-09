@@ -1,0 +1,10 @@
+NEW|wild|wild-zebra-stripes|Why do zebras have stripes?
+NEW|wild|wild-elephant-trunk|What can an elephant do with its trunk?
+NEW|wild|wild-elephant-memory|Do elephants really never forget?
+NEW|wild|wild-hippo|Why are hippos so dangerous?
+NEW|wild|wild-gorilla|How strong is a gorilla?
+NEW|wild|wild-chimp-tools|How do chimpanzees use tools?
+NEW|wild|wild-polar-bear|How do polar bears survive the Arctic?
+NEW|wild|wild-giant-panda|Why do giant pandas eat only bamboo?
+NEW|wild|wild-hibernation|What happens when animals hibernate?
+NEW|wild|wild-porcupine|Can a porcupine shoot its quills?

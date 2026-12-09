@@ -1,0 +1,288 @@
+# Backfill picks, 22 September to 4 October 2026 (picker B)
+# Variety check (7-day windows, including news-A's last week): no bucket more than twice.
+# economy: 22 Sep, 1 Oct, 2 Oct | world: 23 Sep, 27 Sep, 3 Oct | government: 24 Sep, 29 Sep
+# business: 25 Sep | environment: 26 Sep, 28 Sep | society: 30 Sep, 4 Oct
+# The Election Commission row ran from 21 Sep to 7 Oct; it is counted once, on 24 Sep.
+
+- date: 2026-09-22
+  bucket: economy
+  headline: Bank unions call a three-day nationwide strike from 28 September to demand a five-day week
+  facts: >-
+    The United Forum of Bank Unions (UFBU), an umbrella of seven unions that says it represents about 90% of bank staff,
+    said on 22 September it would go ahead with a three-day nationwide strike on 28, 29 and 30 September after a
+    conciliation meeting before the Deputy Chief Labour Commissioner ended without agreement. Its main demand is a
+    five-day banking week, pending since the 2024 wage settlement, along with changes to the performance-linked
+    incentive scheme and better pensions. Because the strike followed a weekend, branch services could be disrupted for
+    five days, from 26 to 30 September, during the half-yearly closing of accounts. The Finance Ministry urged staff to
+    avoid strikes and said five-day banking was under consideration; the unions had already struck for a day on
+    11 September and threatened an indefinite strike from 26 October.
+  sources:
+  - The Pioneer (PTI), 22 September 2026, https://dailypioneer.com/news/slug-lite/bank-unions-three-day-nationwide-strike-september-28?year=2026
+  - Onmanorama, 23 September 2026, https://www.onmanorama.com/news/business/2026/09/23/bank-strike-operations-disruption-date.html
+  title: Why do banks close on some Saturdays?
+  id: bank-saturdays
+  subject: people
+  scores: {matters: 6, talk: 6, lasting: 6, why: 8}
+  runners_up:
+  - "Delhi seizes 481 counterfeit rabies vaccine units traced to Kanpur (24; only one source found)"
+  - "72nd National Film Awards, Anant Nag gets Dadasaheb Phalke Award (20)"
+
+- date: 2026-09-23
+  bucket: world
+  headline: Trump says the US strongly supports the India-Middle East-Europe Economic Corridor
+  facts: >-
+    At a meeting with Gulf Cooperation Council and Arab leaders on the sidelines of the UN General Assembly in New York
+    on 22 September, US President Donald Trump said his administration "strongly supports" the India-Middle East-Europe
+    Economic Corridor (IMEC). He said attacks on shipping during the war with Iran showed the need to move the region's
+    energy routes away from Iranian checkpoints, including through pipelines. IMEC was announced at the G20 summit in
+    New Delhi in September 2023 by India, the US, Saudi Arabia, the UAE, France, Germany, Italy and the European Union.
+    It has an eastern corridor by sea from India to the Gulf and a northern corridor by rail from the Gulf towards the
+    Mediterranean and Europe, but it remains a work in progress slowed by regional wars.
+  sources:
+  - News On AIR, 23 September 2026, https://newsonair.gov.in/us-president-backs-imec-stresses-need-to-shift-energy-infrastructure-away-from-iranian-checkpoints/
+  - ThePrint, 26 September 2026, https://theprint.in/diplomacy/imec-gets-a-trump-boost-as-the-india-middle-east-europe-trade-route-remains-a-work-in-progress/3054039/
+  title: What is the India-Europe trade corridor?
+  id: imec-corridor
+  subject: places
+  scores: {matters: 7, talk: 6, lasting: 8, why: 9}
+  runners_up:
+  - "Trump threatens Iran in his UN General Assembly speech (25)"
+  - "Xi Jinping begins a state visit to Washington (24; library already has superpower-summits)"
+
+- date: 2026-09-24
+  bucket: government
+  headline: Report of dissent inside the Election Commission and a split Supreme Court verdict put the poll panel's appointments in focus
+  facts: >-
+    On 23 September an Indian Express investigation reported that Election Commissioners Sukhbir Singh Sandhu and Vivek
+    Joshi had formally objected at least 14 times in 10 months to decisions on the Special Intensive Revision of voter
+    lists, and opposition parties demanded the removal of Chief Election Commissioner Gyanesh Kumar. The Commission said
+    differing views are a normal part of its deliberations and its orders carry full legal sanction. The same day a
+    Supreme Court bench of Justices Dipankar Datta and Satish Chandra Sharma split on whether challenges to the 2023 law
+    on appointing election commissioners should go to a Constitution Bench, sending the question to the Chief Justice.
+    The 2023 Act gives the selection panel to the Prime Minister, the Leader of Opposition and a Union Cabinet minister,
+    replacing the Chief Justice whom the court's 2023 Anoop Baranwal ruling had placed on the panel. A Chief Election
+    Commissioner can be removed only like a Supreme Court judge, and no CEC has ever been removed.
+  sources:
+  - ThePrint (PTI), 23 September 2026, https://theprint.in/india/sir-row-oppn-demands-cecs-removal-on-gyaneshgate-ec-defends-differing-views/3051102/
+  - Free Press Journal, 23 September 2026, https://www.freepressjournal.in/india/supreme-court-split-on-election-commissioner-appointment-law-cji-to-consider-constitution-bench
+  - Business Standard, 25 September 2026, https://www.business-standard.com/india-news/gyanesh-kumar-removal-row-how-can-chief-election-commissioner-be-removed-126092500227_1.html
+  title: Who chooses India's election commissioners?
+  id: choosing-election-commissioners
+  subject: people
+  scores: {matters: 8, talk: 8, lasting: 9, why: 9}
+  runners_up:
+  - "Trump and Xi hold a White House summit and extend their trade truce (29; library has superpower-summits)"
+  - "Brent crude back near $108 as Sensex and Nifty fall over 1.6% (26)"
+
+- date: 2026-09-25
+  bucket: business
+  headline: The National Stock Exchange lists its own shares and joins India's ten most valuable companies
+  facts: >-
+    Shares of the National Stock Exchange of India (NSE) began trading on its rival BSE on 24 September, opening at
+    Rs 1,800 against an IPO price of Rs 1,785, a premium of about 0.8%. The stock touched Rs 1,878 during the day and
+    closed at Rs 1,818, valuing the exchange at about Rs 4.5 lakh crore. The Rs 22,562 crore IPO was entirely an offer
+    for sale of 12.64 crore shares by existing shareholders. Indian rules require a stock exchange to list on another
+    exchange, CEO Ashish Kumar Chauhan said; NSE runs trading, clearing, settlement, listing, market data and index
+    licensing businesses and had 3,005 listed companies.
+  sources:
+  - Kotak Neo, 24 September 2026, https://www.kotakneo.com/news/stocks/nse-shares-list-at-1800-and-enter-indias-top-10-listed-companies/
+  - Moneylife, 25 September 2026, https://www.moneylife.in/article/nse-joins-worlds-top-exchanges-after-shares-debut-with-45-lakh-crore-valuation/81755.html
+  title: How does a stock exchange make money?
+  id: stock-exchange
+  subject: people
+  scores: {matters: 7, talk: 7, lasting: 8, why: 9}
+  runners_up:
+  - "India's night-time power shortage climbs above summer levels (27; used on 28 Sep)"
+  - "Trump-Xi summit ends with an AI incident hotline (25)"
+
+- date: 2026-09-26
+  bucket: environment
+  headline: Maharashtra declares drought in 265 of its 358 talukas
+  facts: >-
+    The Maharashtra government on 26 September declared drought in 265 of the state's 358 talukas, about 74% of the
+    state, across 32 districts, through a government resolution issued late on 25 September. The talukas were placed
+    under "Trigger-1" of the Drought Management Code, the first stage of assessment based on rainfall deficit and other
+    indicators; the state's rainfall from June to mid-September was about 18.8% below normal, with deficits near 57% in
+    Solapur and 49% in Beed. Relief includes land revenue concessions, restructuring of crop loans, power bill
+    concessions for farm pumps, waiver of exam fees and water tankers, while crop-loss compensation will follow field
+    surveys. Karnataka had declared 177 of its 240 taluks drought-hit by 22 September.
+  sources:
+  - Business Standard (PTI), 26 September 2026, https://www.business-standard.com/india-news/maharashtra-declares-drought-in-265-talukas-announces-relief-measures-126092600678_1.html
+  - Down To Earth, 26 September 2026, https://www.downtoearth.org.in/amp/story/natural-disasters/maharashtra-declares-drought-in-265-talukas-as-crop-losses-mount-after-weak-monsoon
+  - Khaleej Times (AFP), 26 September 2026, https://www.khaleejtimes.com/world/asia/drought-three-quarters-of-indias-richest-state-maharashtra
+  title: How is a drought officially declared?
+  id: drought-declared
+  subject: earth
+  scores: {matters: 8, talk: 7, lasting: 8, why: 9}
+  runners_up:
+  - "Jaishankar's UN General Assembly address (used on 27 Sep)"
+  - "India ranks 131st in the Global Gender Gap Index 2026 (22)"
+
+- date: 2026-09-27
+  bucket: world
+  headline: Jaishankar tells the UN General Assembly the world order must reform, as Russia backs India's bid for a permanent Security Council seat
+  facts: >-
+    External Affairs Minister S Jaishankar delivered India's national statement at the 81st UN General Assembly in New
+    York on 26 September. He called for reformed multilateralism and reform of the UN Security Council, said India would
+    exercise its right to defend itself against terrorism, and described a "4F crisis" of food, fuel, fertiliser and
+    finance hurting the Global South. He urged warring sides to de-escalate and keep energy and trade routes open, and
+    called attacks on commercial shipping unacceptable. Russian Foreign Minister Sergey Lavrov reaffirmed Russia's
+    support for India and Brazil as permanent members of a reformed Security Council.
+  sources:
+  - News On AIR, 27 September 2026, https://newsonair.gov.in/eam-s-jaishankar-calls-upon-all-warring-nations-to-de-escalate-tensions-and-keep-energy-and-trade-routes-open-during-ongoing-conflicts/
+  - The Quint, 27 September 2026, https://www.thequint.com/news/breaking-news/india-unga-jaishankar-terrorism-global-south-unsc-reform
+  title: How does the UN Security Council work?
+  id: un-security-council
+  subject: people
+  scores: {matters: 6, talk: 6, lasting: 9, why: 9}
+  runners_up:
+  - "Maharashtra opposition demands direct cash aid for drought-hit farmers (counted with 26 Sep)"
+  - "Arrests over a suspected bomb plot near a US air base in Britain (20)"
+
+- date: 2026-09-28
+  bucket: environment
+  headline: Six in ten thermal power plants have less than a week of coal as a weak monsoon pushes up power shortages
+  facts: >-
+    Average coal stocks at India's 190 thermal power plants fell to about seven days, the lowest since November 2023,
+    and about 60% of plants held less than seven days of coal, Business Today reported on 28 September from National
+    Coal Portal data. Peak power demand reached 271 GW in September, the highest ever for the month, as a hot spell and
+    a monsoon about 13% below normal raised use of pumps and air conditioners. Hydropower output fell 12% in the first
+    three weeks of September and night-time shortages reached 7.7 GW, above the levels of the April-May heatwaves.
+    The government ordered captive power plants above 50 MW to run at full capacity from October to December, and Coal
+    India allowed extra coal to be moved by road.
+  sources:
+  - Business Today, 28 September 2026, https://www.businesstoday.in/india/story/60-of-thermal-plants-have-less-than-a-week-of-coal-should-you-worry-558161-2026-09-28
+  - Free Press Journal, 24 September 2026, https://www.freepressjournal.in/business/indias-power-shortage-surpasses-summer-levels-as-weak-monsoon-hits-hydropower
+  title: Why do power cuts happen?
+  id: power-cuts
+  subject: how
+  scores: {matters: 8, talk: 7, lasting: 8, why: 9}
+  runners_up:
+  - "SpaceX's Starship reaches orbit for the first time (26; library has reusable-rockets and starlink)"
+  - "Supreme Court orders impounding of vehicles with unpaid e-challans (25)"
+
+- date: 2026-09-29
+  bucket: government
+  headline: Jammu and Kashmir Assembly passes a resolution seeking urgent restoration of full statehood
+  facts: >-
+    The Jammu and Kashmir Legislative Assembly on 28 September passed, by voice vote, a resolution calling on the
+    Government of India for the "immediate and urgent restoration of full statehood". Chief Minister Omar Abdullah had
+    moved it on 25 September, when protests forced an adjournment; about 60 of the 90 legislators backed it. BJP
+    members walked out and called references to autonomy and special status an insult to the Constitution, and eight
+    MLAs withdrew amendments seeking special status. Jammu and Kashmir was reorganised into two union territories,
+    Jammu and Kashmir and Ladakh, in August 2019.
+  sources:
+  - ThePrint (PTI), 28 September 2026, https://theprint.in/india/j-k-assembly-passes-statehood-resolution-amid-protests-by-bjp/3055514/
+  - NewsGram, 29 September 2026, https://www.newsgram.com/jammu/2026/09/29/jammu-kashmir-statehood-resolution
+  title: What is a union territory?
+  id: union-territory
+  subject: people
+  scores: {matters: 7, talk: 7, lasting: 8, why: 9}
+  runners_up:
+  - "SpaceX's Starship completes its first orbital flight (26)"
+  - "Supreme Court quashes NSA detention of a Sambhal violence accused (22)"
+
+- date: 2026-09-30
+  bucket: society
+  headline: Moody's says India's fertility has fallen below replacement and its population will age fast
+  facts: >-
+    Moody's Ratings said in a report on global demographics on 29 September that India's population is still
+    relatively young but fertility has already fallen below replacement level, setting the stage for a much older
+    population later this century. India's fertility rate is about 1.9 children per woman, and Moody's places India in
+    the "ageing" group since about 2024, when people aged 65 and over passed 7% of the population. It projects India
+    becoming "aged" (14% over 65) around 2049 and "super-aged" (21%) around 2065. More than 70% of the world's people now
+    live in countries with fertility at or below the replacement level of 2.1, and China's 65-plus share doubled from 7%
+    to 14% in about 20 years.
+  sources:
+  - The Daily Jagran (PTI), 30 September 2026, https://www.thedailyjagran.com/india/news/india-to-have-more-elderlies-later-this-century-as-fertility-falls-age-structure-shifts-moodys-10330984
+  - Business Standard editorial, 30 September 2026, https://www.business-standard.com/opinion/editorial/an-ageing-world-126093001500_1.html
+  title: Why is India's population getting older?
+  id: ageing-india
+  subject: people
+  scores: {matters: 7, talk: 6, lasting: 9, why: 9}
+  runners_up:
+  - "Nifty ends its worst September since 2018 (used on 2 Oct)"
+  - "OECD raises India's growth forecast to 7.1% (23)"
+
+- date: 2026-10-01
+  bucket: economy
+  headline: Government raises support prices for rabi crops, with wheat up just Rs 25 a quintal
+  facts: >-
+    The Union Cabinet on 30 September approved higher minimum support prices (MSP) for all six rabi crops for the
+    2027-28 marketing season. Wheat rose by Rs 25 to Rs 2,610 per quintal, while safflower rose by Rs 675 to Rs 7,215,
+    mustard by Rs 413 to Rs 6,613 and masoor by Rs 390 to Rs 7,390. Minister Ashwini Vaishnaw said wheat's production
+    cost is Rs 1,264 per quintal, so the MSP is more than double, a 106% margin; the decisions followed recommendations
+    of the Commission for Agricultural Costs and Prices. The estimated payout to farmers is Rs 90,962 crore for
+    about 324 lakh tonnes.
+  sources:
+  - The Federal, 30 September 2026, https://thefederal.com/category/news/cabinet-approves-rs-25-hike-in-wheat-msp-to-rs-2610-per-quintal-for-2027-28-258133
+  - Outlook, 30 September 2026, https://www.outlookindia.com/national/cabinet-approves-rs-279-lakh-crore-package-rabi-msp-renewable-energy-and-delhi-traffic-system
+  title: What is a minimum support price?
+  id: msp
+  subject: food
+  scores: {matters: 8, talk: 7, lasting: 8, why: 9}
+  runners_up:
+  - "Monsoon ends 13% below normal, the weakest since 2015 (31; drought and power already picked on 26 and 28 Sep)"
+  - "Cabinet clears Rs 1.86 lakh crore PM-DHARA scheme for renewable power lines (26)"
+
+- date: 2026-10-02
+  bucket: economy
+  headline: Indian shares fall for an eighth straight week, the longest losing run in 25 years, as foreign investors sell
+  facts: >-
+    The Sensex fell 1,986 points (2.68%) to 71,909.70 and the Nifty 3.1% to 22,421.95 in the holiday-shortened week
+    ending 1 October, their eighth weekly fall in a row and the longest losing streak in 25 years. Foreign institutional
+    investors sold about Rs 34,966 crore of shares that week while domestic institutions bought about Rs 33,455 crore,
+    and BSE-listed companies lost nearly Rs 15 lakh crore in value. Foreign portfolio outflows for 2026 reached a record
+    Rs 2,60,302 crore, 57% more than in all of 2025, with Rs 35,861 crore in September alone. The rupee closed at 96.32
+    to the dollar on 1 October, close to its record low of 96.96, as high oil prices and US bond yields near 5.3% weighed.
+  sources:
+  - Kotak Neo, 3 October 2026, https://www.kotakneo.com/news/market-news/indian-markets-extend-losing-streak-to-eight-weeks-amid-foreign-outflows/
+  - Business Today, 1 October 2026, https://www.businesstoday.in/markets/stocks/story/rs-20000-crore-fpi-outflows-in-2-days-stock-market-headed-for-more-pain-558929-2026-10-01
+  title: Why do foreign investors pull money out?
+  id: foreign-investors
+  subject: people
+  scores: {matters: 8, talk: 7, lasting: 8, why: 9}
+  runners_up:
+  - "India's September power deficit is the highest for the month in nearly a decade (29; power picked 28 Sep)"
+  - "Indian pilot fights off cockpit attack on flydubai flight (used on 3 Oct)"
+
+- date: 2026-10-03
+  bucket: world
+  headline: Indian captain who was attacked in the cockpit of a flydubai flight is hailed as a hero
+  facts: >-
+    On 30 September flydubai flight FZ1073 from Dubai to Tel Aviv, carrying 174 people, was diverted to Tabuk in Saudi
+    Arabia after the co-pilot attacked Indian captain Smit Machchhar in the cockpit. Badly injured, the captain managed
+    to open the cockpit door so cabin crew and passengers could step in; the plane briefly dropped about 17,000 feet
+    before another pair of flydubai pilots took over and landed it. On 2 October Prime
+    Minister Narendra Modi spoke to Machchhar by video from his hospital bed in Abu Dhabi, and UAE presidential adviser
+    Anwar Gargash called the attack a "terrorist act". The UAE Attorney-General opened an investigation.
+  sources:
+  - Al Jazeera, 2 October 2026, https://www.aljazeera.com/news/2026/10/2/flydubai-pilot-recounts-cockpit-stabbing-in-call-with-indian-pm-modi
+  - Khaleej Times, 2 October 2026, https://www.khaleejtimes.com/uae/gargash-praises-flydubai-pilot-dangerous-terrorist-act
+  title: Why are cockpit doors locked?
+  id: cockpit-security
+  subject: how
+  scores: {matters: 6, talk: 9, lasting: 8, why: 9}
+  runners_up:
+  - "India beat Pakistan to keep the Asian Games cricket gold (26)"
+  - "India demonstrates its first 5.56 km free-space quantum key link (21)"
+
+- date: 2026-10-04
+  bucket: society
+  headline: Asian Games close in Nagoya with India fourth on 85 medals and China far ahead
+  facts: >-
+    The 20th Asian Games in Aichi-Nagoya, Japan, closed on 4 October after more than two weeks of competition at Nagoya's Mizuho
+    Park Athletic Stadium, and the flag passed to Doha for 2030. India finished fourth with 85 medals (21 gold, 27
+    silver, 37 bronze), ahead of Uzbekistan on silvers, and won nine medals including five golds on its last day of
+    competition; it had won 106 at Hangzhou 2022. China topped the table with 341 medals (169 gold), followed by Japan
+    with 269 (83 gold) and South Korea with 150 (39 gold).
+  sources:
+  - Outlook, 3 October 2026, https://www.outlookindia.com/sports/others/india-final-medal-tally-asian-games-2026-fourth-place-standings-gold-silver-bronze-count-aichi-nagoya
+  - News On AIR, 4 October 2026, https://newsonair.gov.in/asian-games-2026-conclude-in-nagoya-india-finishes-4th-with-85-medals/
+  title: Why does China win so many medals?
+  id: china-medals
+  subject: pop
+  scores: {matters: 5, talk: 8, lasting: 7, why: 8}
+  runners_up:
+  - "Karnataka seeks Rs 3,705 crore drought aid as 217 of 240 taluks are hit (27; drought picked 26 Sep)"
+  - "India's first free-space quantum key distribution link (21)"

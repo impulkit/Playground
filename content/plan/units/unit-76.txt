@@ -1,0 +1,10 @@
+NEW|sky|sky-albatross|How can an albatross fly for hours without flapping?
+NEW|sky|sky-biggest-flyers|Which are the biggest birds that can fly?
+NEW|sky|sky-feathers|What are bird feathers made of?
+NEW|sky|sky-moulting|Why do birds replace all their feathers every year?
+NEW|sky|sky-v-formation|Why do geese fly in a V shape?
+NEW|sky|sky-bird-sleep|How do birds sleep without falling off branches?
+NEW|sky|sky-hollow-bones|Why are bird bones hollow?
+NEW|sky|sky-bird-uv-vision|Can birds see colours that we can't?
+NEW|sky|sky-bird-magnetic-sense|Can birds sense Earth's magnetic field?
+NEW|sky|sky-black-box|What is a plane's black box?

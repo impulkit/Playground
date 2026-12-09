@@ -1,0 +1,10 @@
+NEW|art|art-perfect-pitch|What is perfect pitch?
+NEW|art|art-pointillism|How did Seurat paint pictures with tiny dots?
+NEW|art|art-stradivarius|Why are Stradivarius violins so special?
+NEW|art|art-mridangam|How is a mridangam made?
+NEW|art|art-oldest-instrument|What is the oldest musical instrument?
+NEW|art|art-stained-glass|How is stained glass made?
+NEW|art|art-mosaics|How are mosaics made?
+NEW|art|art-chalk-3d|How do 3D street drawings fool your eyes?
+NEW|art|art-ultramarine|Why was blue once the most expensive paint?
+NEW|art|art-jal-tarang|How does the jal tarang make music from water?

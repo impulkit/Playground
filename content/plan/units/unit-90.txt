@@ -1,0 +1,10 @@
+NEW|ocean|ocean-underwater-waterfall|Is there a waterfall under the ocean?
+NEW|ocean|ocean-icebergs|How big can icebergs get?
+NEW|ocean|ocean-sea-ice|Why doesn't the whole sea freeze?
+NEW|ocean|ocean-great-white|How does a great white shark hunt?
+NEW|ocean|ocean-whale-shark|Why does the biggest fish eat the tiniest food?
+NEW|ocean|ocean-hammerhead|Why do hammerhead sharks have such strange heads?
+NEW|ocean|ocean-shark-senses|How can sharks sense electricity?
+NEW|ocean|ocean-orca|Why are orcas called killer whales?
+NEW|ocean|ocean-sperm-whale|How deep can a sperm whale dive?
+NEW|ocean|ocean-narwhal|What is a narwhal's tusk for?

@@ -1,0 +1,173 @@
+# Backfill picks for "In the News", 5 to 17 October 2026 (picker C)
+# Buckets over the 13 days: science 1, government 2, economy 2, environment 2,
+# business 3 (9, 14, 16 Oct), world 2, society 1; checked against the 18-24 Oct entries.
+
+- date: 2026-10-05
+  bucket: science
+  headline: Nobel Prize in medicine goes to three scientists who found how to switch brain cells on and off with light
+  facts: "On Monday 5 October 2026, the Nobel Assembly at Karolinska Institutet in Stockholm awarded the 2026 Nobel Prize in Physiology or Medicine to American Karl Deisseroth, 54, and Germans Peter Hegemann, 71, and Georg Nagel, 73, \"for their discoveries concerning light-gated ion channels and optogenetics\". Optogenetics \"makes it possible to switch on, or off, the activity of individual nerve cells in a living brain\", said Thomas Perlmann, Secretary-General of the Nobel Assembly. Researchers use it to study how particular kinds of brain cells drive learning, fear, addiction and movement. The three share 12 million Swedish crowns (about $1.2 million)."
+  sources:
+  - Al Jazeera, 5 October 2026, https://www.aljazeera.com/amp/news/2026/10/5/nobel-medicine-prize-honours-us-and-german-scientists-for-optogenetics-work
+  - NobelPrize.org, 5 October 2026, https://www.nobelprize.org/prizes/medicine/2026/summary/
+  title: How can light switch brain cells on?
+  id: optogenetics
+  subject: body
+  scores: {matters: 5, talk: 4, lasting: 8, why: 9}
+  runners_up: ["Five cheetah cubs born at Kuno take India's cheetah count to 60 (21; library already has cheetah-return)", "Sensex and Nifty bounce after their longest weekly losing run in 25 years (20)"]
+
+- date: 2026-10-06
+  bucket: government
+  headline: Cabinet sets up one national authority to plan India's roads, railways, ports, airports and waterways together
+  facts: "On 6 October 2026, the Union Cabinet chaired by Prime Minister Narendra Modi approved the Integrated Transport & Logistics Authority (ITLA), a special purpose vehicle for transport planning, research, project appraisal and monitoring. It will prepare a National Transport Master Plan looking ten years or more ahead, covering roads, railways, ports and shipping, civil aviation, inland waterways, coastal shipping, urban mobility and logistics. It will technically assess central government infrastructure projects costing ₹500 crore or more and track them after completion. It will build a National Transport Data Repository from GSTN e-way bills, FASTag, Vahan, GPS systems and city traffic systems, with the stated aim of cutting logistics costs."
+  sources:
+  - Swarajya, 6 October 2026, https://swarajyamag.com/news-brief/centre-clears-integrated-transport-authority-to-bring-road-rail-port-aviation-and-logistics-planning-under-one-framework
+  - Maritime Gateway, 6 October 2026, https://www.maritimegateway.com/integrated-transport-logistics-authority/
+  title: Why is moving goods costly in India?
+  id: logistics-cost
+  subject: how
+  scores: {matters: 6, talk: 4, lasting: 7, why: 7}
+  runners_up: ["INDIA bloc MPs march to the Election Commission demanding the CEC's resignation (25; same story picked on 11 Oct)", "Physics Nobel to Francis Halzen for high-energy neutrinos from space (22)", "Kenya confirms its first Ebola case, from Congo's outbreak (19)"]
+
+- date: 2026-10-07
+  bucket: economy
+  headline: RBI raises interest rates for the first time in nearly four years as the rupee nears a record low
+  facts: "On Wednesday 7 October 2026, the RBI's six-member Monetary Policy Committee unanimously raised the repo rate by 0.25 percentage points to 5.50% and changed its stance to \"calibrated tightening\", citing higher food and energy prices, West Asia tensions and volatile crude oil. It was the RBI's first rate rise in nearly four years. The same day the rupee fell about 50 paise to around 96.84 per US dollar, about 12 paise from its record low of 96.96 hit in May 2026, as higher oil prices raised India's demand for dollars. Governor Sanjay Malhotra said the rupee was not overvalued and might be undervalued, and that the RBI would let it find its \"correct value\" while avoiding excessive swings. Analysts said the tighter policy should also support the rupee."
+  sources:
+  - Business Today, 7 October 2026, https://www.businesstoday.in/latest/economy/story/rupee-nears-record-low-at-96-84-but-rbi-governor-says-currency-may-be-undervalued-560170-2026-10-07
+  - Moneylife, 7 October 2026, https://www.moneylife.in/article/repo-rate-raised-to-550-percentage-by-rbi-amid-challenging-global-uncertainty-inflation/81869.html
+  title: Why does the rupee rise and fall?
+  id: rupee-value
+  subject: numbers
+  scores: {matters: 8, talk: 7, lasting: 9, why: 9}
+  runners_up: ["The rate rise itself as 'how a hike cools prices' (library already answers in inflation-target and loan-emi)", "Chemistry Nobel to Henri Kagan and Kenso Soai for mirror-image molecules (21)", "PM Modi completes 25 years as a head of government (20)"]
+
+- date: 2026-10-08
+  bucket: environment
+  headline: Monitored wildlife populations have shrunk by 73% since 1970, but India's tigers, lions and rhinos are recovering
+  facts: "The WWF released its Living Planet Report 2026 on 8 October 2026, prepared with the Zoological Society of London, which compiles the Living Planet Index from 35,803 population trends covering 5,790 vertebrate species. It found the average size of monitored wildlife populations fell 73% between 1970 and 2022, with freshwater populations down 85%, land populations 69% and ocean populations 59%. Habitat loss was the biggest threat, followed by overexploitation, climate change, pollution, invasive species and disease. The report cited India as a bright spot, with 3,682 tigers in the 2022 estimate, Asiatic lions up from 674 in 2020 to 891 in 2025, and 6,324 Ganges river dolphins in the first range-wide count (2021-23)."
+  sources:
+  - Down To Earth, 8 October 2026, https://www.downtoearth.org.in/wildlife-biodiversity/global-wildlife-populations-decline-by-73-but-india-records-conservation-gains-wwf-report
+  - The Sentinel (Assam), 14 October 2026, https://www.sentinelassam.com/cities/guwahati-city/wwf-report-reveals-73-drop-in-global-wildlife-populations-urges-conservation-action
+  title: How do scientists count wild animals?
+  id: counting-wildlife
+  subject: wild
+  scores: {matters: 6, talk: 6, lasting: 8, why: 9}
+  runners_up: ["Houthi missiles hit Riyadh's airport again (picked at its peak, 12 Oct)", "India Mobile Congress opens; Starlink says its India ground network is ready (folded into 9 Oct)"]
+
+- date: 2026-10-09
+  bucket: business
+  headline: Elon Musk says "oligarchs" are blocking Starlink in India; the government calls it baseless
+  facts: "On Wednesday 7 October 2026, Elon Musk wrote on X that Starlink was being blocked in India by \"certain oligarchs in order to maintain their monopolistic chokehold on the Indian people\". On Thursday 8 October, the Ministry of Communications called the claim \"baseless and misconceived\" and said India's authorisation framework for satellite services was fair and non-discriminatory. It said all three licensed satellite internet operators were at broadly the same stage, with security assessments under way, and that an operator can seek spectrum only after clearing that assessment. Reuters reported that Reliance Jio, Bharti Airtel and Starlink all hold early approvals and are waiting for spectrum and final clearances, after Starlink's four-year wait and earlier clashes over how spectrum should be granted."
+  sources:
+  - Business Today, 8 October 2026, https://www.businesstoday.in/india/story/satcom-rules-apply-equally-to-all-govt-rejects-musks-claim-of-starlink-being-blocked-in-india-560306-2026-10-08
+  - The Star (Reuters), 8 October 2026, https://www.thestar.com.my/tech/tech-news/2026/10/08/india-denies-bias-in-satellite-internet-approvals-after-musk039s-039oligarchs039-jab
+  title: Who decides who gets the airwaves?
+  id: spectrum
+  subject: tech
+  scores: {matters: 7, talk: 8, lasting: 8, why: 8}
+  runners_up: ["INDIA bloc delegation meets President Murmu over the CEC (22; same story as 11 Oct)", "Literature Nobel to Canadian poet Anne Carson (19)"]
+
+- date: 2026-10-10
+  bucket: world
+  headline: Navi Pillay, a judge of Indian origin from South Africa, wins the Nobel Peace Prize for defending international law
+  facts: "On Friday 9 October 2026, the Norwegian Nobel Committee in Oslo awarded the 2026 Nobel Peace Prize to Navanethem \"Navi\" Pillay for her efforts to promote peace and international law. Born in 1941 in Durban to a family of Indian origin, she defended anti-apartheid activists, became South Africa's first non-white woman High Court judge, served on the Rwanda war crimes tribunal and at the International Criminal Court (2003-2008), and was UN High Commissioner for Human Rights from 2008 to 2014. Committee chair Jørgen Watne Frydnes said the prize reminds the world that the rule of law underpins peace: \"Peace requires justice.\" Pillay warned that weakening international criminal justice could return the world to a time when power, not law, decides whose suffering matters."
+  sources:
+  - CP24 (AP), 9 October 2026, https://www.cp24.com/news/world/2026/10/09/the-winner-of-the-2026-nobel-peace-prize-has-just-been-revealed/
+  - Times of Oman (DW), 9 October 2026, https://timesofoman.com/article/177828-nobel-peace-prize-2026-announced
+  title: What is international law?
+  id: international-law
+  subject: people
+  scores: {matters: 6, talk: 6, lasting: 9, why: 8}
+  runners_up: ["Bypoll results: BJP wins Assam's Nagaon Lok Sabha seat, TVK wins two Tamil Nadu seats (20)", "Musk names Mukesh Ambani in the Starlink row (part of the 9 Oct pick)"]
+
+- date: 2026-10-11
+  bucket: government
+  headline: Central Delhi locked down as police stop a youth protest demanding the Chief Election Commissioner's resignation
+  facts: "On Saturday 10 October 2026, police sealed off Jantar Mantar, central Delhi's designated protest site, before a planned protest by the youth-led Cockroach Janta Party (CJP), which wants Chief Election Commissioner Gyanesh Kumar to resign over the revision of voter lists; the Election Commission and the BJP deny wrongdoing. More than 2,000 people were detained in Delhi, according to a Home Ministry official cited by Reuters, including CJP founder Abhijeet Dipke, who was released by a magistrate on Sunday 11 October. 45 metro stations were shut from 9 pm Friday to 6 pm Saturday, and mobile internet was suspended in the central business district. On Monday 12 October, Delhi Police removed Jantar Mantar's status as a designated protest site and named three other venues."
+  sources:
+  - Al Jazeera, 10 October 2026 (updated 11 October), https://www.aljazeera.com/news/2026/10/10/indias-cockroach-leaders-detained-new-delhi-in-lockdown
+  - NewsBytes, 11 October 2026, https://www.newsbytesapp.com/news/india/cockroach-janata-party-protest-at-jantar-mantar-causes-rs91cr/tldr
+  - South China Morning Post, 13 October 2026, https://www.scmp.com/news/asia/south-asia/article/3370751/indias-cockroach-movement-leaders-arrested-again-voter-roll-dispute-grows
+  title: Do Indians have a right to protest?
+  id: right-to-protest
+  subject: people
+  scores: {matters: 8, talk: 9, lasting: 8, why: 9}
+  runners_up: ["Gold jumps before Navratri as the rupee stays weak (21)", "Child marriage: India still has one in three of the world's child brides, experts say on Girl Child Day (20)"]
+
+- date: 2026-10-12
+  bucket: world
+  headline: Houthi missiles shut Riyadh's main airport; one Indian among those killed as India condemns the attacks
+  facts: "On Saturday 10 October 2026, a Houthi attack on King Khalid International Airport in Riyadh killed at least 12 people and injured at least 309, Saudi Arabia's civil aviation authority said, the third attack on the airport that week. Eleven Indians were among the injured, and the Indian Embassy said on Sunday 11 October that one of them had died; External Affairs Minister S. Jaishankar expressed grief. On 11 October the airport was attacked again and Dammam's King Fahd airport was also targeted, as the Iran-backed Houthis, who are fighting Yemen's internationally recognised government and a Saudi-led coalition, told travellers to avoid Saudi airports. US President Donald Trump said he was weighing whether the US should join the fight against the Houthis."
+  sources:
+  - Al Jazeera, 11 October 2026, https://www.aljazeera.com/news/2026/10/11/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured
+  - News On AIR, 12 October 2026, https://newsonair.gov.in/riyadh-airport-hit-again-dammam-also-targeted-an-indian-injured-in-saturdays-attack-dies/
+  title: Why is Yemen at war?
+  id: yemen-war
+  subject: history
+  scores: {matters: 7, talk: 7, lasting: 8, why: 8}
+  runners_up: ["INDIA bloc leaders march to the Supreme Court; Jantar Mantar loses its protest-site status (same story as 11 Oct)", "Global hunger monitor warns of famine risk in Sudan as El Niño drought deepens (16)"]
+
+- date: 2026-10-13
+  bucket: economy
+  headline: Economics Nobel goes to two Americans whose models help central banks steady economies
+  facts: "On Monday 12 October 2026, the Royal Swedish Academy of Sciences awarded the 2026 economics prize to Robert Hall, 83, of Stanford University and Michael Woodford, 70, of Columbia University, \"for microeconomic foundations of macroeconomic stabilisation\". Their models, built up from the decisions of millions of households and businesses, are \"now used by central banks and governments around the world\", said committee chair John Hassler, leaving policymakers \"better equipped to deal with shocks in the economy\". Woodford showed how central banks can speed up or slow down the economy by setting interest rates, and their work underpins ideas such as forward guidance and the output gap. The prize, set up by Sweden's central bank and first given in 1969, is worth 12 million Swedish crowns (about $1.2 million)."
+  sources:
+  - The Star (Reuters), 12 October 2026, https://www.thestar.com.my/news/world/2026/10/12/americans-hall-and-woodford-win-2026-nobel-economics-prize
+  - Al Jazeera, 12 October 2026, https://aljazeera.com/news/2026/10/12/nobel-economics-prize-awarded-to-robert-hall-and-michael-%e2%81%a0woodford
+  title: Why do economies boom and bust?
+  id: boom-and-bust
+  subject: numbers
+  scores: {matters: 6, talk: 4, lasting: 9, why: 9}
+  runners_up: ["NPCI defers the 0.4% UPI merchant fee until after Diwali (34, but picker A already has 'Who pays for a free UPI payment?' on 15 Sep)", "Retail inflation hits a two-year high of 5.54% in September (25; library answers in inflation-target)", "IMF keeps India the fastest-growing major economy at 7% (22; library has gdp-growth)"]
+
+- date: 2026-10-14
+  bucket: business
+  headline: Government agrees to sell control of IDBI Bank to Canada's Fairfax for ₹52,878 crore
+  facts: "On Wednesday 14 October 2026, the Cabinet Committee on Economic Affairs chaired by Prime Minister Modi approved the sale of a 60.72% stake in IDBI Bank to 10955230 Canada Inc, a unit of Fairfax Financial Holdings, for ₹52,878 crore. The government is selling 30.48% and LIC 30.24%, at ₹81 a share, above the ₹75.99 fair value set by independent valuers; afterwards the government keeps about 15% and LIC about 19%. The sale was first approved in May 2021, and the deal is described as India's biggest strategic disinvestment since Air India and the largest foreign investment in its financial sector. It still needs approval from the RBI and the Competition Commission, and is expected to close by March 2027."
+  sources:
+  - The Federal, 14 October 2026, https://thefederal.com/category/business/idbi-bank-privatisation-fairfax-lic-259574
+  - Kotak Neo, 14 October 2026, https://www.kotakneo.com/news/stocks/fairfax-idbi-bank-stake-sale-53000-crore-largest-foreign-bank-investment-2026/
+  title: Why does the government sell its companies?
+  id: privatisation
+  subject: people
+  scores: {matters: 8, talk: 6, lasting: 8, why: 9}
+  runners_up: ["Cabinet extends social pensions with ₹53,428 crore and lowers the disability pension bar from 80% to 40% disability (27)", "Supreme Court orders insurance on all counter-bought train tickets from 27 October (22)"]
+
+- date: 2026-10-15
+  bucket: environment
+  headline: The monsoon leaves India 12.6% short of normal rain, and the northeast monsoon begins over the south
+  facts: "On Thursday 15 October 2026, the India Meteorological Department said the southwest monsoon had withdrawn from the whole country, and that northeast monsoon rain began the same day over Tamil Nadu, Puducherry, Karaikal, coastal Andhra Pradesh, Rayalaseema, south interior Karnataka, Kerala and Mahe. The June-September season ended with 759.4 mm of rain, 12.6% below the normal of 868.6 mm. The IMD forecast a wet spell with isolated heavy falls over much of south peninsular India until 21 October. El Niño conditions, which emerged in June and have strengthened, were cited as a key reason for the shortfall and are expected to last through February 2027."
+  sources:
+  - Business Standard (PTI), 15 October 2026, https://www.business-standard.com/india-news/southwest-monsoon-withdraws-from-india-northeast-monsoon-begins-imd-126101500890_1.html
+  - Deccan Chronicle (PTI), 15 October 2026, https://www.deccanchronicle.com/amp/nation/southwest-monsoon-withdraws-northeast-monsoon-sets-in-over-south-india-1996073
+  title: What is the northeast monsoon?
+  id: northeast-monsoon
+  subject: earth
+  scores: {matters: 7, talk: 6, lasting: 9, why: 9}
+  runners_up: ["India's unemployment rate holds at 5% in September (23)", "Sukhna and Sauj Jheel become Ramsar sites, taking India to 103 (18; library has wetlands)"]
+
+- date: 2026-10-16
+  bucket: business
+  headline: Indian IT shares have their best week since 2008 after strong results from TCS, HCLTech and Tech Mahindra
+  facts: "The Nifty IT index rose 11.72% in the week to Friday 16 October 2026, its biggest weekly gain since April 2008, and the market value of 10 IT companies rose by ₹2.75 lakh crore to ₹25.41 lakh crore. Tech Mahindra rose 18.22% for the week and TCS 14.33%, after September-quarter results in which TCS's net profit rose 15% to ₹13,884 crore and its yearly AI revenue passed $3.1 billion. Analysts also pointed to investors moving out of global AI-chip stocks into Indian IT services firms. Even after the rally, the index was still about 16% lower for 2026."
+  sources:
+  - Business Today, 17 October 2026, https://www.businesstoday.in/markets/stocks/story/10-it-stocks-add-rs-275000-crore-in-m-cap-in-best-week-in-18-years-heres-why-562239-2026-10-17
+  - Outlook Money, 16 October 2026, https://www.outlookmoney.com/invest/nifty-it-rally-eight-week-high-it-stocks-q2-results-ai
+  title: How do Indian IT companies earn money?
+  id: indian-it-industry
+  subject: tech
+  scores: {matters: 6, talk: 7, lasting: 8, why: 8}
+  runners_up: ["Unemployment rate steady at 5% in September, says NSO (23)", "Ladakh gets an eighth district, Sankoo (17)"]
+
+- date: 2026-10-17
+  bucket: society
+  headline: Supreme Court rules that children have a fundamental right to the internet and rejects blanket bans
+  facts: "In a judgment delivered on 15 October 2026 and made public around 17 October, a Supreme Court bench of Justices J.B. Pardiwala and K. Vinod Chandran held that access to and use of the internet is a fundamental right of every person, including children of any age, under Article 21 read with Article 19(1)(a). The court said blanket restrictions on children's internet use were \"unproven measures of proven disproportionality\" and could push children to unregulated sites or stop them reporting abuse. It allowed age-appropriate safeguards such as parental consent, a \"child mode\" with private accounts by default and limits on contact from unknown adults, and directed stronger systems to detect and remove child sexual abuse material. \"The safety of our children and their freedom are not at odds with each other. Our children are entitled to both,\" the court said."
+  sources:
+  - Free Press Journal, 17 October 2026, https://www.freepressjournal.in/india/children-have-fundamental-right-to-access-and-use-the-internet-sc-rejects-blanket-age-based-bans
+  - Swarajya, 17 October 2026, https://swarajyamag.com/news-brief/internet-access-is-a-fundamental-right-for-children-too-supreme-court-rules-out-blanket-bans
+  title: Should kids be banned from social media?
+  id: kids-social-media
+  subject: tech
+  scores: {matters: 8, talk: 9, lasting: 9, why: 9}
+  runners_up: ["IT stocks' best week in 18 years (picked 16 Oct)", "Gaganyaan crew-module separation system validated before the first uncrewed flight (15)"]

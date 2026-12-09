@@ -1,0 +1,10 @@
+NEW|words|words-cuneiform|What is cuneiform, one of the oldest kinds of writing?
+NEW|words|words-shorthand|How does shorthand let people write as fast as speech?
+NEW|words|words-anagrams|What are anagrams?
+NEW|words|words-pangram|Which sentence uses every letter of the alphabet?
+NEW|words|words-silent-letters|Why does English have silent letters?
+NEW|words|words-oldest-english|What are the oldest words in English?
+NEW|words|words-ok|Where did the word "OK" come from?
+NEW|words|words-mama|Why does "mama" mean mother in so many languages?
+NEW|words|words-ape-language|Can apes learn to use language?
+NEW|words|words-most-spoken|Which languages do the most people speak?

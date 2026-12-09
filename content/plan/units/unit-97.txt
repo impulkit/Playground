@@ -1,0 +1,10 @@
+NEW|wild|wild-poison-frogs|Why are poison dart frogs so poisonous?
+NEW|wild|wild-leeches|Why don't you feel a leech bite?
+NEW|wild|wild-scorpions-glow|Why do scorpions glow under UV light?
+NEW|wild|wild-jumping-spider|How do jumping spiders see so well?
+NEW|wild|wild-cockroach|Could cockroaches survive anything?
+NEW|wild|wild-wasp-nests|How do wasps make paper nests?
+NEW|wild|wild-cricket-thermometer|Can crickets tell you the temperature?
+NEW|wild|wild-venus-flytrap|How do plants like the Venus flytrap eat insects?
+NEW|wild|wild-corpse-flower|Why does the corpse flower smell so bad?
+NEW|wild|wild-neelakurinji|Why does neelakurinji bloom only every 12 years?

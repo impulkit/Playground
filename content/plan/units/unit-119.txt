@@ -1,0 +1,10 @@
+NEW|words|words-language-families|Why do Hindi and English share some words?
+NEW|words|words-click-languages|Which languages use clicks as letters?
+NEW|words|words-tones|How can one word mean four things in Chinese?
+NEW|words|words-number-words|Why do French speakers say "four twenties" for 80?
+NEW|words|words-colour-words|Why did ancient Greek have no word for blue?
+NEW|words|words-left-right|Which language has no words for left and right?
+NEW|words|words-oldest-printed-book|What is the oldest printed book in the world?
+NEW|words|words-gilgamesh|What is the oldest story ever written down?
+NEW|words|words-odyssey|What happens in Homer's Odyssey?
+NEW|words|words-tulsidas|Who was Tulsidas?

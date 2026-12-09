@@ -1,0 +1,10 @@
+NEW|body|body-wisdom-teeth|Why do we have wisdom teeth?
+NEW|body|body-tailbone|Why do humans have a tailbone?
+NEW|body|body-brain-pain|Can your brain feel pain?
+NEW|body|body-baby-memories|Why can't we remember being babies?
+NEW|body|body-side-stitch|Why do you get a stitch when you run?
+NEW|body|body-cramps|What causes muscle cramps?
+NEW|body|body-haircut-pain|Why doesn't cutting your hair hurt?
+NEW|body|body-water-percent|How much of your body is water?
+NEW|body|body-time-flies|Why does time fly when you're having fun?
+NEW|body|body-eye-twitch|Why does your eyelid sometimes twitch?

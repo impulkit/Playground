@@ -1,0 +1,10 @@
+NEW|earth|earth-ring-of-fire|What is the Ring of Fire?
+NEW|earth|earth-richter-scale|How do scientists measure earthquakes?
+NEW|earth|earth-animals-quakes|Can animals sense earthquakes coming?
+NEW|earth|earth-quake-proof|How are buildings made earthquake-proof?
+NEW|earth|earth-magnetic-flip|Can Earth's magnetic poles flip?
+NEW|earth|earth-rivers-change-course|Why do rivers change course?
+NEW|earth|earth-rock-arches|How do rock arches form?
+NEW|earth|earth-balancing-rocks|How do balancing rocks stay up?
+NEW|earth|earth-green-sahara|Was the Sahara once green?
+NEW|earth|earth-baikal|Which is the deepest lake in the world?

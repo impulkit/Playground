@@ -1,0 +1,10 @@
+NEW|wild|wild-dog-breeds|Why do dog breeds look so different?
+NEW|wild|wild-cat-purr|Why do cats purr?
+NEW|wild|wild-elephants-african-asian|How are African and Asian elephants different?
+NEW|wild|wild-gharial|Why does the gharial have such a thin snout?
+NEW|wild|wild-mongoose-cobra|How does a mongoose fight a cobra?
+NEW|wild|wild-nilgiri-tahr|How do Nilgiri tahrs live on steep cliffs?
+NEW|wild|wild-tiger-count|How do scientists count tigers?
+NEW|wild|wild-zombie-fungus|What is the zombie-ant fungus?
+NEW|wild|wild-slime-mould|How can a slime mould solve a maze?
+NEW|wild|wild-glowing-mushrooms|Why do some mushrooms glow in the dark?

@@ -1,0 +1,10 @@
+NEW|numbers|maths-divide-by-zero|Why can't you divide by zero?
+NEW|numbers|maths-point-nine|Is 0.999... really equal to 1?
+NEW|numbers|maths-twenty-questions|How can 20 yes-or-no questions guess almost anything?
+NEW|numbers|maths-spirograph|How does a Spirograph draw its patterns?
+NEW|numbers|maths-voronoi|Why do giraffe spots look like dried mud cracks?
+NEW|numbers|maths-penrose-tiles|Can a tiling pattern go on forever without repeating?
+NEW|numbers|maths-queues|Why does the other queue always seem faster?
+NEW|numbers|maths-day-of-week|How can you work out the weekday of any date?
+NEW|numbers|maths-maya-numbers|How did the Maya write numbers?
+NEW|numbers|maths-quipu|How did the Inca keep records with knotted strings?

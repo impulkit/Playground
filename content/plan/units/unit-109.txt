@@ -1,0 +1,10 @@
+NEW|space|space-fire|How does fire burn in space?
+NEW|space|space-light-pollution|Why can't city kids see the Milky Way?
+NEW|space|space-astronomy-astrology|What is the difference between astronomy and astrology?
+NEW|space|space-copernicus|How did we learn that Earth goes round the Sun?
+NEW|space|space-speed-of-light|Why can't anything go faster than light?
+NEW|space|space-solar-system-born|How did the solar system form?
+NEW|space|space-white-dwarf|What will the Sun become when it dies?
+NEW|space|space-cosmic-rays|What are cosmic rays?
+NEW|space|space-quasars|What are quasars, the brightest things in the universe?
+NEW|space|space-moonquakes|Does the Moon have earthquakes?

@@ -1,0 +1,10 @@
+NEW|space|space-great-red-spot|What is Jupiter's Great Red Spot?
+NEW|space|space-saturn-hexagon|Why is there a giant hexagon on Saturn?
+NEW|space|space-saturn-float|Could Saturn float in a bathtub?
+NEW|space|space-triton|Why does Neptune's moon Triton go backwards?
+NEW|space|space-mars-water|Did Mars once have rivers and seas?
+NEW|space|space-new-horizons|What did New Horizons find at Pluto?
+NEW|space|space-meteor-showers|Why do meteor showers come back every year?
+NEW|space|space-tunguska|What exploded over Tunguska in 1908?
+NEW|space|space-pulsars|What are pulsars?
+NEW|space|space-betelgeuse|Will Betelgeuse explode?

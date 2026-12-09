@@ -1,0 +1,10 @@
+NEW|how|how-hovercraft|How does a hovercraft float on air?
+NEW|how|how-ballpoint|How does a ballpoint pen work?
+NEW|how|how-one-way-mirror|How does a one-way mirror work?
+NEW|how|how-night-vision|How do night-vision goggles see in the dark?
+NEW|how|how-neon-signs|How do neon signs glow?
+NEW|how|how-doppler|Why does an ambulance siren change pitch as it passes?
+NEW|how|how-cloudy-ice|Why are ice cubes cloudy in the middle?
+NEW|how|how-hot-water-freeze|Can hot water freeze faster than cold water?
+NEW|how|how-tower-cranes|How do tower cranes build skyscrapers?
+NEW|how|how-spray-cans|How does a spray can work?

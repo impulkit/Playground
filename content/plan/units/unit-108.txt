@@ -1,0 +1,10 @@
+NEW|space|space-big-bang-glow|Can we still see light from the Big Bang?
+NEW|space|space-no-spacesuit|What would happen to you in space without a suit?
+NEW|space|space-reentry|Why do spacecraft get so hot coming home?
+NEW|space|space-spot-iss|How can you spot the space station from your roof?
+NEW|space|space-satellites-falling|Why don't satellites fall down?
+NEW|space|space-geostationary|How does a satellite stay above one spot?
+NEW|space|space-lagrange|What is a Lagrange point?
+NEW|space|space-hayabusa|How did a spacecraft bring back asteroid dust?
+NEW|space|space-apollo-13|How did the Apollo 13 crew get home?
+NEW|space|space-moon-landing-proof|How do we know the Moon landings really happened?

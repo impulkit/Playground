@@ -1,0 +1,10 @@
+NEW|words|words-nursery-rhymes|Where do nursery rhymes come from?
+NEW|words|words-limericks|What is a limerick?
+NEW|words|words-pen-names|Why do writers use pen names?
+NEW|words|words-mirror-writing|Why did Leonardo da Vinci write backwards?
+NEW|words|words-palm-leaf|How were books written on palm leaves?
+NEW|words|words-surprising-origins|Which everyday words have surprising origins?
+NEW|words|words-autocorrect|How does autocorrect guess what you mean?
+NEW|words|words-hindi-loanwords|Which Hindi words came from Persian and Portuguese?
+NEW|words|words-panini|Who was Panini, the ancient genius of grammar?
+NEW|words|words-acronyms|How did words like "radar" and "scuba" get made?

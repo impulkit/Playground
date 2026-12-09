@@ -1,0 +1,10 @@
+NEW|sky|sky-takeoff-wind|Why do planes take off into the wind?
+NEW|sky|sky-glory|What is the rainbow ring around a plane's shadow?
+NEW|sky|sky-halos|Why is there sometimes a ring around the Sun?
+NEW|sky|sky-noctilucent|What are the clouds that glow at night?
+NEW|sky|sky-lenticular-clouds|Why do some clouds look like flying saucers?
+NEW|sky|sky-green-flash|What is the green flash at sunset?
+NEW|sky|sky-sprites|What are red sprites above thunderstorms?
+NEW|sky|sky-blue-feathers|Why are blue birds not really blue?
+NEW|sky|sky-bird-lifespan|How long do birds live?
+NEW|sky|sky-hatching|How does a chick break out of its egg?

@@ -1,0 +1,10 @@
+NEW|lost|lost-irish-elk|How big were the antlers of the Irish elk?
+NEW|lost|lost-frozen-mammoths|How are mammoths found frozen in the ice?
+NEW|lost|lost-terror-birds|What were the terror birds?
+NEW|lost|lost-haast-eagle|What was the giant eagle that hunted moa?
+NEW|lost|lost-elephant-bird|How big was the elephant bird's egg?
+NEW|lost|lost-steller-sea-cow|What happened to Steller's sea cow?
+NEW|lost|lost-great-auk|What happened to the great auk?
+NEW|lost|lost-quagga|What was the quagga, the half-striped zebra?
+NEW|lost|lost-aurochs|What were aurochs, the wild ancestors of cows?
+NEW|lost|lost-dwarf-elephants|Why did some islands have tiny elephants?

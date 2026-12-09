@@ -1,0 +1,10 @@
+NEW|numbers|maths-pizza-cuts|How many pieces can you cut a pizza into?
+NEW|numbers|maths-handshakes|How many handshakes happen at a party?
+NEW|numbers|maths-divisibility|How can you tell if a number divides by 3?
+NEW|numbers|maths-1089|What is the magic of the number 1089?
+NEW|numbers|maths-kaprekar|What is Kaprekar's magic number 6174?
+NEW|numbers|maths-1729|Why is 1729 called the taxicab number?
+NEW|numbers|maths-largest-prime|How do we find the biggest prime numbers?
+NEW|numbers|maths-eratosthenes|How did Eratosthenes measure Earth with a stick?
+NEW|numbers|maths-archimedes|Who was Archimedes, and why did he shout "Eureka"?
+NEW|numbers|maths-pingala|Did an Indian poet discover binary numbers?

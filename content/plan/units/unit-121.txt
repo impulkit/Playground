@@ -1,0 +1,10 @@
+NEW|body|body-heartbeats-lifetime|How many times will your heart beat in a lifetime?
+NEW|body|body-blood-vessels|How long are all your blood vessels put together?
+NEW|body|body-stomach-acid|Why doesn't your stomach digest itself?
+NEW|body|body-knuckle-crack|What makes knuckles crack?
+NEW|body|body-dizzy|Why do you get dizzy after spinning?
+NEW|body|body-tongue-roll|Can everyone roll their tongue?
+NEW|body|body-brain-energy|How much energy does your brain use?
+NEW|body|body-seven-years|Is your body really replaced every seven years?
+NEW|body|body-recorded-voice|Why does your voice sound strange in recordings?
+NEW|body|body-blind-spot|Do your eyes have a blind spot?

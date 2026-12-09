@@ -1,0 +1,10 @@
+NEW|sky|sky-city-pigeons|Why are there so many pigeons in cities?
+NEW|sky|sky-airport-codes|What do the three letters on luggage tags mean?
+NEW|sky|sky-plane-toilet|What happens when you flush a plane toilet?
+NEW|sky|sky-plane-food|Why does food taste different on a plane?
+NEW|sky|sky-surya-kiran|How do aerobatic jet teams fly so close together?
+NEW|sky|sky-ostrich|How fast can an ostrich run?
+NEW|sky|sky-bird-food-memory|How do birds remember where they hid food?
+NEW|sky|sky-wingsuit|How do wingsuit flyers glide like flying squirrels?
+NEW|sky|sky-thermals|How do vultures ride invisible towers of warm air?
+NEW|sky|sky-plane-white|Why are most planes painted white?

@@ -1,0 +1,10 @@
+NEW|food|food-gluten|What is gluten?
+NEW|food|food-lactose|Why can't some people drink milk?
+NEW|food|food-iodised-salt|Why is iodine added to salt?
+NEW|food|food-kulfi|How is kulfi different from ice cream?
+NEW|food|food-rasgulla|Who invented the rasgulla?
+NEW|food|food-pav-bhaji|How did pav bhaji begin?
+NEW|food|food-khichdi|Why is khichdi India's comfort food?
+NEW|food|food-tandoor|How does a tandoor cook food so fast?
+NEW|food|food-durian|Why does the durian fruit smell so bad?
+NEW|food|food-pasteur|How did Louis Pasteur make milk safe?

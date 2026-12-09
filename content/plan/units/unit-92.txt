@@ -1,0 +1,10 @@
+NEW|ocean|ocean-hermit-crab|Why do hermit crabs swap shells?
+NEW|ocean|ocean-horseshoe-crab|Why is horseshoe crab blood blue?
+NEW|ocean|ocean-barnacles|How do barnacles stick to anything?
+NEW|ocean|ocean-sponges|Are sponges really animals?
+NEW|ocean|ocean-sea-slugs|Why are sea slugs so colourful?
+NEW|ocean|ocean-krill|How do tiny krill feed the biggest whales?
+NEW|ocean|ocean-plankton|How does plankton make the air we breathe?
+NEW|ocean|ocean-seagrass|What are seagrass meadows?
+NEW|ocean|ocean-eels|Where do eels go to lay their eggs?
+NEW|ocean|ocean-fish-sleep|Do fish sleep?

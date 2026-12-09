@@ -1,0 +1,10 @@
+NEW|earth|earth-quicksand|Can quicksand really swallow you?
+NEW|earth|earth-geodes|What is hidden inside a geode?
+NEW|earth|earth-crystal-cave|Where is the cave of giant crystals?
+NEW|earth|earth-permafrost|What is permafrost, and why is it thawing?
+NEW|earth|earth-avalanches|What sets off an avalanche?
+NEW|earth|earth-dust-storms|How does Sahara dust reach the Amazon?
+NEW|earth|earth-waterspouts|What is a waterspout?
+NEW|earth|earth-fire-tornado|What is a fire tornado?
+NEW|earth|earth-lightning-capital|Where does lightning strike the most?
+NEW|earth|earth-western-disturbance|Why does North India get rain in winter?

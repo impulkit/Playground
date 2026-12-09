@@ -1,0 +1,10 @@
+NEW|sky|sky-turbulence|What makes a plane shake in turbulence?
+NEW|sky|sky-autopilot|Can a plane fly itself on autopilot?
+NEW|sky|sky-concorde|Why did the Concorde stop flying?
+NEW|sky|sky-jumbo-jet|How does a 400-tonne jumbo jet get off the ground?
+NEW|sky|sky-bird-strike|What happens when a bird hits a plane?
+NEW|sky|sky-lightning-plane|What happens when lightning strikes a plane?
+NEW|sky|sky-plane-windows|Why are airplane windows round?
+NEW|sky|sky-ears-pop|Why do your ears pop on a plane?
+NEW|sky|sky-sarus-crane|Why is the sarus crane the tallest flying bird?
+NEW|sky|sky-great-indian-bustard|Why is the great Indian bustard so rare?

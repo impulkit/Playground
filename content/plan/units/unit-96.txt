@@ -1,0 +1,10 @@
+NEW|wild|wild-honey-badger|Why is the honey badger so fearless?
+NEW|wild|wild-meerkats|How do meerkats take turns standing guard?
+NEW|wild|wild-beavers|How do beavers build dams?
+NEW|wild|wild-playing-dead|Why do some animals play dead?
+NEW|wild|wild-snake-move|How do snakes move without legs?
+NEW|wild|wild-snake-skin|Why do snakes shed their skin?
+NEW|wild|wild-python-swallow|How can a python swallow a whole deer?
+NEW|wild|wild-komodo|How dangerous is the Komodo dragon?
+NEW|wild|wild-horned-lizard|Which lizard squirts blood from its eyes?
+NEW|wild|wild-basilisk|How does the basilisk lizard run on water?

@@ -1,0 +1,10 @@
+NEW|earth|earth-biggest-cave|What is the biggest cave in the world?
+NEW|earth|earth-boiling-river|Is there a river that boils?
+NEW|earth|earth-mountains-cold|Why is it colder on mountain tops?
+NEW|earth|earth-ice-cores|How does ancient ice tell us about the past?
+NEW|earth|earth-tree-rings|What can tree rings tell us?
+NEW|earth|earth-lakes-under-ice|Are there lakes hidden under Antarctica's ice?
+NEW|earth|earth-poles-compare|How are the North and South Poles different?
+NEW|earth|earth-midnight-sun|Why does the Sun never set in some places?
+NEW|earth|earth-cold-desert|How can a desert be cold?
+NEW|earth|earth-mirage|What is a mirage?

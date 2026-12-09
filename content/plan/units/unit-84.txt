@@ -1,0 +1,10 @@
+NEW|lost|lost-first-dinosaurs|What were the very first dinosaurs like?
+NEW|lost|lost-dinosaur-mummy|Can a dinosaur be mummified?
+NEW|lost|lost-dunkleosteus|What was Dunkleosteus, the armoured fish?
+NEW|lost|lost-archaeopteryx|What was Archaeopteryx?
+NEW|lost|lost-microraptor|Did Microraptor fly with four wings?
+NEW|lost|lost-dimetrodon|Was Dimetrodon a dinosaur?
+NEW|lost|lost-anomalocaris|What was Anomalocaris, the first giant hunter?
+NEW|lost|lost-sea-scorpions|How big were ancient sea scorpions?
+NEW|lost|lost-glyptodon|What was the glyptodon, the car-sized armadillo?
+NEW|lost|lost-cave-bear|What were cave bears?

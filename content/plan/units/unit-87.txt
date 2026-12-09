@@ -1,0 +1,10 @@
+NEW|lost|lost-giant-penguins|Were there penguins as tall as people?
+NEW|lost|lost-giant-beaver|Were there beavers as big as bears?
+NEW|lost|lost-dino-teeth|What can dinosaur teeth tell us?
+NEW|lost|lost-smallest-dinosaur|What was the smallest dinosaur?
+NEW|lost|lost-dino-antarctica|Did dinosaurs live in Antarctica?
+NEW|lost|lost-isisaurus|What was Isisaurus, India's long-necked giant?
+NEW|lost|lost-vasuki|How big was Vasuki, the giant snake of Kutch?
+NEW|lost|lost-sivatherium|What was the giant giraffe of the Shivalik Hills?
+NEW|lost|lost-ichthyosaur|Why did ichthyosaurs have such huge eyes?
+NEW|lost|lost-australia-megafauna|What giant animals lived in ancient Australia?

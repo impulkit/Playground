@@ -1,0 +1,10 @@
+NEW|lost|lost-india-hippos|Did hippos once live in India?
+NEW|lost|lost-narmada-human|Who was the Narmada human?
+NEW|lost|lost-doggerland|What was Doggerland, the land under the North Sea?
+NEW|lost|lost-beringia|How did people walk from Asia to America?
+NEW|lost|lost-dino-diseases|Did dinosaurs get sick?
+NEW|lost|lost-dino-herds|Did dinosaurs live in herds?
+NEW|lost|lost-dino-lifespan|How long did a dinosaur live?
+NEW|lost|lost-carnotaurus|Why did Carnotaurus have horns like a bull?
+NEW|lost|lost-deinosuchus|How big was Deinosuchus, the dinosaur-eating crocodile?
+NEW|lost|lost-helicoprion|What was Helicoprion's buzz-saw mouth?

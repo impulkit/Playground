@@ -1,0 +1,10 @@
+NEW|earth|earth-loo|What is the loo, India's summer hot wind?
+NEW|earth|earth-cloudburst|What is a cloudburst?
+NEW|earth|earth-norwesters|What are the nor'westers of eastern India?
+NEW|earth|earth-petrichor|Why does rain smell so good?
+NEW|earth|earth-raindrop-shape|What shape is a raindrop really?
+NEW|earth|earth-dew|Where does morning dew come from?
+NEW|earth|earth-humidity|Why does humid weather feel so hot?
+NEW|earth|earth-toba-supervolcano|What happened when the Toba supervolcano erupted?
+NEW|earth|earth-krakatoa|How loud was the eruption of Krakatoa?
+NEW|earth|earth-barren-island|Does India have an active volcano?

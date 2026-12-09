@@ -1,0 +1,10 @@
+NEW|ocean|ocean-why-blue|Why is the sea blue?
+NEW|ocean|ocean-how-many|How many oceans are there?
+NEW|ocean|ocean-rogue-waves|What are rogue waves?
+NEW|ocean|ocean-whirlpools|What makes a whirlpool in the sea?
+NEW|ocean|ocean-rip-currents|What is a rip current, and how do you escape one?
+NEW|ocean|ocean-sea-foam|What is sea foam made of?
+NEW|ocean|ocean-red-tide|What is a red tide?
+NEW|ocean|ocean-dead-zones|What are dead zones in the sea?
+NEW|ocean|ocean-marine-snow|What is marine snow?
+NEW|ocean|ocean-brine-pools|Are there lakes at the bottom of the sea?

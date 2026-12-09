@@ -1,0 +1,10 @@
+NEW|lost|lost-flores-hobbits|Who were the hobbit-sized humans of Flores?
+NEW|lost|lost-denisovans|Who were the Denisovans?
+NEW|lost|lost-lucy|Who was Lucy, our 3-million-year-old relative?
+NEW|lost|lost-snowball-earth|Was Earth ever frozen like a snowball?
+NEW|lost|lost-oxygen|How did Earth's air get its oxygen?
+NEW|lost|lost-first-flowers|When did the first flowers bloom?
+NEW|lost|lost-first-forests|What did the first forests look like?
+NEW|lost|lost-five-extinctions|What were Earth's five mass extinctions?
+NEW|lost|lost-horse-evolution|How did horses grow from fox-sized ancestors?
+NEW|lost|lost-elephant-ancestors|What did the ancestors of elephants look like?

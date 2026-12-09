@@ -1,0 +1,10 @@
+NEW|earth|earth-heat-island|Why are cities hotter than villages?
+NEW|earth|earth-round-pebbles|Why are river pebbles round?
+NEW|earth|earth-volcanic-lightning|What is volcanic lightning?
+NEW|earth|earth-equator|What is special about the equator?
+NEW|earth|earth-snow-white|Why is snow white?
+NEW|earth|earth-eye-of-storm|Why is the eye of a storm so calm?
+NEW|earth|earth-everest-height|How do we know how tall Everest is?
+NEW|earth|earth-rain-colour-clouds|Why are rain clouds dark?
+NEW|earth|earth-dust-devils|What makes a dust devil spin?
+NEW|earth|earth-land-tides|Does solid ground have tides too?

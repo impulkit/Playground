@@ -1,0 +1,10 @@
+NEW|food|food-cinnamon|Where does cinnamon come from?
+NEW|food|food-nutmeg|Was nutmeg once worth more than gold?
+NEW|food|food-basmati|Why does basmati rice smell so good?
+NEW|food|food-ripening|Why do bananas ripen faster in a paper bag?
+NEW|food|food-seedless|How do seedless grapes grow without seeds?
+NEW|food|food-oldest-recipe|What is the oldest recipe in the world?
+NEW|food|food-mountain-cooking|Why is it hard to cook rice on a mountain?
+NEW|food|food-tea-types|Do green and black tea come from one plant?
+NEW|food|food-caramel|What happens when sugar turns into caramel?
+NEW|food|food-vada-pav|How did vada pav become Mumbai's favourite snack?

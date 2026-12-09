@@ -1,0 +1,10 @@
+NEW|lost|lost-spinosaurus|Why did Spinosaurus have a sail on its back?
+NEW|lost|lost-diplodocus-tail|Could Diplodocus crack its tail like a whip?
+NEW|lost|lost-pachycephalosaurus|Did Pachycephalosaurus really head-butt?
+NEW|lost|lost-parasaurolophus|Why did Parasaurolophus have a hollow crest?
+NEW|lost|lost-therizinosaurus|Why did Therizinosaurus have such giant claws?
+NEW|lost|lost-oviraptor|Was Oviraptor really an egg thief?
+NEW|lost|lost-giganotosaurus|Which meat-eating dinosaur was the biggest?
+NEW|lost|lost-allosaurus|What was Allosaurus, the Jurassic super-hunter?
+NEW|lost|lost-iguanodon|Why did Iguanodon have a spike for a thumb?
+NEW|lost|lost-first-dinosaur-found|What was the first dinosaur ever discovered?

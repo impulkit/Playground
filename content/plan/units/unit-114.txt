@@ -1,0 +1,10 @@
+NEW|numbers|maths-triangles-strong|Why are triangles the strongest shape?
+NEW|numbers|maths-fair-cake|How do you cut a cake fairly for three people?
+NEW|numbers|maths-fourth-dimension|What is the fourth dimension?
+NEW|numbers|maths-dice-seven|Why is 7 the most common roll with two dice?
+NEW|numbers|maths-paper-sizes|Why is A4 paper the size it is?
+NEW|numbers|maths-egypt|How did ancient Egyptians do maths?
+NEW|numbers|maths-shortest-route|How do map apps find the shortest route?
+NEW|numbers|maths-sphere-volume|Why is a sphere the best shape for a bubble?
+NEW|numbers|maths-football-shapes|Why is a football made of hexagons and pentagons?
+NEW|numbers|maths-six-degrees|Are you really just six steps from anyone on Earth?

@@ -1,0 +1,10 @@
+NEW|numbers|maths-pascal-triangle|What is Pascal's triangle?
+NEW|numbers|maths-perfect-numbers|What are perfect numbers?
+NEW|numbers|maths-irrational|Why can't some numbers be written as fractions?
+NEW|numbers|maths-imaginary-numbers|What are imaginary numbers?
+NEW|numbers|maths-topology|Why do mathematicians say a doughnut is a mug?
+NEW|numbers|maths-card-shuffle|Why is every shuffled deck of cards unique?
+NEW|numbers|maths-check-digits|How do barcodes catch typing mistakes?
+NEW|numbers|maths-pigeonhole|What is the pigeonhole principle?
+NEW|numbers|maths-four-colours|How many colours do you need to colour any map?
+NEW|numbers|maths-platonic-solids|Why are there only five perfect dice shapes?

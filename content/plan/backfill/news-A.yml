@@ -1,0 +1,182 @@
+# Backfill picks for "In the News", 9 to 21 September 2026 (picker A).
+# Buckets across the range: economy 9, 15, 17 | government 16, 18 | world 11, 12, 19 |
+# business 10, 13, 21 | environment 14, 20. No bucket has more than 2 in any 7-day window.
+# Note for the 22 Sep picker: 19 Sep is world, 20 Sep environment, 21 Sep business (Tata),
+# and the Iran-war/oil, BRICS, AI-slowdown, UPI fee, EPFO, Fed, TMC-symbol, Russia-sanctions
+# and Tata Trusts stories are already used here.
+
+- date: 2026-09-09
+  bucket: economy
+  headline: Oil crosses $100 a barrel again as the US and Iran attack tankers
+  facts: On Wednesday 9 September 2026 Brent crude futures rose above $100 a barrel for the first time since July, and settled at $101.21, their highest close since 22 May. The jump came after the biggest wave of attacks on shipping since the Iran war began on 28 February; Iran said it attacked 10 ships near the Strait of Hormuz and the US sank five Iranian oil tankers. Brent had peaked at $126.41 on 30 April. In India the rupee fell 34 paise to 95.08 a dollar, and the Sensex fell 813 points, as costlier crude raises the country's import bill.
+  sources:
+  - Al Jazeera, 9 September 2026, https://www.aljazeera.com/news/2026/9/9/global-stocks-slide-as-brent-crude-surpasses-100-a-barrel
+  - Reuters via Al-Monitor, 9 September 2026, https://www.al-monitor.com/originals/2026/09/brent-settles-over-100-barrel-middle-east-conflict-intensifies
+  - Free Press Journal, 9 September 2026, https://www.freepressjournal.in/business/rupee-takes-a-sharp-hit-plunges-34-paise-to-9508-against-dollar-as-crude-crosses-100
+  title: Who decides the price of crude oil?
+  id: oil-price
+  subject: people
+  scores: {matters: 8, talk: 7, lasting: 7, why: 9}
+  runners_up: [Apple unveils foldable iPhone Duo (28, used 10 Sep), Lancet study on passive-smoking deaths in India (21)]
+
+- date: 2026-09-10
+  bucket: business
+  headline: Apple unveils its first foldable phone, the iPhone Duo, at nearly Rs 3 lakh
+  facts: On 9 September 2026 Apple unveiled the iPhone Duo, its first foldable phone, at its event in Cupertino, the first launch led by new chief executive John Ternus. It has a 7.6-inch inner screen and a 5.4-inch cover screen, starts at $1,999 in the US and at Rs 2,99,900 in India (up to Rs 4,49,900 for 2TB), with pre-orders from 16 October and sales from 23 October. Apple arrives seven years after Samsung's first mass-market foldable in 2019; Counterpoint expects Apple to take 25% of global foldable shipments in 2026. Apple's India revenue is estimated to have crossed $10 billion in FY26.
+  sources:
+  - Business Today, 9 September 2026, https://www.businesstoday.in/technology/news/story/the-iphone-folds-apple-unveils-its-first-ever-foldable-iphone-duo-554410-2026-09-09
+  - ThePrint (PTI), 10 September 2026, https://theprint.in/economy/apples-first-ever-foldable-phone-iphone-duo-to-be-available-for-rs-2-99-lakh-apiece-from-oct-23/3038583/
+  - Outlook Business, September 2026, https://www.outlookbusiness.com/corporate/apples-1999-bet-seven-years-late-to-foldables-but-playing-by-its-own-rules
+  title: How can a phone screen fold?
+  id: foldable-phones
+  subject: tech
+  scores: {matters: 5, talk: 8, lasting: 7, why: 8}
+  runners_up: [Houthis seize Yemen's Mokha port (29, used 11 Sep), Brent and US crude both above $100 (oil story, used 9 Sep)]
+
+- date: 2026-09-11
+  bucket: world
+  headline: Houthi rebels seize Yemen's Mokha port and push toward the Bab el-Mandeb strait
+  facts: On Thursday 10 September 2026 Yemen's Iran-backed Houthi rebels took the Red Sea port city of Mokha from government forces, their biggest territorial gain since the 2022 truce. Mokha is about 80 km from the Bab el-Mandeb, the narrow southern gate of the Red Sea between Yemen and Djibouti and Eritrea, through which about 12% of the world's goods are normally shipped. Euronews reported the Houthis also took Zuqar Island and were aiming at Dhubab and Perim Island, which splits the strait into two channels. Shipping through the strait had already fallen about 60% since Houthi attacks began in late 2023.
+  sources:
+  - Euronews, 10 September 2026, https://www.euronews.com/2026/09/10/houthis-seize-red-sea-port-city-in-push-to-seize-bab-el-mandeb
+  - Reuters via Khaleej Times, 10 September 2026, https://www.khaleejtimes.com/world/mena/houthis-seize-control-of-yemens-red-sea-port-city-mocha-military-sources
+  - AP via ABC News, 10 September 2026, https://abcnews.com/International/wireStory/iran-backed-houthi-rebels-strategic-port-city-yemen-136336641
+  title: Why does the Bab el-Mandeb matter?
+  id: bab-el-mandeb
+  subject: places
+  scores: {matters: 7, talk: 5, lasting: 8, why: 9}
+  runners_up: [Rupee's sharpest weekly fall since May as oil tops $100 (25, same oil story), Nationwide bank strike over five-day week (22)]
+
+- date: 2026-09-12
+  bucket: world
+  headline: BRICS leaders adopt the New Delhi Declaration as India hosts the summit
+  facts: On 12 September 2026 leaders of the 11-member BRICS bloc, including China's Xi Jinping and Russia's Vladimir Putin, unanimously adopted the New Delhi Declaration on the first day of the 18th BRICS Summit hosted by Prime Minister Narendra Modi at Bharat Mandapam. The members hold nearly half the world's population and about 40% of global GDP. The declaration urged "maximum restraint" in the Middle East and criticised unilateral tariffs without naming any country. On the sidelines Modi and Xi, on his first India visit in seven years, agreed that "differences should not become disputes" and stressed peace on the border.
+  sources:
+  - Al Jazeera, 13 September 2026, https://www.aljazeera.com/news/2026/9/13/brics-summit-2026-what-are-the-key-takeaways
+  - PMO India, 12 September 2026, https://www.pmindia.gov.in/en/news_updates/pms-bilateral-meeting-with-chinese-president-xi-jinping-2/
+  title: What is BRICS?
+  id: brics
+  subject: people
+  scores: {matters: 8, talk: 7, lasting: 8, why: 8}
+  runners_up: [AI lab chiefs back call to slow AI (30 here, Indian coverage peaked 13 Sep), Bihar floods reach 48 lakh people (27, used 14 Sep)]
+
+- date: 2026-09-13
+  bucket: business
+  headline: Heads of the top AI companies back a call to slow down AI
+  facts: On Saturday 12 September 2026 Anthropic chief executive Dario Amodei published an essay, "We Must Pace the Frontier", asking the AI industry to slow the pace at which it makes its models more capable, though not to stop. The same day OpenAI's Sam Altman wrote "I agree with Dario that we need to pace the frontier" and committed to independent evaluators, Elon Musk posted "Dario is right", and Google DeepMind's Demis Hassabis backed the direction. Amodei's three-part plan starts with outside evaluators working inside AI firms, then coordination among democratic countries, then global agreements. Critics said the move could favour big companies over open-source rivals.
+  sources:
+  - ThePrint, 13 September 2026, https://theprint.in/science/why-altman-and-musk-backed-anthropic-ceos-call-to-slow-the-ai-race-but-some-see-a-corporate-motive/3041568/
+  - NYU Shanghai RITS, September 2026, https://rits.shanghai.nyu.edu/ai/amodei-calls-to-pace-the-frontier-altman-and-musk-agree/
+  title: Why would AI makers slow down AI?
+  id: ai-slowdown
+  subject: tech
+  scores: {matters: 7, talk: 7, lasting: 9, why: 9}
+  runners_up: [BRICS summit closes in Delhi (used 12 Sep), Nepal flood toll passes 1,380 (22)]
+
+- date: 2026-09-14
+  bucket: environment
+  headline: Floods hit nearly 49 lakh people in Bihar in a year of weak rain
+  facts: By 13-14 September 2026 floods had affected about 48 to 49 lakh people in 15 Bihar districts, across 575 gram panchayats, according to the state Disaster Management Department. The Ganga, Kosi, Burhi Gandak, Bagmati and other rivers stayed above danger marks at several places, and the Ganga at Sultanganj had broken its previous highest flood level on 9 September; at Patna's Gandhi Ghat it hit a record 50.53 m on 5 September. This came even though Bihar's monsoon rainfall was about 31% below normal, as much of the water came from rivers flowing in from Nepal. About 1,250 community kitchens and 10 NDRF teams were deployed.
+  sources:
+  - PTI via The Pioneer, 14 September 2026, https://dailypioneer.com/news/slug-lite/bihar-floods-49-lakh-affected-15-districts-rivers-danger-mark?year=2026
+  - Swarajya, 14 September 2026, https://swarajyamag.com/news-brief/water-levels-recede-in-bihar-but-48-million-people-remain-affected-across-15-districts
+  - Oneindia, September 2026, https://www.oneindia.com/patna/bihar-a-drought-year-a-record-flood-8204553.html
+  title: Why does Bihar flood so often?
+  id: bihar-floods
+  subject: earth
+  scores: {matters: 7, talk: 5, lasting: 8, why: 9}
+  runners_up: [Retail inflation rises to 4.82% on food prices (27, library already answers inflation and the RBI target), Centre notifies zero fee on UPI payments up to Rs 2,000 (used 15 Sep)]
+
+- date: 2026-09-15
+  bucket: economy
+  headline: UPI payments to shops above Rs 2,000 will carry a 0.4% merchant fee
+  facts: On 15 September 2026 NPCI announced a 0.4% merchant discount rate on person-to-merchant UPI payments above Rs 2,000, capped at Rs 300 for payments of Rs 75,000 and above, from 15 October 2026; this follows a finance ministry notification of 14 September. It ends the zero-fee regime in place since January 2020. Payments up to Rs 2,000, all person-to-person transfers and small merchants receiving up to Rs 1 lakh a month through QR codes stay free; railways, telecom, insurance and fuel pay a flat Rs 5. Customers pay nothing extra, and UPI apps may not add a platform fee.
+  sources:
+  - Business Today, 15 September 2026, https://www.businesstoday.in/personal-finance/story/upi-mdr-rules-rs12-on-rs3000-rs200-on-rs50000-and-rs300-cap-on-rs75000-payments-check-faqs-555724-2026-09-15
+  - PTI via Free Press Journal, 15 September 2026, https://www.freepressjournal.in/business/govt-introduces-04-mdr-on-large-upi-merchant-payments-caps-fee-at-300
+  title: Who pays for a free UPI payment?
+  id: upi-charges
+  subject: people
+  scores: {matters: 9, talk: 9, lasting: 8, why: 9}
+  runners_up: [Rupee slips to a seven-week low near 96 (24), US House advances bill allowing 100% tariffs on India (used 19 Sep)]
+
+- date: 2026-09-16
+  bucket: government
+  headline: Cabinet raises the EPF wage ceiling to Rs 25,000, bringing 51 lakh more workers in
+  facts: On Wednesday 16 September 2026 the Union Cabinet raised the wage ceiling for mandatory coverage under the Employees' Provident Fund Organisation from Rs 15,000 to Rs 25,000 a month, with effect from 17 September. It is the first revision since September 2014; the ceiling had stayed unchanged from 2004 to 2014. Over 51 lakh more employees earning Rs 15,000 to Rs 25,000 will come under EPF savings, EPS pension and EDLI insurance, at an estimated government cost of about Rs 11,339 crore a year. EPFO has about 7.98 crore contributing members.
+  sources:
+  - Business Today, 16 September 2026, https://www.businesstoday.in/personal-finance/story/epfo-wage-ceiling-hike-rs-15000-to-rs-25000-51-lakh-more-employees-to-get-social-security-cover-555892-2026-09-16
+  - The Pioneer, 17 September 2026, https://dailypioneer.com/news/slug-lite/cabinet-raises-epfo-wage-ceiling-to-rs-25k?year=2026
+  title: How does the provident fund work?
+  id: provident-fund
+  subject: people
+  scores: {matters: 8, talk: 7, lasting: 8, why: 8}
+  runners_up: [US Fed raises rates for the first time since 2023 (30, used 17 Sep), OpenAI discloses six cases of concerning AI behaviour (27, same AI story as 13 Sep)]
+
+- date: 2026-09-17
+  bucket: economy
+  headline: US Fed raises interest rates for the first time since 2023, and the rupee slides
+  facts: On 16 September 2026 the US Federal Reserve, in its third meeting under chair Kevin Warsh, voted 12-0 to raise its benchmark rate by a quarter point to 3.75-4.00%, its first increase since July 2023. Warsh said "inflation is too high and has been for too long", while President Trump said rates should be "1%, or less". On 17 September the stronger dollar, Brent near $108 and foreign investors pulling money out pushed the rupee to about 95.9 a dollar, its weakest in weeks.
+  sources:
+  - Fox Business, 16 September 2026, https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-september-16-2026
+  - Newsweek, 16 September 2026, https://www.newsweek.com/fomc-fed-rate-interest-donald-trump-kevin-warsh-12451476
+  - Trading Economics, 17 September 2026, https://tradingeconomics.com/india/currency/news/584433
+  title: Why does America's interest rate affect India?
+  id: us-interest-rates
+  subject: people
+  scores: {matters: 7, talk: 6, lasting: 8, why: 9}
+  runners_up: [Tata Sons board reappoints Chandrasekaran 4-1 (29, used 21 Sep), Semicon India 2026 opens in Delhi (24, library has chip entries)]
+
+- date: 2026-09-18
+  bucket: government
+  headline: Election Commission freezes the Trinamool Congress name and symbol; Mamata goes to Supreme Court
+  facts: On 17 September 2026 the Election Commission issued an interim order barring both rival factions of the All India Trinamool Congress from using the party name and its "Flowers & Grass" symbol in the 6 October bypolls in Nandigram and Rejinagar, saying there was too little time to decide which group is the real party under Paragraph 15 of the Election Symbols Order, 1968. The Mamata Banerjee faction got the name "Mamata All India Trinamool Congress" with a football-player symbol, and Ritabrata Banerjee's faction "Democratic Trinamool Congress" with an envelope. On 18 September former chief minister Mamata Banerjee called it a "black day" and moved the Supreme Court, which agreed on 21 September to hear it urgently. The split follows the party's defeat in the 2026 West Bengal election, after which about 60 of its 80 MLAs joined the rival faction.
+  sources:
+  - The News Minute, 19 September 2026, https://www.thenewsminute.com/news/illegal-unconstitutional-mamata-challenges-ec-freeze-on-tmc-symbol-in-sc
+  - Onmanorama, 19 September 2026, https://www.onmanorama.com/news/india/2026/09/19/banerjee-supreme-court-appeal-trinamool-symbol-dispute.html
+  - Verdictum, 21 September 2026, https://www.verdictum.in/app-lite/supreme-court/mamata-banerjee-approaches-supreme-court-election-commission-order-1622385
+  title: Why do Indian parties have election symbols?
+  id: election-symbols
+  subject: people
+  scores: {matters: 7, talk: 8, lasting: 8, why: 9}
+  runners_up: [India headed for its driest monsoon in 17 years (30, used 20 Sep), Marathi film Gondhal picked as India's Oscar entry (20)]
+
+- date: 2026-09-19
+  bucket: world
+  headline: Trump signs Russia sanctions law that allows 100% tariffs on India and China
+  facts: On 18 September 2026 US President Donald Trump signed the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026, passed by the House 262-159 on 16 September and by the Senate 86-11 in August. It allows tariffs of up to 100% on goods from the five biggest buyers of Russian oil and gas, which hits China and India hardest, and targets Russian officials, banks and its "shadow fleet" of tankers; it also extends Iran sanctions for five years. The tariffs are not automatic and are reviewed every 180 days. India said it remains committed to energy security for its 1.4 billion people.
+  sources:
+  - Al Jazeera, 19 September 2026, https://www.aljazeera.com/news/2026/9/19/trump-signs-sweeping-russia-sanctions-over-ukraine-war
+  - Business Today, 19 September 2026, https://www.businesstoday.in/world/story/russian-oil-gas-purchase-trump-signs-bill-targeting-100-tariffs-on-india-china-556583-2026-09-19
+  title: What are economic sanctions?
+  id: sanctions
+  subject: people
+  scores: {matters: 8, talk: 7, lasting: 8, why: 8}
+  runners_up: [Asian Games open in Aichi-Nagoya (25, library has an Asian Games entry), PM hands out 51,000 jobs at 20th Rozgar Mela (18)]
+
+- date: 2026-09-20
+  bucket: environment
+  headline: Monsoon starts to retreat with India on course for its driest season in 17 years
+  facts: The southwest monsoon began withdrawing from west Rajasthan on 19 September 2026, two days later than the normal date of 17 September, according to the India Meteorological Department. Cumulative June-September rainfall was about 15% below the long-term average, putting India on track for its weakest monsoon since 2009, as a strengthening El Niño curbed rain. Food inflation had risen for a seventh straight month to 5.95% in August, and rice, sugarcane and corn plantings were trailing last year. The government allowed duty-free sugar imports and sold subsidised onions in some states.
+  sources:
+  - Business Today (Bloomberg), 18 September 2026, https://businesstoday.in/india/story/india-monsoon-rainfall-deficit-17-year-low-crop-food-inflation-fears-556311-2026-09-18
+  - India Meteorological Department, Salient Features of the 2026 Southwest Monsoon (30 September 2026), https://mausam.imd.gov.in/Forecast/marquee_data/Salient_Features_SW_MONSOON _2026_30_sep.pdf
+  - Business Today, 14 September 2026, https://www.businesstoday.in/latest/economy/story/retail-inflation-climbs-to-4-82-in-august-as-food-prices-rise-555451-2026-09-14
+  title: How does a weak monsoon raise prices?
+  id: weak-monsoon
+  subject: earth
+  scores: {matters: 8, talk: 6, lasting: 8, why: 9}
+  runners_up: [Lawsuit says AI firms illegally agreed to slow AI (24, same AI story as 13 Sep), Nifty's longest weekly losing streak in six years (22)]
+
+- date: 2026-09-21
+  bucket: business
+  headline: Tata Trusts call Chandrasekaran's reappointment as Tata Sons chairman void
+  facts: On 17 September 2026 the Tata Sons board voted 4-1 to give N Chandrasekaran another term as chairman and backed steps toward a stock-market listing, after the RBI on 11 September refused to exempt Tata Sons from rules that could force it to list. Tata Trusts, which own about 66% of Tata Sons, say the resolution is void because their two nominee directors split 1-1, with Trusts chairman Noel Tata voting against, and the company's Articles need a majority of Trust nominees; the Trusts escalated the dispute in a statement on 20 September. The Shapoorji Pallonji group holds 18.4% of Tata Sons. Tata Chemicals fell 11% on 18 September as the row spread to Tata shares.
+  sources:
+  - Moneylife, 20 September 2026, https://www.moneylife.in/article/tata-trusts-reject-castingvote-argument-call-chandrasekarans-reappointment-void/81703.html
+  - Business Today, 21 September 2026, https://www.businesstoday.in/india/story/noel-tata-vs-chandrasekaran-how-tata-sons-boardroom-battle-turned-into-a-public-fight-556857-2026-09-21
+  title: Who owns the Tata group?
+  id: tata-group
+  subject: people
+  scores: {matters: 7, talk: 8, lasting: 8, why: 8}
+  runners_up: [United Russia wins Duma election (20), Supreme Court agrees to hear Mamata's symbol plea (used 18 Sep)]

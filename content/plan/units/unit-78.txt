@@ -1,0 +1,10 @@
+NEW|sky|sky-fruit-bats|Why do fruit bats hang upside down?
+NEW|sky|sky-vampire-bats|Do vampire bats really drink blood?
+NEW|sky|sky-dragonflies|Why are dragonflies such deadly hunters?
+NEW|sky|sky-cuckoo|Why do cuckoos lay eggs in other birds' nests?
+NEW|sky|sky-bird-beaks|Why do birds have such different beaks?
+NEW|sky|sky-swiftlet-nests|Why do people eat soup made from bird nests?
+NEW|sky|sky-shoebill|What is the shoebill, the dinosaur-looking bird?
+NEW|sky|sky-harpy-eagle|How strong is a harpy eagle's grip?
+NEW|sky|sky-secretary-bird|How does the secretary bird kill snakes by kicking?
+NEW|sky|sky-lyrebird|How can a lyrebird copy a camera shutter?

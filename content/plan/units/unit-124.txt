@@ -1,0 +1,10 @@
+NEW|how|how-lighters|How does a lighter make a flame?
+NEW|how|how-bulletproof-glass|How does bulletproof glass stop a bullet?
+NEW|how|how-cd-rainbow|Why does a CD shine with rainbow colours?
+NEW|how|how-straws|How does drinking through a straw work?
+NEW|how|how-hydraulics|How can a small push lift a whole car?
+NEW|how|how-shatter-glass|Can a singer really shatter a glass with their voice?
+NEW|how|how-thermal-camera|How does a heat camera see warm bodies?
+NEW|how|how-dry-ice|What is dry ice, and why does it smoke?
+NEW|how|how-lie-detector|Do lie detectors really work?
+NEW|how|how-anchor|How does an anchor hold a giant ship in place?
