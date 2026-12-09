@@ -1,0 +1,3 @@
+people|oil-price
+tech|foldable-phones
+places|bab-el-mandeb

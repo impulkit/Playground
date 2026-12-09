@@ -64,7 +64,7 @@ The main cause is the weather pattern shifting. Rain clouds go somewhere else, o
 
 ## When the monsoon fails
 
-India gets most of its yearly rain in four months of [monsoon](monsoon). If those rains are weak, there is no second chance until next year. That is why a poor monsoon worries farmers, cities and governments all at once.
+India gets most of its yearly rain in four months of [monsoon](monsoon). If those rains are weak, there is no second chance until next year. That is why a poor monsoon worries farmers, cities and governments all at once, and why states follow [careful rules before declaring a drought](drought-declared).
 
 In 1965 and 1966, two weak monsoons in a row left India badly short of food. The shock pushed the country towards new high-yield seeds, more irrigation and fertiliser, a change later called the [Green Revolution](green-revolution).
 

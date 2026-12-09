@@ -72,7 +72,7 @@ Most of the time, your brain decides what to do. But some urgent jobs are handle
 
 In the 1780s, the Italian scientist Luigi Galvani noticed that dead frogs' legs twitched when touched with metal instruments. He argued that animals carried their own "[animal electricity](power-electric-eel)". His experiments helped spark huge interest in [electricity](electricity-history) and led to the first batteries.
 
-Galvani was partly right. Nerve signals are electrical, but they work differently from current in a wire. A neuron pumps charged particles, such as sodium and potassium, in and out across its skin. A signal is a wave of these particles rushing through tiny gates, one patch after another, down the length of the cell.
+Galvani was partly right. Nerve signals are electrical, but they work differently from current in a wire. A neuron pumps charged particles, such as sodium and potassium, in and out across its skin. A signal is a wave of these particles rushing through tiny gates, one patch after another, down the length of the cell. Scientists can now fit some neurons with gates that open in [a flash of light](optogenetics).
 
 {{story:giant-squid}}
 

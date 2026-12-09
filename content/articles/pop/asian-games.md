@@ -87,7 +87,7 @@ India's biggest haul came at the Hangzhou Games, held in 2023 after a delay caus
 
 The 2026 Asian Games were spread across Aichi Prefecture and its main city, Nagoya, in central [Japan](japan-culture). Japan had hosted twice before, in Tokyo in 1958 and Hiroshima in 1994.
 
-China topped the medal table once again, as it has at every Games since 1982, with Japan second and South Korea third. India finished fourth with 21 golds, 27 silvers and 37 bronzes. The next Games are planned for Doha, Qatar, in 2030.
+China topped the medal table once again, as it has at every Games since 1982 thanks to [a sports system built over decades](china-medals), with Japan second and South Korea third. India finished fourth with 21 golds, 27 silvers and 37 bronzes. The next Games are planned for Doha, Qatar, in 2030.
 
 ## The torch and the ceremonies
 

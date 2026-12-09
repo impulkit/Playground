@@ -114,7 +114,7 @@ In 1979, a [revolution](?revolution) overthrew the Shah. Iran became an Islamic 
 
 From 1980 to 1988, Iran fought a long war with its neighbour Iraq, and the USA backed Iraq. In 1988, a US warship shot down an Iranian passenger plane by mistake, killing all 290 people on board.
 
-Iran also built up friends across the region. Its Revolutionary Guards set up Hezbollah in Lebanon in 1982, and it supports the Houthis in Yemen, armed groups in Iraq and, for years, Hamas in Gaza. Iran calls them its "Axis of Resistance". The USA calls several of them terrorist groups.
+Iran also built up friends across the region. Its Revolutionary Guards set up Hezbollah in Lebanon in 1982, and it supports the [Houthis in Yemen](yemen-war), armed groups in Iraq and, for years, Hamas in Gaza. Iran calls them its "Axis of Resistance". The USA calls several of them terrorist groups.
 
 Then came the nuclear question. Iran built machines to make [uranium](?uranium) purer. Slightly pure uranium can fuel a [nuclear power plant](nuclear-power); very pure uranium can make a bomb. In 2015, Iran signed a deal with world powers: it accepted limits, and sanctions were eased. In 2018, the USA left the deal and brought back sanctions. Iran then made its uranium purer than the deal allowed. In June 2025, Israel and then the USA bombed Iran's nuclear sites.
 

@@ -73,7 +73,7 @@ In late October 1929 the bubble burst. On 24 October, later called Black Thursda
 
 A bank keeps only a small part of your money in its vaults. It lends the rest. That works as long as people don't all want their money back on the same day. In the early 1930s, frightened people did exactly that. Thousands of [banks](money-banks) could not pay and shut their doors, wiping out families' savings.
 
-With less money around, people bought less. Shops sold less, so factories made less and fired workers, who then bought even less. By 1933 about a quarter of American workers were jobless. Some lived in shacks made of crates and tin, in camps that people mockingly named "Hoovervilles", after President Herbert Hoover.
+With less money around, people bought less. Shops sold less, so factories made less and fired workers, who then bought even less. This spiral is what turns an ordinary [bust](boom-and-bust) into a deep slump. By 1933 about a quarter of American workers were jobless. Some lived in shacks made of crates and tin, in camps that people mockingly named "Hoovervilles", after President Herbert Hoover.
 
 {{story:droughts}}
 

@@ -1,0 +1,3 @@
+people|brics
+tech|ai-slowdown
+earth|bihar-floods

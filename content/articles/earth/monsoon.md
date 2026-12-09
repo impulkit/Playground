@@ -66,7 +66,7 @@ In summer, land heats up much faster than the sea. Hot air over the land rises.
 
 Cooler, wet air from the ocean rushes in to take its place, bringing clouds and rain. That's the monsoon.
 
-In winter, it flips: the land is cooler, so dry winds blow from land to sea.
+In winter, it flips: the land is cooler, so dry winds blow from land to sea. Crossing the Bay of Bengal, those winds pick up water again and bring a second rainy season to Tamil Nadu, the [northeast monsoon](northeast-monsoon).
 
 ## A giant sea breeze
 
@@ -84,7 +84,7 @@ The [Western Ghats](western-ghats) force the wet winds upward, so the coast gets
 
 Most of India's rain falls in the four monsoon months. Farmers plant rice, cotton and other crops by it, and reservoirs fill for the rest of the year.
 
-About half of India's farmland depends directly on rain. A good monsoon can lift the whole economy, while a weak one can mean drought, higher food prices and worried governments. Rivers swell, wells refill, and in the Western Ghats the [frogs](frogs-monsoon) start their loud evening chorus.
+About half of India's farmland depends directly on rain. A good monsoon can lift the whole economy, while a weak one can mean drought, [higher food prices](weak-monsoon) and worried governments. Rivers swell, wells refill, and in the Western Ghats the [frogs](frogs-monsoon) start their loud evening chorus.
 
 {{story:trade-routes}}
 

@@ -62,7 +62,7 @@ So before you board, your bags go through an X-ray machine and you walk through 
 
 In the 1960s and early 1970s, there were many hijackings, when people took over planes by force. Passengers were rarely searched. In 1973 the USA began screening every airline passenger with metal detectors and bag X-rays.
 
-After the attacks of 11 September 2001, when hijacked planes were flown into buildings in New York and near Washington, checks became much stricter. The USA set up the Transportation Security Administration, the TSA, that November. In India, airport security is overseen by the Bureau of Civil Aviation Security, and since 2000 the Central Industrial Security Force has guarded most big airports.
+After the attacks of 11 September 2001, when hijacked planes were flown into buildings in New York and near Washington, checks became much stricter, and airlines fitted [locked, bulletproof cockpit doors](cockpit-security). The USA set up the Transportation Security Administration, the TSA, that November. In India, airport security is overseen by the Bureau of Civil Aviation Security, and since 2000 the Central Industrial Security Force has guarded most big airports.
 
 ## What the machines see
 

@@ -72,7 +72,7 @@ In India, roughly 70% of electricity still comes from coal (2024). Solar and win
 
 Sending power far away has a problem. Wires resist the flow of electricity and warm up, so some energy is lost as heat. The fix is to raise the voltage. At high voltage, the same amount of power moves with a smaller current, and much less is wasted. Think of water in a pipe: pushing a thin, fast jet at high pressure can deliver as much as a wide, lazy flow, but with far less rubbing against the pipe.
 
-So right outside a power station, giant transformers boost the voltage. India's biggest AC lines run at 765,000 volts, and a few special direct-current links go even higher. They hang from towers taller than a ten-storey building, high enough that no one can come near. In 2013, India linked all its regional grids into one, so power made in Odisha can light a home in Gujarat.
+So right outside a power station, giant transformers boost the voltage. India's biggest AC lines run at 765,000 volts, and a few special direct-current links go even higher. They hang from towers taller than a ten-storey building, high enough that no one can come near. A huge [power cut](power-cuts) hit northern and eastern India in 2012. The next year, India linked all its regional grids into one, so power made in Odisha can light a home in Gujarat.
 
 {{story:tesla-edison}}
 

@@ -70,7 +70,7 @@ For many years, a polling station was set up at Banej, deep in Gujarat's [Gir fo
 
 ## Symbols for everyone
 
-In 1951, most Indians could not read or write. Experts around the world wondered whether a fair election was even possible. The answer was symbols. Every party got a simple picture, such as a pair of bullocks, a lamp or a hand, so voters could pick one without reading a name.
+In 1951, most Indians could not read or write. Experts around the world wondered whether a fair election was even possible. The answer was [symbols](election-symbols). Every party got a simple picture, such as a pair of bullocks, a lamp or a hand, so voters could pick one without reading a name.
 
 The first general election lasted from October 1951 to February 1952. About 17 crore people were eligible, and voting went smoothly enough to impress observers abroad. Symbols are still used today, on machines instead of paper.
 

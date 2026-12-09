@@ -72,7 +72,7 @@ Each station sends its waves at its own [frequency](?frequency), the number of r
 
 A plain radio wave carries no message. To add one, the transmitter changes the wave in a pattern that matches the sound. In AM radio, the height of the waves rises and falls. In FM radio, the waves bunch closer together and spread apart. The receiver reads those changes and rebuilds the sound.
 
-Phones, [Wi-Fi](wifi), TV, GPS and garage-door remotes all use radio waves too, each at its own set of frequencies. Governments divide the airwaves into bands so that one signal doesn't drown out another. Long waves bend around hills and can follow the curve of the Earth. Very short waves travel in straighter lines, which is why mobile towers need to be fairly close together and why an FM station fades as you drive away from the city.
+Phones, [Wi-Fi](wifi), TV, GPS and garage-door remotes all use radio waves too, each at its own set of frequencies. [Governments divide the airwaves into bands](spectrum) so that one signal doesn't drown out another. Long waves bend around hills and can follow the curve of the Earth. Very short waves travel in straighter lines, which is why mobile towers need to be fairly close together and why an FM station fades as you drive away from the city.
 
 {{story:voyager}}
 

@@ -96,7 +96,7 @@ The Bhagirathi tumbles down steep [valleys](valleys). At Devprayag, it meets the
 
 A glacier gives the Ganga a steady trickle, even in the dry months. But the big flows come from the [monsoon](monsoon). From June to September, rain falls across the whole basin, an area covering about a quarter of India. Streams swell into rivers, and rivers rush to join the Ganga.
 
-The Yamuna joins at Prayagraj. Big rivers from Nepal, such as the Ghaghara, Gandak and Kosi, join further east. The Kosi carries so much sand and shifts its course so often that it has been called the "Sorrow of Bihar". By the time the Ganga reaches [Bangladesh](bangladesh), it is several kilometres wide in places.
+The Yamuna joins at Prayagraj. Big rivers from Nepal, such as the Ghaghara, Gandak and Kosi, join further east. The Kosi carries so much sand and shifts its course so often that it has been called the "[Sorrow of Bihar](bihar-floods)". By the time the Ganga reaches [Bangladesh](bangladesh), it is several kilometres wide in places.
 
 ## Mud that built the plains
 

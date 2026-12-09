@@ -90,6 +90,6 @@ Doctors and scientists are still studying what this means for children. In 2023 
 
 Most big apps say users must be at least 13. That limit comes from a 1998 American law, COPPA, which makes it hard for companies to collect personal information from younger children without a parent's permission. In India, a 2023 data protection law says companies need a parent's consent before handling the personal data of anyone under 18.
 
-Some countries are going further. [Australia](australia) has a law, in force since December 2025, to keep children under 16 off major social media platforms. Others are debating similar steps, and not everyone agrees on the right approach.
+Some countries are going further. [Australia](australia) has a law, in force since December 2025, to keep children under 16 off major social media platforms. Others are debating similar steps, and not everyone agrees on [whether children should be kept off social media at all](kids-social-media).
 
 Social media is also where much of modern language is born, from hashtags to [emojis](emojis). Knowing the basics of [online safety](online-safety), such as keeping accounts private and never sharing your address or school, matters whichever app you use.

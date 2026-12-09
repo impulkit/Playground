@@ -73,7 +73,7 @@ Geography helps. The USA has huge areas of farmland, long rivers for shipping, o
 
 The Federal Reserve, often called the Fed, is the USA's central bank. It was created in 1913 after a series of banking panics. Its main job is to keep prices fairly steady and jobs plentiful. It does this mostly by raising or lowering interest rates, the cost of borrowing.
 
-The US dollar is the most widely used money in the world. Countries trade oil and many other goods in dollars, and central banks across the world keep dollars in reserve. That gives the USA unusual power, and makes the Fed's choices matter far beyond America.
+The US dollar is the most widely used money in the world. Countries trade oil and many other goods in dollars, and central banks across the world keep dollars in reserve. That gives the USA unusual power, and makes the Fed's choices matter far beyond America, which is [why its interest rate can move the rupee](us-interest-rates).
 
 The USA also buys more from other countries than it sells to them, which economists call a trade deficit. It imports phones, clothes, cars and oil, and exports planes, chips, farm crops, films and software. India is an important partner. Indian companies run software services for American firms, and Americans buy Indian medicines, jewellery and clothes. In 2025 the US government raised import taxes, called [tariffs](?tariff), on goods from many countries, including India, and that set off sharp arguments about trade.
 

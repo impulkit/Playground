@@ -76,7 +76,7 @@ That's enough to wake the chip, which changes how the antenna reflects the waves
 
 For decades, Indian highway tolls meant stopping at a booth, finding change and waiting for a paper receipt. Queues on busy days could stretch for kilometres. FASTag was tested on the Mumbai–Ahmedabad highway in 2014 and spread across the country over the next few years.
 
-In February 2021 it became compulsory for vehicles on national highways. Drivers without a tag had to pay double in cash. Within months, nearly all toll payments on national highways were electronic. Stopping, paying and waiting for change could take minutes at a busy plaza. With a working tag, most cars now roll through in well under a minute, and drivers burn less fuel idling in queues. The tag is linked to a bank account, and payments can be topped up through apps that use [UPI](upi-payments).
+In February 2021 it became compulsory for vehicles on national highways. Drivers without a tag had to pay double in cash. Within months, nearly all toll payments on national highways were electronic. Stopping, paying and waiting for change could take minutes at a busy plaza. With a working tag, most cars now roll through in well under a minute, and drivers burn less fuel idling in queues, which also trims [the cost of moving goods](logistics-cost) by truck. The tag is linked to a bank account, and payments can be topped up through apps that use [UPI](upi-payments).
 
 ## Passes and rules
 

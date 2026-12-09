@@ -145,6 +145,6 @@ Genocide law touches India's neighbourhood too. In 2017 about seven lakh Rohingy
 
 ## What it means for you
 
-Most families will never set foot in the Peace Palace. But the idea behind it is the same one your school uses when it settles a fight with rules and a fair hearing instead of fists. The court is the world's attempt to make even powerful governments answer to rules they signed.
+Most families will never set foot in the Peace Palace. But the idea behind it is the same one your school uses when it settles a fight with rules and a fair hearing instead of fists. The court is the world's attempt to make even powerful governments answer to [rules they signed](international-law).
 
 It also connects to the [human rights](human-rights) you hold just by being born. When a court orders a country to protect a group, you can ask what the judges ask. What happened, who did it, and what did they intend?
