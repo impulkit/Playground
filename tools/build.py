@@ -11,7 +11,7 @@ import yaml
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 C = os.path.join(ROOT, 'content')
 APP = os.path.join(ROOT, 'app')
-JS_ORDER = ['images.js', 'main.js']
+JS_ORDER = ['squircle.js', 'images.js', 'main.js']
 # Language: python3 tools/build.py --lang hi  -> dist/hi/index.html. Stories translated in content/i18n/<lang>/ are used;
 # the rest stay in English (marked so the app can say so). English is the default build at dist/index.html.
 LANG = next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--lang=')), None) or (sys.argv[sys.argv.index('--lang') + 1] if '--lang' in sys.argv else 'en')

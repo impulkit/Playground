@@ -104,6 +104,12 @@ dfn{font-style:normal;text-decoration:underline dotted #e8590c 2px;text-underlin
 @media(prefers-color-scheme:dark){body{background:#000;color:#f2f2f7}header{background:rgba(0,0,0,.8);border-color:#38383a}.brand,.list a,.grid a{color:#f2f2f7}.card,.grid a{background:#1c1c1e}.hook{color:#d1d1d6}.list a{border-color:#38383a}}'''
 
 
+# G2 corners: corner-shape companions for Chromium, squircle.js for Safari (see tools/g2_corners.py).
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+from g2_corners import transform as _g2
+CSS = _g2(CSS)
+G2_JS = open(os.path.join(ROOT, 'app', 'squircle.js'), encoding='utf-8').read()
+
 def page(path_up, title, desc, canon, body, ld, og_img, app_link, head=''):
     return f'''<!doctype html><html lang="{LANG}"><head>{head}<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{canon}">
@@ -112,7 +118,7 @@ def page(path_up, title, desc, canon, body, ld, og_img, app_link, head=''):
 <link rel="icon" href="{path_up}icon-192.png"><link rel="apple-touch-icon" href="{path_up}apple-touch-icon.png"><meta name="theme-color" content="#ff7a1a">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script><style>{CSS}</style></head><body>
 <header><a class="brand" href="{path_up}topics/"><span class="logo">?</span>{NAME}</a><a class="cta" href="{app_link}">Open the app</a></header>
-<main>{body}</main><footer>{NAME} is a free encyclopedia for curious kids aged 8 to 13. Real answers, checked facts, no ads.</footer></body></html>'''
+<main>{body}</main><footer>{NAME} is a free encyclopedia for curious kids aged 8 to 13. Real answers, checked facts, no ads.</footer><script>{G2_JS}</script></body></html>'''
 
 
 def org():
