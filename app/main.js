@@ -268,7 +268,7 @@ const A2HS = {
 };
 addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); A2HS.evt = e; });
 addEventListener("appinstalled", () => { Store.s.a2hs = "x"; Store.save(); });
-if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) { const reg = () => navigator.serviceWorker.register("sw.js").catch(() => {}); if (document.readyState === "complete") setTimeout(reg, 1000); else addEventListener("load", reg); }
 
 /* ---------------- COACH TIPS: TipKit-style popovers, each shown once, when it is useful ---------------- */
 const COACH = {
@@ -890,6 +890,7 @@ SCREENS.today = (el, cur) => {
   const a2x = $("[data-a2x]", el); if (a2x) a2x.onclick = () => { Store.s.a2hs = "x"; Store.save(); a2x.closest(".a2hs").remove(); };
   const mx = $("[data-mx]", el); if (mx) mx.onclick = () => { Mission.get().hide = 1; Store.save(); mx.closest(".mission").remove(); };
   if (!Tips.seen("tabs")) setTimeout(navTip, 900);
+  setTimeout(() => { if (typeof Snap === "object") Snap.save(); }, 2500);
   const feed = $("#feed", el), more = $("#feed-more", el);
   const pages = Math.max(1, cur.pages || 1); cur.pages = 0;
   const addPage = () => { if (!Data.ok) { if (!addPage.q) { addPage.q = 1; Data.then(() => { if (feed.isConnected) addPage(); }); } return; }
@@ -1446,6 +1447,22 @@ function artRail(el) { if (!RAIL.matches) return; const art = $(".art", el); if 
   [...art.children].forEach(c => (c.matches(".facts, .whatnext") ? rail : main).appendChild(c)); art.append(main, rail); art.classList.add("two"); }
 [WIDE, RAIL].forEach(m => { try { m.addEventListener("change", () => render("tab")); } catch (e) {} });
 { const nj = document.getElementById("nojs"); if (nj) nj.remove(); }
+/* Instant open: the home screen as it last looked today is saved on this device; next time the page paints it
+   in its first frame (early script in tools/build.py), then this app takes over behind it. Narrow screens only. */
+const Snap = {
+  key: () => "kyun.snap." + (document.documentElement.lang || "en"),
+  save() {
+    try {
+      if (WIDE.matches || tab !== "today" || stacks.today.length > 1 || location.hash || document.hidden && window.scrollY > innerHeight) return;
+      const v = document.getElementById("view").cloneNode(true), f = v.querySelector("#feed");
+      if (f) [...f.children].slice(4).forEach(c => c.remove());
+      v.querySelectorAll(".coach, .navtip").forEach(c => c.remove());
+      localStorage.setItem(this.key(), JSON.stringify({ d: new Date().toDateString(), view: v.innerHTML,
+        nav: document.getElementById("nav").outerHTML, tabs: document.getElementById("tabs").outerHTML }));
+    } catch (e) {}
+  }
+};
+document.addEventListener("visibilitychange", () => { if (document.hidden) Snap.save(); });
 I18N.watch();
 Photos.init();
 render("tab");
