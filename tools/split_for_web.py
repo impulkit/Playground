@@ -65,9 +65,58 @@ for n in NODES:
 
 _, REL = block('RELATED')
 REL = {k: [[r[0], round(r[1], 2), r[2]] for r in v[:6]] for k, v in REL.items()}
-out = put(src, 'NODES', shell)
-out = put(out, 'RELATED', REL)
+
+# Fast first screen. The page itself carries only what Today's first screen needs: every story's id, subject,
+# question and short name, plus hook, surprising fact and links for a small pool (the daily entries, the
+# first-visit challenge stories and ~160 photo stories that rotate each build). Everything else (the other
+# hooks and facts, related stories, timeline, places, dictionary, photo pages) is one core.<hash>.json that
+# the app fetches right after the first paint (app/main.js: Data).
+import hashlib, datetime
+_, CH = block('CHALLENGE')
+_, PT = block('PHOTO_TITLES')
+pool = {n['id'] for n in shell if n.get('dt')}
+pool |= set((CH or {}).get('start', [])) | {x.get('id') for x in (CH or {}).get('q', [])}
+day = (datetime.datetime.utcnow() + datetime.timedelta(hours=5, minutes=30)).strftime('%Y-%m-%d')
+cands = sorted((n['id'] for n in shell if n['id'] in PT and n.get('wow') and n.get('hook')),
+               key=lambda i: hashlib.md5((day + i).encode()).hexdigest())
+pool |= set(cands[:160])
+LITE = ('hook', 'wow')
+core_n = {}
+for n in shell:
+    core_n[n['id']] = [n.get('hook'), n.get('wow'), [l['to'] for l in n.get('links', [])], n.get('cert')]
+    if n['id'] not in pool:
+        for k in LITE + ('cert',):
+            n.pop(k, None)
+        n['links'] = []
+core = {'N': core_n, 'RELATED': REL, 'PHOTO_TITLES': PT}
+for name in ('TIMELINE', 'PLACES', 'GLOSSARY'):
+    core[name] = block(name)[1]
+core_blob = json.dumps(core, ensure_ascii=False, separators=(',', ':'))
+core_name = 'core.' + hashlib.md5(core_blob.encode()).hexdigest()[:10] + '.json'
+
+# rows instead of objects: [[keys...], [values...], ...]; app/main.js unpacks them before anything else runs
+KEYS = []
+for n in shell:
+    for k in n:
+        if k not in KEYS:
+            KEYS.append(k)
+packed = [KEYS] + [[n.get(k) for k in KEYS] for n in shell]
+for r in packed[1:]:
+    while r and r[-1] is None:
+        r.pop()
+out = put(src, 'NODES', packed)
+out = put(out, 'RELATED', {})
+out = put(out, 'TIMELINE', [])
+out = put(out, 'PLACES', [])
+out = put(out, 'GLOSSARY', {})
+out = put(out, 'PHOTO_TITLES', {k: v for k, v in PT.items() if k in pool})
 out = put(out, 'DEEP', {})
+out = out.replace('<script type="application/json" id="d-DEEP">', '<script type="application/json" id="d-CORE">"%s"</script>\n<script type="application/json" id="d-DEEP">' % core_name, 1)
+# start the core download in parallel with parsing the page
+out = out.replace('<meta charset="utf-8">', '<meta charset="utf-8"><link rel="preload" href="%s" as="fetch" crossorigin="anonymous">' % core_name, 1)
+# web fonts must never hold up the first paint (system font until Inter arrives)
+out = re.sub(r'<link rel="stylesheet" href="(https://fonts.googleapis.com/[^"]+)">',
+             r'<link rel="stylesheet" href="\1" media="print" onload="this.media=\'all\'">', out)
 # Mark the page as split so the app fetches bodies on demand.
 out = out.replace('<script type="application/json" id="d-DEEP">', '<script type="application/json" id="d-SPLIT">1</script>\n<script type="application/json" id="d-DEEP">', 1)
 
@@ -75,10 +124,11 @@ d = os.path.join(ROOT, 'dist-web', SUB)
 os.makedirs(os.path.join(d, 'b'), exist_ok=True)
 for f in os.listdir(os.path.join(d, 'b')):
     os.remove(os.path.join(d, 'b', f))
-for f in ('deep.json',):
-    if os.path.exists(os.path.join(d, f)):
+for f in os.listdir(d):
+    if f == 'deep.json' or (f.startswith('core.') and f.endswith('.json')):
         os.remove(os.path.join(d, f))
 open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(out)
+open(os.path.join(d, core_name), 'w', encoding='utf-8').write(core_blob)
 for b, recs in buckets.items():
     open(os.path.join(d, 'b', '%02d.json' % b), 'w', encoding='utf-8').write(json.dumps(recs, ensure_ascii=False, separators=(',', ':')))
 open(os.path.join(d, 'search.json'), 'w', encoding='utf-8').write(json.dumps(search, ensure_ascii=False, separators=(',', ':')))

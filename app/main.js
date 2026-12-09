@@ -4,7 +4,37 @@
    article front-matter photos first, otherwise the free-licence lead photo
    of a mapped Wikipedia page, with credits read live from Commons.
    ===================================================================== */
+if (Array.isArray(NODES[0])) {   // web build packs stories as rows under one key list (tools/split_for_web.py)
+  const K = NODES.shift();
+  for (let i = 0; i < NODES.length; i++) { const r = NODES[i], o = {}; for (let j = 0; j < r.length; j++) if (r[j] !== null) o[K[j]] = r[j]; if (!o.links) o.links = []; NODES[i] = o; }
+}
 const NODE = Object.fromEntries(NODES.map(n => [n.id, n]));
+/* Fast first paint: the web page carries a small pool of full stories; the rest of the shared data (hooks,
+   surprising facts, links, related stories, timeline, places, dictionary, photo pages) arrives in one
+   core.<hash>.json right after (tools/split_for_web.py). Screens that need it wait for Data.ok. */
+const Data = {
+  ok: !document.getElementById("d-CORE"), wait: [], p: null,
+  LITE: ["today", "daily"],               // screens that render from the pool alone
+  load() {
+    if (this.ok) return Promise.resolve(); if (this.p) return this.p;
+    const url = JSON.parse(document.getElementById("d-CORE").textContent);
+    return this.p = fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(j => this.merge(j))
+      .catch(() => { this.p = null; setTimeout(() => this.load(), 1500); });
+  },
+  merge(j) {
+    for (const id in j.N) { const n = NODE[id]; if (!n) continue; const [h, w, l] = j.N[id];
+      if (h != null) n.hook = h; if (w != null) n.wow = w; if (j.N[id][3] != null) n.cert = j.N[id][3];
+      if (l && !(typeof Body === "object" && Body.got.has(id))) n.links = l.map(to => ({ to })); }
+    Object.assign(RELATED, j.RELATED || {}); Object.assign(GLOSSARY, j.GLOSSARY || {}); Object.assign(PHOTO_TITLES, j.PHOTO_TITLES || {});
+    if (j.TIMELINE) { TIMELINE.push(...j.TIMELINE); prepTimeline(); }
+    if (j.PLACES) PLACES.push(...j.PLACES);
+    try { HAY_ = null; USES_ = null; } catch (e) {}
+    this.ok = true; this.wait.splice(0).forEach(f => { try { f(); } catch (e) {} });
+    if (typeof upgradePhotos === "function") upgradePhotos();
+  },
+  then(f) { if (this.ok) f(); else this.wait.push(f); }
+};
+Data.load();
 const byWorld = (w) => NODES.filter(n => n.w === w);
 /* subjects with no articles yet are hidden; a missing start article falls back to the first one */
 WORLD_ORDER.splice(0, WORLD_ORDER.length, ...WORLD_ORDER.filter(w => NODES.some(n => n.w === w)));
@@ -238,7 +268,7 @@ const A2HS = {
 };
 addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); A2HS.evt = e; });
 addEventListener("appinstalled", () => { Store.s.a2hs = "x"; Store.save(); });
-if ("serviceWorker" in navigator && location.protocol === "https:") addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 
 /* ---------------- COACH TIPS: TipKit-style popovers, each shown once, when it is useful ---------------- */
 const COACH = {
@@ -581,8 +611,12 @@ function render(how) {
   const cur = top_(), depth = stacks[tab].length;
   view.innerHTML = ""; const scr = document.createElement("div");
   scr.className = "screen " + (how === "push" ? "in-push" : how === "pop" ? "in-pop" : how === "swipe" || how === "zoom" ? "" : "in-tab"); view.appendChild(scr);
-  PH_USED = new Set(); SCREENS[cur.s](scr, cur);
-  if (cur.s === "article") artRail(scr);
+  PH_USED = new Set();
+  if (!Data.ok && !Data.LITE.includes(cur.s)) {   // core data still arriving (well under a second): hold this screen
+    scr.innerHTML = `<div class="loading-body" aria-busy="true"><span></span><span></span><span></span></div>`;
+    Data.then(() => { if (top_() === cur && scr.isConnected) render("tab"); });
+  } else SCREENS[cur.s](scr, cur);
+  if (cur.s === "article" && Data.ok) artRail(scr);
   if (typeof Side !== "undefined") Side.sync();
   document.body.dataset.screen = cur.s;
   if (Store.s.quiet && cur.s !== "article") { Store.s.quiet = 0; Store.s.lvl = Brain.level().i; Store.save(); }
@@ -604,7 +638,7 @@ function navbar(cur, depth) {
   $(".nav-back", bar).onclick = pop;
   const sh = $("#nav-share", bar); if (sh) sh.onclick = () => ShareCard.share(cur.id);
   const sv = $("#nav-save", bar); if (sv) sv.onclick = () => { const on = Store.toggleSave(cur.id); sv.setAttribute("aria-pressed", on); toast(on ? "Saved to Library" : "Removed from Library"); };
-  onScroll();
+  requestAnimationFrame(onScroll);   /* after the first paint: reading scroll position forces a layout */
 }
 const TITLES = { progress: "Progress", brain: "Curiosity level",  today: "Today", daily: "In the News", explore: "Explore", search: "Search", library: "You", timeline: "Through Time", places: "Around the World", saved: "Saved", history: "History", parents: "For Parents", collection: "Collection" };
 /* Liquid Glass tab bar: a floating glass pill (Today, Explore, Library) with a sliding glass lens behind the
@@ -707,8 +741,9 @@ function fmtWhen(e) {
   const a = e.ago; if (a >= 1e9) return `${+(a / 1e9).toFixed(2)} billion years ago`; if (a >= 1e6) return `${+(a / 1e6).toFixed(1)} million years ago`;
   return `${a.toLocaleString(LOC())} years ago`;
 }
-TIMELINE.forEach((e, i) => { e.i = i; e.t = e.ago !== undefined ? e.ago : (new Date().getFullYear() - e.year); });
-TIMELINE.sort((a, b) => b.t - a.t);
+function prepTimeline() { TIMELINE.forEach((e, i) => { e.i = i; e.t = e.ago !== undefined ? e.ago : (new Date().getFullYear() - e.year); });
+  TIMELINE.sort((a, b) => b.t - a.t); }
+prepTimeline();
 const Me = { btn() { const L = Brain.level(); return `<button class="me-btn" data-me aria-label="You: saved stories, history and progress"><span class="me-ring" style="--p:${L.pct}">${ICON.person}</span></button>`; } };
 const accs = () => `<span class="lt-acc">${I18N.pill()}${Me.btn()}</span>`;
 const largeTitle = (t, sub, acc = "") => `<header class="lt${acc ? " has-acc" : ""}">${sub ? `<p class="lt-date">${sub}</p>` : ""}<h1>${t}</h1>${acc}</header>`;
@@ -731,7 +766,8 @@ const Feed = {
     const own = (arr) => (typeof LANG === "object" && LANG.code !== "en") ? arr.filter(id => !NODE[id].en).concat(arr.filter(id => NODE[id].en)) : arr;
     this.deck = own(spread(mix(unread))).concat(own(spread(mix(read)))); this.pos = 0;
   },
-  next(filter) {
+  next(filter0) {
+    const filter = Data.ok ? filter0 : (n) => n.hook && (!filter0 || filter0(n));
     // in a language edition, cards (quiz, myth, did-you-know...) come from stories written in that language first
     const own = typeof LANG === "object" && LANG.code !== "en";
     for (let pass = own ? 0 : 1; pass < 2; pass++) {
@@ -741,7 +777,7 @@ const Feed = {
         if ((!filter || filter(NODE[id])) && (pass || isOwn(id))) return NODE[id];
       }
     }
-    return NODES[0];
+    return NODES.find(n => n.hook) || NODES[0];
   }
 };
 const CARD_TYPES = ["story", "pair", "dyk", "story", "myth", "list", "story", "moment", "connect", "story", "try", "quiz", "pair", "hole"];
@@ -856,7 +892,8 @@ SCREENS.today = (el, cur) => {
   if (!Tips.seen("tabs")) setTimeout(navTip, 900);
   const feed = $("#feed", el), more = $("#feed-more", el);
   const pages = Math.max(1, cur.pages || 1); cur.pages = 0;
-  const addPage = () => { feed.insertAdjacentHTML("beforeend", feedPage(cur.pages)); cur.pages++; upgradePhotos(); Photos.nudge(); };
+  const addPage = () => { if (!Data.ok) { if (!addPage.q) { addPage.q = 1; Data.then(() => { if (feed.isConnected) addPage(); }); } return; }
+    feed.insertAdjacentHTML("beforeend", feedPage(cur.pages)); cur.pages++; upgradePhotos(); Photos.nudge(); };
   for (let k = 0; k < pages; k++) addPage();
   if ("IntersectionObserver" in window) {
     const io = new IntersectionObserver((ents) => { if (ents.some(e => e.isIntersecting)) addPage(); }, { rootMargin: "1200px 0px" });
