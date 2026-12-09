@@ -1,14 +1,16 @@
 // Kyun service worker: instant repeat visits, installable, and the app keeps working offline.
 // - The page: a copy fetched today (India time) at once; an older copy only if the network is slower than 0.4 s. Always refreshed behind.
-// - core.<hash>.json: never changes once published, so the cache answers.
+// - core/shell.<hash>.json and app.<hash>.js: never change once published, so the cache answers.
 // - Story files and the rest: the cached copy at once, refreshed behind for next time.
-const C = "kyun-v2";
+const C = "kyun-v4";
 self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(["./", "./manifest.webmanifest", "./icon-192.png"]).catch(() => {}))); });
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 
+const HASHED = /\/(core|shell|app)\.[0-9a-f]+\.(json|js)$/;
 const put = (req, res) => { if (res && res.ok) { const copy = res.clone(); caches.open(C).then(async c => {
-  const u = new URL(req.url);
-  if (/\/core\.[0-9a-f]+\.json$/.test(u.pathname)) { const dir = u.pathname.replace(/[^/]*$/, ""); for (const k of await c.keys()) { const p = new URL(k.url).pathname; if (p !== u.pathname && p.startsWith(dir) && /\/core\.[0-9a-f]+\.json$/.test(p) && p.replace(/[^/]*$/, "") === dir) c.delete(k); } }
+  const u = new URL(req.url), m = u.pathname.match(HASHED);
+  if (m) { const dir = u.pathname.replace(/[^/]*$/, ""); for (const k of await c.keys()) { const p = new URL(k.url).pathname, n = p.match(HASHED);   // drop superseded copies
+    if (n && n[1] === m[1] && p !== u.pathname && p.replace(/[^/]*$/, "") === dir) c.delete(k); } }
   c.put(req, copy); }); } return res; };
 
 self.addEventListener("fetch", e => {
@@ -25,6 +27,6 @@ self.addEventListener("fetch", e => {
     }));
     return;
   }
-  if (/\/core\.[0-9a-f]+\.json$/.test(u.pathname)) { e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(r => put(req, r)))); return; }
+  if (HASHED.test(u.pathname)) { e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(r => put(req, r)))); return; }
   e.respondWith(caches.match(req).then(hit => { const net = fetch(req).then(r => put(req, r)); if (hit) { net.catch(() => {}); return hit; } return net; }));
 });
