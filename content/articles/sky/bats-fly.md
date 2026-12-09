@@ -85,7 +85,7 @@ Many big fruit bats do not echolocate at all. They find food with sharp eyes and
 
 For their size, bats live a very long time. A mouse may live two years, but a small Brandt's bat in Siberia was found to be at least 41 years old. Most bats have just one baby, called a pup, each year. In crowded [caves](caves-form), mothers find their own pup among thousands by its call and smell.
 
-Bats face serious threats. In North America, a fungus disease called white-nose syndrome has killed millions of hibernating bats since it was first found in New York State in 2006. In India, old roosting trees are often cut down. Fruit bats can also carry some viruses, such as Nipah, which has caused outbreaks in Kerala. That is a good reason never to touch a bat, and to leave out fruit that an animal has nibbled.
+Bats face serious threats. In North America, a fungus disease called white-nose syndrome has killed millions of hibernating bats since it was first found in New York State in 2006. In India, old roosting trees are often cut down. Fruit bats can also carry some viruses, such as [Nipah](nipah-virus), which has caused outbreaks in Kerala. That is a good reason never to touch a bat, and to leave out fruit that an animal has nibbled.
 
 ## Gardeners of the night
 

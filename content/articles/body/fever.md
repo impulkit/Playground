@@ -34,6 +34,9 @@ links:
 - to: body-temperature
   type: deeper
   why: How does your body stay at the right temperature?
+- to: nipah-virus
+  type: surprise
+  why: Why do doctors worry when a fever comes with confusion?
 sources:
 - National Library of Medicine (NIH), MedlinePlus, Fever.
 - NHS, High temperature (fever) in children.

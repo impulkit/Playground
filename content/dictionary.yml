@@ -602,6 +602,11 @@
   meaning: The set of basic rules that says how a country is run.
   icon: ''
   see: constitution
+- id: contact-tracing
+  word: contact tracing
+  meaning: Finding everyone a sick person has been close to, so they can be checked and kept apart before a disease spreads further.
+  icon: ''
+  see: nipah-virus
 - id: contaminate
   word: contaminate
   meaning: To make something dirty or harmful by adding something unwanted.
@@ -875,6 +880,11 @@
   meaning: The hard, shiny outer coat of a tooth. It is the hardest substance in the human body.
   icon: ''
   see: teeth
+- id: encephalitis
+  word: encephalitis
+  meaning: A swelling of the brain, often caused by an infection. It can bring fever, confusion and fits.
+  icon: ''
+  see: nipah-virus
 - id: enclave
   word: enclave
   meaning: A piece of one country that is completely surrounded by another country.
@@ -2680,3 +2690,8 @@
   meaning: A band of twelve star patterns that the Sun, Moon and planets seem to pass through during the year.
   icon: ''
   see: constellations
+- id: zoonotic
+  word: zoonotic
+  meaning: Describes a disease that passes from animals to people, such as rabies or Nipah.
+  icon: ''
+  see: nipah-virus

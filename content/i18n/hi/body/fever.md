@@ -34,6 +34,9 @@ links:
 - to: body-temperature
   type: deeper
   why: शरीर सही तापमान पर कैसे टिका रहता है?
+- to: nipah-virus
+  type: surprise
+  why: बुखार के साथ उलझन हो, तो डॉक्टर फ़िक्र क्यों करते हैं?
 sources:
 - National Library of Medicine (NIH), MedlinePlus, Fever.
 - NHS, High temperature (fever) in children.
