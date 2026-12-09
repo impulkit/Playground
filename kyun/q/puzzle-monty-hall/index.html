@@ -6,14 +6,163 @@
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "What is the Monty Hall puzzle?", "description": "You're on a game show. There are three closed doors. Behind one is a car, and behind the other two are goats. You choose a door, say door 1. The host, who…", "inLanguage": "en", "url": "https://impulkit.github.io/Playground/kyun/q/puzzle-monty-hall/", "mainEntityOfPage": "https://impulkit.github.io/Playground/kyun/q/puzzle-monty-hall/", "isAccessibleForFree": true, "educationalLevel": "Ages 8 to 13", "learningResourceType": "Explainer", "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "about": "Numbers & Patterns", "image": "https://impulkit.github.io/Playground/kyun/og/numbers.jpg", "author": {"@type": "Organization", "name": "Kyun", "url": "https://impulkit.github.io/Playground/kyun/"}, "publisher": {"@type": "Organization", "name": "Kyun", "url": "https://impulkit.github.io/Playground/kyun/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Subjects", "item": "https://impulkit.github.io/Playground/kyun/topics/"}, {"@type": "ListItem", "position": 2, "name": "Numbers & Patterns", "item": "https://impulkit.github.io/Playground/kyun/topics/numbers/"}, {"@type": "ListItem", "position": 3, "name": "What is the Monty Hall puzzle?", "item": "https://impulkit.github.io/Playground/kyun/q/puzzle-monty-hall/"}]}]</script><style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;font:18px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;color:#1c1c1e;background:#f2f2f7}
 a{color:#e8590c}header{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;background:rgba(242,242,247,.86);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border-bottom:.5px solid #d1d1d6}
 .brand{display:flex;align-items:center;gap:8px;color:#1c1c1e;text-decoration:none;font-weight:800;font-size:20px}.logo{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;color:#fff;background:linear-gradient(145deg,#ffb340,#ff5f1f);font-size:18px}
-.cta{background:#ff7a1a;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:9px 16px;border-radius:99px;white-space:nowrap}main{max-width:700px;margin:0 auto;padding:16px 16px 60px}
+/*g2*/@supports (corner-shape: squircle) { .logo { corner-shape: squircle; border-radius: 16px; } }/*/g2*/
+.cta{background:#ff7a1a;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:9px 16px;border-radius:99px;white-space:nowrap}
+/*g2*/@supports (corner-shape: squircle) { .cta { corner-shape: round; } }/*/g2*/main{max-width:700px;margin:0 auto;padding:16px 16px 60px}
 nav.crumbs{font-size:14px;color:#6e6e73;margin:6px 0 10px}nav.crumbs a{color:#6e6e73}h1{font-size:clamp(30px,7vw,42px);line-height:1.12;letter-spacing:-.02em;margin:4px 0 12px}
 .hook{font-size:20px;color:#3a3a3c;margin:0 0 18px}h2{font-size:24px;line-height:1.2;margin:34px 0 8px;letter-spacing:-.01em}.card{background:#fff;border-radius:16px;padding:16px 18px;margin:22px 0}
+/*g2*/@supports (corner-shape: squircle) { .card { corner-shape: squircle; border-radius: 32px; } }/*/g2*/
 .card h2{margin-top:0;font-size:20px}.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0}.facts dt{color:#6e6e73}.facts dd{margin:0;font-weight:600}
 dfn{font-style:normal;text-decoration:underline dotted #e8590c 2px;text-underline-offset:3px;cursor:help}.wow{border-left:4px solid #ff7a1a}.list a{display:block;padding:10px 0;border-bottom:.5px solid #e5e5ea;text-decoration:none;color:#1c1c1e;font-weight:600}
 .list a small{display:block;color:#6e6e73;font-weight:400;font-size:15px}.app{display:block;text-align:center;margin:34px 0 0;background:#ff7a1a;color:#fff;text-decoration:none;font-weight:700;padding:15px;border-radius:14px;font-size:18px}
+/*g2*/@supports (corner-shape: squircle) { .app { corner-shape: squircle; border-radius: 28px; } }/*/g2*/
 .src{font-size:14px;color:#6e6e73}footer{max-width:700px;margin:0 auto;padding:0 16px 40px;color:#8e8e93;font-size:14px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
-.grid a{background:#fff;border-radius:14px;padding:14px;text-decoration:none;color:#1c1c1e;font-weight:700}.grid a small{display:block;color:#6e6e73;font-weight:400;font-size:14px;margin-top:4px}
+.grid a{background:#fff;border-radius:14px;padding:14px;text-decoration:none;color:#1c1c1e;font-weight:700}
+/*g2*/@supports (corner-shape: squircle) { .grid a { corner-shape: squircle; border-radius: 28px; } }/*/g2*/.grid a small{display:block;color:#6e6e73;font-weight:400;font-size:14px;margin-top:4px}
 @media(prefers-color-scheme:dark){body{background:#000;color:#f2f2f7}header{background:rgba(0,0,0,.8);border-color:#38383a}.brand,.list a,.grid a{color:#f2f2f7}.card,.grid a{background:#1c1c1e}.hook{color:#d1d1d6}.list a{border-color:#38383a}}</style></head><body>
 <header><a class="brand" href="../../topics/"><span class="logo">?</span>Kyun</a><a class="cta" href="../../#s=puzzle-monty-hall">Open the app</a></header>
-<main><nav class="crumbs"><a href="../../topics/">Subjects</a> › <a href="../../topics/numbers/">Numbers &amp; Patterns</a></nav><h1>What is the Monty Hall puzzle?</h1><p class="hook">Three doors, one car, two goats. The right answer is so strange that thousands of readers, many with maths degrees, wrote in to say it was wrong.</p><h2>The short answer</h2><p>You&#x27;re on a game show. There are three closed doors. Behind one is a car, and behind the other two are goats. You choose a door, say door 1. The host, who knows what is behind each door, opens one of the other doors, say door 3, to show a goat. Then he asks: do you want to switch to door 2?</p><p>You should switch. Sticking wins the car only 1 time in 3. Switching wins 2 times in 3. Almost everyone&#x27;s gut says it&#x27;s 50–50, and almost everyone&#x27;s gut is wrong.</p><div class="card wow"><h2>Surprising but true</h2><p>In one experiment, pigeons learned to win the Monty Hall game more often than university students did.</p></div><h2>Why switching works</h2><p>When you first pick, you have a 1 in 3 chance of being right. That means there is a 2 in 3 chance the car is behind one of the other two doors.</p><p>Now the host steps in. He will always open a door with a goat, never the car, and never your door. So he isn&#x27;t guessing. He is using what he knows to remove a loser from the other two.</p><p>The 2 in 3 chance that belonged to &quot;the other doors&quot; doesn&#x27;t vanish. It all moves onto the one door he left shut.</p><h2>The 100-door trick</h2><p>Still not convinced? Most people aren&#x27;t. Try making it bigger.</p><p>Picture 100 doors, with one car. You pick door 1. The host, who knows where the car is, opens 98 other doors, all with goats. Only your door and door 74 are left.</p><p>Do you really think your first blind guess, out of 100, was right? Or did the host just carefully avoid one particular door? Switching now wins 99 times out of 100. The three-door game is the same idea, only smaller.</p><div class="card list"><a href="../../q/tv-quiz-shows/">How did quiz shows like KBC become so popular?<small>When Kaun Banega Crorepati first aired in July 2000, a single crore of rupees was a prize most viewers had never even heard of anyone winning.</small></a></div><h2>The column that caused an uproar</h2><p>The puzzle is named after Monty Hall, host of the American TV show <i>Let&#x27;s Make a Deal</i>, which began in 1963. A statistician named Steve Selvin first wrote it up as a puzzle in 1975.</p><p>In 1990, a reader sent it to Marilyn vos Savant, who wrote a popular question-and-answer column in <i>Parade</i> magazine. She said to switch. Thousands of letters poured in saying she was wrong. Many came from people with maths doctorates. Some were rude.</p><p>She was right. Teachers across the USA ran the game in classrooms, and the results kept matching her answer. One of the 20th century&#x27;s greatest mathematicians, Paul Erdős, is said to have stayed unconvinced until he saw a computer simulation.</p><h2>Pigeons beat people</h2><p>In 2010, two American psychologists tested pigeons on a version of the game, using lit-up keys instead of doors and food instead of a car.</p><p>At first the birds chose randomly. But over many rounds, they learned that switching paid off, and they switched almost every time. University students playing the same game kept sticking far more often. The pigeons didn&#x27;t think about it. They just counted what worked, which is something our clever human brains struggle to do, as you&#x27;ll see in why your <a href="../../q/brain-works/">brain gets chances wrong</a>.</p><h2>Why our gut misleads us</h2><p>Our brains like simple stories. Two doors left? Must be half and half. We also hate the feeling of switching away from the right answer, more than we hate sticking with a wrong one.</p><p>Those habits are useful in everyday life, but <a href="../../q/probability/">probability</a> often rewards cold counting over instinct. The puzzle is now a favourite in maths lessons and computer science courses around the world.</p><h2>The fine print</h2><p>The trick only works if the rules are fixed: the host knows where the car is, always opens a goat door, and always offers the switch. If he opens a door at random and happens to show a goat, the chances really do become 50–50.</p><p>That is a big lesson hiding in a small game. In <a href="../../q/probability/">probability</a>, knowing why something happened matters as much as what happened. And if this puzzle bends your brain, wait until you meet the <a href="../../q/puzzle-birthday/">birthday puzzle</a>, where a class of just 23 children is more likely than not to have a shared birthday.</p><div class="card"><h2>Quick facts</h2><dl class="facts"><dt>Named after</dt><dd>Monty Hall, host of the US game show Let&#x27;s Make a Deal</dd><dt>Chance of winning if you stick</dt><dd>1 in 3</dd><dt>Chance of winning if you switch</dt><dd>2 in 3</dd><dt>Made famous</dt><dd>Marilyn vos Savant&#x27;s magazine column, 1990</dd><dt>First published as a puzzle</dt><dd>1975, by statistician Steve Selvin</dd></dl></div><div class="card"><h2>Myth or fact?</h2><p><b>Myth:</b> Once two doors are left, each has an equal 50–50 chance.</p><p><b>Truth:</b> That would be true if the host opened a door at random. But the host knows where the car is and always shows a goat. That knowledge is what makes switching better.</p></div><div class="card"><h2>Try this</h2><p>Play it with a friend using three cups and a coin. Your friend hides the coin and, after you pick, lifts an empty cup you didn&#x27;t choose. Play 30 rounds where you always stick and 30 where you always switch, and count your wins. Switching should win about twice as often.</p></div><div class="card"><h2>Keep exploring</h2><div class="list"><a href="../../q/probability/">What are the chances?<small>How do you measure how likely something is?</small></a><a href="../../q/puzzle-birthday/">How likely is it that two classmates share a birthday?<small>Why do two classmates so often share a birthday?</small></a><a href="../../q/tv-quiz-shows/">How did quiz shows like KBC become so popular?<small>How do TV quiz shows keep us hooked?</small></a><a href="../../q/brain-works/">How does your brain work?<small>Why does your brain get chances wrong?</small></a><a href="../../q/paradoxes/">What is a paradox?<small>How can something true feel impossible?</small></a><a href="../../q/maths-lottery-odds/">Why is it so hard to win a lottery?<small>What are your real chances of winning a lottery?</small></a><a href="../../q/game-theory/">What is game theory?<small>How do maths experts play games to win?</small></a></div></div><p class="src"><b>Sources:</b> Selvin, S. (1975), A problem in probability, letter to The American Statistician.; vos Savant, M. &quot;Ask Marilyn&quot;, Parade magazine, 1990–1991.; Herbranson, W. and Schroeder, J. (2010), Are birds smarter than mathematicians? Journal of Comparative Psychology.</p><a class="app" href="../../#s=puzzle-monty-hall">Read this in the Kyun app, with quizzes and more</a></main><footer>Kyun is a free encyclopedia for curious kids aged 8 to 13. Real answers, checked facts, no ads.</footer></body></html>
+<main><nav class="crumbs"><a href="../../topics/">Subjects</a> › <a href="../../topics/numbers/">Numbers &amp; Patterns</a></nav><h1>What is the Monty Hall puzzle?</h1><p class="hook">Three doors, one car, two goats. The right answer is so strange that thousands of readers, many with maths degrees, wrote in to say it was wrong.</p><h2>The short answer</h2><p>You&#x27;re on a game show. There are three closed doors. Behind one is a car, and behind the other two are goats. You choose a door, say door 1. The host, who knows what is behind each door, opens one of the other doors, say door 3, to show a goat. Then he asks: do you want to switch to door 2?</p><p>You should switch. Sticking wins the car only 1 time in 3. Switching wins 2 times in 3. Almost everyone&#x27;s gut says it&#x27;s 50–50, and almost everyone&#x27;s gut is wrong.</p><div class="card wow"><h2>Surprising but true</h2><p>In one experiment, pigeons learned to win the Monty Hall game more often than university students did.</p></div><h2>Why switching works</h2><p>When you first pick, you have a 1 in 3 chance of being right. That means there is a 2 in 3 chance the car is behind one of the other two doors.</p><p>Now the host steps in. He will always open a door with a goat, never the car, and never your door. So he isn&#x27;t guessing. He is using what he knows to remove a loser from the other two.</p><p>The 2 in 3 chance that belonged to &quot;the other doors&quot; doesn&#x27;t vanish. It all moves onto the one door he left shut.</p><h2>The 100-door trick</h2><p>Still not convinced? Most people aren&#x27;t. Try making it bigger.</p><p>Picture 100 doors, with one car. You pick door 1. The host, who knows where the car is, opens 98 other doors, all with goats. Only your door and door 74 are left.</p><p>Do you really think your first blind guess, out of 100, was right? Or did the host just carefully avoid one particular door? Switching now wins 99 times out of 100. The three-door game is the same idea, only smaller.</p><div class="card list"><a href="../../q/tv-quiz-shows/">How did quiz shows like KBC become so popular?<small>When Kaun Banega Crorepati first aired in July 2000, a single crore of rupees was a prize most viewers had never even heard of anyone winning.</small></a></div><h2>The column that caused an uproar</h2><p>The puzzle is named after Monty Hall, host of the American TV show <i>Let&#x27;s Make a Deal</i>, which began in 1963. A statistician named Steve Selvin first wrote it up as a puzzle in 1975.</p><p>In 1990, a reader sent it to Marilyn vos Savant, who wrote a popular question-and-answer column in <i>Parade</i> magazine. She said to switch. Thousands of letters poured in saying she was wrong. Many came from people with maths doctorates. Some were rude.</p><p>She was right. Teachers across the USA ran the game in classrooms, and the results kept matching her answer. One of the 20th century&#x27;s greatest mathematicians, Paul Erdős, is said to have stayed unconvinced until he saw a computer simulation.</p><h2>Pigeons beat people</h2><p>In 2010, two American psychologists tested pigeons on a version of the game, using lit-up keys instead of doors and food instead of a car.</p><p>At first the birds chose randomly. But over many rounds, they learned that switching paid off, and they switched almost every time. University students playing the same game kept sticking far more often. The pigeons didn&#x27;t think about it. They just counted what worked, which is something our clever human brains struggle to do, as you&#x27;ll see in why your <a href="../../q/brain-works/">brain gets chances wrong</a>.</p><h2>Why our gut misleads us</h2><p>Our brains like simple stories. Two doors left? Must be half and half. We also hate the feeling of switching away from the right answer, more than we hate sticking with a wrong one.</p><p>Those habits are useful in everyday life, but <a href="../../q/probability/">probability</a> often rewards cold counting over instinct. The puzzle is now a favourite in maths lessons and computer science courses around the world.</p><h2>The fine print</h2><p>The trick only works if the rules are fixed: the host knows where the car is, always opens a goat door, and always offers the switch. If he opens a door at random and happens to show a goat, the chances really do become 50–50.</p><p>That is a big lesson hiding in a small game. In <a href="../../q/probability/">probability</a>, knowing why something happened matters as much as what happened. And if this puzzle bends your brain, wait until you meet the <a href="../../q/puzzle-birthday/">birthday puzzle</a>, where a class of just 23 children is more likely than not to have a shared birthday.</p><div class="card"><h2>Quick facts</h2><dl class="facts"><dt>Named after</dt><dd>Monty Hall, host of the US game show Let&#x27;s Make a Deal</dd><dt>Chance of winning if you stick</dt><dd>1 in 3</dd><dt>Chance of winning if you switch</dt><dd>2 in 3</dd><dt>Made famous</dt><dd>Marilyn vos Savant&#x27;s magazine column, 1990</dd><dt>First published as a puzzle</dt><dd>1975, by statistician Steve Selvin</dd></dl></div><div class="card"><h2>Myth or fact?</h2><p><b>Myth:</b> Once two doors are left, each has an equal 50–50 chance.</p><p><b>Truth:</b> That would be true if the host opened a door at random. But the host knows where the car is and always shows a goat. That knowledge is what makes switching better.</p></div><div class="card"><h2>Try this</h2><p>Play it with a friend using three cups and a coin. Your friend hides the coin and, after you pick, lifts an empty cup you didn&#x27;t choose. Play 30 rounds where you always stick and 30 where you always switch, and count your wins. Switching should win about twice as often.</p></div><div class="card"><h2>Keep exploring</h2><div class="list"><a href="../../q/probability/">What are the chances?<small>How do you measure how likely something is?</small></a><a href="../../q/puzzle-birthday/">How likely is it that two classmates share a birthday?<small>Why do two classmates so often share a birthday?</small></a><a href="../../q/tv-quiz-shows/">How did quiz shows like KBC become so popular?<small>How do TV quiz shows keep us hooked?</small></a><a href="../../q/brain-works/">How does your brain work?<small>Why does your brain get chances wrong?</small></a><a href="../../q/paradoxes/">What is a paradox?<small>How can something true feel impossible?</small></a><a href="../../q/maths-lottery-odds/">Why is it so hard to win a lottery?<small>What are your real chances of winning a lottery?</small></a><a href="../../q/game-theory/">What is game theory?<small>How do maths experts play games to win?</small></a></div></div><p class="src"><b>Sources:</b> Selvin, S. (1975), A problem in probability, letter to The American Statistician.; vos Savant, M. &quot;Ask Marilyn&quot;, Parade magazine, 1990–1991.; Herbranson, W. and Schroeder, J. (2010), Are birds smarter than mathematicians? Journal of Comparative Psychology.</p><a class="app" href="../../#s=puzzle-monty-hall">Read this in the Kyun app, with quizzes and more</a></main><footer>Kyun is a free encyclopedia for curious kids aged 8 to 13. Real answers, checked facts, no ads.</footer><script>/* G2 corners where CSS corner-shape is missing (Safari, Firefox).
+   Chromium draws them natively from the @supports companions that tools/g2_corners.py adds to style.css.
+   Same rule here: a corner between 8px and 60px becomes a squircle (superellipse, exponent 4) of twice
+   that radius, which meets the edge with zero curvature, drawn with clip-path. clip-path also cuts the
+   element's box-shadow, so in these browsers G2 cards lose their (faint) shadow; there is no clean way
+   to keep both. */
+(function () {
+  var C = window.CSS;
+  if (!C || !C.supports || C.supports('corner-shape', 'squircle')) return;
+  if (!C.supports('clip-path', 'path("M0 0H1V1Z")')) return;
+  if (!window.ResizeObserver || !window.MutationObserver) return;
+
+  var MIN = 8, MAX = 60, STEPS = 24;
+  var STATE = /:(hover|active|focus|focus-visible|focus-within|visited|checked|disabled)\b/g;
+
+  function px(v) {
+    if (!v || v.indexOf('%') >= 0) return NaN;
+    return parseFloat(v);
+  }
+
+  function ruleQualifies(v) {
+    if (!v) return false;
+    if (/var\(|calc\(/.test(v)) return true;
+    var parts = v.split('/')[0].trim().split(/\s+/);
+    for (var i = 0; i < parts.length; i++) {
+      var n = px(parts[i]);
+      if (n >= MIN && n <= MAX) return true;
+    }
+    return false;
+  }
+
+  // Selectors of every rule that sets a qualifying radius (media rules included, corner-shape companions skipped).
+  function collect(rules, out) {
+    for (var i = 0; i < rules.length; i++) {
+      var r = rules[i];
+      if (r.conditionText && r.conditionText.indexOf('corner-shape') >= 0) continue;
+      if (r.cssRules && !r.selectorText) { collect(r.cssRules, out); continue; }
+      if (!r.selectorText || !r.style) continue;
+      var s = r.style;
+      if (!ruleQualifies(s.borderRadius || s.borderTopLeftRadius || s.borderTopRightRadius ||
+                         s.borderBottomRightRadius || s.borderBottomLeftRadius)) continue;
+      r.selectorText.split(',').forEach(function (p) {
+        p = p.trim();
+        if (!p || p.indexOf('::') >= 0 || /:(before|after)\b/.test(p)) return;
+        p = p.replace(STATE, '').trim();
+        if (!p) return;
+        try { document.querySelector(p); out.push(p); } catch (e) {}
+      });
+    }
+  }
+
+  var sels = [];
+  for (var i = 0; i < document.styleSheets.length; i++) {
+    try { collect(document.styleSheets[i].cssRules, sels); } catch (e) {}
+  }
+  if (!sels.length) return;
+  var SEL = sels.filter(function (s, i) { return sels.indexOf(s) === i; }).join(',');
+
+  function f2(n) { return Math.round(n * 100) / 100; }
+
+  // Full outline: straight edges joined by superellipse (exponent 4) corners of radius R[i].
+  function outline(R, w, h) {
+    var pts = [];
+    function corner(cx, cy, sx, sy, r, from) {
+      // from = 0: start on the vertical edge, end on the horizontal one; 1: the reverse.
+      for (var k = 0; k <= STEPS; k++) {
+        var t = ((from ? STEPS - k : k) / STEPS) * Math.PI / 2;
+        var a = r * Math.sqrt(Math.cos(t)), b = r * Math.sqrt(Math.sin(t));
+        pts.push([cx + sx * (r - a), cy + sy * (r - b)]);
+      }
+    }
+    corner(0, 0, 1, 1, R[0], 0);          // top-left: (0,R) -> (R,0)
+    corner(w, 0, -1, 1, R[1], 1);         // top-right: (w-R,0) -> (w,R)
+    corner(w, h, -1, -1, R[2], 0);        // bottom-right: (w,h-R) -> (w-R,h)
+    corner(0, h, 1, -1, R[3], 1);         // bottom-left: (R,h) -> (0,h-R)
+    return 'M' + pts.map(function (p) { return f2(p[0]) + ' ' + f2(p[1]); }).join('L') + 'Z';
+  }
+
+  function measure(el) {
+    var cs = getComputedStyle(el);
+    var r = [cs.borderTopLeftRadius, cs.borderTopRightRadius, cs.borderBottomRightRadius, cs.borderBottomLeftRadius].map(px);
+    var ok = false;
+    for (var i = 0; i < 4; i++) {
+      if (isNaN(r[i]) || r[i] > MAX) return null;
+      if (r[i] >= MIN) ok = true;
+    }
+    var w = el.offsetWidth, h = el.offsetHeight;
+    if (!ok || !w || !h) return null;
+    var R = r.map(function (x) { return 2 * x; });
+    // Scale down overlapping corners the way CSS does.
+    var f = 1, sides = [[R[0] + R[1], w], [R[3] + R[2], w], [R[0] + R[3], h], [R[1] + R[2], h]];
+    sides.forEach(function (s) { if (s[0] > s[1]) f = Math.min(f, s[1] / s[0]); });
+    return { R: R.map(function (x) { return x * f; }), w: w, h: h };
+  }
+
+  function paint(el, m) {
+    var st = el.style;
+    if (!m) return;
+    st.webkitClipPath = st.clipPath = 'path("' + outline(m.R, m.w, m.h) + '")';
+  }
+
+  var done = new WeakSet();
+
+  function run(els) {
+    els.forEach(function (el) { el.style.webkitClipPath = el.style.clipPath = ''; });
+    var ms = els.map(measure);              // read all, then write all: one layout pass
+    els.forEach(function (el, i) { paint(el, ms[i]); });
+  }
+
+  var ro = new ResizeObserver(function (entries) {
+    run(entries.map(function (e) { return e.target; }));
+  });
+
+  function watch(el) { if (!done.has(el)) { done.add(el); ro.observe(el); } }
+
+  var queued = false, full = false, touched = [];
+  function flush() {
+    queued = false;
+    if (full) {
+      full = false;
+      var list = document.querySelectorAll(SEL);
+      for (var i = 0; i < list.length; i++) watch(list[i]);
+    }
+    // A class change can change a radius without changing the size: redo those elements now.
+    var again = [];
+    touched.forEach(function (el) {
+      if (done.has(el)) again.push(el);
+      else if (el.matches && el.matches(SEL)) watch(el);
+    });
+    touched = [];
+    if (again.length) run(again);
+  }
+  function queue() { if (!queued) { queued = true; requestAnimationFrame(flush); } }
+
+  new MutationObserver(function (muts) {
+    for (var i = 0; i < muts.length; i++) {
+      if (muts[i].type === 'childList') full = true;
+      else if (touched.indexOf(muts[i].target) < 0) touched.push(muts[i].target);
+    }
+    queue();
+  }).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
+  full = true;
+  queue();
+})();
+</script></body></html>

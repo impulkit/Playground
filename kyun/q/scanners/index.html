@@ -6,14 +6,163 @@
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "How does a scanner read a page?", "description": "Lift the lid of a flatbed scanner and you'll see a sheet of glass. Under it sits a long, thin bar carrying a lamp and a row of tiny light sensors. When…", "inLanguage": "en", "url": "https://impulkit.github.io/Playground/kyun/q/scanners/", "mainEntityOfPage": "https://impulkit.github.io/Playground/kyun/q/scanners/", "isAccessibleForFree": true, "educationalLevel": "Ages 8 to 13", "learningResourceType": "Explainer", "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "about": "How Things Work", "image": "https://impulkit.github.io/Playground/kyun/og/how.jpg", "author": {"@type": "Organization", "name": "Kyun", "url": "https://impulkit.github.io/Playground/kyun/"}, "publisher": {"@type": "Organization", "name": "Kyun", "url": "https://impulkit.github.io/Playground/kyun/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Subjects", "item": "https://impulkit.github.io/Playground/kyun/topics/"}, {"@type": "ListItem", "position": 2, "name": "How Things Work", "item": "https://impulkit.github.io/Playground/kyun/topics/how/"}, {"@type": "ListItem", "position": 3, "name": "How does a scanner read a page?", "item": "https://impulkit.github.io/Playground/kyun/q/scanners/"}]}]</script><style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;font:18px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;color:#1c1c1e;background:#f2f2f7}
 a{color:#e8590c}header{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;background:rgba(242,242,247,.86);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border-bottom:.5px solid #d1d1d6}
 .brand{display:flex;align-items:center;gap:8px;color:#1c1c1e;text-decoration:none;font-weight:800;font-size:20px}.logo{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;color:#fff;background:linear-gradient(145deg,#ffb340,#ff5f1f);font-size:18px}
-.cta{background:#ff7a1a;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:9px 16px;border-radius:99px;white-space:nowrap}main{max-width:700px;margin:0 auto;padding:16px 16px 60px}
+/*g2*/@supports (corner-shape: squircle) { .logo { corner-shape: squircle; border-radius: 16px; } }/*/g2*/
+.cta{background:#ff7a1a;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:9px 16px;border-radius:99px;white-space:nowrap}
+/*g2*/@supports (corner-shape: squircle) { .cta { corner-shape: round; } }/*/g2*/main{max-width:700px;margin:0 auto;padding:16px 16px 60px}
 nav.crumbs{font-size:14px;color:#6e6e73;margin:6px 0 10px}nav.crumbs a{color:#6e6e73}h1{font-size:clamp(30px,7vw,42px);line-height:1.12;letter-spacing:-.02em;margin:4px 0 12px}
 .hook{font-size:20px;color:#3a3a3c;margin:0 0 18px}h2{font-size:24px;line-height:1.2;margin:34px 0 8px;letter-spacing:-.01em}.card{background:#fff;border-radius:16px;padding:16px 18px;margin:22px 0}
+/*g2*/@supports (corner-shape: squircle) { .card { corner-shape: squircle; border-radius: 32px; } }/*/g2*/
 .card h2{margin-top:0;font-size:20px}.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0}.facts dt{color:#6e6e73}.facts dd{margin:0;font-weight:600}
 dfn{font-style:normal;text-decoration:underline dotted #e8590c 2px;text-underline-offset:3px;cursor:help}.wow{border-left:4px solid #ff7a1a}.list a{display:block;padding:10px 0;border-bottom:.5px solid #e5e5ea;text-decoration:none;color:#1c1c1e;font-weight:600}
 .list a small{display:block;color:#6e6e73;font-weight:400;font-size:15px}.app{display:block;text-align:center;margin:34px 0 0;background:#ff7a1a;color:#fff;text-decoration:none;font-weight:700;padding:15px;border-radius:14px;font-size:18px}
+/*g2*/@supports (corner-shape: squircle) { .app { corner-shape: squircle; border-radius: 28px; } }/*/g2*/
 .src{font-size:14px;color:#6e6e73}footer{max-width:700px;margin:0 auto;padding:0 16px 40px;color:#8e8e93;font-size:14px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
-.grid a{background:#fff;border-radius:14px;padding:14px;text-decoration:none;color:#1c1c1e;font-weight:700}.grid a small{display:block;color:#6e6e73;font-weight:400;font-size:14px;margin-top:4px}
+.grid a{background:#fff;border-radius:14px;padding:14px;text-decoration:none;color:#1c1c1e;font-weight:700}
+/*g2*/@supports (corner-shape: squircle) { .grid a { corner-shape: squircle; border-radius: 28px; } }/*/g2*/.grid a small{display:block;color:#6e6e73;font-weight:400;font-size:14px;margin-top:4px}
 @media(prefers-color-scheme:dark){body{background:#000;color:#f2f2f7}header{background:rgba(0,0,0,.8);border-color:#38383a}.brand,.list a,.grid a{color:#f2f2f7}.card,.grid a{background:#1c1c1e}.hook{color:#d1d1d6}.list a{border-color:#38383a}}</style></head><body>
 <header><a class="brand" href="../../topics/"><span class="logo">?</span>Kyun</a><a class="cta" href="../../#s=scanners">Open the app</a></header>
-<main><nav class="crumbs"><a href="../../topics/">Subjects</a> › <a href="../../topics/how/">How Things Work</a></nav><h1>How does a scanner read a page?</h1><p class="hook">The first digital photo ever made, in 1957, was a scanned picture of a baby. It was just 5 cm across and made of only 30,976 dots.</p><h2>The short answer</h2><p>Lift the lid of a flatbed scanner and you&#x27;ll see a sheet of glass. Under it sits a long, thin bar carrying a lamp and a row of tiny light <dfn title="A device that notices something, such as light, heat or movement, and turns it into a signal a machine can use.">sensors</dfn>. When you press scan, a small motor pulls the bar slowly from one end of the page to the other.</p><p>As it moves, the lamp lights a narrow strip of the page. Light bounces off the paper. White paper reflects a lot of light, and dark ink reflects very little. The sensors measure how bright each tiny spot is and turn that into a number.</p><p>Each strip becomes one row of <a href="../../q/pixels/">pixels</a>. Thousands of rows, stacked top to bottom, make the finished image.</p><div class="card wow"><h2>Surprising but true</h2><p>A flatbed scanner doesn&#x27;t take one picture of the page. It reads it one thin line at a time, thousands of lines from top to bottom.</p></div><h2>Counting dots</h2><p>Scanners are measured in dots per inch, or dpi. At 300 dpi, a common setting for documents, every inch of the page is split into 300 dots across and 300 down. That&#x27;s 90,000 dots for each square inch, or about 14,000 for a square centimetre.</p><p>More dots give sharper detail and much bigger files. Museums and libraries scanning old maps or <dfn title="A book or document written by hand.">manuscripts</dfn> may use 600 dpi or more, so researchers can zoom in on faded ink. A photo scanned at 1,200 dpi can be printed many times bigger than the original without looking blurry. That&#x27;s how old family photos get turned into posters.</p><p>For colour, the scanner measures each dot three times, through red, green and blue filters, or by flashing red, green and blue lights in turn. Mixing the three values gives the dot&#x27;s true colour.</p><h2>Two kinds of eye</h2><p>Older and bigger scanners often use a CCD, or charge-coupled device. A set of mirrors and a lens shrinks the strip of page down onto a small sensor chip, much like the one inside a digital camera.</p><p>Many slim, cheap scanners use a CIS, or contact image sensor, instead. Here, a row of sensors as wide as the page sits almost touching the glass, lit by coloured LEDs. It needs no mirrors, so it&#x27;s lighter and uses less power, though it struggles with books that don&#x27;t lie flat.</p><div class="card list"><a href="../../q/pixels/">What is a pixel?<small>Every photo on your phone is really a grid of tiny coloured squares. Zoom in far enough and you can count them.</small></a></div><h2>The baby picture</h2><p>In 1957, the American engineer Russell Kirsch and his team at the National Bureau of Standards built a drum scanner for one of the country&#x27;s first computers. The first image they fed in was a photo of Kirsch&#x27;s baby son, Walden.</p><p>The scan was 176 dots wide and 176 high, just 30,976 dots in total, each one either black or white. It was rough and blocky, but it was the first time a photograph had been turned into numbers inside a computer. Almost every digital photo since has worked on the same idea.</p><h2>Pictures into words</h2><p>A scan of a letter is just a picture. A computer can&#x27;t search it or edit it until software reads the shapes of the letters and turns them into text. This is called optical character recognition, or OCR.</p><p>In 1976, the American inventor Ray Kurzweil showed a reading machine that scanned printed books and read them aloud with a computer voice. It was built for <a href="../../q/blindness-tech/">blind readers</a>, and was one of the first machines to recognise many different fonts. Today, OCR runs quietly in phone apps and in national libraries digitising millions of old books.</p><h2>Scanners everywhere</h2><p>Shops use a different kind of scanner, a laser that sweeps across a <a href="../../q/barcodes/">barcode</a> and measures the gaps between its stripes. A <a href="../../q/photocopiers/">photocopier</a> is really a scanner and a printer in one box. And your phone camera can now flatten, straighten and sharpen a photo of a page so well that many people never touch a flatbed at all.</p><div class="card"><h2>Quick facts</h2><dl class="facts"><dt>First scanned digital image</dt><dd>1957, by Russell Kirsch in the USA</dd><dt>Size of that image</dt><dd>176 × 176 pixels</dd><dt>Typical document scan</dt><dd>300 dots per inch</dd><dt>Light sensor types</dt><dd>CCD or CIS</dd><dt>OCR</dt><dd>software that turns a scanned picture of words into real text</dd></dl></div><div class="card"><h2>Myth or fact?</h2><p><b>Myth:</b> A scanner takes a photo of the whole page at once, like a camera.</p><p><b>Truth:</b> A flatbed scanner uses a narrow strip of sensors that slides down the page, reading one thin line at a time. The computer stitches thousands of lines together into one picture.</p></div><div class="card"><h2>Try this</h2><p>Take a piece of squared graph paper and a simple black-and-white drawing. Lay the graph paper over it and fill in every square that is more than half black. You&#x27;ve just &quot;scanned&quot; the picture at low resolution. Try again with smaller squares and see how much sharper it gets.</p></div><div class="card"><h2>Keep exploring</h2><div class="list"><a href="../../q/pixels/">What is a pixel?<small>What is a pixel, really?</small></a><a href="../../q/barcodes/">How does a barcode work?<small>How does a shop scanner read a barcode in a flash?</small></a><a href="../../q/photocopiers/">How does a photocopier work?<small>How does a photocopier copy a page using static electricity?</small></a><a href="../../q/blindness-tech/">How do blind people use phones?<small>How does technology help blind people read?</small></a><a href="../../q/cameras-how/">How does a camera capture a picture?<small>How does a camera catch light?</small></a><a href="../../q/qr-codes/">How does a QR code work?<small>How does your phone read a QR code?</small></a><a href="../../q/braille/">How does Braille let people read with fingers?<small>How do blind readers read with their fingers?</small></a><a href="../../q/how-metal-detector-airport/">How does an airport body scanner work?<small>How does an airport body scanner work?</small></a></div></div><p class="src"><b>Sources:</b> National Institute of Standards and Technology (NIST), Fiftieth anniversary of the first digital image (Russell Kirsch, 1957).; Britannica, Scanner; Optical character recognition.; Library of Congress, Technical guidelines for digitising documents.</p><a class="app" href="../../#s=scanners">Read this in the Kyun app, with quizzes and more</a></main><footer>Kyun is a free encyclopedia for curious kids aged 8 to 13. Real answers, checked facts, no ads.</footer></body></html>
+<main><nav class="crumbs"><a href="../../topics/">Subjects</a> › <a href="../../topics/how/">How Things Work</a></nav><h1>How does a scanner read a page?</h1><p class="hook">The first digital photo ever made, in 1957, was a scanned picture of a baby. It was just 5 cm across and made of only 30,976 dots.</p><h2>The short answer</h2><p>Lift the lid of a flatbed scanner and you&#x27;ll see a sheet of glass. Under it sits a long, thin bar carrying a lamp and a row of tiny light <dfn title="A device that notices something, such as light, heat or movement, and turns it into a signal a machine can use.">sensors</dfn>. When you press scan, a small motor pulls the bar slowly from one end of the page to the other.</p><p>As it moves, the lamp lights a narrow strip of the page. Light bounces off the paper. White paper reflects a lot of light, and dark ink reflects very little. The sensors measure how bright each tiny spot is and turn that into a number.</p><p>Each strip becomes one row of <a href="../../q/pixels/">pixels</a>. Thousands of rows, stacked top to bottom, make the finished image.</p><div class="card wow"><h2>Surprising but true</h2><p>A flatbed scanner doesn&#x27;t take one picture of the page. It reads it one thin line at a time, thousands of lines from top to bottom.</p></div><h2>Counting dots</h2><p>Scanners are measured in dots per inch, or dpi. At 300 dpi, a common setting for documents, every inch of the page is split into 300 dots across and 300 down. That&#x27;s 90,000 dots for each square inch, or about 14,000 for a square centimetre.</p><p>More dots give sharper detail and much bigger files. Museums and libraries scanning old maps or <dfn title="A book or document written by hand.">manuscripts</dfn> may use 600 dpi or more, so researchers can zoom in on faded ink. A photo scanned at 1,200 dpi can be printed many times bigger than the original without looking blurry. That&#x27;s how old family photos get turned into posters.</p><p>For colour, the scanner measures each dot three times, through red, green and blue filters, or by flashing red, green and blue lights in turn. Mixing the three values gives the dot&#x27;s true colour.</p><h2>Two kinds of eye</h2><p>Older and bigger scanners often use a CCD, or charge-coupled device. A set of mirrors and a lens shrinks the strip of page down onto a small sensor chip, much like the one inside a digital camera.</p><p>Many slim, cheap scanners use a CIS, or contact image sensor, instead. Here, a row of sensors as wide as the page sits almost touching the glass, lit by coloured LEDs. It needs no mirrors, so it&#x27;s lighter and uses less power, though it struggles with books that don&#x27;t lie flat.</p><div class="card list"><a href="../../q/pixels/">What is a pixel?<small>Every photo on your phone is really a grid of tiny coloured squares. Zoom in far enough and you can count them.</small></a></div><h2>The baby picture</h2><p>In 1957, the American engineer Russell Kirsch and his team at the National Bureau of Standards built a drum scanner for one of the country&#x27;s first computers. The first image they fed in was a photo of Kirsch&#x27;s baby son, Walden.</p><p>The scan was 176 dots wide and 176 high, just 30,976 dots in total, each one either black or white. It was rough and blocky, but it was the first time a photograph had been turned into numbers inside a computer. Almost every digital photo since has worked on the same idea.</p><h2>Pictures into words</h2><p>A scan of a letter is just a picture. A computer can&#x27;t search it or edit it until software reads the shapes of the letters and turns them into text. This is called optical character recognition, or OCR.</p><p>In 1976, the American inventor Ray Kurzweil showed a reading machine that scanned printed books and read them aloud with a computer voice. It was built for <a href="../../q/blindness-tech/">blind readers</a>, and was one of the first machines to recognise many different fonts. Today, OCR runs quietly in phone apps and in national libraries digitising millions of old books.</p><h2>Scanners everywhere</h2><p>Shops use a different kind of scanner, a laser that sweeps across a <a href="../../q/barcodes/">barcode</a> and measures the gaps between its stripes. A <a href="../../q/photocopiers/">photocopier</a> is really a scanner and a printer in one box. And your phone camera can now flatten, straighten and sharpen a photo of a page so well that many people never touch a flatbed at all.</p><div class="card"><h2>Quick facts</h2><dl class="facts"><dt>First scanned digital image</dt><dd>1957, by Russell Kirsch in the USA</dd><dt>Size of that image</dt><dd>176 × 176 pixels</dd><dt>Typical document scan</dt><dd>300 dots per inch</dd><dt>Light sensor types</dt><dd>CCD or CIS</dd><dt>OCR</dt><dd>software that turns a scanned picture of words into real text</dd></dl></div><div class="card"><h2>Myth or fact?</h2><p><b>Myth:</b> A scanner takes a photo of the whole page at once, like a camera.</p><p><b>Truth:</b> A flatbed scanner uses a narrow strip of sensors that slides down the page, reading one thin line at a time. The computer stitches thousands of lines together into one picture.</p></div><div class="card"><h2>Try this</h2><p>Take a piece of squared graph paper and a simple black-and-white drawing. Lay the graph paper over it and fill in every square that is more than half black. You&#x27;ve just &quot;scanned&quot; the picture at low resolution. Try again with smaller squares and see how much sharper it gets.</p></div><div class="card"><h2>Keep exploring</h2><div class="list"><a href="../../q/pixels/">What is a pixel?<small>What is a pixel, really?</small></a><a href="../../q/barcodes/">How does a barcode work?<small>How does a shop scanner read a barcode in a flash?</small></a><a href="../../q/photocopiers/">How does a photocopier work?<small>How does a photocopier copy a page using static electricity?</small></a><a href="../../q/blindness-tech/">How do blind people use phones?<small>How does technology help blind people read?</small></a><a href="../../q/cameras-how/">How does a camera capture a picture?<small>How does a camera catch light?</small></a><a href="../../q/qr-codes/">How does a QR code work?<small>How does your phone read a QR code?</small></a><a href="../../q/braille/">How does Braille let people read with fingers?<small>How do blind readers read with their fingers?</small></a><a href="../../q/how-metal-detector-airport/">How does an airport body scanner work?<small>How does an airport body scanner work?</small></a></div></div><p class="src"><b>Sources:</b> National Institute of Standards and Technology (NIST), Fiftieth anniversary of the first digital image (Russell Kirsch, 1957).; Britannica, Scanner; Optical character recognition.; Library of Congress, Technical guidelines for digitising documents.</p><a class="app" href="../../#s=scanners">Read this in the Kyun app, with quizzes and more</a></main><footer>Kyun is a free encyclopedia for curious kids aged 8 to 13. Real answers, checked facts, no ads.</footer><script>/* G2 corners where CSS corner-shape is missing (Safari, Firefox).
+   Chromium draws them natively from the @supports companions that tools/g2_corners.py adds to style.css.
+   Same rule here: a corner between 8px and 60px becomes a squircle (superellipse, exponent 4) of twice
+   that radius, which meets the edge with zero curvature, drawn with clip-path. clip-path also cuts the
+   element's box-shadow, so in these browsers G2 cards lose their (faint) shadow; there is no clean way
+   to keep both. */
+(function () {
+  var C = window.CSS;
+  if (!C || !C.supports || C.supports('corner-shape', 'squircle')) return;
+  if (!C.supports('clip-path', 'path("M0 0H1V1Z")')) return;
+  if (!window.ResizeObserver || !window.MutationObserver) return;
+
+  var MIN = 8, MAX = 60, STEPS = 24;
+  var STATE = /:(hover|active|focus|focus-visible|focus-within|visited|checked|disabled)\b/g;
+
+  function px(v) {
+    if (!v || v.indexOf('%') >= 0) return NaN;
+    return parseFloat(v);
+  }
+
+  function ruleQualifies(v) {
+    if (!v) return false;
+    if (/var\(|calc\(/.test(v)) return true;
+    var parts = v.split('/')[0].trim().split(/\s+/);
+    for (var i = 0; i < parts.length; i++) {
+      var n = px(parts[i]);
+      if (n >= MIN && n <= MAX) return true;
+    }
+    return false;
+  }
+
+  // Selectors of every rule that sets a qualifying radius (media rules included, corner-shape companions skipped).
+  function collect(rules, out) {
+    for (var i = 0; i < rules.length; i++) {
+      var r = rules[i];
+      if (r.conditionText && r.conditionText.indexOf('corner-shape') >= 0) continue;
+      if (r.cssRules && !r.selectorText) { collect(r.cssRules, out); continue; }
+      if (!r.selectorText || !r.style) continue;
+      var s = r.style;
+      if (!ruleQualifies(s.borderRadius || s.borderTopLeftRadius || s.borderTopRightRadius ||
+                         s.borderBottomRightRadius || s.borderBottomLeftRadius)) continue;
+      r.selectorText.split(',').forEach(function (p) {
+        p = p.trim();
+        if (!p || p.indexOf('::') >= 0 || /:(before|after)\b/.test(p)) return;
+        p = p.replace(STATE, '').trim();
+        if (!p) return;
+        try { document.querySelector(p); out.push(p); } catch (e) {}
+      });
+    }
+  }
+
+  var sels = [];
+  for (var i = 0; i < document.styleSheets.length; i++) {
+    try { collect(document.styleSheets[i].cssRules, sels); } catch (e) {}
+  }
+  if (!sels.length) return;
+  var SEL = sels.filter(function (s, i) { return sels.indexOf(s) === i; }).join(',');
+
+  function f2(n) { return Math.round(n * 100) / 100; }
+
+  // Full outline: straight edges joined by superellipse (exponent 4) corners of radius R[i].
+  function outline(R, w, h) {
+    var pts = [];
+    function corner(cx, cy, sx, sy, r, from) {
+      // from = 0: start on the vertical edge, end on the horizontal one; 1: the reverse.
+      for (var k = 0; k <= STEPS; k++) {
+        var t = ((from ? STEPS - k : k) / STEPS) * Math.PI / 2;
+        var a = r * Math.sqrt(Math.cos(t)), b = r * Math.sqrt(Math.sin(t));
+        pts.push([cx + sx * (r - a), cy + sy * (r - b)]);
+      }
+    }
+    corner(0, 0, 1, 1, R[0], 0);          // top-left: (0,R) -> (R,0)
+    corner(w, 0, -1, 1, R[1], 1);         // top-right: (w-R,0) -> (w,R)
+    corner(w, h, -1, -1, R[2], 0);        // bottom-right: (w,h-R) -> (w-R,h)
+    corner(0, h, 1, -1, R[3], 1);         // bottom-left: (R,h) -> (0,h-R)
+    return 'M' + pts.map(function (p) { return f2(p[0]) + ' ' + f2(p[1]); }).join('L') + 'Z';
+  }
+
+  function measure(el) {
+    var cs = getComputedStyle(el);
+    var r = [cs.borderTopLeftRadius, cs.borderTopRightRadius, cs.borderBottomRightRadius, cs.borderBottomLeftRadius].map(px);
+    var ok = false;
+    for (var i = 0; i < 4; i++) {
+      if (isNaN(r[i]) || r[i] > MAX) return null;
+      if (r[i] >= MIN) ok = true;
+    }
+    var w = el.offsetWidth, h = el.offsetHeight;
+    if (!ok || !w || !h) return null;
+    var R = r.map(function (x) { return 2 * x; });
+    // Scale down overlapping corners the way CSS does.
+    var f = 1, sides = [[R[0] + R[1], w], [R[3] + R[2], w], [R[0] + R[3], h], [R[1] + R[2], h]];
+    sides.forEach(function (s) { if (s[0] > s[1]) f = Math.min(f, s[1] / s[0]); });
+    return { R: R.map(function (x) { return x * f; }), w: w, h: h };
+  }
+
+  function paint(el, m) {
+    var st = el.style;
+    if (!m) return;
+    st.webkitClipPath = st.clipPath = 'path("' + outline(m.R, m.w, m.h) + '")';
+  }
+
+  var done = new WeakSet();
+
+  function run(els) {
+    els.forEach(function (el) { el.style.webkitClipPath = el.style.clipPath = ''; });
+    var ms = els.map(measure);              // read all, then write all: one layout pass
+    els.forEach(function (el, i) { paint(el, ms[i]); });
+  }
+
+  var ro = new ResizeObserver(function (entries) {
+    run(entries.map(function (e) { return e.target; }));
+  });
+
+  function watch(el) { if (!done.has(el)) { done.add(el); ro.observe(el); } }
+
+  var queued = false, full = false, touched = [];
+  function flush() {
+    queued = false;
+    if (full) {
+      full = false;
+      var list = document.querySelectorAll(SEL);
+      for (var i = 0; i < list.length; i++) watch(list[i]);
+    }
+    // A class change can change a radius without changing the size: redo those elements now.
+    var again = [];
+    touched.forEach(function (el) {
+      if (done.has(el)) again.push(el);
+      else if (el.matches && el.matches(SEL)) watch(el);
+    });
+    touched = [];
+    if (again.length) run(again);
+  }
+  function queue() { if (!queued) { queued = true; requestAnimationFrame(flush); } }
+
+  new MutationObserver(function (muts) {
+    for (var i = 0; i < muts.length; i++) {
+      if (muts[i].type === 'childList') full = true;
+      else if (touched.indexOf(muts[i].target) < 0) touched.push(muts[i].target);
+    }
+    queue();
+  }).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
+  full = true;
+  queue();
+})();
+</script></body></html>

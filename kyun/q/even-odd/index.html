@@ -6,14 +6,163 @@
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Why are some numbers even and some odd?", "description": "A whole number is even if you can split it into pairs with nothing left over, and odd if one is always left alone. Six socks make three pairs, so 6 is…", "inLanguage": "en", "url": "https://impulkit.github.io/Playground/kyun/q/even-odd/", "mainEntityOfPage": "https://impulkit.github.io/Playground/kyun/q/even-odd/", "isAccessibleForFree": true, "educationalLevel": "Ages 8 to 13", "learningResourceType": "Explainer", "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "about": "Numbers & Patterns", "image": "https://impulkit.github.io/Playground/kyun/og/numbers.jpg", "author": {"@type": "Organization", "name": "Kyun", "url": "https://impulkit.github.io/Playground/kyun/"}, "publisher": {"@type": "Organization", "name": "Kyun", "url": "https://impulkit.github.io/Playground/kyun/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Subjects", "item": "https://impulkit.github.io/Playground/kyun/topics/"}, {"@type": "ListItem", "position": 2, "name": "Numbers & Patterns", "item": "https://impulkit.github.io/Playground/kyun/topics/numbers/"}, {"@type": "ListItem", "position": 3, "name": "Why are some numbers even and some odd?", "item": "https://impulkit.github.io/Playground/kyun/q/even-odd/"}]}]</script><style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;font:18px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;color:#1c1c1e;background:#f2f2f7}
 a{color:#e8590c}header{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;background:rgba(242,242,247,.86);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border-bottom:.5px solid #d1d1d6}
 .brand{display:flex;align-items:center;gap:8px;color:#1c1c1e;text-decoration:none;font-weight:800;font-size:20px}.logo{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;color:#fff;background:linear-gradient(145deg,#ffb340,#ff5f1f);font-size:18px}
-.cta{background:#ff7a1a;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:9px 16px;border-radius:99px;white-space:nowrap}main{max-width:700px;margin:0 auto;padding:16px 16px 60px}
+/*g2*/@supports (corner-shape: squircle) { .logo { corner-shape: squircle; border-radius: 16px; } }/*/g2*/
+.cta{background:#ff7a1a;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:9px 16px;border-radius:99px;white-space:nowrap}
+/*g2*/@supports (corner-shape: squircle) { .cta { corner-shape: round; } }/*/g2*/main{max-width:700px;margin:0 auto;padding:16px 16px 60px}
 nav.crumbs{font-size:14px;color:#6e6e73;margin:6px 0 10px}nav.crumbs a{color:#6e6e73}h1{font-size:clamp(30px,7vw,42px);line-height:1.12;letter-spacing:-.02em;margin:4px 0 12px}
 .hook{font-size:20px;color:#3a3a3c;margin:0 0 18px}h2{font-size:24px;line-height:1.2;margin:34px 0 8px;letter-spacing:-.01em}.card{background:#fff;border-radius:16px;padding:16px 18px;margin:22px 0}
+/*g2*/@supports (corner-shape: squircle) { .card { corner-shape: squircle; border-radius: 32px; } }/*/g2*/
 .card h2{margin-top:0;font-size:20px}.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0}.facts dt{color:#6e6e73}.facts dd{margin:0;font-weight:600}
 dfn{font-style:normal;text-decoration:underline dotted #e8590c 2px;text-underline-offset:3px;cursor:help}.wow{border-left:4px solid #ff7a1a}.list a{display:block;padding:10px 0;border-bottom:.5px solid #e5e5ea;text-decoration:none;color:#1c1c1e;font-weight:600}
 .list a small{display:block;color:#6e6e73;font-weight:400;font-size:15px}.app{display:block;text-align:center;margin:34px 0 0;background:#ff7a1a;color:#fff;text-decoration:none;font-weight:700;padding:15px;border-radius:14px;font-size:18px}
+/*g2*/@supports (corner-shape: squircle) { .app { corner-shape: squircle; border-radius: 28px; } }/*/g2*/
 .src{font-size:14px;color:#6e6e73}footer{max-width:700px;margin:0 auto;padding:0 16px 40px;color:#8e8e93;font-size:14px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
-.grid a{background:#fff;border-radius:14px;padding:14px;text-decoration:none;color:#1c1c1e;font-weight:700}.grid a small{display:block;color:#6e6e73;font-weight:400;font-size:14px;margin-top:4px}
+.grid a{background:#fff;border-radius:14px;padding:14px;text-decoration:none;color:#1c1c1e;font-weight:700}
+/*g2*/@supports (corner-shape: squircle) { .grid a { corner-shape: squircle; border-radius: 28px; } }/*/g2*/.grid a small{display:block;color:#6e6e73;font-weight:400;font-size:14px;margin-top:4px}
 @media(prefers-color-scheme:dark){body{background:#000;color:#f2f2f7}header{background:rgba(0,0,0,.8);border-color:#38383a}.brand,.list a,.grid a{color:#f2f2f7}.card,.grid a{background:#1c1c1e}.hook{color:#d1d1d6}.list a{border-color:#38383a}}</style></head><body>
 <header><a class="brand" href="../../topics/"><span class="logo">?</span>Kyun</a><a class="cta" href="../../#s=even-odd">Open the app</a></header>
-<main><nav class="crumbs"><a href="../../topics/">Subjects</a> › <a href="../../topics/numbers/">Numbers &amp; Patterns</a></nav><h1>Why are some numbers even and some odd?</h1><p class="hook">In 2016, Delhi let cars drive only on alternate days, depending on whether their number plate ended in an even or an odd digit.</p><h2>The short answer</h2><p>A whole number is even if you can split it into pairs with nothing left over, and odd if one is always left alone. Six socks make three pairs, so 6 is even. Seven socks leave one lonely sock, so 7 is odd. In maths language, even numbers can be divided by 2 exactly, and odd ones leave a remainder of 1.</p><p>Even and odd numbers take turns along the number line: 1, 2, 3, 4, 5, odd, even, odd, even, odd. That simple pattern turns out to be useful in places you might not expect, from computer memory to <a href="../../q/road-safety/">traffic rules</a> and the way houses are numbered on a street.</p><div class="card wow"><h2>Surprising but true</h2><p>Zero is an even number. It can be split into two equal groups of nothing, and it sits between two odd numbers, −1 and 1.</p></div><h2>The last-digit trick</h2><p>To tell if a big number is even, you only need to look at its last digit. If it ends in 0, 2, 4, 6 or 8, it is even. If it ends in 1, 3, 5, 7 or 9, it is odd. So 4,58,93,276 is even, however long it is.</p><p>This works because every 10 is even. Any big number is a lot of tens plus its last digit. The tens can always be paired up, so only the last digit can leave one over. The same idea means 2 is the only even <a href="../../q/prime-numbers/">prime number</a>, since every other even number divides by 2.</p><h2>Rules of the game</h2><p>Even and odd numbers follow neat rules when you add them. Even plus even is even. Odd plus odd is even, because the two leftovers pair up with each other. Even plus odd is odd. Multiplying is simpler still: the answer is odd only if both numbers are odd.</p><p>These rules can save time. If someone adds 15 odd numbers and claims the total is 100, you know they made a mistake, because an odd count of odd numbers always gives an odd total.</p><p><a href="../../q/maths-games/">Board games</a> make use of them too. On an ordinary six-sided die, opposite faces add up to 7. So every odd face sits opposite an even one: 1 and 6, 2 and 5, 3 and 4.</p><div class="card list"><a href="../../q/board-games/">What are the oldest board games?<small>A game played in Mesopotamia 4,500 years ago was forgotten for centuries, until a museum expert worked out its rules from a clay tablet.</small></a></div><h2>Odd and even on the road</h2><p>In January 2016, the city of <a href="../../q/delhi/">Delhi</a> tried an unusual experiment to fight <a href="../../q/air-pollution/">air pollution</a>. On odd dates, only private cars with number plates ending in an odd digit could drive. On even dates, only those ending in an even digit. There were exceptions for emergency vehicles, women driving alone and some others. The rule has been brought back several times since, usually in winter. Scientists still disagree about how much it cleaned the air. Cities such as Paris and <a href="../../q/mexico/">Mexico</a> City have tried similar schemes.</p><p>Many streets in India, the United States and Britain number houses with odd numbers on one side and even numbers on the other. That way, a <a href="../../q/people-postman-village/">postman</a> knows which side to walk along.</p><h2>Even and odd in daily life</h2><p>In computers, a trick called a parity check uses even and odd to catch errors. When a computer sends a block of <a href="../../q/binary-code/">binary</a> digits, it can add one extra bit to make the number of 1s even. If a block arrives with an odd number of 1s, the computer knows something got scrambled along the way.</p><p>Some customs care about odd numbers too. At many Indian <a href="../../q/weddings-india/">weddings</a> and festivals, people give gifts of money such as 101, 501 or 1,001 rupees. Many families say the extra one rupee is a blessing, a sign that the giving should continue and not end in a round, finished number.</p><h2>Squares from odd numbers</h2><p>Add the odd numbers in order and watch. 1 = 1, 1 + 3 = 4, 1 + 3 + 5 = 9, 1 + 3 + 5 + 7 = 16. Every total is a square number. Draw it with dots and you will see why. Each new odd number wraps neatly around two sides of the square before, making it one row and one column bigger.</p><div class="card"><h2>Quick facts</h2><dl class="facts"><dt>Even numbers</dt><dd>can be split into pairs with none left over</dd><dt>Quick test</dt><dd>look at the last digit (0, 2, 4, 6 or 8 means even)</dd><dt>Zero</dt><dd>even</dd><dt>Odd plus odd</dt><dd>always even</dd><dt>Delhi&#x27;s odd-even car rule</dt><dd>first tried in January 2016</dd></dl></div><div class="card"><h2>Myth or fact?</h2><p><b>Myth:</b> Zero is neither even nor odd.</p><p><b>Truth:</b> Zero meets every test for an even number. It divides by 2 with no remainder, it ends in 0, and adding it to an even number gives an even number. Studies have found that even adults take a little longer to decide zero is even, which shows how unfamiliar the idea feels.</p></div><div class="card"><h2>Try this</h2><p>Grab a handful of buttons, beans or coins and pair them up. If one is left over, you had an odd number. Then try this. Lay out 1 coin, then 3 more around it to make a 2 by 2 square, then 5 more to make 3 by 3. Adding odd numbers in order always makes a square number.</p></div><div class="card"><h2>Keep exploring</h2><div class="list"><a href="../../q/prime-numbers/">What are prime numbers?<small>Why is 2 the only even prime?</small></a><a href="../../q/binary-code/">How do computers count with only 0 and 1?<small>How do computers check for mistakes using 0s and 1s?</small></a><a href="../../q/delhi/">How old is Delhi?<small>How many cities have stood where Delhi is today?</small></a><a href="../../q/air-pollution/">What makes air dirty, and how do we clean it?<small>Why does winter air get so smoky in North India?</small></a><a href="../../q/weddings-india/">Why are Indian weddings so big?<small>Why do Indian weddings last for days?</small></a><a href="../../q/board-games/">What are the oldest board games?<small>What is the oldest board game in the world?</small></a><a href="../../q/dominoes-maths/">What can dominoes teach us about maths?<small>Can dominoes cover a chessboard with two corners cut off?</small></a><a href="../../q/maths-prime-cicadas/">Why do cicadas come out every 13 or 17 years?<small>Why do some cicadas only come out after an odd, prime number of years?</small></a></div></div><p class="src"><b>Sources:</b> Britannica, &quot;Parity (mathematics)&quot;.; Transport Department, Government of NCT of Delhi, Odd-Even scheme (2016).</p><a class="app" href="../../#s=even-odd">Read this in the Kyun app, with quizzes and more</a></main><footer>Kyun is a free encyclopedia for curious kids aged 8 to 13. Real answers, checked facts, no ads.</footer></body></html>
+<main><nav class="crumbs"><a href="../../topics/">Subjects</a> › <a href="../../topics/numbers/">Numbers &amp; Patterns</a></nav><h1>Why are some numbers even and some odd?</h1><p class="hook">In 2016, Delhi let cars drive only on alternate days, depending on whether their number plate ended in an even or an odd digit.</p><h2>The short answer</h2><p>A whole number is even if you can split it into pairs with nothing left over, and odd if one is always left alone. Six socks make three pairs, so 6 is even. Seven socks leave one lonely sock, so 7 is odd. In maths language, even numbers can be divided by 2 exactly, and odd ones leave a remainder of 1.</p><p>Even and odd numbers take turns along the number line: 1, 2, 3, 4, 5, odd, even, odd, even, odd. That simple pattern turns out to be useful in places you might not expect, from computer memory to <a href="../../q/road-safety/">traffic rules</a> and the way houses are numbered on a street.</p><div class="card wow"><h2>Surprising but true</h2><p>Zero is an even number. It can be split into two equal groups of nothing, and it sits between two odd numbers, −1 and 1.</p></div><h2>The last-digit trick</h2><p>To tell if a big number is even, you only need to look at its last digit. If it ends in 0, 2, 4, 6 or 8, it is even. If it ends in 1, 3, 5, 7 or 9, it is odd. So 4,58,93,276 is even, however long it is.</p><p>This works because every 10 is even. Any big number is a lot of tens plus its last digit. The tens can always be paired up, so only the last digit can leave one over. The same idea means 2 is the only even <a href="../../q/prime-numbers/">prime number</a>, since every other even number divides by 2.</p><h2>Rules of the game</h2><p>Even and odd numbers follow neat rules when you add them. Even plus even is even. Odd plus odd is even, because the two leftovers pair up with each other. Even plus odd is odd. Multiplying is simpler still: the answer is odd only if both numbers are odd.</p><p>These rules can save time. If someone adds 15 odd numbers and claims the total is 100, you know they made a mistake, because an odd count of odd numbers always gives an odd total.</p><p><a href="../../q/maths-games/">Board games</a> make use of them too. On an ordinary six-sided die, opposite faces add up to 7. So every odd face sits opposite an even one: 1 and 6, 2 and 5, 3 and 4.</p><div class="card list"><a href="../../q/board-games/">What are the oldest board games?<small>A game played in Mesopotamia 4,500 years ago was forgotten for centuries, until a museum expert worked out its rules from a clay tablet.</small></a></div><h2>Odd and even on the road</h2><p>In January 2016, the city of <a href="../../q/delhi/">Delhi</a> tried an unusual experiment to fight <a href="../../q/air-pollution/">air pollution</a>. On odd dates, only private cars with number plates ending in an odd digit could drive. On even dates, only those ending in an even digit. There were exceptions for emergency vehicles, women driving alone and some others. The rule has been brought back several times since, usually in winter. Scientists still disagree about how much it cleaned the air. Cities such as Paris and <a href="../../q/mexico/">Mexico</a> City have tried similar schemes.</p><p>Many streets in India, the United States and Britain number houses with odd numbers on one side and even numbers on the other. That way, a <a href="../../q/people-postman-village/">postman</a> knows which side to walk along.</p><h2>Even and odd in daily life</h2><p>In computers, a trick called a parity check uses even and odd to catch errors. When a computer sends a block of <a href="../../q/binary-code/">binary</a> digits, it can add one extra bit to make the number of 1s even. If a block arrives with an odd number of 1s, the computer knows something got scrambled along the way.</p><p>Some customs care about odd numbers too. At many Indian <a href="../../q/weddings-india/">weddings</a> and festivals, people give gifts of money such as 101, 501 or 1,001 rupees. Many families say the extra one rupee is a blessing, a sign that the giving should continue and not end in a round, finished number.</p><h2>Squares from odd numbers</h2><p>Add the odd numbers in order and watch. 1 = 1, 1 + 3 = 4, 1 + 3 + 5 = 9, 1 + 3 + 5 + 7 = 16. Every total is a square number. Draw it with dots and you will see why. Each new odd number wraps neatly around two sides of the square before, making it one row and one column bigger.</p><div class="card"><h2>Quick facts</h2><dl class="facts"><dt>Even numbers</dt><dd>can be split into pairs with none left over</dd><dt>Quick test</dt><dd>look at the last digit (0, 2, 4, 6 or 8 means even)</dd><dt>Zero</dt><dd>even</dd><dt>Odd plus odd</dt><dd>always even</dd><dt>Delhi&#x27;s odd-even car rule</dt><dd>first tried in January 2016</dd></dl></div><div class="card"><h2>Myth or fact?</h2><p><b>Myth:</b> Zero is neither even nor odd.</p><p><b>Truth:</b> Zero meets every test for an even number. It divides by 2 with no remainder, it ends in 0, and adding it to an even number gives an even number. Studies have found that even adults take a little longer to decide zero is even, which shows how unfamiliar the idea feels.</p></div><div class="card"><h2>Try this</h2><p>Grab a handful of buttons, beans or coins and pair them up. If one is left over, you had an odd number. Then try this. Lay out 1 coin, then 3 more around it to make a 2 by 2 square, then 5 more to make 3 by 3. Adding odd numbers in order always makes a square number.</p></div><div class="card"><h2>Keep exploring</h2><div class="list"><a href="../../q/prime-numbers/">What are prime numbers?<small>Why is 2 the only even prime?</small></a><a href="../../q/binary-code/">How do computers count with only 0 and 1?<small>How do computers check for mistakes using 0s and 1s?</small></a><a href="../../q/delhi/">How old is Delhi?<small>How many cities have stood where Delhi is today?</small></a><a href="../../q/air-pollution/">What makes air dirty, and how do we clean it?<small>Why does winter air get so smoky in North India?</small></a><a href="../../q/weddings-india/">Why are Indian weddings so big?<small>Why do Indian weddings last for days?</small></a><a href="../../q/board-games/">What are the oldest board games?<small>What is the oldest board game in the world?</small></a><a href="../../q/dominoes-maths/">What can dominoes teach us about maths?<small>Can dominoes cover a chessboard with two corners cut off?</small></a><a href="../../q/maths-prime-cicadas/">Why do cicadas come out every 13 or 17 years?<small>Why do some cicadas only come out after an odd, prime number of years?</small></a></div></div><p class="src"><b>Sources:</b> Britannica, &quot;Parity (mathematics)&quot;.; Transport Department, Government of NCT of Delhi, Odd-Even scheme (2016).</p><a class="app" href="../../#s=even-odd">Read this in the Kyun app, with quizzes and more</a></main><footer>Kyun is a free encyclopedia for curious kids aged 8 to 13. Real answers, checked facts, no ads.</footer><script>/* G2 corners where CSS corner-shape is missing (Safari, Firefox).
+   Chromium draws them natively from the @supports companions that tools/g2_corners.py adds to style.css.
+   Same rule here: a corner between 8px and 60px becomes a squircle (superellipse, exponent 4) of twice
+   that radius, which meets the edge with zero curvature, drawn with clip-path. clip-path also cuts the
+   element's box-shadow, so in these browsers G2 cards lose their (faint) shadow; there is no clean way
+   to keep both. */
+(function () {
+  var C = window.CSS;
+  if (!C || !C.supports || C.supports('corner-shape', 'squircle')) return;
+  if (!C.supports('clip-path', 'path("M0 0H1V1Z")')) return;
+  if (!window.ResizeObserver || !window.MutationObserver) return;
+
+  var MIN = 8, MAX = 60, STEPS = 24;
+  var STATE = /:(hover|active|focus|focus-visible|focus-within|visited|checked|disabled)\b/g;
+
+  function px(v) {
+    if (!v || v.indexOf('%') >= 0) return NaN;
+    return parseFloat(v);
+  }
+
+  function ruleQualifies(v) {
+    if (!v) return false;
+    if (/var\(|calc\(/.test(v)) return true;
+    var parts = v.split('/')[0].trim().split(/\s+/);
+    for (var i = 0; i < parts.length; i++) {
+      var n = px(parts[i]);
+      if (n >= MIN && n <= MAX) return true;
+    }
+    return false;
+  }
+
+  // Selectors of every rule that sets a qualifying radius (media rules included, corner-shape companions skipped).
+  function collect(rules, out) {
+    for (var i = 0; i < rules.length; i++) {
+      var r = rules[i];
+      if (r.conditionText && r.conditionText.indexOf('corner-shape') >= 0) continue;
+      if (r.cssRules && !r.selectorText) { collect(r.cssRules, out); continue; }
+      if (!r.selectorText || !r.style) continue;
+      var s = r.style;
+      if (!ruleQualifies(s.borderRadius || s.borderTopLeftRadius || s.borderTopRightRadius ||
+                         s.borderBottomRightRadius || s.borderBottomLeftRadius)) continue;
+      r.selectorText.split(',').forEach(function (p) {
+        p = p.trim();
+        if (!p || p.indexOf('::') >= 0 || /:(before|after)\b/.test(p)) return;
+        p = p.replace(STATE, '').trim();
+        if (!p) return;
+        try { document.querySelector(p); out.push(p); } catch (e) {}
+      });
+    }
+  }
+
+  var sels = [];
+  for (var i = 0; i < document.styleSheets.length; i++) {
+    try { collect(document.styleSheets[i].cssRules, sels); } catch (e) {}
+  }
+  if (!sels.length) return;
+  var SEL = sels.filter(function (s, i) { return sels.indexOf(s) === i; }).join(',');
+
+  function f2(n) { return Math.round(n * 100) / 100; }
+
+  // Full outline: straight edges joined by superellipse (exponent 4) corners of radius R[i].
+  function outline(R, w, h) {
+    var pts = [];
+    function corner(cx, cy, sx, sy, r, from) {
+      // from = 0: start on the vertical edge, end on the horizontal one; 1: the reverse.
+      for (var k = 0; k <= STEPS; k++) {
+        var t = ((from ? STEPS - k : k) / STEPS) * Math.PI / 2;
+        var a = r * Math.sqrt(Math.cos(t)), b = r * Math.sqrt(Math.sin(t));
+        pts.push([cx + sx * (r - a), cy + sy * (r - b)]);
+      }
+    }
+    corner(0, 0, 1, 1, R[0], 0);          // top-left: (0,R) -> (R,0)
+    corner(w, 0, -1, 1, R[1], 1);         // top-right: (w-R,0) -> (w,R)
+    corner(w, h, -1, -1, R[2], 0);        // bottom-right: (w,h-R) -> (w-R,h)
+    corner(0, h, 1, -1, R[3], 1);         // bottom-left: (R,h) -> (0,h-R)
+    return 'M' + pts.map(function (p) { return f2(p[0]) + ' ' + f2(p[1]); }).join('L') + 'Z';
+  }
+
+  function measure(el) {
+    var cs = getComputedStyle(el);
+    var r = [cs.borderTopLeftRadius, cs.borderTopRightRadius, cs.borderBottomRightRadius, cs.borderBottomLeftRadius].map(px);
+    var ok = false;
+    for (var i = 0; i < 4; i++) {
+      if (isNaN(r[i]) || r[i] > MAX) return null;
+      if (r[i] >= MIN) ok = true;
+    }
+    var w = el.offsetWidth, h = el.offsetHeight;
+    if (!ok || !w || !h) return null;
+    var R = r.map(function (x) { return 2 * x; });
+    // Scale down overlapping corners the way CSS does.
+    var f = 1, sides = [[R[0] + R[1], w], [R[3] + R[2], w], [R[0] + R[3], h], [R[1] + R[2], h]];
+    sides.forEach(function (s) { if (s[0] > s[1]) f = Math.min(f, s[1] / s[0]); });
+    return { R: R.map(function (x) { return x * f; }), w: w, h: h };
+  }
+
+  function paint(el, m) {
+    var st = el.style;
+    if (!m) return;
+    st.webkitClipPath = st.clipPath = 'path("' + outline(m.R, m.w, m.h) + '")';
+  }
+
+  var done = new WeakSet();
+
+  function run(els) {
+    els.forEach(function (el) { el.style.webkitClipPath = el.style.clipPath = ''; });
+    var ms = els.map(measure);              // read all, then write all: one layout pass
+    els.forEach(function (el, i) { paint(el, ms[i]); });
+  }
+
+  var ro = new ResizeObserver(function (entries) {
+    run(entries.map(function (e) { return e.target; }));
+  });
+
+  function watch(el) { if (!done.has(el)) { done.add(el); ro.observe(el); } }
+
+  var queued = false, full = false, touched = [];
+  function flush() {
+    queued = false;
+    if (full) {
+      full = false;
+      var list = document.querySelectorAll(SEL);
+      for (var i = 0; i < list.length; i++) watch(list[i]);
+    }
+    // A class change can change a radius without changing the size: redo those elements now.
+    var again = [];
+    touched.forEach(function (el) {
+      if (done.has(el)) again.push(el);
+      else if (el.matches && el.matches(SEL)) watch(el);
+    });
+    touched = [];
+    if (again.length) run(again);
+  }
+  function queue() { if (!queued) { queued = true; requestAnimationFrame(flush); } }
+
+  new MutationObserver(function (muts) {
+    for (var i = 0; i < muts.length; i++) {
+      if (muts[i].type === 'childList') full = true;
+      else if (touched.indexOf(muts[i].target) < 0) touched.push(muts[i].target);
+    }
+    queue();
+  }).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
+  full = true;
+  queue();
+})();
+</script></body></html>

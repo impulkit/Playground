@@ -6,14 +6,163 @@
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "How does a voice assistant understand you?", "description": "A voice assistant, like the ones in smart speakers and phones, understands you in a few quick steps. First it listens for its wake word. Then it records…", "inLanguage": "en", "url": "https://impulkit.github.io/Playground/kyun/q/voice-assistants/", "mainEntityOfPage": "https://impulkit.github.io/Playground/kyun/q/voice-assistants/", "isAccessibleForFree": true, "educationalLevel": "Ages 8 to 13", "learningResourceType": "Explainer", "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "about": "Inventions & Tech", "image": "https://impulkit.github.io/Playground/kyun/og/tech.jpg", "author": {"@type": "Organization", "name": "Kyun", "url": "https://impulkit.github.io/Playground/kyun/"}, "publisher": {"@type": "Organization", "name": "Kyun", "url": "https://impulkit.github.io/Playground/kyun/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Subjects", "item": "https://impulkit.github.io/Playground/kyun/topics/"}, {"@type": "ListItem", "position": 2, "name": "Inventions & Tech", "item": "https://impulkit.github.io/Playground/kyun/topics/tech/"}, {"@type": "ListItem", "position": 3, "name": "How does a voice assistant understand you?", "item": "https://impulkit.github.io/Playground/kyun/q/voice-assistants/"}]}]</script><style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;font:18px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;color:#1c1c1e;background:#f2f2f7}
 a{color:#e8590c}header{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;background:rgba(242,242,247,.86);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border-bottom:.5px solid #d1d1d6}
 .brand{display:flex;align-items:center;gap:8px;color:#1c1c1e;text-decoration:none;font-weight:800;font-size:20px}.logo{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;color:#fff;background:linear-gradient(145deg,#ffb340,#ff5f1f);font-size:18px}
-.cta{background:#ff7a1a;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:9px 16px;border-radius:99px;white-space:nowrap}main{max-width:700px;margin:0 auto;padding:16px 16px 60px}
+/*g2*/@supports (corner-shape: squircle) { .logo { corner-shape: squircle; border-radius: 16px; } }/*/g2*/
+.cta{background:#ff7a1a;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:9px 16px;border-radius:99px;white-space:nowrap}
+/*g2*/@supports (corner-shape: squircle) { .cta { corner-shape: round; } }/*/g2*/main{max-width:700px;margin:0 auto;padding:16px 16px 60px}
 nav.crumbs{font-size:14px;color:#6e6e73;margin:6px 0 10px}nav.crumbs a{color:#6e6e73}h1{font-size:clamp(30px,7vw,42px);line-height:1.12;letter-spacing:-.02em;margin:4px 0 12px}
 .hook{font-size:20px;color:#3a3a3c;margin:0 0 18px}h2{font-size:24px;line-height:1.2;margin:34px 0 8px;letter-spacing:-.01em}.card{background:#fff;border-radius:16px;padding:16px 18px;margin:22px 0}
+/*g2*/@supports (corner-shape: squircle) { .card { corner-shape: squircle; border-radius: 32px; } }/*/g2*/
 .card h2{margin-top:0;font-size:20px}.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0}.facts dt{color:#6e6e73}.facts dd{margin:0;font-weight:600}
 dfn{font-style:normal;text-decoration:underline dotted #e8590c 2px;text-underline-offset:3px;cursor:help}.wow{border-left:4px solid #ff7a1a}.list a{display:block;padding:10px 0;border-bottom:.5px solid #e5e5ea;text-decoration:none;color:#1c1c1e;font-weight:600}
 .list a small{display:block;color:#6e6e73;font-weight:400;font-size:15px}.app{display:block;text-align:center;margin:34px 0 0;background:#ff7a1a;color:#fff;text-decoration:none;font-weight:700;padding:15px;border-radius:14px;font-size:18px}
+/*g2*/@supports (corner-shape: squircle) { .app { corner-shape: squircle; border-radius: 28px; } }/*/g2*/
 .src{font-size:14px;color:#6e6e73}footer{max-width:700px;margin:0 auto;padding:0 16px 40px;color:#8e8e93;font-size:14px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
-.grid a{background:#fff;border-radius:14px;padding:14px;text-decoration:none;color:#1c1c1e;font-weight:700}.grid a small{display:block;color:#6e6e73;font-weight:400;font-size:14px;margin-top:4px}
+.grid a{background:#fff;border-radius:14px;padding:14px;text-decoration:none;color:#1c1c1e;font-weight:700}
+/*g2*/@supports (corner-shape: squircle) { .grid a { corner-shape: squircle; border-radius: 28px; } }/*/g2*/.grid a small{display:block;color:#6e6e73;font-weight:400;font-size:14px;margin-top:4px}
 @media(prefers-color-scheme:dark){body{background:#000;color:#f2f2f7}header{background:rgba(0,0,0,.8);border-color:#38383a}.brand,.list a,.grid a{color:#f2f2f7}.card,.grid a{background:#1c1c1e}.hook{color:#d1d1d6}.list a{border-color:#38383a}}</style></head><body>
 <header><a class="brand" href="../../topics/"><span class="logo">?</span>Kyun</a><a class="cta" href="../../#s=voice-assistants">Open the app</a></header>
-<main><nav class="crumbs"><a href="../../topics/">Subjects</a> › <a href="../../topics/tech/">Inventions &amp; Tech</a></nav><h1>How does a voice assistant understand you?</h1><p class="hook">When you say &quot;Hey&quot; to a smart speaker, a tiny chip has been listening for that one word all day, ignoring everything else you said.</p><h2>The short answer</h2><p>A voice assistant, like the ones in smart speakers and phones, understands you in a few quick steps. First it listens for its wake word. Then it records what you say and usually sends the sound to powerful computers far away. Those computers turn the sound into text, work out what you want, and send back an answer, which the device speaks aloud.</p><p>All of this takes about a second or two. Each step uses a type of <a href="../../q/ai-what/">artificial intelligence</a> trained on huge amounts of recorded speech and written text.</p><div class="card wow"><h2>Surprising but true</h2><p>In 1952 a machine at Bell Labs in the USA called Audrey could recognise spoken digits from zero to nine, but mostly only from the voice it had been tuned to.</p></div><h2>Step one: the wake word</h2><p>The device&#x27;s <a href="../../q/microphones/">microphones</a> are always listening, but a small chip inside only checks for one thing: the wake word, such as &quot;Alexa&quot; or &quot;Hey Siri&quot;. It keeps a few seconds of sound in a short memory loop, checks it, and lets it vanish.</p><p>When the chip thinks it has heard the word, the device wakes up, its light changes, and it starts paying attention. Sometimes it gets it wrong and wakes up when someone on TV says something that sounds similar.</p><h2>Step two: from sound to words</h2><p><a href="../../q/voice/">Your voice</a> is a pattern of <dfn title="A quick back-and-forth shaking movement.">vibrations</dfn> in the air, called sound waves. A microphone turns them into numbers. The computer slices those numbers into tiny pieces, about a hundredth of a second each, and studies the mix of high and low pitches in each slice.</p><p>A speech model, trained on thousands of hours of people talking, works out which speech sounds those slices probably are, and which words they probably make. It also uses context. If you say &quot;play some music by&quot;, it expects a singer&#x27;s name next, not a vegetable.</p><div class="card list"><a href="../../q/ears-hear/">How do your ears hear?<small>The three smallest bones in your body sit inside each ear, passing sound along like a relay team.</small></a></div><h2>Step three: working out what you mean</h2><p>Turning sound into words is only half the job. &quot;What&#x27;s the weather like?&quot; and &quot;Will I need an umbrella?&quot; use different words but mean almost the same thing. A second program, trained to understand language, sorts your request into a type, such as weather, music or timer, and picks out details like a place or a time.</p><p>Then the assistant does the job: it looks up the forecast, starts a song or sets the timer. Finally, a text-to-speech program turns the answer into a natural-sounding voice.</p><h2>From 16 words to millions</h2><p>Early machines were very limited. Bell Labs&#x27; Audrey, in 1952, recognised spoken numbers. IBM&#x27;s Shoebox, shown at the 1962 World&#x27;s Fair in <a href="../../q/seattle/">Seattle</a>, understood 16 words, including the digits, and could do simple sums.</p><p>Real progress came when computers got fast enough to learn from huge recordings of speech. Apple added Siri to the iPhone in 2011. Amazon&#x27;s Echo speaker arrived in 2014, and Google&#x27;s Assistant in 2016.</p><h2>Accents, languages and privacy</h2><p>Speech systems learn from the voices they are trained on. If those were mostly American voices, they may struggle with Scottish, Tamil or Texan accents. Indians often mix Hindi and English in one sentence, and companies have had to train special models to cope. With <a href="../../q/languages-india/">India&#x27;s many languages</a>, there is still a long way to go.</p><p>Voice assistants are a big help for people who cannot see well or cannot use their hands easily. But they also raise questions about <a href="../../q/privacy/">privacy</a>. Recordings are often stored, and in 2019 several companies admitted that human workers had listened to some clips to improve accuracy. Most now let users review and delete their recordings.</p><div class="card"><h2>Quick facts</h2><dl class="facts"><dt>Early speech machine</dt><dd>Audrey, Bell Labs, 1952</dd><dt>IBM Shoebox</dt><dd>understood 16 spoken words, 1962</dd><dt>Siri launched</dt><dd>2011, on the iPhone 4S</dd><dt>Main steps</dt><dd>wake word, speech to text, meaning, action, spoken reply</dd><dt>Hard parts</dt><dd>accents, background noise, mixing languages</dd></dl></div><div class="card"><h2>Myth or fact?</h2><p><b>Myth:</b> Voice assistants understand language the way people do.</p><p><b>Truth:</b> They match sound patterns to likely words, then match words to likely requests, using statistics learned from huge amounts of examples. They can be very good at this, but they don&#x27;t share our experience of the world, which is why odd mistakes happen.</p></div><div class="card"><h2>Try this</h2><p>Say the same sentence to a voice assistant or a phone&#x27;s voice typing in three ways, quickly, slowly and with a strong accent or a mix of Hindi and English. Write down what it typed each time. Look at which words it got wrong and think about why.</p></div><div class="card"><h2>Keep exploring</h2><div class="list"><a href="../../q/sound-travel/">How does sound get from a drum to your ear?<small>How does sound travel through the air?</small></a><a href="../../q/ears-hear/">How do your ears hear?<small>How do your ears turn sound into signals?</small></a><a href="../../q/ai-what/">What is artificial intelligence?<small>What is artificial intelligence, really?</small></a><a href="../../q/chatbots/">How do chatbots write answers?<small>How do chatbots write their answers?</small></a><a href="../../q/accessibility-tech/">How does technology help people with disabilities?<small>How does technology help people with disabilities?</small></a><a href="../../q/privacy/">Why does privacy matter?<small>Who gets to hear what you say at home?</small></a><a href="../../q/languages-india/">How many languages does India speak?<small>How many languages are spoken in India?</small></a><a href="../../q/translation-apps/">How do translation apps work?<small>How do apps translate from one language to another?</small></a></div></div><p class="src"><b>Sources:</b> Encyclopaedia Britannica, Speech recognition.; IBM Archives, IBM Shoebox.; Nokia Bell Labs, history of speech research.</p><a class="app" href="../../#s=voice-assistants">Read this in the Kyun app, with quizzes and more</a></main><footer>Kyun is a free encyclopedia for curious kids aged 8 to 13. Real answers, checked facts, no ads.</footer></body></html>
+<main><nav class="crumbs"><a href="../../topics/">Subjects</a> › <a href="../../topics/tech/">Inventions &amp; Tech</a></nav><h1>How does a voice assistant understand you?</h1><p class="hook">When you say &quot;Hey&quot; to a smart speaker, a tiny chip has been listening for that one word all day, ignoring everything else you said.</p><h2>The short answer</h2><p>A voice assistant, like the ones in smart speakers and phones, understands you in a few quick steps. First it listens for its wake word. Then it records what you say and usually sends the sound to powerful computers far away. Those computers turn the sound into text, work out what you want, and send back an answer, which the device speaks aloud.</p><p>All of this takes about a second or two. Each step uses a type of <a href="../../q/ai-what/">artificial intelligence</a> trained on huge amounts of recorded speech and written text.</p><div class="card wow"><h2>Surprising but true</h2><p>In 1952 a machine at Bell Labs in the USA called Audrey could recognise spoken digits from zero to nine, but mostly only from the voice it had been tuned to.</p></div><h2>Step one: the wake word</h2><p>The device&#x27;s <a href="../../q/microphones/">microphones</a> are always listening, but a small chip inside only checks for one thing: the wake word, such as &quot;Alexa&quot; or &quot;Hey Siri&quot;. It keeps a few seconds of sound in a short memory loop, checks it, and lets it vanish.</p><p>When the chip thinks it has heard the word, the device wakes up, its light changes, and it starts paying attention. Sometimes it gets it wrong and wakes up when someone on TV says something that sounds similar.</p><h2>Step two: from sound to words</h2><p><a href="../../q/voice/">Your voice</a> is a pattern of <dfn title="A quick back-and-forth shaking movement.">vibrations</dfn> in the air, called sound waves. A microphone turns them into numbers. The computer slices those numbers into tiny pieces, about a hundredth of a second each, and studies the mix of high and low pitches in each slice.</p><p>A speech model, trained on thousands of hours of people talking, works out which speech sounds those slices probably are, and which words they probably make. It also uses context. If you say &quot;play some music by&quot;, it expects a singer&#x27;s name next, not a vegetable.</p><div class="card list"><a href="../../q/ears-hear/">How do your ears hear?<small>The three smallest bones in your body sit inside each ear, passing sound along like a relay team.</small></a></div><h2>Step three: working out what you mean</h2><p>Turning sound into words is only half the job. &quot;What&#x27;s the weather like?&quot; and &quot;Will I need an umbrella?&quot; use different words but mean almost the same thing. A second program, trained to understand language, sorts your request into a type, such as weather, music or timer, and picks out details like a place or a time.</p><p>Then the assistant does the job: it looks up the forecast, starts a song or sets the timer. Finally, a text-to-speech program turns the answer into a natural-sounding voice.</p><h2>From 16 words to millions</h2><p>Early machines were very limited. Bell Labs&#x27; Audrey, in 1952, recognised spoken numbers. IBM&#x27;s Shoebox, shown at the 1962 World&#x27;s Fair in <a href="../../q/seattle/">Seattle</a>, understood 16 words, including the digits, and could do simple sums.</p><p>Real progress came when computers got fast enough to learn from huge recordings of speech. Apple added Siri to the iPhone in 2011. Amazon&#x27;s Echo speaker arrived in 2014, and Google&#x27;s Assistant in 2016.</p><h2>Accents, languages and privacy</h2><p>Speech systems learn from the voices they are trained on. If those were mostly American voices, they may struggle with Scottish, Tamil or Texan accents. Indians often mix Hindi and English in one sentence, and companies have had to train special models to cope. With <a href="../../q/languages-india/">India&#x27;s many languages</a>, there is still a long way to go.</p><p>Voice assistants are a big help for people who cannot see well or cannot use their hands easily. But they also raise questions about <a href="../../q/privacy/">privacy</a>. Recordings are often stored, and in 2019 several companies admitted that human workers had listened to some clips to improve accuracy. Most now let users review and delete their recordings.</p><div class="card"><h2>Quick facts</h2><dl class="facts"><dt>Early speech machine</dt><dd>Audrey, Bell Labs, 1952</dd><dt>IBM Shoebox</dt><dd>understood 16 spoken words, 1962</dd><dt>Siri launched</dt><dd>2011, on the iPhone 4S</dd><dt>Main steps</dt><dd>wake word, speech to text, meaning, action, spoken reply</dd><dt>Hard parts</dt><dd>accents, background noise, mixing languages</dd></dl></div><div class="card"><h2>Myth or fact?</h2><p><b>Myth:</b> Voice assistants understand language the way people do.</p><p><b>Truth:</b> They match sound patterns to likely words, then match words to likely requests, using statistics learned from huge amounts of examples. They can be very good at this, but they don&#x27;t share our experience of the world, which is why odd mistakes happen.</p></div><div class="card"><h2>Try this</h2><p>Say the same sentence to a voice assistant or a phone&#x27;s voice typing in three ways, quickly, slowly and with a strong accent or a mix of Hindi and English. Write down what it typed each time. Look at which words it got wrong and think about why.</p></div><div class="card"><h2>Keep exploring</h2><div class="list"><a href="../../q/sound-travel/">How does sound get from a drum to your ear?<small>How does sound travel through the air?</small></a><a href="../../q/ears-hear/">How do your ears hear?<small>How do your ears turn sound into signals?</small></a><a href="../../q/ai-what/">What is artificial intelligence?<small>What is artificial intelligence, really?</small></a><a href="../../q/chatbots/">How do chatbots write answers?<small>How do chatbots write their answers?</small></a><a href="../../q/accessibility-tech/">How does technology help people with disabilities?<small>How does technology help people with disabilities?</small></a><a href="../../q/privacy/">Why does privacy matter?<small>Who gets to hear what you say at home?</small></a><a href="../../q/languages-india/">How many languages does India speak?<small>How many languages are spoken in India?</small></a><a href="../../q/translation-apps/">How do translation apps work?<small>How do apps translate from one language to another?</small></a></div></div><p class="src"><b>Sources:</b> Encyclopaedia Britannica, Speech recognition.; IBM Archives, IBM Shoebox.; Nokia Bell Labs, history of speech research.</p><a class="app" href="../../#s=voice-assistants">Read this in the Kyun app, with quizzes and more</a></main><footer>Kyun is a free encyclopedia for curious kids aged 8 to 13. Real answers, checked facts, no ads.</footer><script>/* G2 corners where CSS corner-shape is missing (Safari, Firefox).
+   Chromium draws them natively from the @supports companions that tools/g2_corners.py adds to style.css.
+   Same rule here: a corner between 8px and 60px becomes a squircle (superellipse, exponent 4) of twice
+   that radius, which meets the edge with zero curvature, drawn with clip-path. clip-path also cuts the
+   element's box-shadow, so in these browsers G2 cards lose their (faint) shadow; there is no clean way
+   to keep both. */
+(function () {
+  var C = window.CSS;
+  if (!C || !C.supports || C.supports('corner-shape', 'squircle')) return;
+  if (!C.supports('clip-path', 'path("M0 0H1V1Z")')) return;
+  if (!window.ResizeObserver || !window.MutationObserver) return;
+
+  var MIN = 8, MAX = 60, STEPS = 24;
+  var STATE = /:(hover|active|focus|focus-visible|focus-within|visited|checked|disabled)\b/g;
+
+  function px(v) {
+    if (!v || v.indexOf('%') >= 0) return NaN;
+    return parseFloat(v);
+  }
+
+  function ruleQualifies(v) {
+    if (!v) return false;
+    if (/var\(|calc\(/.test(v)) return true;
+    var parts = v.split('/')[0].trim().split(/\s+/);
+    for (var i = 0; i < parts.length; i++) {
+      var n = px(parts[i]);
+      if (n >= MIN && n <= MAX) return true;
+    }
+    return false;
+  }
+
+  // Selectors of every rule that sets a qualifying radius (media rules included, corner-shape companions skipped).
+  function collect(rules, out) {
+    for (var i = 0; i < rules.length; i++) {
+      var r = rules[i];
+      if (r.conditionText && r.conditionText.indexOf('corner-shape') >= 0) continue;
+      if (r.cssRules && !r.selectorText) { collect(r.cssRules, out); continue; }
+      if (!r.selectorText || !r.style) continue;
+      var s = r.style;
+      if (!ruleQualifies(s.borderRadius || s.borderTopLeftRadius || s.borderTopRightRadius ||
+                         s.borderBottomRightRadius || s.borderBottomLeftRadius)) continue;
+      r.selectorText.split(',').forEach(function (p) {
+        p = p.trim();
+        if (!p || p.indexOf('::') >= 0 || /:(before|after)\b/.test(p)) return;
+        p = p.replace(STATE, '').trim();
+        if (!p) return;
+        try { document.querySelector(p); out.push(p); } catch (e) {}
+      });
+    }
+  }
+
+  var sels = [];
+  for (var i = 0; i < document.styleSheets.length; i++) {
+    try { collect(document.styleSheets[i].cssRules, sels); } catch (e) {}
+  }
+  if (!sels.length) return;
+  var SEL = sels.filter(function (s, i) { return sels.indexOf(s) === i; }).join(',');
+
+  function f2(n) { return Math.round(n * 100) / 100; }
+
+  // Full outline: straight edges joined by superellipse (exponent 4) corners of radius R[i].
+  function outline(R, w, h) {
+    var pts = [];
+    function corner(cx, cy, sx, sy, r, from) {
+      // from = 0: start on the vertical edge, end on the horizontal one; 1: the reverse.
+      for (var k = 0; k <= STEPS; k++) {
+        var t = ((from ? STEPS - k : k) / STEPS) * Math.PI / 2;
+        var a = r * Math.sqrt(Math.cos(t)), b = r * Math.sqrt(Math.sin(t));
+        pts.push([cx + sx * (r - a), cy + sy * (r - b)]);
+      }
+    }
+    corner(0, 0, 1, 1, R[0], 0);          // top-left: (0,R) -> (R,0)
+    corner(w, 0, -1, 1, R[1], 1);         // top-right: (w-R,0) -> (w,R)
+    corner(w, h, -1, -1, R[2], 0);        // bottom-right: (w,h-R) -> (w-R,h)
+    corner(0, h, 1, -1, R[3], 1);         // bottom-left: (R,h) -> (0,h-R)
+    return 'M' + pts.map(function (p) { return f2(p[0]) + ' ' + f2(p[1]); }).join('L') + 'Z';
+  }
+
+  function measure(el) {
+    var cs = getComputedStyle(el);
+    var r = [cs.borderTopLeftRadius, cs.borderTopRightRadius, cs.borderBottomRightRadius, cs.borderBottomLeftRadius].map(px);
+    var ok = false;
+    for (var i = 0; i < 4; i++) {
+      if (isNaN(r[i]) || r[i] > MAX) return null;
+      if (r[i] >= MIN) ok = true;
+    }
+    var w = el.offsetWidth, h = el.offsetHeight;
+    if (!ok || !w || !h) return null;
+    var R = r.map(function (x) { return 2 * x; });
+    // Scale down overlapping corners the way CSS does.
+    var f = 1, sides = [[R[0] + R[1], w], [R[3] + R[2], w], [R[0] + R[3], h], [R[1] + R[2], h]];
+    sides.forEach(function (s) { if (s[0] > s[1]) f = Math.min(f, s[1] / s[0]); });
+    return { R: R.map(function (x) { return x * f; }), w: w, h: h };
+  }
+
+  function paint(el, m) {
+    var st = el.style;
+    if (!m) return;
+    st.webkitClipPath = st.clipPath = 'path("' + outline(m.R, m.w, m.h) + '")';
+  }
+
+  var done = new WeakSet();
+
+  function run(els) {
+    els.forEach(function (el) { el.style.webkitClipPath = el.style.clipPath = ''; });
+    var ms = els.map(measure);              // read all, then write all: one layout pass
+    els.forEach(function (el, i) { paint(el, ms[i]); });
+  }
+
+  var ro = new ResizeObserver(function (entries) {
+    run(entries.map(function (e) { return e.target; }));
+  });
+
+  function watch(el) { if (!done.has(el)) { done.add(el); ro.observe(el); } }
+
+  var queued = false, full = false, touched = [];
+  function flush() {
+    queued = false;
+    if (full) {
+      full = false;
+      var list = document.querySelectorAll(SEL);
+      for (var i = 0; i < list.length; i++) watch(list[i]);
+    }
+    // A class change can change a radius without changing the size: redo those elements now.
+    var again = [];
+    touched.forEach(function (el) {
+      if (done.has(el)) again.push(el);
+      else if (el.matches && el.matches(SEL)) watch(el);
+    });
+    touched = [];
+    if (again.length) run(again);
+  }
+  function queue() { if (!queued) { queued = true; requestAnimationFrame(flush); } }
+
+  new MutationObserver(function (muts) {
+    for (var i = 0; i < muts.length; i++) {
+      if (muts[i].type === 'childList') full = true;
+      else if (touched.indexOf(muts[i].target) < 0) touched.push(muts[i].target);
+    }
+    queue();
+  }).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
+  full = true;
+  queue();
+})();
+</script></body></html>

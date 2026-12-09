@@ -6,14 +6,163 @@
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "What is pi?", "description": "Pi is the number you get when you divide the distance around a circle, its circumference, by the distance across it, its diameter. It does not matter how…", "inLanguage": "en", "url": "https://impulkit.github.io/Playground/kyun/q/pi/", "mainEntityOfPage": "https://impulkit.github.io/Playground/kyun/q/pi/", "isAccessibleForFree": true, "educationalLevel": "Ages 8 to 13", "learningResourceType": "Explainer", "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "about": "Numbers & Patterns", "image": "https://impulkit.github.io/Playground/kyun/og/numbers.jpg", "author": {"@type": "Organization", "name": "Kyun", "url": "https://impulkit.github.io/Playground/kyun/"}, "publisher": {"@type": "Organization", "name": "Kyun", "url": "https://impulkit.github.io/Playground/kyun/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Subjects", "item": "https://impulkit.github.io/Playground/kyun/topics/"}, {"@type": "ListItem", "position": 2, "name": "Numbers & Patterns", "item": "https://impulkit.github.io/Playground/kyun/topics/numbers/"}, {"@type": "ListItem", "position": 3, "name": "What is pi?", "item": "https://impulkit.github.io/Playground/kyun/q/pi/"}]}]</script><style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;font:18px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;color:#1c1c1e;background:#f2f2f7}
 a{color:#e8590c}header{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;background:rgba(242,242,247,.86);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border-bottom:.5px solid #d1d1d6}
 .brand{display:flex;align-items:center;gap:8px;color:#1c1c1e;text-decoration:none;font-weight:800;font-size:20px}.logo{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;color:#fff;background:linear-gradient(145deg,#ffb340,#ff5f1f);font-size:18px}
-.cta{background:#ff7a1a;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:9px 16px;border-radius:99px;white-space:nowrap}main{max-width:700px;margin:0 auto;padding:16px 16px 60px}
+/*g2*/@supports (corner-shape: squircle) { .logo { corner-shape: squircle; border-radius: 16px; } }/*/g2*/
+.cta{background:#ff7a1a;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:9px 16px;border-radius:99px;white-space:nowrap}
+/*g2*/@supports (corner-shape: squircle) { .cta { corner-shape: round; } }/*/g2*/main{max-width:700px;margin:0 auto;padding:16px 16px 60px}
 nav.crumbs{font-size:14px;color:#6e6e73;margin:6px 0 10px}nav.crumbs a{color:#6e6e73}h1{font-size:clamp(30px,7vw,42px);line-height:1.12;letter-spacing:-.02em;margin:4px 0 12px}
 .hook{font-size:20px;color:#3a3a3c;margin:0 0 18px}h2{font-size:24px;line-height:1.2;margin:34px 0 8px;letter-spacing:-.01em}.card{background:#fff;border-radius:16px;padding:16px 18px;margin:22px 0}
+/*g2*/@supports (corner-shape: squircle) { .card { corner-shape: squircle; border-radius: 32px; } }/*/g2*/
 .card h2{margin-top:0;font-size:20px}.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0}.facts dt{color:#6e6e73}.facts dd{margin:0;font-weight:600}
 dfn{font-style:normal;text-decoration:underline dotted #e8590c 2px;text-underline-offset:3px;cursor:help}.wow{border-left:4px solid #ff7a1a}.list a{display:block;padding:10px 0;border-bottom:.5px solid #e5e5ea;text-decoration:none;color:#1c1c1e;font-weight:600}
 .list a small{display:block;color:#6e6e73;font-weight:400;font-size:15px}.app{display:block;text-align:center;margin:34px 0 0;background:#ff7a1a;color:#fff;text-decoration:none;font-weight:700;padding:15px;border-radius:14px;font-size:18px}
+/*g2*/@supports (corner-shape: squircle) { .app { corner-shape: squircle; border-radius: 28px; } }/*/g2*/
 .src{font-size:14px;color:#6e6e73}footer{max-width:700px;margin:0 auto;padding:0 16px 40px;color:#8e8e93;font-size:14px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
-.grid a{background:#fff;border-radius:14px;padding:14px;text-decoration:none;color:#1c1c1e;font-weight:700}.grid a small{display:block;color:#6e6e73;font-weight:400;font-size:14px;margin-top:4px}
+.grid a{background:#fff;border-radius:14px;padding:14px;text-decoration:none;color:#1c1c1e;font-weight:700}
+/*g2*/@supports (corner-shape: squircle) { .grid a { corner-shape: squircle; border-radius: 28px; } }/*/g2*/.grid a small{display:block;color:#6e6e73;font-weight:400;font-size:14px;margin-top:4px}
 @media(prefers-color-scheme:dark){body{background:#000;color:#f2f2f7}header{background:rgba(0,0,0,.8);border-color:#38383a}.brand,.list a,.grid a{color:#f2f2f7}.card,.grid a{background:#1c1c1e}.hook{color:#d1d1d6}.list a{border-color:#38383a}}</style></head><body>
 <header><a class="brand" href="../../topics/"><span class="logo">?</span>Kyun</a><a class="cta" href="../../#s=pi">Open the app</a></header>
-<main><nav class="crumbs"><a href="../../topics/">Subjects</a> › <a href="../../topics/numbers/">Numbers &amp; Patterns</a></nav><h1>What is pi?</h1><p class="hook">Take any circle, from a one-rupee coin to a Ferris wheel, and its distance around is always a little more than three times its width.</p><h2>The short answer</h2><p>Pi is the number you get when you divide the distance around a circle, its circumference, by the distance across it, its <dfn title="A straight line across a circle through its middle.">diameter</dfn>. It does not matter how big the circle is. The answer is always the same: about 3.14159. Mathematicians write it with the Greek letter π.</p><p>Pi&#x27;s <a href="../../q/decimals/">decimals</a> go on forever and never fall into a repeating pattern. Computers have worked out more than a hundred trillion digits, and no pattern has ever appeared. Pi turns up all over maths and science, wherever <a href="../../q/circles/">circles</a>, spheres, waves or spinning things are involved.</p><div class="card wow"><h2>Surprising but true</h2><p>NASA uses only about 15 decimal places of pi to steer spacecraft across the solar system, because more would make almost no difference.</p></div><h2>Why it is always the same</h2><p>All circles are the same shape. A small circle is just a big circle shrunk down, so the ratio between around and across never changes. Double the width of a circle and you double the distance around it too.</p><p>People noticed long ago that the distance around was a bit more than three times the width. The Bible describes a round tank about three times as far around as across. Ancient Egyptian and Babylonian scribes used values close to 3.16 and 3.125. Close enough for building, but not quite right.</p><h2>Trapping pi</h2><p>Around 250 BCE, the Greek mathematician Archimedes, who lived in Syracuse on the island of Sicily, found a clever way to pin pi down. He drew shapes with straight sides inside and outside a circle. The circle had to be bigger than the inner shape and smaller than the outer one. Using shapes with 96 sides, he showed that pi lies between 3 10/71 and 3 1/7, or about 3.1408 and 3.1429. Much of the maths of <a href="../../q/ancient-greece/">ancient Greece</a> worked in this careful way.</p><div class="card list"><a href="../../q/ancient-greece/">What did the ancient Greeks give us?<small>About 2,200 years ago, a Greek scholar worked out the size of the whole Earth using a stick, a shadow and some clever geometry.</small></a></div><h2>Pi in India</h2><p>In 499 CE, the Indian <dfn title="A scientist who studies stars, planets and space.">astronomer</dfn> <a href="../../q/aryabhata/">Aryabhata</a> gave a value for pi that works out to 3.1416. He also described it as approximate, which some historians take as a hint that he knew it could not be written exactly.</p><p>Around 1400, <a href="../../q/madhava/">Madhava of Sangamagrama</a>, a mathematician in <a href="../../q/kerala/">Kerala</a>, found a way to calculate pi using an endless sum of <a href="../../q/fractions/">fractions</a>. Mathematicians in Europe found similar formulas about 250 years later. Much later, in the early 1900s, Srinivasa Ramanujan discovered formulas that produce many correct digits of pi very quickly. Versions of them are still used in record-breaking computer calculations.</p><h2>A number that never ends</h2><p>In 1761, the Swiss mathematician Johann Lambert proved that pi is irrational. That means it can never be written exactly as one whole number divided by another. Its <dfn title="A way of writing parts of a whole using a dot, like 0.5 for a half.">decimals</dfn> go on forever with no repeating pattern. In 1882 it was shown to be even stranger. No simple equation with whole numbers can produce it. That means you cannot construct a square with exactly the same area as a circle using only a ruler and compass.</p><p>The symbol π was first used for this number by the Welsh mathematician William Jones in 1706. It became popular after the great Swiss mathematician Leonhard Euler used it.</p><h2>Pi Day and silly laws</h2><p>In the United States, people write dates month first, so 14 March is 3/14. Many schools celebrate it as <a href="../../q/maths-pi-day/">Pi Day</a>, often by eating pie. It is also <a href="../../q/einstein/">Albert Einstein</a>&#x27;s birthday.</p><p>In 1897 a bill in Indiana tried to set a wrong value for pi by law, after a local doctor claimed he had solved an ancient circle puzzle. It passed one part of the <a href="../../q/governors-states/">state government</a> before a visiting mathematics professor helped stop it. The value of pi, like all of maths, cannot be decided by voting.</p><div class="card"><h2>Quick facts</h2><dl class="facts"><dt>Value</dt><dd>about 3.14159</dd><dt>Type</dt><dd>irrational, its decimals never end or repeat</dd><dt>Archimedes&#x27; estimate</dt><dd>between 3 10/71 and 3 1/7, around 250 BCE</dd><dt>Aryabhata&#x27;s value</dt><dd>3.1416, in 499 CE</dd><dt>Symbol π first used for it</dt><dd>1706, by William Jones</dd><dt>Pi Day</dt><dd>14 March (written 3/14 in the USA)</dd></dl></div><div class="card"><h2>Myth or fact?</h2><p><b>Myth:</b> Pi is exactly 22/7.</p><p><b>Truth:</b> 22/7 is 3.142857..., a handy approximation that is correct to two decimal places. Pi is 3.14159... and cannot be written exactly as any fraction. Archimedes showed over 2,000 years ago that 22/7 is slightly too big.</p></div><div class="card"><h2>Try this</h2><p>Find five round things, like a plate, a bangle, a jar lid and a bucket. Wrap a piece of string around each one, then measure the string with a ruler. Measure the width across the middle too. Divide the distance around by the width, using a calculator if you like. Your answers should all be close to 3.1.</p></div><div class="card"><h2>Keep exploring</h2><div class="list"><a href="../../q/circles/">Why are wheels round?<small>Why are wheels and plates round?</small></a><a href="../../q/aryabhata/">Who was Aryabhata?<small>Who was Aryabhata?</small></a><a href="../../q/infinity/">What is infinity?<small>Can a number go on forever?</small></a><a href="../../q/kerala/">What makes Kerala unique?<small>How did Kerala become a home for great mathematicians?</small></a><a href="../../q/ancient-greece/">What did the ancient Greeks give us?<small>What did the ancient Greeks give the world?</small></a><a href="../../q/ramanujan/">Who was Srinivasa Ramanujan?<small>Whose formulas for pi do computers still use?</small></a><a href="../../q/calculators/">How does a calculator do sums?<small>How does a calculator do sums so fast?</small></a></div></div><p class="src"><b>Sources:</b> NASA Jet Propulsion Laboratory (2016), &quot;How Many Decimals of Pi Do We Really Need?&quot;; Plofker K. (2009) Mathematics in India. Princeton University Press.; Britannica, &quot;Pi&quot;.</p><a class="app" href="../../#s=pi">Read this in the Kyun app, with quizzes and more</a></main><footer>Kyun is a free encyclopedia for curious kids aged 8 to 13. Real answers, checked facts, no ads.</footer></body></html>
+<main><nav class="crumbs"><a href="../../topics/">Subjects</a> › <a href="../../topics/numbers/">Numbers &amp; Patterns</a></nav><h1>What is pi?</h1><p class="hook">Take any circle, from a one-rupee coin to a Ferris wheel, and its distance around is always a little more than three times its width.</p><h2>The short answer</h2><p>Pi is the number you get when you divide the distance around a circle, its circumference, by the distance across it, its <dfn title="A straight line across a circle through its middle.">diameter</dfn>. It does not matter how big the circle is. The answer is always the same: about 3.14159. Mathematicians write it with the Greek letter π.</p><p>Pi&#x27;s <a href="../../q/decimals/">decimals</a> go on forever and never fall into a repeating pattern. Computers have worked out more than a hundred trillion digits, and no pattern has ever appeared. Pi turns up all over maths and science, wherever <a href="../../q/circles/">circles</a>, spheres, waves or spinning things are involved.</p><div class="card wow"><h2>Surprising but true</h2><p>NASA uses only about 15 decimal places of pi to steer spacecraft across the solar system, because more would make almost no difference.</p></div><h2>Why it is always the same</h2><p>All circles are the same shape. A small circle is just a big circle shrunk down, so the ratio between around and across never changes. Double the width of a circle and you double the distance around it too.</p><p>People noticed long ago that the distance around was a bit more than three times the width. The Bible describes a round tank about three times as far around as across. Ancient Egyptian and Babylonian scribes used values close to 3.16 and 3.125. Close enough for building, but not quite right.</p><h2>Trapping pi</h2><p>Around 250 BCE, the Greek mathematician Archimedes, who lived in Syracuse on the island of Sicily, found a clever way to pin pi down. He drew shapes with straight sides inside and outside a circle. The circle had to be bigger than the inner shape and smaller than the outer one. Using shapes with 96 sides, he showed that pi lies between 3 10/71 and 3 1/7, or about 3.1408 and 3.1429. Much of the maths of <a href="../../q/ancient-greece/">ancient Greece</a> worked in this careful way.</p><div class="card list"><a href="../../q/ancient-greece/">What did the ancient Greeks give us?<small>About 2,200 years ago, a Greek scholar worked out the size of the whole Earth using a stick, a shadow and some clever geometry.</small></a></div><h2>Pi in India</h2><p>In 499 CE, the Indian <dfn title="A scientist who studies stars, planets and space.">astronomer</dfn> <a href="../../q/aryabhata/">Aryabhata</a> gave a value for pi that works out to 3.1416. He also described it as approximate, which some historians take as a hint that he knew it could not be written exactly.</p><p>Around 1400, <a href="../../q/madhava/">Madhava of Sangamagrama</a>, a mathematician in <a href="../../q/kerala/">Kerala</a>, found a way to calculate pi using an endless sum of <a href="../../q/fractions/">fractions</a>. Mathematicians in Europe found similar formulas about 250 years later. Much later, in the early 1900s, Srinivasa Ramanujan discovered formulas that produce many correct digits of pi very quickly. Versions of them are still used in record-breaking computer calculations.</p><h2>A number that never ends</h2><p>In 1761, the Swiss mathematician Johann Lambert proved that pi is irrational. That means it can never be written exactly as one whole number divided by another. Its <dfn title="A way of writing parts of a whole using a dot, like 0.5 for a half.">decimals</dfn> go on forever with no repeating pattern. In 1882 it was shown to be even stranger. No simple equation with whole numbers can produce it. That means you cannot construct a square with exactly the same area as a circle using only a ruler and compass.</p><p>The symbol π was first used for this number by the Welsh mathematician William Jones in 1706. It became popular after the great Swiss mathematician Leonhard Euler used it.</p><h2>Pi Day and silly laws</h2><p>In the United States, people write dates month first, so 14 March is 3/14. Many schools celebrate it as <a href="../../q/maths-pi-day/">Pi Day</a>, often by eating pie. It is also <a href="../../q/einstein/">Albert Einstein</a>&#x27;s birthday.</p><p>In 1897 a bill in Indiana tried to set a wrong value for pi by law, after a local doctor claimed he had solved an ancient circle puzzle. It passed one part of the <a href="../../q/governors-states/">state government</a> before a visiting mathematics professor helped stop it. The value of pi, like all of maths, cannot be decided by voting.</p><div class="card"><h2>Quick facts</h2><dl class="facts"><dt>Value</dt><dd>about 3.14159</dd><dt>Type</dt><dd>irrational, its decimals never end or repeat</dd><dt>Archimedes&#x27; estimate</dt><dd>between 3 10/71 and 3 1/7, around 250 BCE</dd><dt>Aryabhata&#x27;s value</dt><dd>3.1416, in 499 CE</dd><dt>Symbol π first used for it</dt><dd>1706, by William Jones</dd><dt>Pi Day</dt><dd>14 March (written 3/14 in the USA)</dd></dl></div><div class="card"><h2>Myth or fact?</h2><p><b>Myth:</b> Pi is exactly 22/7.</p><p><b>Truth:</b> 22/7 is 3.142857..., a handy approximation that is correct to two decimal places. Pi is 3.14159... and cannot be written exactly as any fraction. Archimedes showed over 2,000 years ago that 22/7 is slightly too big.</p></div><div class="card"><h2>Try this</h2><p>Find five round things, like a plate, a bangle, a jar lid and a bucket. Wrap a piece of string around each one, then measure the string with a ruler. Measure the width across the middle too. Divide the distance around by the width, using a calculator if you like. Your answers should all be close to 3.1.</p></div><div class="card"><h2>Keep exploring</h2><div class="list"><a href="../../q/circles/">Why are wheels round?<small>Why are wheels and plates round?</small></a><a href="../../q/aryabhata/">Who was Aryabhata?<small>Who was Aryabhata?</small></a><a href="../../q/infinity/">What is infinity?<small>Can a number go on forever?</small></a><a href="../../q/kerala/">What makes Kerala unique?<small>How did Kerala become a home for great mathematicians?</small></a><a href="../../q/ancient-greece/">What did the ancient Greeks give us?<small>What did the ancient Greeks give the world?</small></a><a href="../../q/ramanujan/">Who was Srinivasa Ramanujan?<small>Whose formulas for pi do computers still use?</small></a><a href="../../q/calculators/">How does a calculator do sums?<small>How does a calculator do sums so fast?</small></a></div></div><p class="src"><b>Sources:</b> NASA Jet Propulsion Laboratory (2016), &quot;How Many Decimals of Pi Do We Really Need?&quot;; Plofker K. (2009) Mathematics in India. Princeton University Press.; Britannica, &quot;Pi&quot;.</p><a class="app" href="../../#s=pi">Read this in the Kyun app, with quizzes and more</a></main><footer>Kyun is a free encyclopedia for curious kids aged 8 to 13. Real answers, checked facts, no ads.</footer><script>/* G2 corners where CSS corner-shape is missing (Safari, Firefox).
+   Chromium draws them natively from the @supports companions that tools/g2_corners.py adds to style.css.
+   Same rule here: a corner between 8px and 60px becomes a squircle (superellipse, exponent 4) of twice
+   that radius, which meets the edge with zero curvature, drawn with clip-path. clip-path also cuts the
+   element's box-shadow, so in these browsers G2 cards lose their (faint) shadow; there is no clean way
+   to keep both. */
+(function () {
+  var C = window.CSS;
+  if (!C || !C.supports || C.supports('corner-shape', 'squircle')) return;
+  if (!C.supports('clip-path', 'path("M0 0H1V1Z")')) return;
+  if (!window.ResizeObserver || !window.MutationObserver) return;
+
+  var MIN = 8, MAX = 60, STEPS = 24;
+  var STATE = /:(hover|active|focus|focus-visible|focus-within|visited|checked|disabled)\b/g;
+
+  function px(v) {
+    if (!v || v.indexOf('%') >= 0) return NaN;
+    return parseFloat(v);
+  }
+
+  function ruleQualifies(v) {
+    if (!v) return false;
+    if (/var\(|calc\(/.test(v)) return true;
+    var parts = v.split('/')[0].trim().split(/\s+/);
+    for (var i = 0; i < parts.length; i++) {
+      var n = px(parts[i]);
+      if (n >= MIN && n <= MAX) return true;
+    }
+    return false;
+  }
+
+  // Selectors of every rule that sets a qualifying radius (media rules included, corner-shape companions skipped).
+  function collect(rules, out) {
+    for (var i = 0; i < rules.length; i++) {
+      var r = rules[i];
+      if (r.conditionText && r.conditionText.indexOf('corner-shape') >= 0) continue;
+      if (r.cssRules && !r.selectorText) { collect(r.cssRules, out); continue; }
+      if (!r.selectorText || !r.style) continue;
+      var s = r.style;
+      if (!ruleQualifies(s.borderRadius || s.borderTopLeftRadius || s.borderTopRightRadius ||
+                         s.borderBottomRightRadius || s.borderBottomLeftRadius)) continue;
+      r.selectorText.split(',').forEach(function (p) {
+        p = p.trim();
+        if (!p || p.indexOf('::') >= 0 || /:(before|after)\b/.test(p)) return;
+        p = p.replace(STATE, '').trim();
+        if (!p) return;
+        try { document.querySelector(p); out.push(p); } catch (e) {}
+      });
+    }
+  }
+
+  var sels = [];
+  for (var i = 0; i < document.styleSheets.length; i++) {
+    try { collect(document.styleSheets[i].cssRules, sels); } catch (e) {}
+  }
+  if (!sels.length) return;
+  var SEL = sels.filter(function (s, i) { return sels.indexOf(s) === i; }).join(',');
+
+  function f2(n) { return Math.round(n * 100) / 100; }
+
+  // Full outline: straight edges joined by superellipse (exponent 4) corners of radius R[i].
+  function outline(R, w, h) {
+    var pts = [];
+    function corner(cx, cy, sx, sy, r, from) {
+      // from = 0: start on the vertical edge, end on the horizontal one; 1: the reverse.
+      for (var k = 0; k <= STEPS; k++) {
+        var t = ((from ? STEPS - k : k) / STEPS) * Math.PI / 2;
+        var a = r * Math.sqrt(Math.cos(t)), b = r * Math.sqrt(Math.sin(t));
+        pts.push([cx + sx * (r - a), cy + sy * (r - b)]);
+      }
+    }
+    corner(0, 0, 1, 1, R[0], 0);          // top-left: (0,R) -> (R,0)
+    corner(w, 0, -1, 1, R[1], 1);         // top-right: (w-R,0) -> (w,R)
+    corner(w, h, -1, -1, R[2], 0);        // bottom-right: (w,h-R) -> (w-R,h)
+    corner(0, h, 1, -1, R[3], 1);         // bottom-left: (R,h) -> (0,h-R)
+    return 'M' + pts.map(function (p) { return f2(p[0]) + ' ' + f2(p[1]); }).join('L') + 'Z';
+  }
+
+  function measure(el) {
+    var cs = getComputedStyle(el);
+    var r = [cs.borderTopLeftRadius, cs.borderTopRightRadius, cs.borderBottomRightRadius, cs.borderBottomLeftRadius].map(px);
+    var ok = false;
+    for (var i = 0; i < 4; i++) {
+      if (isNaN(r[i]) || r[i] > MAX) return null;
+      if (r[i] >= MIN) ok = true;
+    }
+    var w = el.offsetWidth, h = el.offsetHeight;
+    if (!ok || !w || !h) return null;
+    var R = r.map(function (x) { return 2 * x; });
+    // Scale down overlapping corners the way CSS does.
+    var f = 1, sides = [[R[0] + R[1], w], [R[3] + R[2], w], [R[0] + R[3], h], [R[1] + R[2], h]];
+    sides.forEach(function (s) { if (s[0] > s[1]) f = Math.min(f, s[1] / s[0]); });
+    return { R: R.map(function (x) { return x * f; }), w: w, h: h };
+  }
+
+  function paint(el, m) {
+    var st = el.style;
+    if (!m) return;
+    st.webkitClipPath = st.clipPath = 'path("' + outline(m.R, m.w, m.h) + '")';
+  }
+
+  var done = new WeakSet();
+
+  function run(els) {
+    els.forEach(function (el) { el.style.webkitClipPath = el.style.clipPath = ''; });
+    var ms = els.map(measure);              // read all, then write all: one layout pass
+    els.forEach(function (el, i) { paint(el, ms[i]); });
+  }
+
+  var ro = new ResizeObserver(function (entries) {
+    run(entries.map(function (e) { return e.target; }));
+  });
+
+  function watch(el) { if (!done.has(el)) { done.add(el); ro.observe(el); } }
+
+  var queued = false, full = false, touched = [];
+  function flush() {
+    queued = false;
+    if (full) {
+      full = false;
+      var list = document.querySelectorAll(SEL);
+      for (var i = 0; i < list.length; i++) watch(list[i]);
+    }
+    // A class change can change a radius without changing the size: redo those elements now.
+    var again = [];
+    touched.forEach(function (el) {
+      if (done.has(el)) again.push(el);
+      else if (el.matches && el.matches(SEL)) watch(el);
+    });
+    touched = [];
+    if (again.length) run(again);
+  }
+  function queue() { if (!queued) { queued = true; requestAnimationFrame(flush); } }
+
+  new MutationObserver(function (muts) {
+    for (var i = 0; i < muts.length; i++) {
+      if (muts[i].type === 'childList') full = true;
+      else if (touched.indexOf(muts[i].target) < 0) touched.push(muts[i].target);
+    }
+    queue();
+  }).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
+  full = true;
+  queue();
+})();
+</script></body></html>
