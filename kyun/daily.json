@@ -3,6 +3,15 @@
  "site": "https://impulkit.github.io/Playground/kyun/",
  "items": [
   {
+   "id": "nipah-virus",
+   "date": "2026-12-10",
+   "title": "Why is the Nipah virus so dangerous?",
+   "headline": "Telangana worked to contain a Nipah virus outbreak in Jagtial and Karimnagar",
+   "news": "In early December 2026, Telangana worked to contain an outbreak of the Nipah virus centred on Jagtial district, with cases also in neighbouring Karimnagar. Health teams traced more than 450 contacts in Jagtial alone, and the state's 9 December bulletin said about 400 people were in home quarantine and about 300 in hospital isolation. The Union Health Ministry sent outbreak response teams, and a mobile high-safety laboratory from the National Institute of Virology, Pune, was set up near Hyderabad to speed up testing. Officials said the illness may be linked to palm toddy that fruit bats had contaminated, and Jagtial and Karimnagar stopped toddy sales for a week while investigations went on. The 9 December state bulletin listed six people who had tested positive, five of whom had died. It also listed two deaths in Jagtial that were suspected but not confirmed, and news reports gave differing totals. This entry explains what the Nipah virus is, how it spreads and why doctors take it so seriously.",
+   "hook": "A sip of sweet palm sap, a fruit a bat has nibbled, a sick relative's bedside. Nipah is rare, but it can reach the brain within days.",
+   "url": "https://impulkit.github.io/Playground/kyun/#s=nipah-virus"
+  },
+  {
    "id": "indian-seafarers",
    "date": "2026-12-09",
    "title": "Why are so many sailors Indian?",
@@ -118,15 +127,6 @@
    "news": "On Thursday 26 November 2026, Constitution Day, Supreme Court Justices J.B. Pardiwala and K. Vinod Chandran ordered the food regulator FSSAI to require front-of-pack warnings on packaged foods high in fat, sugar or salt, in a case brought by the health group 3S and Our Health Society. Each warning must be a separate hexagon reading \"High Fat\", \"High Sugar\" or \"High Salt\", covering at least about 4 to 5% of the front of the pack. The limits must count total sugars and saturated fat, rest on evidence and be \"neither too low nor too high\", and FSSAI must draw up a full list of exempt foods with reasons. FSSAI has about four months to draw up the rules, with 60 days for public comments, and companies then get 365 days to change their packets. ThePrint reported the court as saying that a consumer in India is entitled to \"no less protection, and no less information\" than one in the United States or the United Kingdom. This entry explains how warning labels work and why countries argue about them.",
    "hook": "In Chile, a small black stop sign on snack packets changed what went inside the packets, as well as what people bought.",
    "url": "https://impulkit.github.io/Playground/kyun/#s=food-warning-labels"
-  },
-  {
-   "id": "overcapacity",
-   "date": "2026-11-26",
-   "title": "Can a country make too much?",
-   "headline": "The US proposed tariffs of up to 25% on Indian goods over \"excess capacity\"",
-   "news": "On 25 November 2026, the office of the US Trade Representative announced the results of investigations it began in March 2026. It said 14 of the 16 economies it had looked at, including India, China, the European Union and Japan, have practices that create \"structural excess capacity\" in manufacturing, naming sectors such as steel, solar and medicines for India. It proposed an extra tariff of up to 25% on most Indian goods, which would be lowered to 17% if India signs a trade deal with the US. This is only a proposal, with written comments due by 5 January 2027 and public hearings from 25 January 2027. India's Department of Commerce said India \"does not have structural excess capacity in any sector\", that the notice was under examination, and that trade concerns should be settled in the trade deal it is negotiating with the US. This entry explains what overcapacity means and why countries argue over it.",
-   "hook": "When a market is flooded with mangoes, prices crash and some farmers lose money. The same thing can happen with steel, solar panels and cars, but across the whole world.",
-   "url": "https://impulkit.github.io/Playground/kyun/#s=overcapacity"
   }
  ]
 }
