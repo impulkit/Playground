@@ -1,0 +1,10 @@
+sky|sky-turbulence
+sky|sky-autopilot
+sky|sky-concorde
+sky|sky-jumbo-jet
+sky|sky-bird-strike
+sky|sky-lightning-plane
+sky|sky-plane-windows
+sky|sky-ears-pop
+sky|sky-sarus-crane
+sky|sky-great-indian-bustard

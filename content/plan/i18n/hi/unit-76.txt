@@ -1,0 +1,10 @@
+sky|sky-albatross
+sky|sky-biggest-flyers
+sky|sky-feathers
+sky|sky-moulting
+sky|sky-v-formation
+sky|sky-bird-sleep
+sky|sky-hollow-bones
+sky|sky-bird-uv-vision
+sky|sky-bird-magnetic-sense
+sky|sky-black-box

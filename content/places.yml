@@ -1884,3 +1884,20 @@
 - {name: Redding, lat: 40.59, lon: -122.39, note: Carr Fire tornado struck nearby in 2018, article: earth-fire-tornado}
 - {name: Lake Maracaibo, lat: 9.8, lon: -71.55, note: The place with the most lightning on Earth, article: earth-lightning-capital}
 - {name: Gulmarg, lat: 34.05, lon: 74.38, note: Ski resort that depends on western disturbance snow, article: earth-western-disturbance, india: true}
+- {name: Midway Atoll, lat: 28.21, lon: -177.38, note: Home of Wisdom the Laysan albatross, article: sky-albatross}
+- {name: Bird Island (South Georgia), lat: -54.01, lon: -38.05, note: Grey-headed albatross study colony, article: sky-albatross}
+- {name: Desert National Park, lat: 26.75, lon: 70.6, note: Last stronghold of the great Indian bustard, article: sky-biggest-flyers, india: true}
+- {name: Charleston International Airport, lat: 32.9, lon: -80.04, note: Where Pelagornis sandersi was dug up, article: sky-biggest-flyers}
+- {name: Khichan, lat: 27.13, lon: 72.42, note: Village where thousands of demoiselle cranes are fed each winter, article: sky-v-formation, india: true}
+- {name: Galápagos Islands, lat: -0.95, lon: -90.97, note: Frigatebirds recorded sleeping in flight, article: sky-bird-sleep}
+- {name: Oldenburg, lat: 53.14, lon: 8.21, note: Robins here lost their compass in city radio noise, article: sky-bird-magnetic-sense}
+- {name: Frankfurt, lat: 50.11, lon: 8.68, note: Robin magnetic compass first shown here, article: sky-bird-magnetic-sense}
+- {name: Fishermans Bend (Melbourne), lat: -37.83, lon: 144.92, note: Aeronautical Research Laboratories where the flight recorder was invented, article: sky-black-box}
+- {name: Hudson River landing site, lat: 40.769, lon: -74.004, note: Where flight 1549 landed on the water in 2009, article: sky-bird-strike}
+- {name: Everett factory, lat: 47.922, lon: -122.272, note: Where all 1, article: sky-jumbo-jet}
+- {name: Gonesse, lat: 48.987, lon: 2.449, note: Near where Air France flight 4590 crashed in 2000, article: sky-concorde}
+- {name: Elkton, lat: 39.607, lon: -75.833, note: Near where Pan Am flight 214 crashed after a lightning strike, article: sky-lightning-plane}
+- {name: Elba, lat: 42.78, lon: 10.28, note: Comet G-ALYP broke up near this island in 1954, article: sky-plane-windows}
+- {name: Etawah, lat: 26.78, lon: 79.02, note: One of the best districts for sarus cranes, article: sky-sarus-crane, india: true}
+- {name: Desert National Park, lat: 26.73, lon: 70.62, note: Last stronghold of the great Indian bustard and site of the first release of captive-bred birds (2026), article: sky-great-indian-bustard, india: true}
+- {name: Ramdevra, lat: 27.01, lon: 71.92, note: Second great Indian bustard breeding centre, article: sky-great-indian-bustard, india: true}

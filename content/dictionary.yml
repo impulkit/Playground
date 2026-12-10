@@ -934,6 +934,11 @@
   meaning: The study of right and wrong, and of how people should treat each other.
   icon: ''
   see: philosophy-kids
+- id: eustachian-tube
+  word: Eustachian tube
+  meaning: A thin tube joining the middle ear to the back of the nose. It opens to let air in or out so the pressure on both sides of the eardrum matches.
+  icon: ''
+  see: sky-ears-pop
 - id: evaporation
   word: evaporation
   meaning: When a liquid slowly turns into a gas, like a puddle drying in the sun.
@@ -1523,6 +1528,11 @@
   meaning: An imaginary line on a map running from the North Pole to the South Pole.
   icon: ''
   see: time-zones
+- id: metal-fatigue
+  word: metal fatigue
+  meaning: Slow weakening of metal that is bent or stretched again and again, until tiny cracks grow and it breaks.
+  icon: ''
+  see: sky-plane-windows
 - id: metamorphosis
   word: metamorphosis
   meaning: A big change in an animal's body shape as it grows up, like a caterpillar turning into a butterfly or a tadpole into a frog.
