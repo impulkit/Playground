@@ -5,13 +5,13 @@ short: Rip currents
 subject: ocean
 hook: The calmest-looking gap between the waves can be the most dangerous spot on a beach. It may be a hidden river flowing out to sea.
 certainty: sure
-surprising_fact: A strong rip current can flow at up to about 2.4 m per second, as fast as an Olympic champion sprints, and it can keep going for minutes.
+surprising_fact: A strong rip current can flow at up to about 2.4 m per second, as fast as an Olympic champion swims in a sprint race, and it can keep going for minutes.
 facts:
 - "What it is: a narrow, fast stream of water flowing away from the beach"
 - "Top speed: up to about 2.4 m per second (8 feet per second)"
 - "Does it pull you under? No, it pulls you away from shore"
 - "Escape: don't fight it; float, then swim parallel to the beach"
-- "India: ISRO and INCOIS began working on rip current forecasts in 2024"
+- "India: INCOIS and ISRO announced a rip current alert project in 2024"
 links:
 - to: waves-how
   type: deeper
@@ -78,7 +78,7 @@ Lifeguards in many countries mark safe swimming areas with flags and warn people
 
 Most rips are slow. A strong one can reach about 2.4 m per second, which is about 8 feet a second. The world's fastest swimmers average about that over a 50 m race, with the help of a diving start, and they can keep it up for only about 20 seconds. An ordinary swimmer has no chance of beating that by swimming straight at the beach.
 
-In the USA, the United States Lifesaving Association estimates that rip currents cause more than 80% of the rescues its lifeguards make at surf beaches. That's why American weather offices now include a rip current risk in their beach forecasts, just as they forecast rain.
+In the USA, the United States Lifesaving Association estimates that rip currents cause more than 80% of the rescues made by lifeguards at surf beaches. That's why American weather offices now include a rip current risk in their beach forecasts, just as they forecast rain.
 
 ## Flip, float, follow
 
@@ -94,6 +94,6 @@ If you see someone else in a rip, don't jump in after them. Call a lifeguard or 
 
 India has thousands of kilometres of coastline, and beaches like Marina Beach in Chennai, Puri in Odisha and the beaches of [Goa](goa) draw huge crowds. Drownings in rips are a serious problem, especially during the monsoon, when waves are big and swimming is often banned.
 
-In 2024, India's ocean forecasting centre, INCOIS, and ISRO announced a joint project to watch for rip currents and issue forecasts for beaches. Scientists have used cameras, drones and floating trackers to map how the water moves. The trackers find their position with India's own NavIC navigation [satellites](satellites-help).
+In 2024, India's ocean forecasting centre, INCOIS, and ISRO announced a joint project to watch for rip currents and issue forecasts for beaches. ISRO scientists have already tested video cameras and floating trackers at beaches in Goa and Visakhapatnam to map how the water moves. Some of the trackers found their position with India's own NavIC navigation [satellites](satellites-help).
 
 Surfers, meanwhile, treat rips as a tool. Some paddle into one on purpose and ride the outgoing water like a free conveyor belt out to the big waves, one of the oldest tricks in [surfing](sport-surfing).

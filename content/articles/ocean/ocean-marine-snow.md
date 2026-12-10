@@ -8,7 +8,7 @@ certainty: sure
 surprising_fact: The White Cliffs of Dover in England are made mostly of the tiny shells of algae that drifted down to the floor of an ancient sea, just as marine snow falls today.
 facts:
 - "Made of: dead plankton, droppings, mucus, dust and bits of shell"
-- "Named: by Japanese scientists in the early 1950s"
+- "Named: by Japanese scientists, in 1953"
 - "Flake size: from specks to several centimetres"
 - "Journey to the deep sea floor: often weeks"
 - "Big job: carries carbon from the surface down to the deep ocean"
@@ -39,7 +39,8 @@ links:
   why: How do scientists work out how old a fossil is?
 sources:
 - Woods Hole Oceanographic Institution, Marine Snow and Fecal Pellets (Oceanus magazine).
-- NOAA Ocean Exploration, What is marine snow?
+- NOAA National Ocean Service, What is marine snow?
+- Suzuki N. and Kato K. (1953) Studies on suspended materials: Marine snow in the sea, Part I. Bulletin of the Faculty of Fisheries, Hokkaido University.
 - Carson R. (1951) The Sea Around Us. Oxford University Press.
 interactive:
   t: predict
@@ -66,9 +67,9 @@ For animals in the deep, where no sunlight reaches and no plants can grow, this 
 
 ## Named from a submarine window
 
-Soon after the Second World War, scientists from Hokkaido University in Japan dived in a small submersible called *Kuroshio*. Wherever they shone a searchlight, they saw white flecks dancing in the water like snowflakes. In the early 1950s, they named it "marine snow".
+Soon after the Second World War, scientists from Hokkaido University in Japan dived in a small submersible called *Kuroshio*. Wherever they shone a searchlight, they saw white flecks dancing in the water like snowflakes. In 1953, they named it "marine snow".
 
-They took the idea from the American writer Rachel Carson. In her bestselling 1951 book *The Sea Around Us*, she described a slow, endless snowfall of tiny particles settling onto the sea floor, building up layers over millions of years.
+In their paper, they mentioned the American writer Rachel Carson, who had pictured something similar. In her bestselling 1951 book *The Sea Around Us*, she described a slow, endless snowfall of tiny particles settling onto the sea floor, building up layers over millions of years.
 
 {{story:carbon-cycle}}
 

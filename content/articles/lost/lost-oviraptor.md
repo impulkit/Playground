@@ -6,7 +6,7 @@ subject: lost
 hook: For 70 years, a dinosaur was blamed for stealing eggs. Then a tiny skeleton inside one egg proved it had been guarding its own.
 certainty: mixed
 certainty_note: Scientists are sure that oviraptorids sat on their own nests, so the egg-thief story is wrong. What Oviraptor actually ate is still uncertain, because its toothless beak could have handled many kinds of food.
-surprising_fact: Under the rules for naming animals, the first name sticks, so Oviraptor still means "egg thief" even though it was a caring parent.
+surprising_fact: Under the rules for naming animals, the first name sticks, so Oviraptor still means "egg thief" even though its family turned out to be caring parents.
 facts:
 - "Lived: about 75 million years ago"
 - "Found: Flaming Cliffs, Gobi Desert, Mongolia, in 1923"
@@ -37,14 +37,14 @@ links:
   why: Who gets to name a dinosaur, and can a name be changed?
 - to: lost-therizinosaurus
   type: home
-  why: Which Gobi giant had claws as long as a cricket bat?
+  why: Which Gobi giant had claws longer than your arm?
 sources:
 - Osborn H.F. (1924) Three new Theropoda, Protoceratops zone, central Mongolia. American Museum Novitates.
 - Norell M.A. et al. (1994) A theropod dinosaur embryo and the affinities of the Flaming Cliffs dinosaur eggs. Science.
-- American Museum of Natural History, Fighting Dinosaurs and brooding oviraptorid exhibits.
+- American Museum of Natural History, Ology card An Eggs-traordinary Discovery (the 1993 oviraptorid embryo).
 interactive:
   t: predict
-  prompt: In 1993, scientists found something inside one of the "stolen" eggs. What was it?
+  prompt: In 1993, scientists found something inside an egg of the same kind as the "stolen" ones. What was it?
   options:
   - t: A tiny unhatched skeleton of an Oviraptor relative
     ok: true
@@ -61,7 +61,7 @@ myth:
 
 No. Oviraptor got its name, which means "egg seizer", because its first skeleton was found lying on a nest of eggs in 1923. Scientists thought the eggs belonged to another dinosaur and that Oviraptor had died while raiding them.
 
-Seventy years later, a tiny unhatched skeleton was found inside one of those eggs. It was an oviraptorid, the family that Oviraptor belongs to. Other skeletons were found sitting on nests with their arms spread over the eggs, just as birds do. The "thief" was really a parent keeping its eggs warm and safe.
+Seventy years later, a tiny unhatched skeleton was found inside an egg of the same kind. It was an oviraptorid, the family that Oviraptor belongs to. Other skeletons were found sitting on nests with their arms spread over the eggs, just as birds do. The "thief" was really a parent keeping its eggs warm and safe.
 
 ## Crime scene in the Gobi
 

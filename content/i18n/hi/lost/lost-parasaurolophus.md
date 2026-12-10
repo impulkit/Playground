@@ -38,7 +38,7 @@ links:
 sources:
 - Weishampel D.B. (1981) Acoustic analyses of potential vocalization in lambeosaurine dinosaurs. Paleobiology.
 - Farke A.A. et al. (2013) Ontogeny in the tube-crested dinosaur Parasaurolophus. PeerJ.
-- New Mexico Museum of Natural History and Science, Parasaurolophus.
+- Sandia National Laboratories (1997) Scientists use digital paleontology to produce voice of Parasaurolophus dinosaur. News release.
 interactive:
   t: predict
   prompt: वैज्ञानिक कभी सोचते थे कि कलगी पानी के अंदर साँस लेने वाली स्नॉर्कल नली हो सकती है। यह विचार क्यों छोड़ दिया गया?

@@ -6,7 +6,7 @@ subject: lost
 hook: 70 साल तक एक डायनासोर पर अंडे चुराने का इल्ज़ाम रहा। फिर एक अंडे के अंदर मिले नन्हे कंकाल ने साबित किया कि वह अपने ही अंडों की रखवाली कर रहा था।
 certainty: mixed
 certainty_note: वैज्ञानिकों को पक्का पता है कि ओविरैप्टर परिवार के डायनासोर अपने ही घोंसलों पर बैठते थे, इसलिए अंडा-चोर वाली कहानी ग़लत है। ओविरैप्टर असल में क्या खाता था, यह अब भी साफ़ नहीं, क्योंकि उसकी बिना दाँत वाली चोंच कई तरह का खाना सँभाल सकती थी।
-surprising_fact: जानवरों के नाम रखने के नियमों में पहला नाम ही टिकता है, इसलिए ओविरैप्टर का मतलब आज भी "अंडा चोर" है, जबकि वह अपने बच्चों की परवाह करने वाला माँ-बाप था।
+surprising_fact: जानवरों के नाम रखने के नियमों में पहला नाम ही टिकता है, इसलिए ओविरैप्टर का मतलब आज भी "अंडा चोर" है, जबकि उसका परिवार अपने बच्चों की परवाह करने वाला निकला।
 facts:
 - "रहता था: लगभग 7.5 करोड़ साल पहले"
 - "कहाँ मिला: फ़्लेमिंग क्लिफ़्स, गोबी रेगिस्तान, मंगोलिया, 1923 में"
@@ -37,14 +37,14 @@ links:
   why: डायनासोर का नाम कौन रखता है, और क्या नाम बदला जा सकता है?
 - to: lost-therizinosaurus
   type: home
-  why: गोबी के किस दानव के नाख़ून क्रिकेट बैट जितने लंबे थे?
+  why: गोबी के किस दानव के नाख़ून तुम्हारी बाँह से भी लंबे थे?
 sources:
 - Osborn H.F. (1924) Three new Theropoda, Protoceratops zone, central Mongolia. American Museum Novitates.
 - Norell M.A. et al. (1994) A theropod dinosaur embryo and the affinities of the Flaming Cliffs dinosaur eggs. Science.
-- American Museum of Natural History, Fighting Dinosaurs and brooding oviraptorid exhibits.
+- American Museum of Natural History, Ology card An Eggs-traordinary Discovery (the 1993 oviraptorid embryo).
 interactive:
   t: predict
-  prompt: 1993 में वैज्ञानिकों को "चुराए गए" अंडों में से एक के अंदर कुछ मिला। वह क्या था?
+  prompt: 1993 में वैज्ञानिकों को "चुराए गए" अंडों जैसे ही एक अंडे के अंदर कुछ मिला। वह क्या था?
   options:
   - t: ओविरैप्टर के एक रिश्तेदार का नन्हा, अनफूटा कंकाल
     ok: true

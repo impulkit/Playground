@@ -38,7 +38,7 @@ links:
 sources:
 - Weishampel D.B. (1981) Acoustic analyses of potential vocalization in lambeosaurine dinosaurs. Paleobiology.
 - Farke A.A. et al. (2013) Ontogeny in the tube-crested dinosaur Parasaurolophus. PeerJ.
-- New Mexico Museum of Natural History and Science, Parasaurolophus.
+- Sandia National Laboratories (1997) Scientists use digital paleontology to produce voice of Parasaurolophus dinosaur. News release.
 interactive:
   t: predict
   prompt: Scientists once thought the crest might be a snorkel for breathing underwater. Why was that idea dropped?

@@ -9,7 +9,7 @@ certainty_note: Most geographers now name five oceans, including the Southern Oc
 surprising_fact: The Pacific Ocean is bigger than all the land on Earth put together.
 facts:
 - "Named oceans: five (Pacific, Atlantic, Indian, Southern, Arctic)"
-- "Biggest: Pacific, about 165 million sq km"
+- "Biggest: Pacific, more than 155 million sq km"
 - "Smallest and shallowest: Arctic"
 - "Newest on maps: Southern Ocean, recognised by National Geographic in 2021"
 - "Share of Earth's water in the ocean: about 97%"
@@ -42,6 +42,8 @@ sources:
 - NOAA National Ocean Service, How many oceans are there?
 - National Geographic Society, Southern Ocean (2021).
 - Encyclopaedia Britannica, Ocean.
+- NOAA Ocean Exploration, How big is the Pacific Ocean?
+- Science Learning Hub (New Zealand), Measuring the world's largest current.
 interactive:
   t: predict
   prompt: In 2021, National Geographic added a fifth ocean to its maps. Where is it?
@@ -67,9 +69,9 @@ So the honest answer is both. There is one ocean, and people have split it into 
 
 ## The giant Pacific
 
-The Pacific is the biggest part by far, at about 165 million sq km. That is bigger than all the land on Earth put together, with room to spare. It is also the deepest. The Mariana Trench, in the western Pacific, drops about 11 km, deep enough to swallow Mount Everest with more than 2 km of water above its peak.
+The Pacific is the biggest part by far, at more than 155 million sq km. That is bigger than all the land on Earth put together. It is also the deepest. The Mariana Trench, in the western Pacific, drops about 11 km, deep enough to swallow Mount Everest with more than 2 km of water above its peak.
 
-The explorer [Ferdinand Magellan](magellan) gave it its name in 1520. After a stormy passage around the tip of South America, his ships reached calm water, and he called it the "peaceful" sea. Sailors since then have learned it can be anything but peaceful. Typhoons and the biggest waves on Earth are born there.
+The explorer [Ferdinand Magellan](magellan) gave it its name in 1520. After a stormy passage around the tip of South America, his ships reached calm water, and he called it the "peaceful" sea. Sailors since then have learned it can be anything but peaceful. Typhoons and huge storm waves are born there.
 
 ## India's own ocean
 

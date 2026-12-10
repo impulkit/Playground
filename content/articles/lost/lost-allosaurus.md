@@ -12,7 +12,7 @@ facts:
 - "Found: western USA, also Portugal"
 - "Named: 1877, by Othniel Marsh, meaning different lizard"
 - "Length: about 8 to 9 m"
-- "Weight: about 2 tonnes"
+- "Weight: about 1 to 2 tonnes"
 - "State fossil of Utah since 1988"
 links:
 - to: stegosaurus
@@ -57,13 +57,13 @@ myth:
 
 ## The short answer
 
-Allosaurus was the top hunter of the Late Jurassic, about 155 to 145 million years ago, in what is now the western USA. It walked on two strong legs, grew to about 8 to 9 m long and weighed about 2 tonnes. Its long jaws held dozens of curved, saw-edged teeth, and each hand had three large hooked claws.
+Allosaurus was the top hunter of the Late Jurassic, about 155 to 145 million years ago, in what is now the western USA. It walked on two strong legs, grew to about 8 to 9 m long and weighed about 1 to 2 tonnes. Its long jaws held dozens of curved, saw-edged teeth, and each hand had three large hooked claws.
 
 It is one of the best-known dinosaurs, because scientists have found many skeletons, from babies to big adults. It shared its world with [Stegosaurus](stegosaurus) and giant long-necked plant-eaters like Diplodocus.
 
 ## Big Al and his 19 injuries
 
-In 1991, a team in Wyoming dug up one of the most complete Allosaurus skeletons ever found, about 95% of its bones. It was nicknamed Big Al. It was a young animal, not fully grown, yet it had a hard life.
+In 1991, a team near Shell, Wyoming, dug up one of the most complete Allosaurus skeletons ever found, about 95% of its bones. It was nicknamed Big Al. It was a young animal, not fully grown, yet it had a hard life.
 
 In 2002, a scientist studied every bone and found 19 that were broken, damaged or infected. There were cracked ribs, damaged toes and a badly infected foot. Many injuries had partly [healed](bones-growth), so Big Al survived them for a while. The infected foot may have left it limping, unable to hunt, in its final weeks.
 
@@ -77,7 +77,7 @@ The results were a surprise. Its jaw muscles gave quite a weak bite, far weaker 
 
 ## Packs or a free-for-all?
 
-Some museums show Allosaurus hunting in packs, like wolves bringing down a giant. It's a thrilling idea, but the evidence is thin. Bones of young Allosaurus sometimes have bite marks from other Allosaurus, which hints that they fought and even ate each other.
+Some museums show Allosaurus hunting in packs, like wolves bringing down a giant. It's a thrilling idea, but the evidence is thin. Some Allosaurus bones have bite marks from other Allosaurus, which hints that they fought and even ate each other.
 
 Some scientists think they behaved more like Komodo dragons, Indonesia's giant [lizards](lizards), which gather at a kill but don't cooperate. Each animal grabs what it can, and young ones keep out of the way. Young Komodo dragons even climb trees to avoid being eaten by adults. Nobody knows if young Allosaurus did anything similar.
 
@@ -87,6 +87,6 @@ Allosaurus did not always win. One Allosaurus tail bone has a hole that fits a S
 
 ## The mystery quarry
 
-At the Cleveland-Lloyd Dinosaur Quarry in Utah, scientists have dug up about 12,000 bones. Most are from Allosaurus, more than 40 of them, far more than any other dinosaur there.
+At the Cleveland-Lloyd Dinosaur Quarry in Utah, scientists have dug up more than 12,000 bones from at least 74 animals. Most are from Allosaurus, more than 46 of them, far more than any other dinosaur there.
 
 Why did so many hunters die in one place? Ideas include a drought that drew animals to a drying waterhole, a muddy trap, and a flood that swept bodies together. Scientists have argued about it for decades, and no single answer is agreed. In 1988, Utah made Allosaurus its official state fossil, and the quarry is now part of Jurassic National Monument. As for the name Allosaurus, Othniel Marsh gave it in 1877, in the middle of a bitter fossil feud called the [Bone Wars](bone-wars).

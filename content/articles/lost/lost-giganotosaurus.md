@@ -10,9 +10,9 @@ surprising_fact: The biggest meat-eating dinosaurs were probably heavier than an
 facts:
 - "Giganotosaurus length: about 12 to 13 m"
 - "Giganotosaurus lived: about 99 to 97 million years ago, Argentina"
-- "T. rex length: about 12 m (Sue, the most famous skeleton, is 12.3 m)"
+- "T. rex length: about 12 m (SUE, the most famous skeleton, is just over 12 m)"
 - "Spinosaurus length: about 12 to 15 m, but lighter"
-- "Weights: roughly 6 to 9 tonnes for the biggest, depending on the estimate"
+- "Weights: roughly 6 to 9 tonnes for the biggest in most estimates, though some go higher"
 links:
 - to: trex-compare
   type: deeper
@@ -38,7 +38,7 @@ links:
 sources:
 - Coria R.A. and Salgado L. (1995) A new giant carnivorous dinosaur from the Cretaceous of Patagonia. Nature.
 - Field Museum, Chicago, SUE the T. rex.
-- Natural History Museum, London, Giganotosaurus and Spinosaurus.
+- Natural History Museum, London, Dino Directory: Giganotosaurus.
 interactive:
   t: predict
   prompt: Giganotosaurus and T. rex were both giant hunters. When did they meet?
@@ -58,7 +58,7 @@ myth:
 
 Nobody can say for sure, but there are three main contenders. Spinosaurus, from North Africa, was probably the longest at about 12 to 15 m, though it was slim. T. rex, from North America, was about 12 m long and very heavily built. Giganotosaurus, from Argentina, was about 12 to 13 m long and may have matched T. rex in weight.
 
-Each of these weighed somewhere around 6 to 9 tonnes, more than an African elephant. The trouble is that we have only a few good skeletons of each, and working out the weight of an animal from its bones always involves guesswork. So the crown keeps changing hands. Each new skeleton, or each new way of measuring, can move a hunter up or down the list by a tonne or two.
+Most estimates put each of these at somewhere around 6 to 9 tonnes, more than an African elephant, though some estimates go higher. The trouble is that we have only a few good skeletons of each, and working out the weight of an animal from its bones always involves guesswork. So the crown keeps changing hands. Each new skeleton, or each new way of measuring, can move a hunter up or down the list by a tonne or two.
 
 ## A dune-buggy discovery
 
@@ -70,7 +70,7 @@ Scientists dug out much of a skeleton: skull pieces, backbones, hips and legs. I
 
 Giganotosaurus and T. rex were both giant hunters, but they were built differently. Giganotosaurus had a long, low skull full of thin, blade-like teeth with saw edges. They were made for slicing flesh, like a row of carving knives.
 
-T. rex had a broader head and thick teeth often compared to bananas. Its [bite](trex-bite) was one of the strongest of any land animal, strong enough to crush bone. Giganotosaurus probably bit less hard but could cut deep wounds, then wait for its prey to weaken. Both had small arms, though Giganotosaurus had three fingers to T. rex's two.
+T. rex had a broader head and thick teeth often compared to bananas. Its [bite](trex-bite) was one of the strongest of any land animal, strong enough to crush bone. Giganotosaurus probably bit less hard but could cut deep wounds, then wait for its prey to weaken. Both had small arms. No Giganotosaurus hand has been found, but its close relatives had three fingers, while T. rex had two.
 
 {{story:tiger-stripes}}
 
@@ -84,4 +84,4 @@ No single hunter could easily bring one down. A close relative of Giganotosaurus
 
 People love to ask who would win in a fight. These giants never met. Giganotosaurus lived about 98 million years ago. T. rex lived about 68 to 66 million years ago, on a different continent. Spinosaurus lived in North Africa around the same time as Giganotosaurus, but a young, widening ocean already separated Africa from South America.
 
-For comparison, a big Bengal tiger, the largest hunter in India today, weighs about 200 to 250 kg. Thirty of them would barely match one Giganotosaurus. Only the oceans hold bigger hunters now, and the [sharks](sharks-old) were already old when the first of these giants hatched. If you want the full story of the longest of them all, start with the strange sail of [Spinosaurus](lost-spinosaurus).
+For comparison, a big Bengal tiger, India's largest wild cat today, weighs about 200 to 250 kg. Thirty of them would barely match one Giganotosaurus. Only the oceans hold bigger hunters now, and the [sharks](sharks-old) were already old when the first of these giants hatched. If you want the full story of the longest of them all, start with the strange sail of [Spinosaurus](lost-spinosaurus).

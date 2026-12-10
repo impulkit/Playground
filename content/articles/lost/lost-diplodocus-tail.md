@@ -3,14 +3,14 @@ id: lost-diplodocus-tail
 title: Could Diplodocus crack its tail like a whip?
 short: Diplodocus tail
 subject: lost
-hook: In 1997, a computer said Diplodocus could flick its tail faster than sound. In 2022, a better computer said no.
+hook: In 1997, a computer said Diplodocus and its relatives could flick their tails faster than sound. In 2022, a better computer said no.
 certainty: mixed
 certainty_note: Nobody can watch a living Diplodocus, so tail speeds come from computer models built on fossil bones. Recent models suggest the tail moved fast but well below the speed of sound. What the tail was mainly used for is still discussed.
 surprising_fact: Copies of one Diplodocus skeleton, nicknamed Dippy, stand in museums on several continents, because an American millionaire gave casts of it to kings and governments as gifts.
 facts:
-- "Lived: about 154 to 152 million years ago"
-- "Found: western USA (Wyoming, Colorado, Utah, Montana)"
-- "Length: about 25 m, roughly half of it tail"
+- "Lived: about 152 to 149 million years ago"
+- "Found: western USA (Wyoming, Colorado, Utah, Montana, New Mexico)"
+- "Length: about 24 to 26 m, a big share of it tail"
 - "Tail bones: about 80"
 - "Named: 1878, by Othniel Marsh"
 links:
@@ -37,7 +37,8 @@ links:
   why: How do scientists test ideas about animals nobody has seen?
 sources:
 - Myhrvold N.P. and Currie P.J. (1997) Supersonic sauropods? Tail dynamics in the diplodocids. Paleobiology.
-- Natural History Museum, London, Dippy the Diplodocus.
+- Conti S. et al. (2022) Multibody analysis and soft tissue strength refute supersonic dinosaur tail. Scientific Reports.
+- Natural History Museum, London, Diplodocus: this is your life.
 - Carnegie Museum of Natural History, Diplodocus carnegii.
 interactive:
   t: predict
@@ -58,11 +59,11 @@ myth:
 
 Probably not. Diplodocus had one of the longest tails of any animal ever, ending in a thin, whip-like tip. In 1997, two scientists used a computer model to suggest the tip could move faster than sound, making a crack like a giant whip.
 
-In 2022, another team built a far more detailed model. It suggested the tip moved at about 30 m per second, or roughly 100 km/h. That is as fast as a car on a highway, but less than a tenth of the speed of sound. At supersonic speed, the skin and muscle at the tip would probably have torn apart.
+In 2022, another team built a far more detailed model of a tail from the same family, based on Diplodocus's close relative Apatosaurus. It suggested the tip moved at about 30 m per second, or roughly 100 km/h. That is as fast as a car on a highway, but less than a tenth of the speed of sound. At supersonic speed, the skin and muscle at the tip would probably have torn apart.
 
-## A tail as long as a bus
+## A tail longer than its neck
 
-Diplodocus was a [sauropod](?sauropod), a giant plant-eater with a long neck and an even longer tail. It grew to about 25 m, and roughly half of that was tail. That tail alone was about as long as a city bus.
+Diplodocus was a [sauropod](?sauropod), a giant plant-eater with a long neck and an even longer tail. It grew to about 24 to 26 m, and a big share of that was tail. The tail was even longer than its famously long neck.
 
 It held about 80 bones, getting smaller and thinner towards the end. The last few dozen were simple rods, like beads on a string. That shape is exactly why scientists started thinking about whips.
 
@@ -76,7 +77,7 @@ In 1997, Nathan Myhrvold and Philip Currie asked whether the tails of Diplodocus
 
 ## The 2022 check
 
-Scientists keep testing old ideas. In 2022, an international team built a new model with each tail bone, the cartilage between them and the soft tissues around them. They found the tail could still swing fast, but nowhere near supersonic.
+Scientists keep testing old ideas. In 2022, an international team built a new model of a diplodocid tail with each of its bones, the cartilage between them and the soft tissues around them. They found the tail could still swing fast, but nowhere near supersonic.
 
 They also showed that a supersonic tip would have needed bones and flesh stronger than anything in a real animal. This is a good example of [how scientists rebuild animals](how-reconstruct): one study makes a bold claim, and later ones test it.
 

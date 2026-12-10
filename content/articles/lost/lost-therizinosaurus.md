@@ -3,7 +3,7 @@ id: lost-therizinosaurus
 title: Why did Therizinosaurus have such giant claws?
 short: Therizinosaurus
 subject: lost
-hook: Its claws may have been nearly a metre long, and the scientist who named it thought they belonged to a giant turtle.
+hook: Its hand claws were more than half a metre long, and the scientist who named it thought they belonged to a giant turtle.
 certainty: mixed
 certainty_note: Therizinosaurus is known from only a few bones, mostly arms, claws and legs. Its body shape is pieced together from better-known relatives, and what it used its claws for is still argued, though most experts agree it ate plants.
 surprising_fact: Therizinosaurus belonged to the same big group of dinosaurs as T. rex and Velociraptor, yet it almost certainly ate plants.
@@ -11,7 +11,7 @@ facts:
 - "Lived: about 70 million years ago"
 - "Found: Gobi Desert, Mongolia, first bones in 1948"
 - "Named: 1954, meaning scythe lizard"
-- "Claws: bony core more than 50 cm, maybe close to 1 m with its horny cover"
+- "Claws: bony core about 50 cm, longer in life with its horny cover"
 - "Length: about 9 to 10 m (estimated)"
 - "Food: plants"
 links:
@@ -59,7 +59,7 @@ myth:
 
 Therizinosaurus probably used its giant claws to hook leafy branches and pull them to its mouth. It was a plant-eater, even though it belonged to the theropods, the group of mostly meat-eating dinosaurs that includes T. rex.
 
-Each hand had three curved claws. The biggest bony claw core found is over 50 cm long. In life it was covered with a horny sheath, like your fingernail, which may have made it close to 1 m. That is about the length of a cricket bat. The claws may also have helped scare off hunters and impressed rivals.
+Each hand had three curved claws. The biggest bony claw core found is over 50 cm long. In life it was covered with a horny sheath, like your fingernail, which made it even longer. Some books say close to 1 m, but nobody knows exactly how long the sheath grew. Even the bone alone is about as long as your arm from shoulder to wrist. The claws may also have helped scare off hunters and impressed rivals.
 
 ## The giant turtle that wasn't
 
@@ -79,7 +79,7 @@ Put together, the picture is odd. It had a small head with a beak, a long neck a
 
 Claws can do many jobs, and scientists have looked at animals alive today for clues. [Sloths](power-sloth) use long hooked claws to hang from branches and pull leaves close. [Pangolins](wild-pangolin) use shorter, thicker claws to rip open ant and termite nests. Long claws that are thin and gently curved, like those of Therizinosaurus, are poor for digging.
 
-So the best guess is hooking and pulling branches. With arms that long, it could gather a whole bush of leaves towards its beak without taking a step. The claws would also have looked scary. Tarbosaurus, a cousin of T. rex, hunted in the same area, and a plant-eater with metre-long claws would not have been easy prey.
+So the best guess is hooking and pulling branches. With arms that long, it could gather a whole bush of leaves towards its beak without taking a step. The claws would also have looked scary. Tarbosaurus, a cousin of T. rex, hunted in the same area, and a plant-eater with half-metre claws would not have been easy prey.
 
 ## The plant-eating hunters
 

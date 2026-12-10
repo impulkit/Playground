@@ -39,7 +39,7 @@ links:
   why: When can foam from the sea be harmful?
 sources:
 - NOAA National Ocean Service, What is sea foam?
-- Encyclopaedia Britannica, Sea foam.
+- AFP (via Phys.org), Toxin-laced bubbles cause pollution hazard on Indian beach (2 December 2019).
 interactive:
   t: predict
   prompt: Shake a jar of pure tap water and a jar of seawater with a little pond slime in it. Which one makes foam that lasts?
@@ -81,7 +81,7 @@ Each bubble can shimmer with faint [rainbow colours](soap-bubbles-colours), but 
 
 ## When foam is a warning
 
-Not all foam is innocent. In early December 2019, Marina Beach in [Chennai](chennai), India's longest urban beach, was covered in white, smelly foam for several days. Experts said heavy rain had washed untreated sewage and detergents from the city's rivers into the Bay of Bengal. A scientist told reporters that only about 40% of the city's sewage was properly treated at the time.
+Not all foam is innocent. In late November and early December 2019, Marina Beach in [Chennai](chennai), India's longest urban beach, was covered in white, smelly foam for several days. Experts said heavy rain had washed untreated sewage and detergents from the city's rivers into the Bay of Bengal. A scientist told reporters that only about 40% of the sewage in Chennai and other big Indian cities was properly treated at the time.
 
 Foam can also carry poisons. When harmful algae bloom, as in a [red tide](ocean-red-tide), their toxins can be trapped in the bubbles and blown ashore. So a good rule is to enjoy foam with your eyes and keep away from brown or stinking foam.
 

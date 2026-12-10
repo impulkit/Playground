@@ -3,7 +3,7 @@ id: lost-pachycephalosaurus
 title: Did Pachycephalosaurus really head-butt?
 short: Pachycephalosaurus
 subject: lost
-hook: Its skull roof was up to 25 cm of solid bone, about as thick as a brick is long. Was it built for smashing?
+hook: Its skull roof could be more than 20 cm of solid bone, about as thick as a brick is long. Was it built for smashing?
 certainty: debate
 certainty_note: Scientists have argued about this for decades. Healed injuries on many skull domes suggest real head or body blows, but whether animals rammed head to head, butted each other's sides or mainly showed off their domes is still not settled.
 surprising_fact: A close relative of Pachycephalosaurus was named Dracorex hogwartsia, "dragon king of Hogwarts", after the school in the Harry Potter books.
@@ -11,8 +11,8 @@ facts:
 - "Lived: about 70 to 66 million years ago"
 - "Found: western USA, mainly Montana, South Dakota and Wyoming"
 - "Named: 1943, meaning thick-headed lizard"
-- "Dome: up to about 25 cm thick"
-- "Length: about 4.5 m (estimated, from few bones)"
+- "Dome: up to about 20 to 25 cm thick"
+- "Length: about 3 to 4.5 m (estimates vary, from few bones)"
 links:
 - to: goats-sheep
   type: surprise
@@ -37,7 +37,7 @@ links:
   why: How did baby dinosaurs change as they grew?
 sources:
 - Peterson J.E., Dischler C. and Longrich N.R. (2013) Distributions of cranial pathologies provide evidence for head-butting in dome-headed dinosaurs (Pachycephalosauridae). PLOS ONE.
-- Snively E. and Theodor J.M. (2011) Common functional correlates of head-strike behavior in the pachycephalosaur Stegoceras validum and cranially butting mammals. PLOS ONE.
+- Snively E. and Theodor J.M. (2011) Common functional correlates of head-strike behavior in the pachycephalosaur Stegoceras validum (Ornithischia, Dinosauria) and combative artiodactyls. PLOS ONE.
 - Natural History Museum, London, Pachycephalosaurus.
 interactive:
   t: predict
@@ -56,7 +56,7 @@ myth:
 
 ## The short answer
 
-Probably, in some way. Pachycephalosaurus had a thick dome of bone on top of its head, up to about 25 cm deep. Many of these domes carry healed wounds right where a blow would land, so these dinosaurs clearly hit something with their heads.
+Probably, in some way. Pachycephalosaurus had a thick dome of bone on top of its head, up to about 20 to 25 cm deep. Many of these domes carry healed wounds right where a blow would land, so these dinosaurs clearly hit something with their heads.
 
 What scientists still argue about is how. Did two rivals run at each other and crash head on, like rams? Did they push and shove, or butt each other's sides? Or was the dome mainly a badge to show off? The best answer today is probably a mix: some butting, plenty of showing off.
 
@@ -66,13 +66,13 @@ Pachycephalosaurus means "thick-headed lizard". It was named in 1943 by Barnum B
 
 Its dome was ringed with bony knobs and short spikes, and its snout was bumpy too. Behind all that bone sat a small brain, protected by one of the thickest skull roofs of any known animal. Its teeth were small and leaf-shaped, suited to plants and perhaps the odd insect.
 
-Most fossils are just skulls or pieces of skulls. Nobody has found a complete skeleton, so its size of about 4.5 m is an estimate.
+Most fossils are just skulls or pieces of skulls. Nobody has found a complete skeleton, so its length is only an estimate, somewhere between about 3 and 4.5 m.
 
 ## The case for head-butting
 
 Today, bighorn sheep and [goats](goats-sheep) settle arguments by crashing heads, and their skulls have spongy bone and air spaces that soak up the shock. In 2011, scientists scanned dome-headed dinosaur skulls and ran computer tests. The domes handled heavy blows about as well as the heads of animals that butt today.
 
-In 2013, a team looked at more than 100 domes from Pachycephalosaurus and its relatives. About one in five had healed injuries or signs of infection, mostly on the top of the dome. Flat-headed relatives showed almost none. That is hard to explain unless they were bashing something. And the injuries were not random: they clustered where two domes would meet.
+In 2013, a team looked at more than 100 domes from Pachycephalosaurus and its relatives. About one in five had healed injuries or signs of infection, mostly on the top of the dome. Flat-headed specimens showed none. That is hard to explain unless they were bashing something. And the injuries were not random: they clustered near the top of the dome, where two domes would meet.
 
 {{story:helmets}}
 

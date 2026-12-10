@@ -39,7 +39,9 @@ links:
   why: Why did red rain once fall in Kerala?
 sources:
 - NOAA National Ocean Service, What is a red tide?
-- Florida Fish and Wildlife Conservation Commission, Red Tide (Karenia brevis).
+- Florida Fish and Wildlife Conservation Commission, About Red Tides in Florida.
+- NASA Earthdata, Winter Blooms in the Arabian Sea.
+- Scripps Institution of Oceanography, The Story Behind Hitchcock's Crazed Birds.
 - Woods Hole Oceanographic Institution, Harmful Algal Blooms.
 interactive:
   t: predict
@@ -66,7 +68,7 @@ The old name is misleading. These blooms are not caused by tides and are often b
 
 ## Florida's long bloom
 
-In Florida, the culprit is usually a single-celled alga called *Karenia brevis*. A little of it is in the Gulf of Mexico all the time. Every few years, it explodes.
+In Florida, the culprit is usually a single-celled alga called *Karenia brevis*. A little of it is in the Gulf of Mexico all the time. Almost every year, usually in late summer or autumn, it blooms, and some blooms are huge.
 
 A bloom that began in late 2017 lasted well over a year. Beaches on Florida's Gulf coast smelled of rotting fish. Dead fish washed ashore by the tonne. Manatees, sea turtles and dolphins died too. Tourists stayed away, and restaurants and hotels lost business.
 
@@ -84,7 +86,7 @@ Cooking doesn't destroy these poisons. That's why health officials test shellfis
 
 Indian waters have blooms too. A large single-celled creature called *Noctiluca scintillans*, or "sea sparkle", now blooms over huge areas of the northern Arabian Sea in winter, turning the water green. Scientists are still studying why its blooms have grown so much in recent decades.
 
-Noctiluca also glows. When waves disturb it, it flashes blue. On some nights, beaches near Chennai, Mumbai, Goa and in Karnataka have been lit by glowing surf, drawing crowds with phones. It looks magical. But the same blooms can foul fishing nets and use up oxygen in the water.
+Noctiluca also glows. When waves disturb it, it flashes blue. On some nights, beaches near Chennai, Mumbai, Goa and in Karnataka have been lit by glowing surf, drawing crowds with phones. It looks magical. But the same blooms can harm fish and use up oxygen in the water.
 
 ## Why blooms are growing
 

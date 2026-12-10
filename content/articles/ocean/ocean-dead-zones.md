@@ -10,7 +10,7 @@ facts:
 - "Dead zone: water with too little oxygen for most sea life, below 2 mg per litre"
 - "Gulf of Mexico dead zone, 2025: about 11,400 sq km (4,402 sq miles)"
 - "Gulf of Mexico record: about 22,700 sq km, in 2017"
-- "Gulf of Oman: low-oxygen water larger than Scotland, measured by robots in 2018"
+- "Gulf of Oman: low-oxygen water larger than Scotland, found by robots (reported 2018)"
 - "Main cause: fertiliser and sewage feeding huge blooms of algae"
 links:
 - to: ocean-red-tide
@@ -39,7 +39,8 @@ links:
   why: Did an ocean without oxygen help wipe out most life 250 million years ago?
 sources:
 - NOAA National Ocean Service, What is a dead zone?
-- NOAA National Centers for Coastal Ocean Science, Below Average Summer 2025 Dead Zone Measured in Gulf (2025).
+- NOAA National Centers for Coastal Ocean Science, NCCOS-funded scientists measure a 4,402 square mile, smaller than expected dead zone in the Gulf (2025).
+- NPR, The Gulf of Mexico's dead zone is the biggest ever seen (2017).
 - Queste B. et al. (2018) Physical controls on oxygen distribution and denitrification potential in the north west Arabian Sea. Geophysical Research Letters.
 interactive:
   t: predict
@@ -78,7 +79,7 @@ The US government has set a goal of shrinking it to about 4,900 sq km by 2035. F
 
 Not all low-oxygen water is caused by people. The Arabian Sea, off India's west coast, holds one of the largest natural low-oxygen zones in the world. Hundreds of metres down, little fresh oxygen mixes in, while lots of dead plankton rain down from above.
 
-In 2018, a team led by scientists from the UK and Oman sent two underwater robots, about the size of a diver, into the Gulf of Oman for eight months. They found an area larger than Scotland, between about 200 m and 800 m deep, with almost no oxygen. It was worse than expected and seemed to be growing. Warmer water holds less oxygen, so scientists worry that climate change will spread such zones.
+A team led by scientists from the UK and Oman sent two underwater robots, about the size of a diver, into the Gulf of Oman for eight months. They published the results in 2018. They found an area larger than Scotland, hundreds of metres down, with almost no oxygen. It was worse than expected and seemed to be growing. Warmer water holds less oxygen, so scientists worry that climate change will spread such zones.
 
 ## Coming back to life
 

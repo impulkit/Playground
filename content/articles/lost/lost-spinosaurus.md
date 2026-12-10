@@ -40,6 +40,7 @@ sources:
 - Natural History Museum, London, Spinosaurus.
 - Ibrahim N. et al. (2014) Semiaquatic adaptations in a giant predatory dinosaur. Science.
 - Ibrahim N. et al. (2020) Tail-propelled aquatic locomotion in a theropod dinosaur. Nature.
+- Sereno P.C. et al. (2022) Spinosaurus is not an aquatic dinosaur. eLife.
 interactive:
   t: predict
   prompt: The sail of Spinosaurus was held up by what?
@@ -69,7 +70,9 @@ He put the bones on display in a museum in Munich. Then, in April 1944, during t
 
 ## New bones from Morocco
 
-Things changed in the 2000s, when more Spinosaurus fossils turned up in rocks called the Kem Kem beds in Morocco. In 2014, a team led by Nizar Ibrahim described a partial skeleton. In 2020, the same team showed off its tail: tall, flat and flexible, a bit like a giant newt's.
+Things changed in the 2000s, when more Spinosaurus fossils turned up in rocks called the Kem Kem beds in Morocco. In 2014, a team led by Nizar Ibrahim described a partial skeleton. In 2020, the same team showed off its tail: tall, flat and flexible, a bit like a giant newt's. They argued that Spinosaurus swam after fish underwater.
+
+Not everyone agrees. In 2022, a team led by Paul Sereno tested a computer model and found that Spinosaurus floated too easily and tipped over too readily to dive well. They think it more likely waded in shallow water, like a giant heron. In 2026, Sereno's team named a second species, Spinosaurus mirabilis, from fossils found in Niger.
 
 The spines on its back reached more than 1.5 m. Estimates of the whole animal's length range from about 12 to 15 m, longer than a city bus. That makes Spinosaurus one of the longest [theropods](?theropod) ever found, though it was probably lighter than T. rex.
 

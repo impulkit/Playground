@@ -8,7 +8,7 @@ certainty: sure
 surprising_fact: The word "maelstrom", meaning a giant whirlpool, comes from a real one off the coast of Norway that inspired a famous horror story.
 facts:
 - "Main cause: fast tides squeezed through narrow channels"
-- "Strongest: Saltstraumen, Norway, current up to about 40 km/h"
+- "Strongest (Guinness World Records): Saltstraumen, Norway, current up to about 40 km/h"
 - "Saltstraumen whirlpools: up to about 10 m wide and 5 m deep"
 - "Widest in the Americas: Old Sow, Canada and USA, up to about 75 m across"
 - "Biggest swirls of all: ocean eddies, often 100 km or more wide"
@@ -61,7 +61,7 @@ As the water races through, the parts touching the rocky sides and the sea floor
 
 ## The strongest on Earth
 
-Saltstraumen, near the town of Bodø in northern Norway, has one of the strongest tidal currents in the world. Every six hours or so, about 400 million cubic metres of seawater squeeze through a channel 3 km long and only about 150 m wide. Guinness World Records lists its current at up to 40 km/h, as fast as a car in town traffic.
+Saltstraumen, near the town of Bodø in northern Norway, has one of the strongest tidal currents in the world. Every six hours or so, about 400 million cubic metres of seawater squeeze through a channel 3 km long and only about 150 m wide. Guinness World Records lists its current at up to 40 km/h, as fast as a car in town traffic, though some official sailing guides give lower top speeds of about 13–15 km/h.
 
 At full strength, it spins up whirlpools up to about 10 m across and 5 m deep. People watch from a bridge right above it. Small boats keep away except near the turn of the tide, when the water briefly goes still.
 

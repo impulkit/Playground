@@ -11,7 +11,7 @@ facts:
 - "First measured for certain: Draupner wave, North Sea, 1 January 1995"
 - "Draupner wave height: 25.6 m, in seas of about 12 m"
 - "Most extreme for its surroundings: Ucluelet wave, Canada, 2020, 17.6 m"
-- "Satellite survey, 2001: more than 10 waves over 25 m in three weeks"
+- "ESA satellite survey (reported 2004): more than 10 waves over 25 m in three weeks"
 links:
 - to: waves-how
   type: deeper
@@ -71,7 +71,7 @@ The Draupner wave became the first rogue wave measured for certain by an instrum
 
 ## Counting giants from space
 
-In 2001, the European Space Agency studied three weeks of radar pictures from two satellites, looking at the sea surface across the world. They found more than ten single waves over 25 m tall. Giant waves were much more common than anyone had thought.
+Scientists working with the European Space Agency studied three weeks of radar pictures from its ERS-2 satellite, looking at the sea surface across the world. In 2004 they reported the results. They found more than ten single waves over 25 m tall. Giant waves were much more common than anyone had thought.
 
 In November 2020, a buoy moored about 7 km off Ucluelet, on Canada's Vancouver Island, rode up a wave 17.6 m high. That was not the tallest wave ever. But the waves around it were only about 6 m, so it was nearly three times their height. Scientists say this makes it the most extreme rogue wave on record, compared with its surroundings.
 

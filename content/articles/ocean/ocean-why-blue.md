@@ -3,13 +3,13 @@ id: ocean-why-blue
 title: Why is the sea blue?
 short: Blue sea
 subject: ocean
-hook: Scoop up a glass of seawater and it looks clear. Yet a hundred years ago, a ship's passenger from India proved the sea is blue on its own.
+hook: Scoop up a glass of seawater and it looks clear. Yet just over a hundred years ago, a ship's passenger from India showed that the sea is blue on its own.
 certainty: sure
 surprising_fact: Water is very slightly blue even in a glass. You only notice it when you look through several metres of it.
 facts:
 - "Main reason: water soaks up red, orange and yellow light, leaving blue"
 - "Red light: mostly gone within about 10 m of the surface"
-- "Proved by: C. V. Raman, after a sea voyage in 1921"
+- "Not just reflected sky: shown by C. V. Raman on a sea voyage in 1921"
 - "Green seas: coloured by tiny floating plants called phytoplankton"
 - "Ocean cover: about 71% of Earth's surface"
 links:
@@ -63,11 +63,11 @@ Wherever the sea looks green, brown or turquoise, something else is in the water
 
 ## A scientist on a ship
 
-In 1921, the Indian physicist C. V. Raman sailed from India to England for a science meeting. Crossing the Mediterranean Sea, he kept staring at the water. It was a deep, glowing blue.
+In 1921, the Indian physicist C. V. Raman sailed to England for a meeting of universities in Oxford. On the voyage home, aboard the ship SS Narkunda, he kept staring at the Mediterranean Sea. It was a deep, glowing blue.
 
 At the time, many scientists believed a famous British physicist, Lord Rayleigh, who had said the sea was blue mainly because it mirrored the sky. Raman doubted it. On deck, he used a special prism that blocks reflected light from the surface. The blue did not go away. It was coming from inside the water.
 
-Raman wrote about it within weeks and kept studying how light scatters off molecules. That work led to the Raman effect, which won him the Nobel Prize in Physics in 1930. India celebrates National Science Day on 28 February to mark his 1928 discovery.
+Raman wrote a short letter about it before his ship reached Bombay, and the journal Nature published it later that year. He kept studying how light scatters off molecules. That work led to the Raman effect, which won him the Nobel Prize in Physics in 1930. India celebrates National Science Day on 28 February to mark his 1928 discovery.
 
 {{story:sky-blue}}
 

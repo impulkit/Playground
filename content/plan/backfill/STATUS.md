@@ -108,7 +108,7 @@ Earlier fact-check notes: womens-hockey left out Lovlina's boxing gold and the v
 - content/articles/sky/sky-sarus-crane.md
 - content/articles/sky/sky-turbulence.md
 
-### unit-83 | draft (staging: content/plan/staging/unit-83/)
+### unit-83 | published 2026-12-10 (fact-check logs log-unit-83a.md, log-unit-83b.md; staging merged; sky-concorde Diplodocus link restored in EN and HI)
 - content/articles/lost/lost-allosaurus.md
 - content/articles/lost/lost-diplodocus-tail.md
 - content/articles/lost/lost-first-dinosaur-found.md
@@ -120,7 +120,7 @@ Earlier fact-check notes: womens-hockey left out Lovlina's boxing gold and the v
 - content/articles/lost/lost-spinosaurus.md
 - content/articles/lost/lost-therizinosaurus.md
 
-### unit-89 | draft (staging: content/plan/staging/unit-89/)
+### unit-89 | published 2026-12-10 (fact-check logs log-unit-89a.md, log-unit-89b.md; staging merged)
 - content/articles/ocean/ocean-brine-pools.md
 - content/articles/ocean/ocean-dead-zones.md
 - content/articles/ocean/ocean-how-many.md
@@ -144,7 +144,7 @@ Earlier fact-check notes: womens-hockey left out Lovlina's boxing gold and the v
 - content/articles/wild/wild-porcupine.md
 - content/articles/wild/wild-zebra-stripes.md
 
-## PAUSED by owner (2026-12-10): do not write any new units; no new batches. Units 83, 89, 95 remain draft.
+## PAUSED by owner (2026-12-10): do not write any new units; no new batches. Units 83 and 89 published 2026-12-10; unit-95 remains draft.
 
 ## Library units not written yet
 
