@@ -44,6 +44,7 @@ sh tools/build_all.sh
 cd ../playground && git pull -q
 cp kyun/photos.json /tmp/photos.json.keep
 rm -rf kyun/* && cp -r ../kyun-src/dist-web/* kyun/ && cp /tmp/photos.json.keep kyun/photos.json
+python3 -c "import glob,os,re;[os.remove(f) for f in glob.glob('kyun/**/*.*',recursive=True) if re.search(r'/(core|shell|app)\.[0-9a-f]+\.(json|js)$',f) and os.path.basename(f) not in open(os.path.join(os.path.dirname(f),'index.html'),encoding='utf-8').read()]"   # drop data files the page no longer uses
 git add -A kyun && git commit -m "Kyun: <date> In the News (<title>)" && git push origin HEAD:main
 ```
 
