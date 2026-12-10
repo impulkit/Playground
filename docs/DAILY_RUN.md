@@ -22,7 +22,7 @@ Today = the new date in India (Asia/Kolkata). The entry is dated today and repor
 - Read the daily entries of the last 30 days: `grep -rl '^news:' content/articles` and their `news:` dates and headlines, and name each one's story thread (see the thread cooldown in docs/IN_THE_NEWS.md). Read `content/plan/news-bank.yml`; an item with `publish_on: <today>` wins if its event has happened.
 - Search broadly with many WebSearch queries in one turn: India (government, courts, Parliament, states), world, economy, business and tech, science, space, health, environment, society, culture and sport. Open the pages you rely on.
 - List every real candidate. For each, write the question the entry would answer. The entry must explain that news itself, not a side topic attached to it.
-- Score Matters, Talk, Lasting, Why-able (1 to 10). Apply the variety rule (at most 2 per bucket in 7 days) and the thread cooldown (no new entry on a story thread that had one in the last 21 days, however it is angled, unless the turn is truly historic; a smaller twist goes into the existing entry's `news:` box). Drop anything the library already answers (grep content/articles).
+- Score Matters, Talk, Lasting, Why-able (1 to 10). Apply the variety rule (at most 2 per bucket in 7 days) and the thread cooldown (no new entry on a story thread that had one in the last 21 days if the news goes in the same direction; a very different direction, such as a reversal or a genuinely different story, is fine; a smaller same-direction twist goes into the existing entry's `news:` box). Drop anything the library already answers (grep content/articles).
 - Pick the top one. Bank strong runners-up in news-bank.yml with score and use_by.
 
 ## 2. Write (a separate writer agent, Opus)
