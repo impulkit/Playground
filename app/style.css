@@ -1107,10 +1107,11 @@ body:has(#sheet:not([hidden])) #toast { bottom: auto; top: calc(10px + env(safe-
 
 /* the news doorway on an entry: a box for its first week, then a one-line note */
 .newsbox { position: relative; display: grid; gap: 8px; margin: 6px 0 10px; padding: 16px 18px 16px; border-radius: var(--r, 20px); background: var(--card); box-shadow: var(--shadow); overflow: hidden; border: 1px solid color-mix(in srgb, var(--tint) 22%, transparent); }
+/*g2*/@supports (corner-shape: squircle) { .newsbox { corner-shape: squircle; border-radius: calc(2 * var(--r, 20px)); } }/*/g2*/
 .newsbox::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: linear-gradient(90deg, var(--tint), color-mix(in srgb, var(--tint) 55%, #ffb36b)); }
-/*g2*/@supports (corner-shape: squircle) { .newsbox { corner-shape: squircle; } }/*/g2*/
 .newsbox small { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
 .newsbox .nb-tag { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px 4px 8px; border-radius: 999px; background: var(--tint); color: #fff; }
+/*g2*/@supports (corner-shape: squircle) { .newsbox .nb-tag { corner-shape: round; } }/*/g2*/
 .newsbox .nb-tag svg { width: 14px; height: 14px; }
 .newsbox .nb-day { color: var(--label2); font-weight: 600; }
 .newsbox b { font-size: 17px; line-height: 1.32; letter-spacing: -.01em; }
@@ -1151,3 +1152,25 @@ body[data-screen="article"] .coach { bottom: calc(150px + env(safe-area-inset-bo
 /*g2*/@supports (corner-shape: squircle) { .mail-form input[type=email] { corner-shape: squircle; border-radius: 28px; } }/*/g2*/
 .mail-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .mail-err { color: var(--bad); }
+
+/* In the News as a daily paper: each day is a numbered edition with a dateline */
+.masthead { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: -14px 0 -12px; padding: 7px 0 6px; border-top: 3px double var(--label); border-bottom: 1px solid var(--label); font-size: 11.5px; line-height: 1.2; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--label); font-variant-numeric: tabular-nums; }
+.kc-line { display: flex; justify-content: space-between; gap: 12px; padding-bottom: 9px; border-bottom: 1px solid rgba(255, 255, 255, .45); font-variant-numeric: tabular-nums; }
+.ed-h { margin: 6px 0 -16px; font: 700 24px/1.15 ui-serif, "New York", Georgia, serif; letter-spacing: -.01em; }
+.ed-m { margin: 0 0 -20px; padding: 0 2px 6px; font-size: 12px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--label2); border-bottom: 1px solid var(--label3); }
+.ed-list { background: var(--card); border-radius: var(--r); box-shadow: var(--shadow); padding: 0 16px; }
+/*g2*/@supports (corner-shape: squircle) { .ed-list { corner-shape: squircle; border-radius: calc(2 * var(--r)); } }/*/g2*/
+.ed-row { display: grid; grid-template-columns: 58px minmax(0, 1fr) 56px; gap: 14px; align-items: center; padding: 14px 0; color: var(--label); text-decoration: none; }
+.ed-row + .ed-row { border-top: .5px solid var(--label3); }
+.ed-d { position: relative; align-self: start; padding-top: 2px; border-right: 1px solid var(--label3); padding-right: 10px; }
+.ed-d b { display: block; font-size: 12px; line-height: 1.3; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
+.ed-d small { display: block; margin-top: 4px; font-size: 11px; font-weight: 500; color: var(--label2); font-variant-numeric: tabular-nums; }
+.ed-d .dot { position: absolute; left: -10px; top: 7px; width: 6px; height: 6px; border-radius: 50%; background: var(--tint); }
+/*g2*/@supports (corner-shape: squircle) { .ed-d .dot { corner-shape: round; } }/*/g2*/
+.ed-t b { display: block; font: 600 16px/1.3 var(--f-d); letter-spacing: -.01em; }
+.ed-t small { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; margin-top: 3px; font-size: 13px; line-height: 1.35; color: var(--label2); }
+.ed-row .ph { position: relative; display: block; width: 56px; height: 56px; border-radius: 12px; overflow: hidden; }
+/*g2*/@supports (corner-shape: squircle) { .ed-row .ph { corner-shape: squircle; border-radius: 24px; } }/*/g2*/
+.ed-row .ph img { width: 100%; height: 100%; object-fit: cover; }
+.ed-row.is-read .ed-t b { color: var(--label2); }
+.ed-row:active { opacity: .6; }
