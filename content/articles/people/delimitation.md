@@ -105,7 +105,7 @@ Over five decades, India's states grew at very different speeds. Southern states
 
 Because seats were frozen, constituency sizes drifted far apart. According to one widely used count, the biggest constituency at one point had more than 30 lakh voters, while the smallest had fewer than 50,000.
 
-In 2023, Parliament passed a law to keep a third of seats in the Lok Sabha and state assemblies for women. But the law said this would start only after the next census and the delimitation that follows. That census had been due in 2021, but it was put off because of COVID-19, so the wait grew longer. In April 2026, the government brought a [bill](?bill) to start the redraw sooner, using the latest published census (from 2011) and [raising seats](parliament-size) to as many as 850. It failed in the Lok Sabha because it did not get the two-thirds support a change to the Constitution needs.
+In 2023, Parliament passed a law to [keep a third of seats](women-seats) in the Lok Sabha and state assemblies for women. But the law said this would start only after the next census and the delimitation that follows. That census had been due in 2021, but it was put off because of COVID-19, so the wait grew longer. In April 2026, the government brought a [bill](?bill) to start the redraw sooner, using the latest published census (from 2011) and [raising seats](parliament-size) to as many as 850. It failed in the Lok Sabha because it did not get the two-thirds support a change to the Constitution needs.
 
 ## The numbers that matter
 

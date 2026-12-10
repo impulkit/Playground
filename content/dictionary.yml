@@ -1405,6 +1405,11 @@
   meaning: Melted rock that has come out onto Earth's surface. Underground, it's called magma.
   icon: volcano
   see: volcano
+- id: legislature
+  word: legislature
+  meaning: The group of people who make the laws for a country or a state, such as a parliament or an assembly.
+  icon: ''
+  see: women-seats
 - id: legume
   word: legume
   meaning: A plant that grows its seeds in pods, such as peas, beans, lentils and peanuts.
@@ -2061,6 +2066,11 @@
   word: quarantine
   meaning: Keeping people or animals apart for a while so a disease does not spread.
   icon: ''
+- id: quota
+  word: quota
+  meaning: A fixed share or number that must be set aside for a group, such as a share of candidates who must be women.
+  icon: ''
+  see: women-seats
 - id: radiation
   word: radiation
   meaning: Energy that travels as rays or tiny fast particles. Some kinds, like strong ultraviolet or particles from the Sun, can harm living things.

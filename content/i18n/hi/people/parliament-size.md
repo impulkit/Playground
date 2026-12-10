@@ -35,6 +35,9 @@ links:
 - to: census
   type: evidence
   why: सौ करोड़ से ज़्यादा लोगों की गिनती कैसे होती है?
+- to: women-seats
+  type: deeper
+  why: एक-तिहाई सीटें महिलाओं के लिए क्यों रखी जाएँ?
 sources:
 - Scroll, 'Cabinet clears delimitation bill with 50% seat increase for all states, freeze till 2051: Reports', 27 November 2026.
 - The Federal, 'Delimitation push: Centre clears 50 pc increase in Lok Sabha seats, 25-year freeze', 27 November 2026.

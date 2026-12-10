@@ -34,3 +34,9 @@
   bucket: world and geopolitics
   score: 28
   use_by: 2026-12-26
+- date: 2026-12-10
+  headline: "The Department of Telecommunications dropped the mandatory 1 January 2027 deadline for SIM binding, under which WhatsApp, Telegram and similar apps would stop working once the registered SIM was removed; apps must now bind 'to the extent feasible' and may take graded steps, and existing users can keep using them"
+  angle: "Why tie WhatsApp to your SIM card? (SIM binding, OTP sign-ups, mule accounts and cyber fraud vs convenience and privacy; library has morse-to-whatsapp, fake-news, no SIM entry; opened IANS 10 Dec 2026; seen Business Standard and The Week 10 Dec 2026 in search results: open before writing)"
+  bucket: business and technology
+  score: 29
+  use_by: 2026-12-18
