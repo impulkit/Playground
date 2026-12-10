@@ -3,6 +3,15 @@
  "site": "https://impulkit.github.io/Playground/kyun/",
  "items": [
   {
+   "id": "women-seats",
+   "date": "2026-12-11",
+   "title": "Why reserve seats for women?",
+   "headline": "Enough states approved the women's reservation amendment for it to go to the President",
+   "news": "On Thursday, 10 December 2026, the assemblies of Gujarat, Odisha, Chhattisgarh, Uttarakhand and West Bengal approved the Constitution (132nd Amendment) Bill. That made 14 states, the half of India's 28 states that this kind of change needs. Parliament had passed the bill earlier in the month, by 363 to 166 in the Lok Sabha on 1 December and 177 to 65 in the Rajya Sabha on 3 December. It makes the Lok Sabha bigger and lets a third of seats there and in state assemblies be kept for women after the next redrawing of constituencies. Odisha's Chief Minister Mohan Charan Majhi said the first three days of December would be written in golden letters in India's constitutional history. Kerala's assembly rejected the bill as a \"threat to democracy\", and in Chhattisgarh, Congress leader Bhupesh Baghel said his party backed women's reservation but questioned the haste. Sources told the news agency PTI that the President was likely to sign it within a week. This entry explains what reserving seats for women means and why it is argued about.",
+   "hook": "In India's first Lok Sabha in 1952, 22 members were women. In 2024, women still held fewer than one seat in seven. Reserved seats are one answer, and a hotly argued one.",
+   "url": "https://impulkit.github.io/Playground/kyun/#s=women-seats"
+  },
+  {
    "id": "nipah-virus",
    "date": "2026-12-10",
    "title": "Why is the Nipah virus so dangerous?",
@@ -118,15 +127,6 @@
    "news": "On 27 November 2026, former Chief Justice of India B.R. Gavai, who led the court from May to November 2025, wrote to President Droupadi Murmu, with copies to Prime Minister Narendra Modi and Law Minister Arjun Ram Meghwal. He wrote that collegium picks showed a \"disturbing disregard\" for merit, diversity and inclusivity, and were driven by an attempt to \"appease and reward a single community\", which he did not name. He said a group making up under 5% of the population had held over 40% of Supreme Court places in the recent past. He cited government figures given in the Rajya Sabha in March 2025: of 715 High Court judges appointed since 2018, 22 were from Scheduled Castes, 16 from Scheduled Tribes, 89 from Other Backward Classes and 37 from minorities. He questioned some transfers of High Court chief justices, said he had been part of some decisions he was questioning, and invoked Article 124(2), writing that collegium recommendations do not free the President from responsibility. By 28 November, no public reply from the government or the Supreme Court had been reported; this entry explains how India's top judges are chosen and why the system is argued over.",
    "hook": "India's Constitution says the President appoints the country's top judges. In practice, a group of five senior judges decides which names reach the President's desk.",
    "url": "https://impulkit.github.io/Playground/kyun/#s=judges-chosen"
-  },
-  {
-   "id": "food-warning-labels",
-   "date": "2026-11-27",
-   "title": "Why put warning labels on junk food?",
-   "headline": "Supreme Court orders warnings on packaged foods high in fat, sugar or salt",
-   "news": "On Thursday 26 November 2026, Constitution Day, Supreme Court Justices J.B. Pardiwala and K. Vinod Chandran ordered the food regulator FSSAI to require front-of-pack warnings on packaged foods high in fat, sugar or salt, in a case brought by the health group 3S and Our Health Society. Each warning must be a separate hexagon reading \"High Fat\", \"High Sugar\" or \"High Salt\", covering at least about 4 to 5% of the front of the pack. The limits must count total sugars and saturated fat, rest on evidence and be \"neither too low nor too high\", and FSSAI must draw up a full list of exempt foods with reasons. FSSAI has about four months to draw up the rules, with 60 days for public comments, and companies then get 365 days to change their packets. ThePrint reported the court as saying that a consumer in India is entitled to \"no less protection, and no less information\" than one in the United States or the United Kingdom. This entry explains how warning labels work and why countries argue about them.",
-   "hook": "In Chile, a small black stop sign on snack packets changed what went inside the packets, as well as what people bought.",
-   "url": "https://impulkit.github.io/Playground/kyun/#s=food-warning-labels"
   }
  ]
 }
