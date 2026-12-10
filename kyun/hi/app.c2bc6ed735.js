@@ -897,21 +897,29 @@ const Daily = {
   day(dt, opt) { return new Date(dt + "T12:00:00").toLocaleDateString(LOC(), opt || { day: "numeric", month: "long" }); },
   ago(dt) { return Math.round((new Date(dayKeyISO() + "T12:00:00") - new Date(dt + "T12:00:00")) / 864e5); },
   rel(dt) { const a = this.ago(dt); return a === 0 ? tr("Today") : a === 1 ? tr("Yesterday") : a < 7 ? this.day(dt, { weekday: "long" }) : this.day(dt, { day: "numeric", month: "short" }); },
+  /* every day is an edition with its own number, counted from the first one (9 September 2026), like a newspaper */
+  EPOCH: "2026-09-09",
+  no(dt) { return Math.round((new Date(dt + "T12:00:00") - new Date(this.EPOCH + "T12:00:00")) / 864e5) + 1; },
+  noLabel(dt) { return `${(typeof LANG === "object" && LANG.code === "hi") ? "अंक" : "No."} ${this.no(dt)}`; },
+  full(dt) { return this.day(dt, { weekday: "long", day: "numeric", month: "long", year: "numeric" }); },
   /* the tall cover card: kicker, big question, one line; tapping zooms into the story */
   cover(n, kicker) { return `<a href="#" class="kcover" data-open="${n.id}" data-cover>${ph(n.id, 1080)}<span class="kcover-scrim"></span>
-    <span class="kcover-top"><small>${kicker}</small><b>${T(n.q)}</b></span><span class="kcover-foot">${n.nh ? `<em>${T(n.nh)}</em>` : T(n.hook)}</span></a>`; },
+    <span class="kcover-top"><small class="kc-line"><span>${kicker}</span><span class="no-tr">${this.noLabel(n.dt)}</span></small><b>${T(n.q)}</b></span><span class="kcover-foot">${n.nh ? `<em>${T(n.nh)}</em>` : T(n.hook)}</span></a>`; },
   card() { const n = this.all()[0]; if (!n) return "";
-    return `<section class="cover-wrap">${this.cover(n, `${tr("Today in the news")} <span class="no-tr">· ${this.day(n.dt)}</span>`)}</section>`; }
+    return `<section class="cover-wrap">${this.cover(n, `<span class="no-tr">${this.full(n.dt)}</span>`)}</section>`; }
 };
 function dayKeyISO(d = new Date()) { const z = (x) => String(x).padStart(2, "0"); return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}`; }
 SCREENS.daily = (el) => {
-  const xs = Daily.all(), [top, ...rest] = xs, read = (n) => !!Store.s.visited[n.id];
-  const groups = []; for (const n of rest) { const a = Daily.ago(n.dt), g = a < 7 ? "This week" : a < 14 ? "Last week" : Daily.day(n.dt, { month: "long", year: "numeric" }); const last = groups[groups.length - 1]; if (last && last.g === g) last.xs.push(n); else groups.push({ g, xs: [n] }); }
-  el.innerHTML = `${largeTitle("In the News", Daily.day(dayKeyISO(), { weekday: "long", day: "numeric", month: "long" }).toUpperCase(), accs())}
-    ${top ? `<section class="cover-wrap">${Daily.cover(top, read(top) ? `${tr("Today in the news")} · ✓` : tr("Today in the news"))}</section>` : `<div class="card empty-card">${ICON.news}<b>Today's story is on its way</b><p>Check back tomorrow morning.</p></div>`}
+  const xs = Daily.all(), [top, ...rest] = xs, read = (n) => !!Store.s.visited[n.id], today = dayKeyISO();
+  const months = []; for (const n of rest) { const m = n.dt.slice(0, 7), last = months[months.length - 1]; if (last && last.m === m) last.xs.push(n); else months.push({ m, xs: [n] }); }
+  const row = (n) => `<a href="#" class="ed-row${read(n) ? " is-read" : ""}" data-open="${n.id}"><span class="ed-d no-tr">${read(n) ? "" : `<i class="dot" aria-label="Not read yet"></i>`}<b>${Daily.day(n.dt, { weekday: "short" })}<br>${Daily.day(n.dt, { day: "numeric", month: "short" })}</b><small>${Daily.noLabel(n.dt)}</small></span><span class="ed-t"><b>${T(n.q)}</b>${n.nh ? `<small>${T(n.nh)}</small>` : ""}</span>${ph(n.id, 160)}</a>`;
+  el.innerHTML = `${largeTitle("In the News", tr("One big story, every day").toUpperCase(), accs())}
+    <header class="masthead"><span class="no-tr">${Daily.full(today)}</span><span class="no-tr">${Daily.noLabel(today)}</span></header>
+    ${top ? `<section class="cover-wrap">${Daily.cover(top, top.dt === today ? `${tr("Today’s edition")}${read(top) ? " · ✓" : ""}` : `<span class="no-tr">${Daily.full(top.dt)}</span>`)}</section>` : `<div class="card empty-card">${ICON.news}<b>Today's edition is on its way</b><p>Check back tomorrow morning.</p></div>`}
     ${Mail.card()}
-    ${groups.map(({ g, xs }) => `<h2 class="h2">${g}</h2><div class="list inset d-list">${xs.map(n => `<a href="#" class="row${read(n) ? " is-read" : ""}" data-open="${n.id}">${ph(n.id, 160)}<span class="row-t"><small class="d-date">${read(n) ? "" : `<i class="dot" aria-label="Not read yet"></i>`}${Daily.rel(n.dt)}</small><b>${T(n.q)}</b>${n.nh ? `<small class="d-nh">${T(n.nh)}</small>` : ""}</span>${ICON.chev}</a>`).join("")}</div>`).join("")}
-    <p class="d-foot">A new story every morning: the why behind something in the news, checked against at least two sources.</p>`;
+    ${rest.length ? `<h2 class="ed-h">Past editions</h2>` : ""}
+    ${months.map(({ m, xs }) => `<h3 class="ed-m no-tr">${Daily.day(m + "-15", { month: "long", year: "numeric" })}</h3><div class="ed-list">${xs.map(row).join("")}</div>`).join("")}
+    <p class="d-foot">A new edition every morning: the why behind something in the news, checked against at least two sources.</p>`;
   Mail.bind(el);
 };
 SCREENS.today = (el, cur) => {
@@ -1076,7 +1084,7 @@ SCREENS.article = (el, cur) => {
       <p class="art-kicker" style="--c:${W.color}">${T(W.name)}</p>
       <h1>${T(n.q)}</h1>
       <p class="art-hook">${T(n.hook)}</p>
-      ${fresh ? `<aside class="newsbox"><small><span class="nb-tag">${ICON.news}<span>In the News</span></span><span class="no-tr nb-day">${Daily.day(NW[0].d)}</span></small><b>${T(NW[0].h)}</b>${NW[0].t ? `<p class="nb-t">${richText(NW[0].t)}</p>${plain(NW[0].t).length > 220 ? `<button class="nb-more" data-nb-more>${T("Read more")}</button>` : ""}` : ""}</aside>` : ""}
+      ${fresh ? `<aside class="newsbox"><small><span class="nb-tag">${ICON.news}<span>In the News</span></span><span class="no-tr nb-day">${Daily.day(NW[0].d, { day: "numeric", month: "short", year: "numeric" })} · ${Daily.noLabel(NW[0].d)}</span></small><b>${T(NW[0].h)}</b>${NW[0].t ? `<p class="nb-t">${richText(NW[0].t)}</p>${plain(NW[0].t).length > 220 ? `<button class="nb-more" data-nb-more>${T("Read more")}</button>` : ""}` : ""}</aside>` : ""}
       <div class="art-actions">
         <button class="act wow-btn" id="a-wow" aria-pressed="${Wow.has(n.id)}">${ICON.spark}<span>${Wow.has(n.id) ? "Mind-blowing" : "Mind-blowing?"}</span></button>
         <button class="act" id="a-save" aria-pressed="${Store.isSaved(n.id)}">${ICON.bookmark}<span>${Store.isSaved(n.id) ? "Saved" : "Save"}</span></button>
