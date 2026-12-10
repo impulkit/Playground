@@ -8,10 +8,10 @@ certainty: mixed
 certainty_note: Scientists agree on how pandas cope with a bamboo diet. Why their ancestors switched from meat to bamboo millions of years ago is less certain, and several explanations may each be part of the story.
 surprising_fact: Giant pandas have lost a working gene for tasting umami, the savoury taste of meat.
 facts:
-- "Bamboo in the diet: more than 99%"
+- "Bamboo in the diet: about 99%"
 - "Bamboo eaten a day: about 12–38 kg"
 - "Share of bamboo actually digested: only about one-fifth"
-- "Wild giant pandas: 1,864 (China's 2014 survey)"
+- "Wild giant pandas: 1,864 (China's national survey, 2011–2014, announced 2015)"
 - "Newborn weight: about 100 g"
 - "Home: mountain forests of Sichuan, Shaanxi and Gansu, China"
 links:
@@ -93,7 +93,7 @@ India knows bamboo flowering too. In Mizoram, a bamboo species flowers roughly e
 
 ## A panda comeback
 
-Wild pandas live only in the mountains of central [China](china-today), in Sichuan, Shaanxi and Gansu. China's 2014 survey counted 1,864. Thanks to protected forests and wildlife corridors, the IUCN moved the giant panda from "endangered" to "vulnerable" in 2016.
+Wild pandas live only in the mountains of central [China](china-today), in Sichuan, Shaanxi and Gansu. China's national survey, finished in 2014 and announced in 2015, counted 1,864. Thanks to protected forests and wildlife corridors, the IUCN moved the giant panda from "endangered" to "vulnerable" in 2016.
 
 A newborn panda weighs about 100 g, around 900 times lighter than its mother. China has long lent pandas to zoos abroad. In 1972, after a visit by US President Richard Nixon, two pandas arrived at the National Zoo in Washington, DC.
 

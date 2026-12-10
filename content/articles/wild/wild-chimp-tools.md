@@ -73,7 +73,7 @@ In the Taï Forest of Côte d'Ivoire in West Africa, chimps crack open hard nuts
 
 It's hard work. Young chimps watch their mothers for years. They try soft stones, use the wrong nuts and hit their fingers. It takes several years of practice before they crack nuts as neatly as adults.
 
-In 2007, [archaeologists](?archaeologist) dug up chimp hammer stones in Côte d'Ivoire that were about 4,300 years old. Chimps there have been cracking nuts since around the time Egypt's pyramids were being built. That makes their stone tools a little like the first [stone tools](stone-tools) of early humans.
+In 2007, [archaeologists](?archaeologist) reported chimp hammer stones dug up in Côte d'Ivoire that were about 4,300 years old. Chimps there have been cracking nuts since around the time Egypt's pyramids were being built. That makes their stone tools a little like the first [stone tools](stone-tools) of early humans.
 
 {{story:stone-tools}}
 

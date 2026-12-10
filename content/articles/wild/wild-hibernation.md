@@ -11,7 +11,7 @@ facts:
 - "Coldest body measured in a hibernating mammal: about −3 °C (Arctic ground squirrel)"
 - "A ground squirrel's heartbeat: from hundreds a minute to just a few"
 - "Bears: up to about 7 months without eating or drinking"
-- "Only bird known to hibernate: the common poorwill"
+- "Only bird known to stay torpid for weeks: the common poorwill"
 - "A primate that hibernates: the fat-tailed dwarf lemur of Madagascar"
 links:
 - to: power-wood-frog
@@ -38,7 +38,7 @@ links:
 sources:
 - Barnes B. M. (1989), Freeze avoidance in a mammal, Science.
 - Dausmann K. H. et al. (2004), Hibernation in a tropical primate, Nature.
-- Smithsonian's National Zoo and Conservation Biology Institute, bears and hibernation.
+- Smithsonian National Museum of Natural History (2022), How five hibernators chill out during winter, Smithsonian Magazine.
 interactive:
   t: predict
   prompt: Small hibernators like ground squirrels don't sleep straight through winter. What do they do every week or two?
@@ -80,7 +80,7 @@ These warm-ups use most of its winter energy, so they must matter. One idea is t
 
 ## Bears do it differently
 
-A hibernating bear's body temperature drops by only a few degrees. Its heart slows from about 40 to 50 beats a minute to as few as 10. It can stay in its den for up to about seven months without eating, drinking, peeing or pooping.
+A hibernating bear's body temperature drops by only a few degrees. Its heart slows from about 40 to 50 beats a minute to as few as 8 to 10. It can stay in its den for up to about seven months without eating, drinking, peeing or pooping.
 
 Its body recycles waste that would normally become urine into new protein. Bears also lose surprisingly little muscle or bone strength, even after months lying still. Doctors study them for clues to help bedridden patients.
 
@@ -88,7 +88,7 @@ Mother bears even give birth in the den, as polar bear mothers do in snow caves 
 
 ## Surprising sleepers
 
-In 1946, the naturalist Edmund Jaeger found a small bird called a common poorwill tucked into a rock crack in the desert mountains of California. It was cold and still, and it stayed in the same place for weeks. It is still the only bird known to hibernate.
+In the winter of 1946, the naturalist Edmund Jaeger found a small bird called a common poorwill tucked into a rock crack in the desert mountains of California. It was cold, still and deep in torpor, and Jaeger went on to study poorwills like it over the next winters. It is still the only bird known to stay in a hibernation-like state for weeks at a time.
 
 In Madagascar, a small primate called the fat-tailed dwarf lemur hibernates for up to seven months inside tree holes, living off fat stored in its tail. It does this in the tropics, where winters are dry rather than icy. In Ladakh, Himalayan marmots spend more than half the year hibernating in burrows.
 

@@ -12,7 +12,7 @@ facts:
 - "Arm span: more than 2 metres"
 - "Food: mostly leaves, stems and shoots"
 - "Mountain gorillas: about 1,060 (2018 counts)"
-- "Western lowland gorillas: about 360,000 (2018 estimate)"
+- "Western lowland gorillas: about 360,000 (estimate published 2018)"
 - "Kinds: 2 species, eastern and western"
 links:
 - to: body-strength-limit
@@ -41,7 +41,7 @@ links:
   why: How are monkeys different from apes?
 sources:
 - Smithsonian's National Zoo and Conservation Biology Institute, Western lowland gorilla.
-- Wildlife Conservation Society (2018), survey of western gorillas and central chimpanzees.
+- Strindberg S. et al. (2018), Guns, germs, and trees determine density and distribution of gorillas and chimpanzees in Western Equatorial Africa, Science Advances.
 - Fossey D. (1983), Gorillas in the Mist, Houghton Mifflin.
 interactive:
   t: predict
@@ -60,7 +60,7 @@ myth:
 
 ## The short answer
 
-Very strong, but nobody knows exactly how strong. A big male, called a silverback after the grey hair on his back, can weigh about 200 kg in the wild. That's as much as three grown men. He can rip apart banana plants, snap bamboo and bend young trees.
+Very strong, but nobody knows exactly how strong. A big male, called a silverback after the grey hair on his back, can weigh up to about 200 kg in the wild. That's as much as three grown men. He can rip apart banana plants, snap bamboo and bend young trees.
 
 You may have heard that a gorilla is "10 times stronger than a person". That number has never been tested. Gorillas won't sit at a weightlifting bench, and it would be cruel and dangerous to force them.
 
@@ -78,9 +78,9 @@ Humans traded some of that strength for other things: legs for long-distance wal
 
 ## A gentle giant at the salad bar
 
-All that muscle runs mostly on greens. Gorillas eat leaves, stems, shoots, bark and fruit. A big mountain gorilla may eat around 18 kg of plants in a day, roughly the weight of a full bag of rice.
+All that muscle runs mostly on greens. Gorillas eat leaves, stems, shoots, bark and fruit. A big mountain gorilla may eat 18 kg of plants or more in a day, roughly the weight of a full bag of rice.
 
-Gorillas spend much of the day eating and resting. Each evening, every gorilla except tiny babies bends branches and leaves into a fresh nest to sleep in. They rarely use the same nest twice.
+Gorillas spend much of the day eating and resting. Each evening, every gorilla older than about three bends branches and leaves into a fresh nest to sleep in. Younger ones sleep in their mothers' nests. They rarely use the same nest twice.
 
 ## Chest beats and bluffing
 
@@ -90,14 +90,14 @@ A silverback may also roar, rip up plants and charge. Most charges stop short. H
 
 ## The gorilla who saved a boy
 
-In 1996, a three-year-old boy climbed a wall at Brookfield Zoo near Chicago and fell about 5 metres into the gorilla area. A female gorilla named Binti Jua, with her own baby on her back, picked him up, cradled him and carried him to a door where keepers could reach him. The boy recovered.
+In 1996, a three-year-old boy climbed a wall at Brookfield Zoo near Chicago and fell several metres into the gorilla area. A female gorilla named Binti Jua, with her own baby on her back, picked him up, cradled him and carried him to a door where keepers could reach him. The boy recovered.
 
 Stories like this match what scientists who study gorillas have long said. In the wild, gorillas are calm and live in close family groups.
 
 ## Gorillas in danger
 
-There are two [species](?species) of gorilla, eastern and western, and both live in the [rainforests](rainforests) of central Africa. In 2018, a large survey estimated about 360,000 western lowland gorillas. Mountain gorillas are far rarer, about 1,060 in counts finished in 2018, in the Virunga volcanoes and Uganda's Bwindi forest.
+There are two [species](?species) of gorilla, eastern and western, and both live in the [rainforests](rainforests) of central Africa. In 2018, a large study of surveys across western central Africa estimated about 360,000 western lowland gorillas. Mountain gorillas are far rarer, about 1,060 in counts finished in 2018, in the Virunga volcanoes and Uganda's Bwindi forest.
 
-In 1967, the American scientist Dian Fossey began studying mountain gorillas in Rwanda, and her work helped turn the world's attention to them. Thanks to rangers, vets and tourism money, mountain gorilla numbers have slowly risen, and in 2018 they were moved from "critically [endangered](?endangered)" to "endangered".
+In 1967, the American scientist Dian Fossey set up a research camp in Rwanda to study mountain gorillas, and her work helped turn the world's attention to them. Thanks to rangers, vets and tourism money, mountain gorilla numbers have slowly risen, and in 2018 they were moved from "critically [endangered](?endangered)" to "endangered".
 
 Gorillas share about 98% of their DNA with us. Their cousins the [chimpanzees](wild-chimp-tools) are closer still, and they do something gorillas in the wild rarely do: they make and use tools.

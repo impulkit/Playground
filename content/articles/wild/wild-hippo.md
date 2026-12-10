@@ -39,7 +39,7 @@ links:
 sources:
 - Saikawa Y. et al. (2004), The red sweat of the hippopotamus, Nature.
 - San Diego Zoo Wildlife Alliance, Hippopotamus fact sheet.
-- Alexander von Humboldt Biological Resources Research Institute, census of hippos in Colombia (2022).
+- Scientific American (2023), Colombia's 'cocaine hippo' population is even bigger than scientists thought.
 interactive:
   t: predict
   prompt: Hippos spend most of the day in rivers and lakes. How do they move around underwater?
@@ -52,7 +52,7 @@ interactive:
 try_this: Open your mouth as wide as you comfortably can and ask someone to estimate the angle with a protractor held beside your face. Most people manage about 40 to 50 degrees. A hippo opens its jaws to about 150 degrees, almost flat.
 myth:
   myth: Hippos sweat blood.
-  truth: The red liquid on a hippo's skin is neither blood nor true sweat. It comes from glands under the skin and contains red and orange pigments that block sunlight and slow the growth of germs.
+  truth: The red liquid on a hippo's skin is neither blood nor true sweat. It comes from glands under the skin and contains red and orange pigments that block sunlight, and the red one also slows the growth of germs.
 ---
 
 ## The short answer
@@ -65,7 +65,7 @@ Hippos are often said to kill around 500 people a year in Africa. Nobody knows t
 
 ## Teeth for fighting, not eating
 
-A hippo is a [herbivore](?herbivore). It eats grass, cropping it with its hard lips and grinding it with its back teeth. A grown hippo eats about 35 to 40 kg of grass in a night, which sounds like a lot until you remember how big it is.
+A hippo is a [herbivore](?herbivore). It eats grass, cropping it with its hard lips and grinding it with its back teeth. A grown hippo eats about 25 to 40 kg of grass and other plants in a night, which sounds like a lot until you remember how big it is.
 
 Its famous tusks are actually canine and front teeth, and they can grow to about 50 cm. Hippos use them for fighting, not feeding. Males open their jaws to about 150 degrees as a warning. That big "yawn" is not sleepiness. It's a threat.
 
@@ -77,7 +77,7 @@ A hippo can hold its breath for about five minutes. It can even sleep underwater
 
 ## Red "sweat" and sunscreen
 
-Hippo skin is thick but surprisingly sensitive to sun. In 2004, scientists in Japan collected the reddish liquid that oozes from hippo skin at a zoo in Tokyo. They found two pigments, one red and one orange. Both absorb harmful [ultraviolet](?ultraviolet) light, a natural version of the [sunscreen](sunburn-sunscreen) you might put on, and both slow down bacteria.
+Hippo skin is thick but surprisingly sensitive to sun. In 2004, scientists in Japan collected the reddish liquid that oozes from hippo skin at a zoo in Tokyo. They found two pigments, one red and one orange. Both absorb harmful [ultraviolet](?ultraviolet) light, a natural version of the [sunscreen](sunburn-sunscreen) you might put on, and the red one also slows down bacteria.
 
 Hippos have a messier habit too. When marking territory, a male spins his short tail like a fan while pooping, spraying dung in all directions.
 
@@ -91,7 +91,7 @@ Ancient Egyptians lived alongside hippos on the [Nile](egypt-nile). They feared 
 
 ## Hippos in South America
 
-In the early 1980s, the Colombian drug lord Pablo Escobar brought four hippos, one male and three females, to his private zoo. After he died in 1993, nobody moved them. They wandered into nearby rivers, where there were no lions or droughts to keep their numbers down.
+The Colombian drug lord Pablo Escobar illegally brought four hippos, one male and three females, to his private zoo. After he died in 1993, nobody moved them. They wandered into nearby rivers, where there were no lions or droughts to keep their numbers down.
 
 A careful count in 2022 suggested there were somewhere between about 180 and 215. They crowd out local wildlife, and fishermen have been injured. Colombia's government has been trying sterilisation, moving them, and other ways to control them, and people strongly disagree about what should happen.
 

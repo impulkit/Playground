@@ -132,7 +132,7 @@ Earlier fact-check notes: womens-hockey left out Lovlina's boxing gold and the v
 - content/articles/ocean/ocean-whirlpools.md
 - content/articles/ocean/ocean-why-blue.md
 
-### unit-95 | draft (staging: content/plan/staging/unit-95/)
+### unit-95 | published 2026-12-10 (fact-check logs log-unit-95a.md, log-unit-95b.md; staging merged; zebra-stripes dropped the unopened Caro 2016 book source; wild-elephant-memory now gives live animals-grieve its backlink)
 - content/articles/wild/wild-chimp-tools.md
 - content/articles/wild/wild-elephant-memory.md
 - content/articles/wild/wild-elephant-trunk.md
@@ -144,7 +144,7 @@ Earlier fact-check notes: womens-hockey left out Lovlina's boxing gold and the v
 - content/articles/wild/wild-porcupine.md
 - content/articles/wild/wild-zebra-stripes.md
 
-## PAUSED by owner (2026-12-10): do not write any new units; no new batches. Units 83 and 89 published 2026-12-10; unit-95 remains draft.
+## PAUSED by owner (2026-12-10): do not write any new units; no new batches. Units 83, 89 and 95 published 2026-12-10; no draft batches remain.
 
 ## Library units not written yet
 

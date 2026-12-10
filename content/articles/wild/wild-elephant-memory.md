@@ -9,10 +9,10 @@ certainty_note: Studies show elephants have excellent long-term memories for pla
 surprising_fact: Elephants in Kenya can tell, just from hearing a voice, whether a man belongs to a group that has hunted them in the past.
 facts:
 - "Elephant brain: about 5 kg, the biggest of any land animal"
-- "Life span in the wild: often 60 years or more"
+- "Life span in the wild: up to about 70 years"
 - "Family leader: the oldest female, the matriarch"
 - "Tarangire drought: 1993, Tanzania"
-- "Mirror test passed by an Asian elephant: 2005, Bronx Zoo"
+- "Mirror test passed by an Asian elephant: reported 2006, Bronx Zoo"
 links:
 - to: memory
   type: deeper
@@ -50,7 +50,7 @@ interactive:
     ok: true
   - t: Families that stayed put near their usual water holes
   - t: Families led by the biggest, strongest males
-  reveal: Two families left the park, perhaps heading for food and water they remembered, and they lost fewer calves. Both were led by females aged 38 and 45, old enough to have lived through the last big drought. The family that stayed was led by a 33-year-old and lost the most.
+  reveal: Most families in two of the three clans left the park, perhaps heading for food and water they remembered, and they lost fewer calves. The oldest leaders in those clans were females aged 38 and 45, old enough to have lived through the last big drought. In the clan that stayed, the oldest leader was 33, and it lost the most.
 try_this: Ask the oldest person in your family to draw a map of their neighbourhood from when they were your age. Compare it with today. Which places did they remember in sharp detail, and which had faded? Memories of food, water and danger often last longest, for elephants too.
 myth:
   myth: An elephant never forgets anything.
@@ -61,23 +61,23 @@ myth:
 
 Not quite. No animal remembers everything, and "an elephant never forgets" is an old saying, not a scientific finding.
 
-But the saying grew from something real. Elephants live long lives, often more than 60 years. They have the biggest brain of any land animal, about 5 kg, more than three times as heavy as yours. And study after study shows they remember places, voices, smells and dangers for years, perhaps decades.
+But the saying grew from something real. Elephants live long lives, sometimes up to about 70 years. They have the biggest brain of any land animal, about 5 kg, more than three times as heavy as yours. And study after study shows they remember places, voices, smells and dangers for years, perhaps decades.
 
 In elephant families, memory works almost like a library. The oldest female, called the [matriarch](?matriarch), leads the group. Her memories can decide whether her family lives or dies.
 
 ## The grandmothers who knew the way
 
-In 1993, a terrible [drought](?drought) hit Tarangire National Park in Tanzania. Almost no rain fell for months. Scientists were already following three elephant families there.
+In 1993, a terrible [drought](?drought) hit Tarangire National Park in Tanzania. Almost no rain fell for months. Scientists were already following three elephant clans there, each a group of related families.
 
-Two families left the park. The third stayed. About one in five calves in the three groups died that year, ten times more than normal. Most of the deaths came from the family that stayed.
+Most families in two of the clans left the park. The third clan stayed. About one in five calves in the three groups died that year, ten times more than normal. Most of the deaths came from the clan that stayed.
 
-The two families that left were led by females aged 38 and 45. Both were old enough to have lived through the last big drought, around 35 years before. The family that stayed had a 33-year-old leader, too young to remember it. Scientists can't prove the old leaders remembered distant water, but the pattern fits.
+The oldest leaders in the two clans that left were females aged 38 and 45. Both were old enough to have lived through the last big drought, around 35 years before. The oldest leader in the clan that stayed was 33, too young to remember it. Scientists can't prove the old leaders remembered distant water, but the pattern fits.
 
 ## A voice from the past
 
 At Amboseli in Kenya, researchers played recorded elephant calls through hidden speakers. Families could tell the calls of elephants they knew from strangers, and families with older matriarchs were better at it.
 
-Elephants also remember who is dangerous. Young Maasai men have sometimes speared elephants, while Kamba farmers rarely bother them. Elephants grew nervous at the smell of clothes worn by Maasai men, but not Kamba men. In a later study, they could even tell a Maasai man's voice from a Maasai woman's or a Kamba man's, and backed away with trunks raised.
+Elephants also remember who is dangerous. Young Maasai men have sometimes speared elephants, while Kamba farmers rarely bother them. Elephants grew nervous at the smell of clothes worn by Maasai men, but not Kamba men. In a later study, they could even tell a Maasai man's voice from a Maasai woman's or a Kamba man's, and bunched together, raising their trunks to sniff the air.
 
 {{story:memory}}
 
@@ -89,7 +89,7 @@ A single story isn't proof. But it matches what scientists see in the wild: elep
 
 ## A brain built for remembering
 
-Like yours, an elephant's [brain](brain-works) has a part called the hippocampus, which helps store [memories](memory) of places and events. Elephants also seem to know themselves. In 2005, an Asian elephant named Happy at New York's Bronx Zoo looked into a giant mirror. She kept touching a painted mark on her own head, which she could only see in the reflection.
+Like yours, an elephant's [brain](brain-works) has a part called the hippocampus, which helps store [memories](memory) of places and events. Elephants also seem to know themselves. In 2006, scientists reported that an Asian elephant named Happy at New York's Bronx Zoo had looked into a giant mirror. She kept touching a painted mark on her own head, which she could only see in the reflection.
 
 Elephants pay special attention to the bones of dead elephants. They stop, sniff and gently touch skulls and tusks far more than other objects. Nobody knows what they are thinking at those moments, and scientists still argue over [whether animals grieve](animals-grieve).
 

@@ -88,7 +88,7 @@ Seal blubber is rich in energy, which is exactly what a bear needs to stay warm.
 
 ## Born in a snow cave
 
-Most polar bears do not [hibernate](wild-hibernation) through the whole winter. Pregnant females do something close to it. In autumn they dig a den in deep snow. Cubs are born in December or January, each weighing only about 600 g, less than a big bottle of water.
+Most polar bears do not [hibernate](wild-hibernation) through the whole winter. Pregnant females do something close to it. In autumn they dig a den in deep snow. Cubs are born between November and January, each weighing only about 600 g, less than a big bottle of water.
 
 The mother feeds them rich milk while living off her own fat. She may go up to eight months without eating. In spring the family walks out onto the ice, and the cubs stay with her for about two and a half years.
 

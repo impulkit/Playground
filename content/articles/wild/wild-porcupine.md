@@ -36,7 +36,7 @@ links:
   why: Why do some animals hide while others show off?
 sources:
 - Cho W. K. et al. (2012), Microstructured barbs on the North American porcupine quill, PNAS.
-- Smithsonian's National Zoo and Conservation Biology Institute, North American porcupine.
+- Smithsonian's National Zoo and Conservation Biology Institute (2026), facts about North American porcupines, Smithsonian Magazine blog.
 - Corbett J. (1944), Man-Eaters of Kumaon, Oxford University Press.
 interactive:
   t: predict
@@ -59,13 +59,13 @@ No. A porcupine cannot shoot, throw or fire its quills. But the quills are only 
 
 Many quills also have tiny barbs, like fish hooks, that make them hard to pull out. A dog or a leopard that bites a porcupine can end up with a face full of spikes.
 
-The myth is very old. Roman writers, including Pliny the Elder, described porcupines shooting quills at hunters. People may have seen loose quills flying off a porcupine as it shook itself.
+The myth is very old. Roman writers, including Pliny the Elder, described porcupines shooting quills at the dogs that chased them. People may have seen loose quills flying off a porcupine as it shook itself.
 
 ## Hair with a point
 
 Quills are hairs. They are made of keratin, the same tough material as your [hair](hair-grow) and nails, but much thicker and stiffer. Each one is hollow or filled with a spongy core, which makes it light and strong.
 
-A North American porcupine carries about 30,000 quills. When it loses some, new ones grow back. Baby porcupines are born with soft quills, which harden within hours.
+A North American porcupine carries about 30,000 quills. When it loses some, new ones grow back. Baby porcupines are born with soft quills, which harden within minutes.
 
 In India, the Indian crested porcupine is common in forests, farms and even city edges. It can weigh as much as a medium-sized dog, making it one of the biggest [rodents](?rodent) in Asia. Its longest quills, striped black and white, can be about 30 cm long, the length of a school ruler.
 
@@ -73,13 +73,13 @@ In India, the Indian crested porcupine is common in forests, farms and even city
 
 A porcupine is a plant-eater. It would much rather be left alone. When threatened, it raises its quills to look bigger. The Indian crested porcupine also shakes hollow quills on its tail, which rattle like a box of pencils, and stamps its feet.
 
-If the enemy keeps coming, the porcupine turns around and rushes backwards or sideways into it. Leopards, lions and tigers sometimes get quills stuck in their paws and mouths. Jim Corbett, the famous hunter and naturalist of Kumaon, wrote that some tigers and leopards began attacking people after porcupine quills left them too injured to hunt their usual prey. Big cats still raid porcupine burrows, even [leopards](leopards-cities) living on the edge of Mumbai.
+If the enemy keeps coming, the porcupine turns around and rushes backwards or sideways into it. Leopards, lions and tigers sometimes get quills stuck in their paws and mouths. Jim Corbett, the famous hunter and naturalist of Kumaon, wrote that some tigers began attacking people after porcupine quills left them too injured to hunt their usual prey. Big cats still raid porcupine burrows, even [leopards](leopards-cities) living on the edge of Mumbai.
 
 ## Barbs that grab
 
 In 2012, scientists at Harvard and MIT studied quills from the North American porcupine. The tip of each quill is covered in tiny backward-facing barbs. They found the barbs made quills slide into skin with less force, but made them much harder to pull out.
 
-The team suggested the design could inspire better medical needles and staples. That idea, learning from nature, also gave us [Velcro](velcro), copied from burrs that clung to a dog's fur.
+The team suggested the design could inspire better medical needles and surgical patches. That idea, learning from nature, also gave us [Velcro](velcro), copied from burrs that clung to a dog's fur.
 
 {{story:velcro}}
 

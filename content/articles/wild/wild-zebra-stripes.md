@@ -3,7 +3,7 @@ id: wild-zebra-stripes
 title: Why do zebras have stripes?
 short: Zebra stripes
 subject: wild
-hook: Scientists dressed horses in striped coats to solve a 150-year-old mystery, and the answer turned out to be flies.
+hook: Scientists dressed horses in striped coats to solve a mystery more than a century old, and the answer turned out to be flies.
 certainty: mixed
 certainty_note: Most scientists now think stripes mainly help zebras avoid biting flies, because experiments keep backing this idea. Exactly how stripes confuse flies is still being worked out, and stripes may do more than one job.
 surprising_fact: Under the white stripes, a zebra's skin is dark all over. The stripes are in the hair, not the skin.
@@ -37,8 +37,7 @@ links:
   why: Could a tiny fly shape the coat of a big animal?
 sources:
 - Caro T. et al. (2019), experiments with zebras and horses in striped coats, PLOS ONE.
-- Caro T. (2016), Zebra Stripes, University of Chicago Press.
-- Smithsonian's National Zoo and Conservation Biology Institute, Grévy's zebra.
+- Grevy's Zebra Trust, conservation status of Grévy's zebra.
 interactive:
   t: predict
   prompt: Scientists filmed horseflies near zebras and near plain-coloured horses. What happened at the zebras?
@@ -68,9 +67,9 @@ In 2019, the biologist Tim Caro and his team visited a horse farm in Britain tha
 
 The flies flew towards zebras just as often as towards horses. Up close, things changed. Near a horse, a fly slowed down and landed neatly. Near a zebra, it kept its speed and often overshot or bumped into the coat.
 
-Then came the clever part. The team put the [horses](horses) in coats: plain black, plain white and black-and-white stripes. Hardly any flies managed to land on the striped coats. The horse underneath was the same. Only the pattern had changed.
+Then came the clever part. The team put the [horses](horses) in coats: plain black, plain white and black-and-white stripes. Far fewer flies managed to land on the striped coats than on the plain ones. The horse underneath was the same. Only the pattern had changed.
 
-A few years earlier, Caro had shown that zebras with the strongest stripes tend to live where biting flies are most common.
+A few years earlier, Caro had shown that zebras and their relatives tend to have the strongest stripes where biting flies are most troublesome.
 
 ## What the fly sees
 
@@ -78,7 +77,7 @@ A fly lands by watching how the world rushes towards it. Bold, thin stripes may 
 
 {{story:optical-illusions}}
 
-A team in Japan tried a cheaper test. They painted white stripes on black cows. The striped cows got about half as many fly bites as unpainted ones, which could one day mean less bug spray on farms.
+A team in Japan tried a cheaper test. They painted white stripes on black cows. The striped cows had only about half as many biting flies landing on them as unpainted ones, which could one day mean less bug spray on farms.
 
 Zebras need the help. Their coats are short and thin, so a fly's mouthparts reach the skin easily.
 
@@ -94,10 +93,10 @@ No two zebras have the same pattern, rather like fingerprints. Researchers in Ke
 
 There are three [species](?species): the plains zebra, the mountain zebra and Grévy's zebra, the biggest and rarest. About 3,000 Grévy's zebras were left in the wild in 2018, mostly in northern Kenya.
 
-A fourth kind of zebra, the quagga, had stripes only on its front half. It was hunted until it became [extinct](?extinct). The last one died in a zoo in Amsterdam in 1883.
+Another kind of zebra, the quagga, now usually counted as a type of plains zebra, had stripes mainly on its front half. It was hunted until it became [extinct](?extinct). The last one died in a zoo in Amsterdam in 1883.
 
 ## Can you ride one?
 
-Zebras are close cousins of horses and donkeys, but they are nervous, quick to kick and very hard to tame. In the 1890s, the wealthy British naturalist Walter Rothschild drove a carriage pulled by zebras through London, mostly to show it could be done. Nobody managed to turn zebras into everyday riding animals.
+Zebras are close cousins of horses and donkeys, but they are nervous, quick to kick and very hard to tame. The wealthy British naturalist Walter Rothschild trained zebras to pull his carriage and even drove them into the grounds of Buckingham Palace in London, mostly to show it could be done. Nobody managed to turn zebras into everyday riding animals.
 
 Herds of plains zebras still walk hundreds of kilometres each year in the great migration of the [Serengeti](serengeti), with clouds of flies following close behind and, it seems, mostly missing their landings.
