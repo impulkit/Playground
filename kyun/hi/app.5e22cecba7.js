@@ -110,7 +110,10 @@ const Store = {
   load() { try { this.s = JSON.parse(localStorage.getItem(this.k)); } catch (er) { this.s = null; }
     this.s = Object.assign({ region: null, visited: {}, trail: [], saved: [], recent: [], plus: false, quiz: { day: "", n: 0, best: 0 }, pts: 0, sound: true }, this.s || {}); },
   save() { try { localStorage.setItem(this.k, JSON.stringify(this.s)); } catch (er) {} },
-  visit(id) { const before = Brain.level().i; if (typeof Stats !== "undefined") Stats.ev("story"); const v = this.s.visited[id] || (this.s.visited[id] = { n: 0 }); v.n++; v.last = Date.now(); setTimeout(() => { Brain.check(before); Streak.active(); Daily3.read(id); if (typeof Issue === "object") Issue.read(id); Trophies.check(); }, 600);
+  visit(id) { const before = Brain.level().i; if (typeof Stats !== "undefined") Stats.ev("story"); const v = this.s.visited[id] || (this.s.visited[id] = { n: 0 }); v.n++; v.last = Date.now(); const first = v.n === 1; setTimeout(() => { const wasKept = Streak.view().done; Brain.check(before); Streak.active(); Daily3.read(id); if (typeof Issue === "object") Issue.read(id); Trophies.check();
+      if (first) { const sv = Streak.view(), pr = (typeof Issue === "object" && Store.s.iss && Store.s.iss.day === dayKey()) ? Issue.progress(Store.s.since ? 9 : 0) : null;
+        toast(`+1 curiosity point${pr && pr.of && pr.ps.some(p => (p.ids || [p.id]).includes(id)) ? ` · ${pr.n} of ${pr.of} in today’s issue` : ""}`);
+        if (!wasKept && sv.done) setTimeout(() => toast(`🔥 Streak kept · ${sv.n} ${sv.n === 1 ? "day" : "days"}`), 200); } }, 600);
     const t = this.s.trail; if (!t.length || t[t.length - 1] !== id) t.push(id); if (t.length > 300) t.splice(0, t.length - 300); this.save(); },
   isSaved: (id) => Store.s.saved.includes(id),
   toggleSave(id) { const a = this.s.saved, k = a.indexOf(id); k >= 0 ? a.splice(k, 1) : a.unshift(id); this.save(); if (k < 0) setTimeout(() => Mission.tick("save"), 300); return k < 0; },
@@ -279,6 +282,44 @@ const Daily3 = {
     const ids = this.ids(); const done = ids.filter(x => Store.s.visited[x] && dayKey(new Date(Store.s.visited[x].last)) === dayKey()).length;
     if (done === 3 && (Store.s.d3done || "") !== dayKey()) { Store.s.d3done = dayKey(); Store.s.d3n = (Store.s.d3n || 0) + 1; Store.save(); setTimeout(() => { Sound.play("level"); toast("✓ You finished your 3 for today!"); Trophies.check(); }, 1500); } }
 };
+/* ---------------- RABBIT HOLE: depth is Kyun's signature game ----------------
+   A chain grows each time a story is opened from inside another story, and starts over from anywhere else.
+   Depth bonuses at 3, 5 and 10; the chain is recapped (and shareable) back on Home. */
+const Hole = {
+  get() { const h = Store.s.rh || (Store.s.rh = { chain: [], best: 0, recap: 1, day: "", n: 0 }); if (h.day !== dayKey()) { h.day = dayKey(); h.n = 0; } return h; },
+  /* called once per story view; fromStory = the screen under it in this tab is a story */
+  step(id, from) { const h = this.get(); h.n++;
+    if (from) { const i = h.chain.lastIndexOf(from); h.chain = i >= 0 ? h.chain.slice(0, i + 1) : [from]; if (h.chain[h.chain.length - 1] !== id) h.chain.push(id); }   // going back then down another link branches the trail there
+    else h.chain = [id];
+    if (h.chain.length > 40) h.chain.splice(0, h.chain.length - 40);
+    const d = h.chain.length, bonus = { 3: 1, 5: 2, 10: 5, 20: 10 }[d];
+    if (d > h.best) h.best = d; if (d >= 3) h.recap = 0;
+    if (bonus) { Store.s.pts = (Store.s.pts || 0) + bonus; setTimeout(() => { Sound.play("right"); toast(`🕳 ${d} stories deep! +${bonus} bonus ${bonus === 1 ? "point" : "points"}`); }, 900); }
+    Store.save(); return d; },
+  depth() { return this.get().chain.length; },
+  meter(n) { const h = this.get(), c = h.chain, d = c.length; if (d < 2 || c[d - 1] !== n.id) return "";
+    const show = c.slice(-4, -1);
+    return `<nav class="trail hole" aria-label="Rabbit hole, ${d} stories deep"><span class="hole-d">🕳 ${d} deep</span>${d > 4 ? `<i>…</i>` : ""}${show.map(id => `<a href="#" data-open="${id}">${T(NODE[id].short)}</a>`).join(`<i>›</i>`)}<i>›</i><b>${T(n.short)}</b></nav>`; },
+  /* Home: a fresh trail of 3+ gets a recap card once; otherwise a quiet shelf with the record and Keep going */
+  card() { const h = this.get(), c = h.chain.filter(id => NODE[id]);
+    if (c.length >= 3 && !h.recap) { const names = c.slice(-6).map(id => T(NODE[id].short));
+      return `<section class="card hole-recap"><small>🕳 Rabbit hole</small><b>You went ${c.length} stories deep</b><p class="hole-path">${c.length > 6 ? "… → " : ""}${names.map(x => `<span>${x}</span>`).join(" → ")}</p>
+        <div class="hole-act"><button class="btn tint" data-hole-share>Share my trail</button><a href="#" class="btn ghost" data-open="${c[c.length - 1]}">Keep going</a></div>${h.best > c.length ? "" : `<small class="hole-rec">New record!</small>`}</section>`; }
+    if (!h.best) return `<section class="card hole-shelf"><small>🕳 Rabbit hole</small><b>Follow a link inside any story</b><p>Every story leads to another. Go 3 deep for a bonus point, 10 deep for 5.</p></section>`;
+    return `<a href="#" class="card hole-shelf" data-open="${c[c.length - 1] || ""}"><small>🕳 Rabbit hole</small><b>Your record: ${h.best} stories deep</b><p>${c.length > 1 ? `Last trail: ${c.slice(-3).map(id => T(NODE[id].short)).join(" → ")}. Keep going ›` : "Open a story and follow its links to go deeper."}</p></a>`; },
+  seen() { const h = this.get(); h.recap = 1; Store.save(); },
+  share() { const c = this.get().chain.filter(id => NODE[id]), txt = `I went ${c.length} stories deep on Kyun: ${c.map(id => T(NODE[id].short)).join(" → ")}`;
+    if (navigator.share) navigator.share({ text: txt, url: location.origin + location.pathname }).catch(() => {}); else { navigator.clipboard && navigator.clipboard.writeText(txt + " " + location.href); toast("Trail copied"); } this.seen(); }
+};
+/* progress toward each badge, for the Next badge card: [done so far, needed] */
+const readIds = () => Object.keys(Store.s.visited).filter(id => NODE[id]);
+const subjRead = (w) => readIds().filter(id => NODE[id].w === w).length;
+const BADGE_P = {
+  first: () => [Brain.points(), 1], s3: () => [Streak.get().best, 3], s7: () => [Streak.get().best, 7], s30: () => [Streak.get().best, 30],
+  bq7: () => [((Store.s.bq || {}).n || 0), 7], r10: () => [(Store.s.pts || 0), 10], wow10: () => [(Store.s.wow || []).length, 10], c50: () => [readIds().length, 50],
+  w5: () => [new Set(readIds().map(id => NODE[id].w)).size, 5], wall: () => [new Set(readIds().map(id => NODE[id].w)).size, WORLD_ORDER.length],
+  rh5: () => [Hole.get().best, 5], rh10: () => [Hole.get().best, 10], day20: () => [Hole.get().n, 20]
+};
 const TROPHIES = [
   ["first", "First story", "Read your very first story", () => Brain.points() >= 1],
   ["mission", "Mission complete", "Finish your first mission", () => Mission.get().done],
@@ -291,14 +332,33 @@ const TROPHIES = [
   ["w5", "World hopper", "Read stories in 5 subjects", () => new Set(Object.keys(Store.s.visited).filter(id => NODE[id]).map(id => NODE[id].w)).size >= 5],
   ["wall", "Kyun traveller", "Read a story in every subject", () => new Set(Object.keys(Store.s.visited).filter(id => NODE[id]).map(id => NODE[id].w)).size >= WORLD_ORDER.length],
   ["wow10", "Mind blown x10", "Mark 10 stories as Mind blown", () => (Store.s.wow || []).length >= 10],
-  ["c50", "Bookworm", "Read 50 stories", () => Object.keys(Store.s.visited).filter(id => NODE[id]).length >= 50]];
+  ["c50", "Bookworm", "Read 50 stories", () => Object.keys(Store.s.visited).filter(id => NODE[id]).length >= 50],
+  ["rh5", "Down the rabbit hole", "Go 5 stories deep in one trail", () => Hole.get().best >= 5],
+  ["rh10", "Deep diver", "Go 10 stories deep in one trail", () => Hole.get().best >= 10],
+  ["day20", "Lost in Kyun", "Read 20 stories in one day", () => Hole.get().n >= 20]];
+/* subject mastery: an Explorer badge at 10% of a subject read, a Master badge at 50% (added once subjects are known) */
+function masteryBadges() { if (TROPHIES.some(t => t[0].startsWith("m10-"))) return;
+  WORLD_ORDER.forEach(w => { const W = WORLDS[w], tot = () => byWorld(w).length, nm = T(W.name);
+    TROPHIES.push([`m10-${w}`, `${nm} Explorer`, `Read 10% of ${nm}`, () => subjRead(w) >= Math.ceil(tot() * .1)]);
+    TROPHIES.push([`m50-${w}`, `${nm} Master`, `Read half of ${nm}`, () => subjRead(w) >= Math.ceil(tot() * .5)]);
+    BADGE_P[`m10-${w}`] = () => [subjRead(w), Math.ceil(tot() * .1)]; BADGE_P[`m50-${w}`] = () => [subjRead(w), Math.ceil(tot() * .5)]; }); }
 const Trophies = {
-  check() { const got = Store.s.tro || (Store.s.tro = {}); const fresh = TROPHIES.filter(([k, , , ok]) => !got[k] && ok());
+  check() { masteryBadges(); const got = Store.s.tro || (Store.s.tro = {}); const fresh = TROPHIES.filter(([k, , , ok]) => !got[k] && ok());
     fresh.forEach(([k]) => got[k] = dayKey()); if (!fresh.length) return; Store.save();
     if (!quiet()) setTimeout(() => { Sound.play("right"); toast(`Award earned: ${fresh[0][1]}`); }, 1800); },
-  html() { const got = Store.s.tro || {}; const ic = (k) => /^s\d/.test(k) ? "flame" : k === "wow10" ? "spark" : k === "bq7" ? "target" : k === "mission" ? "check" : "trophy";
+  html() { masteryBadges(); const got = Store.s.tro || {}; const ic = (k) => this.icon(k);
     return `<div class="awards">${TROPHIES.map(([k, t, how]) => `<div class="award-cell${got[k] ? " got" : ""}"><span class="award">${got[k] ? ICON[ic(k)] : ICON.lock}</span><b>${t}</b><small>${how}</small></div>`).join("")}</div>`; },
-  count() { return Object.keys(Store.s.tro || {}).length; }
+  count() { return Object.keys(Store.s.tro || {}).length; },
+  icon(k) { return /^s\d/.test(k) ? "flame" : k === "wow10" ? "spark" : k === "bq7" ? "target" : k === "mission" ? "check" : /^rh|^day/.test(k) ? "target" : /^m\d/.test(k) ? "explore" : "trophy"; },
+  /* Home: the closest badge you have not earned yet, with a progress bar, and the last ones you earned */
+  card() { masteryBadges(); const got = Store.s.tro || {};
+    const near = TROPHIES.filter(([k]) => !got[k] && BADGE_P[k]).map(t => { const [a, b] = BADGE_P[t[0]](); return { t, a: Math.min(a, b), b, r: b ? a / b : 0 }; })
+      .filter(x => x.r < 1).sort((x, y) => y.r - x.r || x.b - y.b)[0];
+    const recent = Object.entries(got).sort((x, y) => dayNum(y[1]) - dayNum(x[1])).slice(0, 4).map(([k]) => TROPHIES.find(t => t[0] === k)).filter(Boolean);
+    if (!near && !recent.length) return "";
+    return `<section class="badges-home"><div class="h2row"><h2 class="h2">Badges</h2><a href="#" class="sub" data-push="brain">${this.count()} of ${TROPHIES.length} ›</a></div>
+      ${near ? `<a href="#" class="card next-badge" data-push="brain"><span class="award">${ICON[this.icon(near.t[0])] || ICON.trophy}</span><span class="nb-t"><small>Next badge</small><b>${near.t[1]}</b><span>${near.t[2]}</span><span class="pc-bar"><i style="width:${Math.max(4, Math.round(near.r * 100))}%"></i></span><small class="nb-n">${near.a} of ${near.b}</small></span></a>` : ""}
+      ${recent.length ? `<div class="recent-badges">${recent.map(t => `<a href="#" class="rb" data-push="brain"><span class="award got">${ICON[this.icon(t[0])] || ICON.trophy}</span><small>${t[1]}</small></a>`).join("")}</div>` : ""}</section>`; }
 };
 const Wow = { has(id) { return (Store.s.wow || []).includes(id); },
   toggle(id) { const a = Store.s.wow || (Store.s.wow = []), k = a.indexOf(id); k >= 0 ? a.splice(k, 1) : a.unshift(id); Store.save(); if (k < 0) Trophies.check(); return k < 0; } };
@@ -963,19 +1023,28 @@ const Issue = {
   done(p) { if (p.k === "bigq") return (Store.s.bq || {}).day === dayKey(); return (p.ids || [p.id]).some(id => this.readToday(id)); },
   progress(age) { const ps = this.pages(age); return { ps, n: ps.filter(p => this.done(p)).length, of: ps.length }; },
   points() { const k = dayKey(); let n = Object.values(Store.s.visited).filter(v => v && dayKey(new Date(v.last)) === k).length;
-    if ((Store.s.bq || {}).day === k && Store.s.bq.right) n++; return n + (((Store.s.fx || {}).day === k && Store.s.fx.bonus) || 0); },
+    if ((Store.s.bq || {}).day === k && Store.s.bq.right) n++; return n + (((Store.s.fx || {}).day === k && Store.s.fx.bonus) || 0) + (Store.s.iss && Store.s.iss.day === k && Store.s.iss.done ? 3 : 0); },
   read(id) { const s = Store.s.iss; if (!s || s.day !== dayKey()) return; if (s.pages.some(p => (p.ids || [p.id]).includes(id))) this.check(); },
   check() { const s = Store.s.iss; if (!s || s.day !== dayKey() || s.done) return; const n = s.pages.filter(p => this.done(p)).length;
-    if (n >= s.pages.length) { s.done = 1; Store.s.issN = (Store.s.issN || 0) + 1; Store.save(); const sv = Streak.view();
-      setTimeout(() => { Sound.play("level"); popCard("Today's issue", "Issue complete", `${sv.n > 1 ? `${sv.n}-day streak kept. ` : ""}You earned ${this.points()} curiosity points today. Keep exploring for bonus points.`, "Keep exploring", "check"); }, 900); } },
+    if (n >= s.pages.length) { s.done = 1; Store.s.issN = (Store.s.issN || 0) + 1; Store.s.pts = (Store.s.pts || 0) + 3; Store.save(); const sv = Streak.view();
+      setTimeout(() => { Sound.play("level"); popCard("Today's issue", "Issue complete", `${sv.n > 1 ? `${sv.n}-day streak kept. ` : ""}+3 bonus points for finishing. ${this.points()} curiosity points today.`, "Keep exploring", "check"); }, 900); } },
   explored() { const k = dayKey(), f = Store.s.fx && Store.s.fx.day === k ? Store.s.fx : (Store.s.fx = { day: k, n: 0, bonus: 0 }); f.n++;
     if (f.n % 5 === 0) { f.bonus++; Store.s.pts = (Store.s.pts || 0) + 1; Sound.play("right"); setTimeout(() => toast(`+1 bonus point for exploring (${f.n} stories today)`), 700); }
     Store.save(); },
   /* the header: today's progress through the issue, the streak and the level, always visible */
-  bar(age) { const { ps, n, of } = this.progress(age), sv = Streak.view(), L = Brain.level();
-    return `<a href="#" class="issue-bar" data-push="brain" aria-label="Today's issue: ${n} of ${of} read. ${sv.n}-day streak. Level ${L.n}, ${esc(L.name)}.">
-      <span class="ib-l"><small>${n >= of ? `${ICON.check} Issue complete` : `Today's issue · ${n} of ${of}`}</small><span class="ib-seg">${ps.map(p => `<i${this.done(p) ? ' class="on"' : ""}></i>`).join("")}</span></span>
-      <span class="ib-chip${sv.done ? " lit" : ""}">${ICON.flame}<b>${sv.n}</b></span><span class="ib-lvl">${ring(L.pct, `<b>${L.n}</b>`, 34, 4)}</span></a>`; },
+  bar(age) { const { ps, n, of } = this.progress(age), sv = Streak.view(), L = Brain.level(), st = Streak.get();
+    /* week strip: Monday to Sunday; a day is lit if it falls inside the current streak run */
+    const today = new Date(), dow = (today.getDay() + 6) % 7, lastN = st.last ? dayNum(st.last) : -1, runFrom = lastN - sv.n + 1;
+    const week = []; for (let i = 0; i < 7; i++) { const d = new Date(today); d.setDate(today.getDate() - dow + i); const k = dayKey(d), dn = dayNum(k);
+      const lit = sv.n > 0 && dn >= runFrom && dn <= lastN, isT = i === dow;
+      week.push(`<span class="wk${lit ? " lit" : ""}${isT ? " now" : ""}${i > dow ? " fut" : ""}"><i>${lit ? ICON.flame : ""}</i><small>${d.toLocaleDateString(LOC(), { weekday: "narrow" })}</small></span>`); }
+    const left = of - n;
+    return `<section class="progress-card" aria-label="Your progress today">
+      <div class="pc-issue">${ring(of ? n / of * 100 : 0, `<b>${n}</b><small>/${of}</small>`, 64, 7)}
+        <span class="pc-it"><b>Today’s issue</b><small>${n >= of ? "Complete. New issue tomorrow" : n === 0 ? `${of} pages, about ${of * 2} minutes` : `${left} more to finish today`}</small></span></div>
+      <a href="#" class="pc-streak${sv.done ? " kept" : ""}" data-push="brain"><span class="pc-sh"><b>${ICON.flame}${sv.n}-day streak</b><small>${sv.n === 0 ? "Read a story to start one" : sv.done ? "Kept today" : "Read 1 story to keep it"}</small></span><span class="pc-week">${week.join("")}</span></a>
+      <a href="#" class="pc-level" data-push="brain"><span class="pc-lh"><b>Level ${L.n} · ${T(L.name)}</b><small>${L.p} curiosity points${L.next ? ` · ${L.need} to ${T(L.next)}` : ""}</small></span><span class="pc-bar"><i style="width:${Math.max(3, L.pct)}%"></i></span></a>
+    </section>`; },
   pageNo(i, of) { return `<small class="ip-no">${i + 1} / ${of}</small>`; },
   /* one page of the issue; each has a small label saying what it is */
   page(p, i, of) {
@@ -1027,6 +1096,8 @@ SCREENS.today = (el, cur) => {
       ${missed ? `<a href="#" class="card catchup" data-tab="daily">${ICON.news}<span><b>Welcome back</b><small>You missed ${missed} ${missed === 1 ? "day" : "days"} of In the News. Catch up in a minute each.</small></span>${ICON.chev}</a>` : ""}
       ${complete ? Issue.doneCard(age) : ""}
       ${complete ? "" : ps.map((p, i) => Issue.page(p, i, of)).join("")}
+      ${Hole.card()}
+      ${Trophies.card()}
       ${complete ? `<details class="issue-again"><summary>Today’s issue (${of} pages)</summary>${ps.map((p, i) => Issue.page(p, i, of)).join("")}</details>` : ""}
       ${age >= 2 ? A2HS.card() : ""}
       ${age <= 4 ? Mission.card() : ""}
@@ -1035,6 +1106,8 @@ SCREENS.today = (el, cur) => {
       <div id="feed"></div><div id="feed-more" class="feed-more" aria-hidden="true"><span></span><span></span><span></span></div>`;
     $$("[data-tab]", el).forEach(x => x.addEventListener("click", (ev) => { ev.preventDefault(); switchTab(x.dataset.tab); }));
     $$("[data-push-world]", el).forEach(x => x.addEventListener("click", (ev) => { ev.preventDefault(); push({ s: "subject", w: x.dataset.pushWorld }); }));
+    $$("[data-hole-share]", el).forEach(x => x.addEventListener("click", (ev) => { ev.preventDefault(); Hole.share(); }));
+    if ($(".hole-recap", el)) setTimeout(() => Hole.seen(), 1500);
   } else {
   el.innerHTML = `${largeTitle("Today", date, accs())}
     ${Daily.card()}
@@ -1087,7 +1160,7 @@ SCREENS.explore = (el) => {
   Coach.show("explore", 700);
   el.innerHTML = `${largeTitle("Explore", "", accs())}
     <button class="searchfield fake" id="ex-s">${ICON.search}<span>Dinosaurs, planets, cricket…</span></button>
-    ${EX_GROUPS().map(([h, ws]) => `<section class="ex-g"><h2 class="h2">${h}</h2><div class="grid2">${ws.map(w => { const W = WORLDS[w]; return `<a href="#" class="subj" data-push="subject:${w}">${ph(W.start, 480)}<span class="subj-scrim"></span><span class="subj-t"><b>${T(W.name)}</b><small>${byWorld(w).length} stories</small></span></a>`; }).join("")}</div></section>`).join("")}
+    ${EX_GROUPS().map(([h, ws]) => `<section class="ex-g"><h2 class="h2">${h}</h2><div class="grid2">${ws.map(w => { const W = WORLDS[w]; return `<a href="#" class="subj" data-push="subject:${w}">${ph(W.start, 480)}<span class="subj-scrim"></span><span class="subj-t"><b>${T(W.name)}</b><small>${byWorld(w).length} stories${subjRead(w) ? ` · ${Math.max(1, Math.round(subjRead(w) / byWorld(w).length * 100))}% read` : ""}</small></span></a>`; }).join("")}</div></section>`).join("")}
     <section><h2 class="h2">Ways to explore</h2><div class="list inset">
       <a href="#" class="row icon-row" data-push="timeline"><span class="ri" style="--c:#ff9f0a">${ICON.time}</span><span class="row-t"><b>Through Time</b><small>From Earth's birth to Chandrayaan-3</small></span>${ICON.chev}</a>
       <a href="#" class="row icon-row" data-push="places"><span class="ri" style="--c:#30b0c7">${ICON.globe}</span><span class="row-t"><b>Around the World</b><small>${PLACES.length} places with a story</small></span>${ICON.chev}</a>
@@ -1168,7 +1241,9 @@ SCREENS.article = (el, cur) => {
     el.addEventListener("click", (e) => { if (e.target.closest("[data-retry]")) { $(".load-msg", el).hidden = true; $(".loading-body", el).hidden = false; go(); } });
     go(); return; }
   const n = NODE[cur.id], W = WORLDS[n.w], D = DEEP[n.id] || {}, cert = CERT[n.cert] || CERT.sure, p = Photos.get(n.id);
-  cur.title = n.short; const path = Store.s.trail.filter(id => NODE[id] && id !== n.id).slice(-3); Store.visit(n.id); setTimeout(() => Mission.tick("read"), 1200);
+  cur.title = n.short; const path = Store.s.trail.filter(id => NODE[id] && id !== n.id).slice(-3);
+  if (!cur.holed) { cur.holed = 1; const st = stacks[tab], below = st[st.length - 2]; Hole.step(n.id, below && below.s === "article" ? below.id : null); }
+  Store.visit(n.id); setTimeout(() => Mission.tick("read"), 1200);
   const firstTime = Tips.seen("story") < 2; if (firstTime) Tips.mark("story");
   const pool = [...n.links.map(l => l.to), ...rel0(n.id)].filter((id, i, a) => NODE[id] && id !== n.id && a.indexOf(id) === i);
   const nextUp = [...pool.filter(id => !Store.s.visited[id]), ...pool.filter(id => Store.s.visited[id])].slice(0, 3);
@@ -1190,7 +1265,7 @@ SCREENS.article = (el, cur) => {
   const conns = rel.filter(r => !n.links.some(l => l.to === r[0])).slice(1, 7);
   el.innerHTML = `<div class="hero">${ph(n.id, 1280, n.short)}</div>
     <article class="art">
-      ${path.length ? `<nav class="trail" aria-label="Your path"><span>Your path:</span>${path.map(id => `<a href="#" data-open="${id}">${T(NODE[id].short)}</a>`).join(`<i>›</i>`)}<i>›</i><b>${T(n.short)}</b></nav>` : ""}
+      ${Hole.meter(n) || (path.length ? `<nav class="trail" aria-label="Your path"><span>Your path:</span>${path.map(id => `<a href="#" data-open="${id}">${T(NODE[id].short)}</a>`).join(`<i>›</i>`)}<i>›</i><b>${T(n.short)}</b></nav>` : "")}
       <p class="art-kicker" style="--c:${W.color}">${T(W.name)}</p>
       <h1>${T(n.q)}</h1>
       <p class="art-hook">${T(n.hook)}</p>
