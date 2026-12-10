@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><link rel="preload" href="core.92b765e180.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="shell.3f852e6ed2.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="app.4c5943caf7.js" as="script">
+<meta charset="utf-8"><link rel="preload" href="core.4a098b9497.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="shell.3f852e6ed2.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="app.3ff0825381.js" as="script">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kyun</title><meta name="description" content="Free encyclopedia for curious kids aged 8 to 13: thousands of big questions answered with checked facts, real photos and quizzes. No ads."><link rel="canonical" href="https://impulkit.github.io/Playground/kyun/"><meta property="og:type" content="website"><meta property="og:site_name" content="Kyun"><meta property="og:title" content="Kyun: big questions, real answers">
 <meta property="og:description" content="Free stories for curious kids aged 8 to 13. Space, dinosaurs, history, how things work and more."><meta property="og:image" content="https://impulkit.github.io/Playground/kyun/og/kyun.jpg"><meta name="twitter:card" content="summary_large_image">
@@ -14,6 +14,7 @@
 <style>
 /* Kyun - designed the way Apple designs: content first, photos large, type does the work.
    System font, large titles, grouped inset lists, frosted bars, one tint colour, generous space. */
+html, button, a, [role="button"], .opt { touch-action: manipulation; }
 :root {
   --bg: #f2f2f7; --card: #ffffff; --fill: rgba(118, 118, 128, .12); --fill2: rgba(118, 118, 128, .2);
   --label: #000000; --label2: rgba(60, 60, 67, .62); --label3: rgba(60, 60, 67, .32); --sep: rgba(60, 60, 67, .18);
@@ -1119,14 +1120,18 @@ body:has(#sheet:not([hidden])) #toast { bottom: auto; top: calc(10px + env(safe-
 .d-list .d-nh { color: var(--label2); font-size: 14px; line-height: 1.3; }
 
 /* the news doorway on an entry: a box for its first week, then a one-line note */
-.newsbox { display: grid; gap: 6px; margin: 4px 0 6px; padding: 14px 16px; border-radius: 16px; background: color-mix(in srgb, var(--tint) 9%, var(--card, #fff)); border-left: 3px solid var(--tint); }
-/*g2*/@supports (corner-shape: squircle) { .newsbox { corner-shape: squircle; border-radius: 32px; } }/*/g2*/
-.newsbox small { display: flex; align-items: center; gap: 5px; font-size: 12.5px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--tint); }
-.newsbox small svg { width: 15px; height: 15px; }
-.newsbox small i { font-style: normal; color: var(--label2); }
-.newsbox small .no-tr { color: var(--label2); }
-.newsbox b { font-size: 17px; line-height: 1.3; }
-.newsbox p { margin: 0; font-size: 15.5px; line-height: 1.45; color: var(--label2); }
+.newsbox { position: relative; display: grid; gap: 8px; margin: 6px 0 10px; padding: 16px 18px 16px; border-radius: var(--r, 20px); background: var(--card); box-shadow: var(--shadow); overflow: hidden; border: 1px solid color-mix(in srgb, var(--tint) 22%, transparent); }
+.newsbox::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: linear-gradient(90deg, var(--tint), color-mix(in srgb, var(--tint) 55%, #ffb36b)); }
+/*g2*/@supports (corner-shape: squircle) { .newsbox { corner-shape: squircle; } }/*/g2*/
+.newsbox small { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
+.newsbox .nb-tag { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px 4px 8px; border-radius: 999px; background: var(--tint); color: #fff; }
+.newsbox .nb-tag svg { width: 14px; height: 14px; }
+.newsbox .nb-day { color: var(--label2); font-weight: 600; }
+.newsbox b { font-size: 17px; line-height: 1.32; letter-spacing: -.01em; }
+.newsbox p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--label2); }
+.newsbox .nb-t { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-clamp: 4; overflow: hidden; }
+.newsbox.open .nb-t { display: block; -webkit-line-clamp: unset; line-clamp: none; }
+.newsbox .nb-more { justify-self: start; padding: 2px 0; font-size: 15px; font-weight: 600; color: var(--tint); }
 .news-note { display: flex; gap: 8px; align-items: flex-start; font-size: 14px; color: var(--label2); margin: 18px 0 4px; }
 .news-note svg { width: 16px; height: 16px; flex: none; margin-top: 2px; color: var(--tint); }
 
@@ -1327,7 +1332,7 @@ document.getElementById("view").innerHTML=s.view;document.body.dataset.screen="t
 })();
 </script>
 <script type="application/json" id="d-SPLIT">1</script>
-<script type="application/json" id="d-CORE">"core.92b765e180.json"</script>
-<script>(function(){var get=function(){return fetch("shell.3f852e6ed2.json").then(function(r){if(!r.ok)throw 0;return r.json()})},D=get().catch(function(){return new Promise(function(ok){setTimeout(ok,800)}).then(get)}),go=function(){if(go.d)return;go.d=1;D.then(function(j){window.__D=j;var s=document.createElement("script");s.src="app.4c5943caf7.js";document.body.appendChild(s)})};requestAnimationFrame(function(){setTimeout(go,0)});setTimeout(go,150)})()</script>
+<script type="application/json" id="d-CORE">"core.4a098b9497.json"</script>
+<script>(function(){var get=function(){return fetch("shell.3f852e6ed2.json").then(function(r){if(!r.ok)throw 0;return r.json()})},D=get().catch(function(){return new Promise(function(ok){setTimeout(ok,800)}).then(get)}),go=function(){if(go.d)return;go.d=1;D.then(function(j){window.__D=j;var s=document.createElement("script");s.src="app.3ff0825381.js";document.body.appendChild(s)})};requestAnimationFrame(function(){setTimeout(go,0)});setTimeout(go,150)})()</script>
 </body>
 </html>
