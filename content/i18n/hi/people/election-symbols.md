@@ -38,14 +38,22 @@ sources:
 - Supreme Court of India, Sadiq Ali v. Election Commission of India, 1971.
 - Census of India 1951, literacy figures.
 - The News Minute, 'Illegal, unconstitutional: Mamata challenges EC freeze on TMC symbol in SC', 19 September 2026.
-- Onmanorama, 'Mamata Banerjee moves Supreme Court against EC order on Trinamool symbol', 19 September 2026.
+- Onmanorama, 'Mamata Banerjee moves Supreme Court against ECI freeze on TMC name, symbol', 19 September 2026.
+- Business Today, 'EC temporarily freezes TMC's Jora Phool symbol, allots separate symbols, names to Mamata, Ritabrata factions', 18 September 2026.
+- Outlook, 'TMC name and symbol frozen: why EC blocked Mamata, Arup Roy factions before Bengal bypolls', 19 September 2026.
+- Telangana Today, 'Mamata Banerjee moves SC challenging EC freeze on TMC name, symbol', 19 September 2026.
+- All India Radio News, 'Election Commission freezes Trinamool Congress name and symbol', 18 September 2026.
 news:
   date: 2026-09-18
   headline: चुनाव आयोग ने तृणमूल कांग्रेस का नाम और चिह्न फ़्रीज़ किया; ममता सुप्रीम कोर्ट पहुँचीं
-  text: 17 सितंबर 2026 को भारत के चुनाव आयोग ने एक अंतरिम आदेश जारी किया। इसमें ऑल इंडिया तृणमूल कांग्रेस के दोनों आपसी विरोधी गुटों को पश्चिम बंगाल के नंदीग्राम और रेजीनगर में 6 अक्टूबर के उपचुनावों में पार्टी का नाम और उसका "फूल और घास" चिह्न इस्तेमाल करने से रोक दिया गया। आयोग ने कहा कि असली पार्टी कौन-सा गुट है, यह तय करने का वक़्त नहीं है, और यह सवाल वह चुनाव चिह्न आदेश, 1968 के पैराग्राफ़ 15 के तहत अलग से सुलझाएगा। पूर्व मुख्यमंत्री ममता बनर्जी के गुट को "ममता ऑल इंडिया तृणमूल कांग्रेस" नाम और फ़ुटबॉल खिलाड़ी का चिह्न मिला। ऋतब्रत बनर्जी के नेतृत्व वाला विरोधी गुट "डेमोक्रेटिक तृणमूल कांग्रेस" बना, जिसे लिफ़ाफ़े का चिह्न मिला। 18 सितंबर को ममता बनर्जी के गुट ने सुप्रीम कोर्ट से यह आदेश रद्द करने की गुहार लगाई। यह लेख बताता है कि भारतीय चुनावों में चिह्न इतने अहम क्यों हैं, और पार्टी टूटने पर फ़ैसला कैसे होता है।
+  text: 17 सितंबर 2026 को भारत के चुनाव आयोग ने एक अंतरिम आदेश जारी किया। इसमें ऑल इंडिया तृणमूल कांग्रेस के दोनों आपसी विरोधी गुटों को पश्चिम बंगाल के नंदीग्राम और रेजीनगर में 6 अक्टूबर के उपचुनावों में पार्टी का नाम और उसका "फूल और घास" चिह्न इस्तेमाल करने से रोक दिया गया। दोनों गुट ख़ुद को असली पार्टी बता रहे थे। आयोग ने कहा कि चुनाव से पहले यह तय करने का वक़्त नहीं है, और यह सवाल वह चुनाव चिह्न आदेश, 1968 के पैराग्राफ़ 15 के तहत अलग से सुलझाएगा, इसलिए यह रोक बस कुछ समय के लिए है। पूर्व मुख्यमंत्री ममता बनर्जी के गुट को "ममता ऑल इंडिया तृणमूल कांग्रेस" नाम और फ़ुटबॉल खिलाड़ी का चिह्न मिला। बाग़ी नेताओं का विरोधी गुट "डेमोक्रेटिक तृणमूल कांग्रेस" बना, जिसे लिफ़ाफ़े का चिह्न मिला। ममता बनर्जी ने इस रोक को लोकतंत्र के लिए "काला दिन" कहा, और 18 सितंबर को उनके गुट ने सुप्रीम कोर्ट से यह आदेश रद्द करने की गुहार लगाई। यह लेख बताता है कि भारतीय चुनावों में चिह्न इतने अहम क्यों हैं, और पार्टी टूटने पर फ़ैसला कैसे होता है।
   sources:
+  - Business Today, 18 September 2026
+  - All India Radio News, 18 September 2026
   - The News Minute, 19 September 2026
   - Onmanorama, 19 September 2026
+  - Outlook, 19 September 2026
+  - Telangana Today, 19 September 2026
 quiz:
   t: predict
   prompt: दो गुट कहते हैं कि असली पार्टी वही हैं, और उपचुनाव में बस कुछ हफ़्ते बचे हैं। भारत का चुनाव आयोग अक्सर क्या करता है?

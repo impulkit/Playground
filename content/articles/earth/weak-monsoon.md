@@ -36,7 +36,10 @@ links:
   why: What does the RBI do when food prices jump?
 sources:
 - India Meteorological Department, monsoon rainfall categories and long-period average.
-- India Meteorological Department, 'Salient Features of the 2026 Southwest Monsoon', 30 September 2026.
+- India Meteorological Department, press release on the start of monsoon withdrawal, 19 September 2026.
+- The Bridge Chronicle, 'Monsoon Withdrawal Begins From Rajasthan; Maharashtra May See Rain From September 25', 21 September 2026.
+- Outlook, 'Monsoon Withdrawal To Begin From September 19 Amid 15% Rain Deficit', 14 September 2026.
+- News On AIR, 'India's retail inflation accelerates to 4.82% in August', 14 September 2026.
 - Reserve Bank of India Bulletin, 'Weather Events and their Impact on Growth and Inflation in India', June 2023.
 - Ministry of Statistics and Programme Implementation, Consumer Price Index.
 - Business Today (Bloomberg), 'India's monsoon heads for weakest in 17 years, raising crop and food inflation fears', 18 September 2026.
@@ -44,11 +47,14 @@ sources:
 news:
   date: 2026-09-20
   headline: Monsoon starts to retreat after a season of weak rain
-  text: The southwest monsoon began withdrawing from west Rajasthan on 19 September 2026, two days later than the normal date of 17 September, the India Meteorological Department said. By mid-September, rain for the season was about 15% below the long-term average, as a strengthening El Niño held back rainfall. When the season ended on 30 September, the department put total June–September rain at 87% of the long-period average, which counts as "deficient". Food prices were already climbing, with food inflation at 5.95% in August, up from 5.52% in July. This entry explains how a weak monsoon travels from dry fields to family shopping bills.
+  text: The southwest monsoon began withdrawing from parts of west Rajasthan on 19 September 2026, two days later than the normal date of 17 September, the India Meteorological Department said. By mid-September, rain for the season was about 15% below the long-term average, as a strengthening El Niño held back rainfall. Food prices were already climbing, with food inflation at 5.95% in August, up from 5.52% in July. This entry explains how a weak monsoon travels from dry fields to family shopping bills.
   sources:
-  - India Meteorological Department, 30 September 2026
+  - India Meteorological Department, 19 September 2026
+  - The Bridge Chronicle, 21 September 2026
+  - Outlook, 14 September 2026
   - Business Today (Bloomberg), 18 September 2026
   - Business Today, 14 September 2026
+  - News On AIR, 14 September 2026
 quiz:
   t: predict
   prompt: A monsoon ends with total rain close to normal, but July, when young plants need water most, was very dry. What usually happens to harvests?

@@ -38,7 +38,7 @@ sources:
 - United Nations, Charter of the United Nations, Chapter VII, Article 41.
 - Gary Clyde Hufbauer, Jeffrey J. Schott, Kimberly Ann Elliott and Barbara Oegg, Economic Sanctions Reconsidered, Peterson Institute for International Economics, 3rd edition, 2007.
 - Thucydides, History of the Peloponnesian War (the Megarian Decree).
-- Ministry of External Affairs, Government of India, India and the struggle against apartheid.
+- Ministry of External Affairs, Government of India, India-South Africa Relations (bilateral brief), August 2023.
 - Al Jazeera, 'Trump signs sweeping Russia sanctions over Ukraine war', 19 September 2026.
 - Business Today, 'Trump signs bill targeting 100% tariffs on India, China over Russian oil, gas purchase', 19 September 2026.
 news:

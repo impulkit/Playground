@@ -3,7 +3,7 @@ id: bihar-floods
 title: Why does Bihar flood so often?
 short: Bihar floods
 subject: earth
-hook: Bihar can flood badly in a year when hardly any rain falls on Bihar. The water often comes from mountains in another country.
+hook: Bihar can flood badly in a year when Bihar itself gets less rain than usual. The water often comes from mountains in another country.
 certainty: mixed
 certainty_note: Where Bihar's flood water comes from, and why its rivers carry so much mud, is well understood. How much embankments, barrages and dams help or harm is argued over by engineers, scientists and the government.
 surprising_fact: The Kosi river, which floods north Bihar, starts partly on the slopes of Mount Everest. Over about 200 years it wandered more than 100 km westward across the plains.
@@ -35,20 +35,22 @@ links:
   type: surprise
   why: How did the women of Mithila turn wall paintings into world-famous art?
 sources:
-- PTI via The Pioneer, 'Bihar floods: 49 lakh affected in 15 districts, rivers above danger mark', 14 September 2026.
-- Swarajya, 'Water levels recede in Bihar but 48 lakh people remain affected across 15 districts', 14 September 2026.
-- Oneindia, 'Bihar: A drought year, a record flood', 14 September 2026.
+- PTI via The Pioneer, 'Bihar floods affect over 49 lakh people in 15 districts as rivers swell', 14 September 2026.
+- National Herald, 'Bihar floods affect more than 49 lakh people across 15 districts', 14 September 2026.
+- DT Next, 'Over 48 lakh people affected in Bihar flood; water levels of rivers start to recede', 13 September 2026.
+- All India Radio News, 'Bihar floods: Over 48 lakh people affected', 13 September 2026.
 - Disaster Management Department and Water Resources Department, Government of Bihar, flood reports.
 - Central Water Commission, Government of India, Ganga basin reports.
 - Dinesh Kumar Mishra, Trapped! Between the Devil and Deep Waters, 2008.
 news:
   date: 2026-09-14
   headline: Floods hit nearly 49 lakh people across 15 districts of Bihar
-  text: By 13 and 14 September 2026, floods had affected between about 48 and 49 lakh people in 15 districts of Bihar, according to the state's Disaster Management Department. About 575 gram panchayats were hit, in districts including Patna, Bhojpur, Saran, Vaishali, Bhagalpur and Begusarai. The Kosi and the Burhi Gandak stayed above their danger marks, while the Ganga began to fall at several places. About 1,250 community kitchens were running, and 10 National Disaster Response Force teams were deployed. This entry explains why Bihar's rivers flood so often, even in years when Bihar itself gets little rain.
+  text: By 13 and 14 September 2026, floods had affected between about 48 and 49 lakh people in 15 districts of Bihar, according to the state's Disaster Management Department. About 575 gram panchayats were hit, in districts including Patna, Bhojpur, Saran, Vaishali, Bhagalpur and Begusarai. The Kosi and the Burhi Gandak stayed above their danger marks, while water levels began to fall in most of the other swollen rivers. About 1,250 community kitchens were running, and 10 National Disaster Response Force teams were deployed. This entry explains why Bihar's rivers flood so often, even in years when Bihar itself gets little rain.
   sources:
   - PTI via The Pioneer, 14 September 2026
-  - Swarajya, 14 September 2026
-  - Oneindia, 14 September 2026
+  - National Herald, 14 September 2026
+  - DT Next, 13 September 2026
+  - All India Radio News, 13 September 2026
 quiz:
   t: predict
   prompt: In August 2008, the Kosi flooded villages in north Bihar that had not seen floods in living memory. What caused it?

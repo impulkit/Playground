@@ -34,20 +34,22 @@ links:
   why: कुछ नए आविष्कार शुरू में नाकाम क्यों हो जाते हैं?
 sources:
 - Business Today, 'The iPhone folds: Apple unveils its first-ever foldable iPhone Duo', 9 September 2026.
-- ThePrint (PTI), 'Apple's first-ever foldable phone iPhone Duo to be available for Rs 2.99 lakh apiece from Oct 23', 10 September 2026.
-- Outlook Business, 'Apple's $1,999 bet: seven years late to foldables but playing by its own rules', 10 September 2026.
+- Outlook Business (PTI), 'Apple's first-ever foldable phone iPhone Duo to be available for Rs 2.99 lakh apiece from Oct 23', 10 September 2026.
+- Reuters via The Express Tribune, 'Apple debuts $1,999 passport-shaped foldable phone, called Duo', 9 September 2026.
+- Gulf News, 'Apple's big reveal: The $1,999 iPhone Duo, new Pro phones, watches and AirPods', 9 September 2026.
 - Al Jazeera, 'Apple unveils $1,999 iPhone Duo, its first foldable phone', 9 September 2026.
 - Corning Incorporated and Samsung Display, public descriptions of ultra-thin glass and flexible OLED (reference).
 - Society for Information Display, background on flexible OLED displays (reference).
 news:
   date: 2026-09-10
   headline: ऐपल ने अपना पहला मुड़ने वाला फ़ोन, आईफ़ोन डुओ, पेश किया
-  text: 9 सितंबर 2026 को ऐपल ने कैलिफ़ोर्निया के क्यूपर्टिनो में अपने मुख्यालय में आईफ़ोन डुओ पेश किया। यह उसका पहला फ़ोन है जिसकी स्क्रीन मुड़ती है। यह ऐपल के नए मुखिया (चीफ़ एग्ज़ीक्यूटिव) जॉन टर्नस की अगुवाई में हुआ पहला लॉन्च था। पासपोर्ट जैसी शक्ल का यह फ़ोन खुलकर 7.6 इंच की स्क्रीन बन जाता है। अमेरिका में इसका दाम 1,999 डॉलर से और भारत में 2,99,900 रुपये से शुरू होता है, और बिक्री 23 अक्टूबर से है। सैमसंग, मोटोरोला और गूगल पहले से मुड़ने वाले फ़ोन बेच रहे थे। यह लेख बताता है कि कोई स्क्रीन बार-बार मुड़कर भी टूटती क्यों नहीं।
+  text: 9 सितंबर 2026 को ऐपल ने कैलिफ़ोर्निया के क्यूपर्टिनो में अपने मुख्यालय में आईफ़ोन डुओ पेश किया। यह उसका पहला फ़ोन है जिसकी स्क्रीन मुड़ती है। यह ऐपल के नए मुखिया (चीफ़ एग्ज़ीक्यूटिव) जॉन टर्नस की अगुवाई में हुआ पहला बड़ा लॉन्च इवेंट था। पासपोर्ट जैसी शक्ल का यह फ़ोन खुलकर 7.6 इंच की स्क्रीन बन जाता है। अमेरिका में इसका दाम 1,999 डॉलर से और भारत में 2,99,900 रुपये से शुरू होता है, और बिक्री 23 अक्टूबर से है। सैमसंग और कई दूसरी कंपनियाँ पहले से मुड़ने वाले फ़ोन बेच रही थीं। यह लेख बताता है कि कोई स्क्रीन बार-बार मुड़कर भी टूटती क्यों नहीं।
   sources:
   - Business Today, 9 September 2026
-  - ThePrint (PTI), 10 September 2026
-  - Outlook Business, 10 September 2026
+  - Outlook Business (PTI), 10 September 2026
   - Al Jazeera, 9 September 2026
+  - Reuters via The Express Tribune, 9 September 2026
+  - Gulf News, 9 September 2026
 quiz:
   t: predict
   prompt: मोटी किताब मोड़ो, तो उसके बाहर वाले पन्ने खिंचते हैं और अंदर वाले दबते हैं। मुड़ने वाली स्क्रीन में इंजीनियर सबसे नाज़ुक परत कहाँ रखने की कोशिश करते हैं?

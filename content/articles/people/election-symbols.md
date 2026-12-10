@@ -38,14 +38,22 @@ sources:
 - Supreme Court of India, Sadiq Ali v. Election Commission of India, 1971.
 - Census of India 1951, literacy figures.
 - The News Minute, 'Illegal, unconstitutional: Mamata challenges EC freeze on TMC symbol in SC', 19 September 2026.
-- Onmanorama, 'Mamata Banerjee moves Supreme Court against EC order on Trinamool symbol', 19 September 2026.
+- Onmanorama, 'Mamata Banerjee moves Supreme Court against ECI freeze on TMC name, symbol', 19 September 2026.
+- Business Today, 'EC temporarily freezes TMC's Jora Phool symbol, allots separate symbols, names to Mamata, Ritabrata factions', 18 September 2026.
+- Outlook, 'TMC name and symbol frozen: why EC blocked Mamata, Arup Roy factions before Bengal bypolls', 19 September 2026.
+- Telangana Today, 'Mamata Banerjee moves SC challenging EC freeze on TMC name, symbol', 19 September 2026.
+- All India Radio News, 'Election Commission freezes Trinamool Congress name and symbol', 18 September 2026.
 news:
   date: 2026-09-18
   headline: Election Commission freezes the Trinamool Congress name and symbol; Mamata goes to Supreme Court
-  text: On 17 September 2026 the Election Commission of India issued an interim order stopping both rival groups of the All India Trinamool Congress from using the party's name and its flowers-and-grass symbol in the 6 October bypolls in Nandigram and Rejinagar, West Bengal. It said there was not enough time to decide which group was the real party, a question it will settle separately under Paragraph 15 of the Election Symbols Order, 1968. The group led by former chief minister Mamata Banerjee was named "Mamata All India Trinamool Congress" and given a football-player symbol. The rival group led by Ritabrata Banerjee became the "Democratic Trinamool Congress", with an envelope symbol. On 18 September Mamata Banerjee's group asked the Supreme Court to set the order aside. This entry explains why symbols matter so much in Indian elections, and how splits are settled.
+  text: On 17 September 2026 the Election Commission of India issued an interim order stopping both rival groups of the All India Trinamool Congress from using the party's name and its flowers-and-grass symbol in the 6 October bypolls in Nandigram and Rejinagar, West Bengal. Both groups claimed to be the real party. The Commission said there was not enough time to decide that before the polls, and that it would settle the question separately under Paragraph 15 of the Election Symbols Order, 1968, so the freeze was only temporary. The group led by former chief minister Mamata Banerjee was named "Mamata All India Trinamool Congress" and given a football-player symbol. The rival group of rebel leaders became the "Democratic Trinamool Congress", with an envelope symbol. Mamata Banerjee called the freeze a "black day" for democracy, and on 18 September her group asked the Supreme Court to set the order aside. This entry explains why symbols matter so much in Indian elections, and how splits are settled.
   sources:
+  - Business Today, 18 September 2026
+  - All India Radio News, 18 September 2026
   - The News Minute, 19 September 2026
   - Onmanorama, 19 September 2026
+  - Outlook, 19 September 2026
+  - Telangana Today, 19 September 2026
 quiz:
   t: predict
   prompt: Two groups both say they are the real party, and a bypoll is only weeks away. What does India's Election Commission often do?

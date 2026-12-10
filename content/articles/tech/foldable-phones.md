@@ -34,20 +34,22 @@ links:
   why: Why do some new inventions flop at first?
 sources:
 - Business Today, 'The iPhone folds: Apple unveils its first-ever foldable iPhone Duo', 9 September 2026.
-- ThePrint (PTI), 'Apple's first-ever foldable phone iPhone Duo to be available for Rs 2.99 lakh apiece from Oct 23', 10 September 2026.
-- Outlook Business, 'Apple's $1,999 bet: seven years late to foldables but playing by its own rules', 10 September 2026.
+- Outlook Business (PTI), 'Apple's first-ever foldable phone iPhone Duo to be available for Rs 2.99 lakh apiece from Oct 23', 10 September 2026.
+- Reuters via The Express Tribune, 'Apple debuts $1,999 passport-shaped foldable phone, called Duo', 9 September 2026.
+- Gulf News, 'Apple's big reveal: The $1,999 iPhone Duo, new Pro phones, watches and AirPods', 9 September 2026.
 - Al Jazeera, 'Apple unveils $1,999 iPhone Duo, its first foldable phone', 9 September 2026.
 - Corning Incorporated and Samsung Display, public descriptions of ultra-thin glass and flexible OLED (reference).
 - Society for Information Display, background on flexible OLED displays (reference).
 news:
   date: 2026-09-10
   headline: Apple unveils its first foldable phone, the iPhone Duo
-  text: On 9 September 2026, Apple unveiled the iPhone Duo, its first phone with a folding screen, at its headquarters in Cupertino, California. It was the first launch led by Apple's new chief executive, John Ternus. Shaped like a passport, the phone opens to a 7.6-inch screen. It starts at 1,999 dollars in the US and Rs 2,99,900 in India, with sales from 23 October. Samsung, Motorola and Google already sold foldable phones. This entry explains how a screen can bend again and again without breaking.
+  text: On 9 September 2026, Apple unveiled the iPhone Duo, its first phone with a folding screen, at its headquarters in Cupertino, California. It was the first big launch event led by Apple's new chief executive, John Ternus. Shaped like a passport, the phone opens to a 7.6-inch screen. It starts at 1,999 dollars in the US and Rs 2,99,900 in India, with sales from 23 October. Samsung and several other makers already sold foldable phones. This entry explains how a screen can bend again and again without breaking.
   sources:
   - Business Today, 9 September 2026
-  - ThePrint (PTI), 10 September 2026
-  - Outlook Business, 10 September 2026
+  - Outlook Business (PTI), 10 September 2026
   - Al Jazeera, 9 September 2026
+  - Reuters via The Express Tribune, 9 September 2026
+  - Gulf News, 9 September 2026
 quiz:
   t: predict
   prompt: When you bend a thick book, its outer pages stretch and its inner pages get squashed. In a folding screen, where do engineers try to put the most fragile layer?

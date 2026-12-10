@@ -38,18 +38,24 @@ sources:
 - Central Electricity Authority, Government of India, norms for coal stocks at thermal power stations.
 - Central Electricity Regulatory Commission, Indian Electricity Grid Code.
 - Business Today, '60% of thermal plants have less than a week of coal. Should you worry?', 28 September 2026.
-- Free Press Journal, 'India's Power Shortage Surpasses Summer Levels As Weak Monsoon Hits Hydropower', 24 September 2026.
 - KNN India, 'Power Ministry Considers Imported Coal Mandate As Thermal Plant Stocks Fall To Critical Levels', 26 September 2026.
-- Ministry of Power, Government of India, Directions under Section 11 of the Electricity Act, 2003, to captive generating plants, 25 September 2026.
+- UNI (United News of India), report on coal stocks at power plants, 21 September 2026.
+- Construction World, 'India's power shortfalls exceed summer levels as El Nino hits hydro', 26 September 2026.
+- Mining Weekly (Bloomberg), 'India burns through coal stockpiles in rush to ease power gap', 28 September 2026.
+- The Tribune (ANI), 'Centre directs 112 captive coal plants to function at full capacity from Oct to Dec', 26 September 2026.
+- Khaleej Times (Reuters), 'India orders over 100 captive coal plants to maximise power output on surging demand', 26 September 2026.
 news:
   date: 2026-09-28
   headline: Coal stocks at India's power plants fall to about a week as a weak monsoon squeezes electricity supply
-  text: Coal stocks at India's 190 thermal power plants fell to an average of about seven days of use, the lowest since November 2023, Business Today reported on 28 September 2026. Government data showed 74 of the 190 plants had critically low stocks. A weak monsoon cut hydropower output by 12% in the first three weeks of September, and night-time shortages reached 7.7 gigawatts, more than during the summer heatwaves. On 25 September, the Ministry of Power ordered 112 captive coal plants of 50 megawatts and above, run by factories for their own use, to produce as much as they could from October to December. This entry explains why the lights go out, and why it is so often a matter of balance rather than a lack of power stations.
+  text: Coal stocks at India's 190 thermal power plants fell to an average of about seven days of use, the lowest since November 2023, Business Today reported on 28 September 2026. Government data showed 74 of the 190 plants had critically low stocks on 19 September. A weak monsoon cut hydropower output, and night-time shortages in September reached 7.7 gigawatts, more than during the summer heatwaves. On 25 September, the Ministry of Power ordered 112 captive coal plants of 50 megawatts and above, run by factories for their own use, to produce as much as they could from October to December. This entry explains why the lights go out, and why it is so often a matter of balance rather than a lack of power stations.
   sources:
   - Business Today, 28 September 2026
-  - Free Press Journal, 24 September 2026
   - KNN India, 26 September 2026
-  - Ministry of Power, 25 September 2026
+  - UNI, 21 September 2026
+  - Construction World, 26 September 2026
+  - Mining Weekly (Bloomberg), 28 September 2026
+  - The Tribune (ANI), 26 September 2026
+  - Khaleej Times (Reuters), 26 September 2026
 quiz:
   t: predict
   prompt: On a hot evening, everyone in a city switches on fans and coolers at once. Power stations cannot keep up. What happens to the grid's frequency, the number that should stay near 50?

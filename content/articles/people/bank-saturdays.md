@@ -6,7 +6,7 @@ subject: people
 hook: Walk to a bank on the second Saturday of the month and the shutters are down. On the third Saturday, it is open all day. There is a law behind the pattern.
 certainty: mixed
 certainty_note: The rule that banks in India close on the second and fourth Saturdays, and the history behind it, are certain. Whether banks should close on every Saturday is still argued over by bank unions, bank managements, customers and the government.
-surprising_fact: India's weekly Sunday holiday for workers began with a campaign by Bombay mill workers led by N. M. Lokhande, which won them Sundays off in 1890.
+surprising_fact: One of the first weekly holidays for factory workers in India came from a campaign led by N. M. Lokhande. In 1890, Bombay's mill workers won their Sundays off.
 facts:
 - "Saturdays banks close in India: the second and fourth of every month"
 - "Saturdays banks open: the first, third and fifth, as full working days"
@@ -39,16 +39,18 @@ sources:
 - Onmanorama, 'Banks to remain closed for 5 days from September 26 as unions call strike', 23 September 2026.
 - Free Press Journal, 'Bank unions to continue Sep 28-30 strike over five-day work week demand despite govt appeal', 23 September 2026.
 - Reserve Bank of India, holiday lists under the Negotiable Instruments Act, 1881.
-- Government of India, Ministry of Finance, notification on second and fourth Saturdays as bank holidays, August 2015.
+- Reserve Bank of India, press release 'Bank Holiday on Second & Fourth Saturdays from September 1', 28 August 2015.
+- Business Today, 'No positive response on 5-day banking: bank unions to go ahead with 3-day strike', 22 September 2026.
 - Reserve Bank of India, press releases on round-the-clock NEFT (December 2019) and RTGS (December 2020).
 news:
   date: 2026-09-22
   headline: Bank unions say they will go ahead with a three-day nationwide strike for a five-day week
-  text: On 22 September 2026, the United Forum of Bank Unions, which says it represents about 90% of bank staff, said it would go ahead with a nationwide strike on 28, 29 and 30 September. A conciliation meeting before the Deputy Chief Labour Commissioner had ended without agreement. The unions' main demand was a five-day banking week, along with better pensions and changes to a performance-linked incentive scheme. Because the strike followed a weekend, branch services could be disrupted for five days, from 26 to 30 September, during the half-yearly closing of accounts. The Finance Ministry urged staff to avoid strikes, and officials said five-day banking was under consideration. The unions had already struck for a day on 11 September and warned of an indefinite strike from 26 October.
+  text: On 22 September 2026, the United Forum of Bank Unions, which says it represents about 90% of bank staff, said it would go ahead with a nationwide strike on 28, 29 and 30 September. A conciliation meeting before the Deputy Chief Labour Commissioner had ended without agreement. The unions' main demand was a five-day banking week, along with better pensions and changes to a performance-linked incentive scheme. The Finance Ministry urged the unions to call off the strike, warning that together with the weekend before it, branch services could be shut for five days during the half-yearly closing of accounts. Officials said five-day banking was under consideration. The unions had already struck for a day on 11 September and warned of an indefinite strike from 26 October.
   sources:
   - The Pioneer (PTI), 22 September 2026
   - Onmanorama, 23 September 2026
   - Free Press Journal, 23 September 2026
+  - Business Today, 22 September 2026
 quiz:
   t: predict
   prompt: It is the second Saturday of the month and every bank branch near you is shut. You need to send money to your cousin in another city right now. What happens?

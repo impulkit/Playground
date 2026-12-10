@@ -38,18 +38,24 @@ sources:
 - Central Electricity Authority, Government of India, norms for coal stocks at thermal power stations.
 - Central Electricity Regulatory Commission, Indian Electricity Grid Code.
 - Business Today, '60% of thermal plants have less than a week of coal. Should you worry?', 28 September 2026.
-- Free Press Journal, 'India's Power Shortage Surpasses Summer Levels As Weak Monsoon Hits Hydropower', 24 September 2026.
 - KNN India, 'Power Ministry Considers Imported Coal Mandate As Thermal Plant Stocks Fall To Critical Levels', 26 September 2026.
-- Ministry of Power, Government of India, Directions under Section 11 of the Electricity Act, 2003, to captive generating plants, 25 September 2026.
+- UNI (United News of India), report on coal stocks at power plants, 21 September 2026.
+- Construction World, 'India's power shortfalls exceed summer levels as El Nino hits hydro', 26 September 2026.
+- Mining Weekly (Bloomberg), 'India burns through coal stockpiles in rush to ease power gap', 28 September 2026.
+- The Tribune (ANI), 'Centre directs 112 captive coal plants to function at full capacity from Oct to Dec', 26 September 2026.
+- Khaleej Times (Reuters), 'India orders over 100 captive coal plants to maximise power output on surging demand', 26 September 2026.
 news:
   date: 2026-09-28
   headline: कमज़ोर मानसून से बिजली पर दबाव, भारत के बिजलीघरों में कोयला घटकर लगभग एक हफ़्ते का बचा
-  text: बिज़नेस टुडे ने 28 सितंबर 2026 को बताया कि भारत के 190 थर्मल बिजलीघरों में कोयले का भंडार औसतन लगभग सात दिन के इस्तेमाल जितना रह गया था, जो नवंबर 2023 के बाद सबसे कम था। सरकारी आँकड़ों के मुताबिक़ 190 में से 74 बिजलीघरों में भंडार ख़तरनाक हद तक कम था। कमज़ोर मानसून की वजह से सितंबर के पहले तीन हफ़्तों में पनबिजली का उत्पादन 12% घट गया, और रात में बिजली की कमी 7.7 गीगावाट तक पहुँच गई, जो गर्मियों की लू के समय से भी ज़्यादा थी। 25 सितंबर को बिजली मंत्रालय ने 50 मेगावाट और उससे बड़े 112 कैप्टिव कोयला बिजलीघरों को, जिन्हें कारख़ाने अपने इस्तेमाल के लिए चलाते हैं, अक्टूबर से दिसंबर तक जितनी हो सके उतनी बिजली बनाने का आदेश दिया। यह लेख बताता है कि बत्ती क्यों गुल होती है, और क्यों यह अक्सर बिजलीघरों की कमी से ज़्यादा संतुलन का मामला होता है।
+  text: बिज़नेस टुडे ने 28 सितंबर 2026 को बताया कि भारत के 190 थर्मल बिजलीघरों में कोयले का भंडार औसतन लगभग सात दिन के इस्तेमाल जितना रह गया था, जो नवंबर 2023 के बाद सबसे कम था। सरकारी आँकड़ों के मुताबिक़ 19 सितंबर को 190 में से 74 बिजलीघरों में भंडार ख़तरनाक हद तक कम था। कमज़ोर मानसून की वजह से पनबिजली का उत्पादन घट गया, और सितंबर में रात में बिजली की कमी 7.7 गीगावाट तक पहुँच गई, जो गर्मियों की लू के समय से भी ज़्यादा थी। 25 सितंबर को बिजली मंत्रालय ने 50 मेगावाट और उससे बड़े 112 कैप्टिव कोयला बिजलीघरों को, जिन्हें कारख़ाने अपने इस्तेमाल के लिए चलाते हैं, अक्टूबर से दिसंबर तक जितनी हो सके उतनी बिजली बनाने का आदेश दिया। यह लेख बताता है कि बत्ती क्यों गुल होती है, और क्यों यह अक्सर बिजलीघरों की कमी से ज़्यादा संतुलन का मामला होता है।
   sources:
   - Business Today, 28 September 2026
-  - Free Press Journal, 24 September 2026
   - KNN India, 26 September 2026
-  - Ministry of Power, 25 September 2026
+  - UNI, 21 September 2026
+  - Construction World, 26 September 2026
+  - Mining Weekly (Bloomberg), 28 September 2026
+  - The Tribune (ANI), 26 September 2026
+  - Khaleej Times (Reuters), 26 September 2026
 quiz:
   t: predict
   prompt: गर्मी की एक शाम शहर में सब लोग एक साथ पंखे और कूलर चला देते हैं। बिजलीघर इतनी बिजली नहीं बना पाते। ग्रिड की फ़्रीक्वेंसी, यानी वह नंबर जिसे 50 के आसपास रहना चाहिए, उसका क्या होगा?

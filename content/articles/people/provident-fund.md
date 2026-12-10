@@ -36,17 +36,21 @@ links:
   why: What is the stock market, and why does a pension fund own shares?
 sources:
 - Business Today, 'EPFO wage ceiling hike: Rs 15,000 to Rs 25,000, 51 lakh more employees to get social security cover', 16 September 2026.
-- The Pioneer, 'Cabinet raises EPFO wage ceiling to Rs 25K', 17 September 2026.
+- The Pioneer, 'Cabinet raises EPFO wage ceiling to Rs 25k', 17 September 2026.
+- PM India (Prime Minister's Office), 'Cabinet approves enhancement of EPFO wage ceiling from Rs 15,000 to Rs 25,000 per month', 16 September 2026.
+- All India Radio News, 'Cabinet raises EPFO mandatory coverage wage ceiling from Rs 15,000 to Rs 25,000', 17 September 2026.
 - Employees' Provident Fund Organisation (EPFO), scheme documents for EPF 1952, EDLI 1976 and EPS 1995.
 - Government of India, Employees' Provident Funds and Miscellaneous Provisions Act, 1952.
 - Ministry of Labour and Employment, annual reports.
 news:
   date: 2026-09-16
   headline: Cabinet raises the EPF wage ceiling to Rs 25,000, bringing 51 lakh more workers in
-  text: On Wednesday 16 September 2026, the Union Cabinet raised the wage ceiling for compulsory membership of the Employees' Provident Fund Organisation (EPFO) from Rs 15,000 to Rs 25,000 a month, from 17 September. It was the first change since September 2014, when the ceiling was raised to Rs 15,000. More than 51 lakh workers earning between Rs 15,000 and Rs 25,000 a month were expected to come under EPF savings, EPS pension and EDLI insurance. The government estimated its yearly spending on these schemes at about Rs 11,339 crore. EPFO had about 7.98 crore contributing members. This entry explains how the provident fund works.
+  text: On Wednesday 16 September 2026, the Union Cabinet raised the wage ceiling for compulsory membership of the Employees' Provident Fund Organisation (EPFO) from Rs 15,000 to Rs 25,000 a month, from 17 September. It was the first change since September 2014, when the ceiling was raised to Rs 15,000. More than 51 lakh workers earning between Rs 15,000 and Rs 25,000 a month were expected to come under EPF savings, EPS pension and EDLI insurance. The government put its yearly spending in support of these schemes at about Rs 11,339 crore after the change, up from about Rs 10,250 crore. EPFO had about 7.98 crore contributing members. This entry explains how the provident fund works.
   sources:
   - Business Today, 16 September 2026
   - The Pioneer, 17 September 2026
+  - PM India, 16 September 2026
+  - All India Radio News, 17 September 2026
 quiz:
   t: predict
   prompt: Riya puts 1,000 rupees a month into a fund that earns 8% a year, for 30 years. She puts in 3.6 lakh rupees in total. Roughly how much is waiting for her at the end?

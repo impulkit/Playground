@@ -6,9 +6,8 @@
 - unit-95 (wild): partly checked. From memory: gorilla, chimp, polar bear, panda, hibernation, porcupine facts.
 - news 2026-10-11 right-to-protest: news block mentions the Jantar Mantar order made public on 12 Oct (day after entry date): drop it or move it. Detention count "about 2,000 or more" rests on Al Jazeera citing Reuters/The Hindu: confirm. Writer's search ran out partway (10-09, 10-10, 10-11 second sources).
 - news 10-15..10-17 group: search ran out partway. content/articles/*/social-media.md has 9 front-matter links (checker max 8): fix before publish.
-- news 2026-09-12 BRICS: rests on ONE source (Al Jazeera). Needs a second source before publish, or hold.
-- news 09-21..09-23: background history from memory, unchecked: 2015 bank second/fourth Saturday rule, Lokhande, Hejaz Railway, Adani Haifa port. unions.md has 9 links (checker ERROR, pre-existing?).
 - news 10-08 wildlife-decline: 2018 tiger camera-trap record (~27,000 locations) from memory. fastag-tolls has 9 links (pre-existing).
-- stock-market.md: links went over the limit; two backlinks were added (09-25, 10-02). Trim to 8 before publish. Some 09-30..10-02 sources are dated after their news day: acceptable only if they report the same event.
+- stock-market.md: trimmed to 8 links on 2026-12-10 (09-25 backlink live; 10-02 foreign-investors backlink still to apply). Some 09-30..10-02 sources are dated after their news day: acceptable only if they report the same event.
 - unit-77 (sky): check peacock vs bustard national-bird story ("often told"); Air India's first 747 name (1971); 787 wing flex ~7.6 m; ~18 bustards/yr killed by power lines (WII).
-- NOTE: unions.md, social-media.md, stock-market.md, fastag-tolls.md were already over the 8-link limit before this work.
+- RESOLVED 2026-12-10: BRICS second source; 09-21..09-23 background (checked and fixed); unions.md, election-commission.md, stock-market.md trimmed to 8 in kyun-source.
+- NOTE: social-media.md, fastag-tolls.md were already over the 8-link limit before this work.

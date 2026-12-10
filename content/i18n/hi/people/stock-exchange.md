@@ -40,13 +40,16 @@ sources:
 - Securities and Exchange Board of India, studies on profits and losses of individual traders in equity futures and options, 2023 and 2024.
 - Futures Industry Association, annual volume reports.
 - New York Stock Exchange, history of the Buttonwood Agreement, 1792.
+- Free Press Journal, 'NSE IPO listing: shares rise 5% after flat market debut', 24 September 2026.
+- Free Press Journal, 'NSE IPO listing met expectations, delivered gains to investors: CEO Ashish Chauhan', 24 September 2026.
 - Kotak Neo, 'NSE shares list at Rs 1,800 and enter India's top 10 listed companies', 24 September 2026.
 - Moneylife, 'NSE joins world's top exchanges after shares debut with Rs 4.5 lakh crore valuation', 25 September 2026.
 news:
   date: 2026-09-25
   headline: नेशनल स्टॉक एक्सचेंज ने अपने शेयर लिस्ट किए और भारत की सबसे कीमती कंपनियों में शामिल हुआ
-  text: 24 सितंबर 2026 को नेशनल स्टॉक एक्सचेंज ऑफ़ इंडिया (एनएसई) के शेयरों का पहली बार लेन-देन शुरू हुआ, उसके प्रतिद्वंद्वी एक्सचेंज बीएसई पर। शेयर ₹1,800 पर खुले, जो आईपीओ की कीमत ₹1,785 से थोड़ा ऊपर था, और दिन में ₹1,878 तक चढ़े। इससे एक्सचेंज की कीमत करीब ₹4.5 लाख करोड़ आँकी गई, यानी भारत की लगभग दस सबसे कीमती लिस्टेड कंपनियों में से एक। एनएसई के मुख्य कार्यकारी आशीष कुमार चौहान ने कहा कि भारत के नियमों के मुताबिक़ किसी स्टॉक एक्सचेंज को किसी दूसरे एक्सचेंज पर लिस्ट होना पड़ता है। यह लेख बताता है कि एनएसई जैसा स्टॉक एक्सचेंज अपनी कमाई कैसे करता है।
+  text: 24 सितंबर 2026 को नेशनल स्टॉक एक्सचेंज ऑफ़ इंडिया (एनएसई) के शेयरों का पहली बार लेन-देन शुरू हुआ, उसके प्रतिद्वंद्वी एक्सचेंज बीएसई पर। शेयर ₹1,800 पर खुले, जो आईपीओ की कीमत ₹1,785 से थोड़ा ऊपर था, और दिन में ₹1,878 तक चढ़े। इससे एक्सचेंज की कीमत करीब ₹4.5 लाख करोड़ आँकी गई, यानी भारत की लगभग दस सबसे कीमती लिस्टेड कंपनियों में से एक। एनएसई के मुख्य कार्यकारी आशीष कुमार चौहान ने कहा कि विदेश में कई एक्सचेंज ख़ुद पर लिस्ट होते हैं, पर भारत के नियमों के मुताबिक़ किसी स्टॉक एक्सचेंज को किसी दूसरे एक्सचेंज पर लिस्ट होना पड़ता है। यह लेख बताता है कि एनएसई जैसा स्टॉक एक्सचेंज अपनी कमाई कैसे करता है।
   sources:
+  - Free Press Journal, 24 September 2026
   - Kotak Neo, 24 September 2026
   - Moneylife, 25 September 2026
 quiz:

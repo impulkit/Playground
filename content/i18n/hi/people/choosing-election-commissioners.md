@@ -40,23 +40,22 @@ sources:
 - Supreme Court of India, Anoop Baranwal v. Union of India, 2 March 2023.
 - Supreme Court of India, T. N. Seshan v. Union of India, 1995.
 - Election Commission of India (eci.gov.in), history of the Commission.
-- Outlook India, 'ECI says all decisions unanimous after report flags internal objections', 23 September 2026.
-- The Daily Pioneer, 'ECI calls objections by two commissioners part of normal decision-making process', 24 September 2026.
-- Telangana Today (PTI), 'Opposition attacks CEC Gyanesh Kumar over SIR, demands removal', 23 September 2026.
-- Free Press Journal, 'Supreme Court split on Election Commissioner appointment law, CJI to consider Constitution Bench', 23 September 2026.
+- ThePrint, 'EC reacts to report on dissent in poll body', 23 September 2026.
+- Business Today, 'All decisions including SIR taken unanimously: Election Commission denies dissent report', 23 September 2026.
+- Business Standard, 'Remove Gyanesh Kumar: Opposition after report flags major rift in ECI', 23 September 2026.
+- Outlook India, 'Why two Election Commissioners objected to SIR exercises under Gyanesh Kumar', 23 September 2026.
+- ThePrint, 'SC bench split on who should hear challenge to EC appointments law', 23 September 2026.
 - Supreme Court Observer, 'SC delivers split verdict, sends ECI appointments law challenge to larger bench', 23 September 2026.
-- Business Standard, 'Gyanesh Kumar removal row: how can a Chief Election Commissioner be removed?', 25 September 2026.
 news:
   date: 2026-09-24
   headline: चुनाव आयोग के अंदर असहमति की रिपोर्ट और सुप्रीम कोर्ट के बँटे फ़ैसले से आयुक्तों की नियुक्ति पर फिर सवाल उठे
-  text: 23 सितंबर 2026 को इंडियन एक्सप्रेस की एक पड़ताल में बताया गया कि चुनाव आयुक्त सुखबीर सिंह संधू और विवेक जोशी ने 10 महीनों में कम से कम 14 बार वोटर लिस्ट से जुड़े फ़ैसलों पर लिखित आपत्ति जताई थी। चुनाव आयोग ने कहा कि अलग-अलग राय उसकी चर्चाओं का आम हिस्सा है, और वोटर लिस्ट के विशेष गहन पुनरीक्षण (SIR) समेत उसके आख़िरी फ़ैसले सर्वसम्मति से हुए थे। विपक्षी पार्टियों ने मुख्य चुनाव आयुक्त ज्ञानेश कुमार को हटाने की माँग की। उसी दिन सुप्रीम कोर्ट के दो जज, जस्टिस दीपांकर दत्ता और जस्टिस सतीश चंद्र शर्मा, इस पर एकमत नहीं हुए कि चुनाव आयुक्तों के चयन वाले 2023 के क़ानून के ख़िलाफ़ याचिकाएँ बड़ी संविधान पीठ को भेजी जाएँ या नहीं, इसलिए यह सवाल भारत के मुख्य न्यायाधीश के पास भेज दिया गया। यह लेख बताता है कि आयुक्त कैसे चुने और हटाए जाते हैं, और चुनने वाली कमेटी पर बहस क्यों होती है।
+  text: 23 सितंबर 2026 को इंडियन एक्सप्रेस की एक पड़ताल में बताया गया कि चुनाव आयुक्त सुखबीर सिंह संधू और विवेक जोशी ने 10 महीनों में कम से कम 14 बार वोटर लिस्ट से जुड़े फ़ैसलों पर लिखित आपत्ति जताई थी। चुनाव आयोग ने कहा कि अलग-अलग राय उसकी चर्चाओं का आम हिस्सा है, और वोटर लिस्ट के विशेष गहन पुनरीक्षण (SIR) समेत उसके आख़िरी फ़ैसले सर्वसम्मति से हुए थे। विपक्षी नेताओं ने मुख्य चुनाव आयुक्त ज्ञानेश कुमार को हटाने की माँग की। उसी दिन सुप्रीम कोर्ट के दो जज, जस्टिस दीपांकर दत्ता और जस्टिस सतीश चंद्र शर्मा, इस पर एकमत नहीं हुए कि चुनाव आयुक्तों के चयन वाले 2023 के क़ानून के ख़िलाफ़ याचिकाएँ बड़ी संविधान पीठ को भेजी जाएँ या नहीं, इसलिए यह सवाल भारत के मुख्य न्यायाधीश के पास भेज दिया गया। यह लेख बताता है कि आयुक्त कैसे चुने और हटाए जाते हैं, और चुनने वाली कमेटी पर बहस क्यों होती है।
   sources:
+  - ThePrint, 23 September 2026
+  - Business Today, 23 September 2026
+  - Business Standard, 23 September 2026
   - Outlook India, 23 September 2026
-  - The Daily Pioneer, 24 September 2026
-  - Telangana Today (PTI), 23 September 2026
-  - Free Press Journal, 23 September 2026
   - Supreme Court Observer, 23 September 2026
-  - Business Standard, 25 September 2026
 quiz:
   t: predict
   prompt: 1950 के बाद 70 से ज़्यादा साल तक कोई क़ानून नहीं था कि भारत के चुनाव आयुक्त कैसे चुने जाएँ। तो उन्हें चुनता कौन था?
@@ -135,7 +134,7 @@ myth:
 
 **"मुख्य चुनाव आयुक्त को वोटर चुनते हैं।"** नहीं। आयुक्त नियुक्त होते हैं, कभी चुनाव लड़कर नहीं आते, ताकि वे किसी पार्टी के प्रचार से न बँधें।
 
-**"आयुक्तों को सुप्रीम कोर्ट चुनता है।"** सिर्फ़ 2023 में थोड़े समय के लिए, संसद का क़ानून आने से पहले। अदालत अब भी जाँच सकती है कि नियुक्तियाँ संविधान के मुताबिक़ हैं या नहीं, जैसे [जज](courts-judges) किसी भी क़ानून के साथ करते हैं।
+**"आयुक्तों को सुप्रीम कोर्ट चुनता है।"** नहीं। 2023 में थोड़े समय के लिए, संसद का क़ानून आने से पहले, मुख्य न्यायाधीश चुनने वाली कमेटी में बैठते थे। अदालत अब भी जाँच सकती है कि नियुक्तियाँ संविधान के मुताबिक़ हैं या नहीं, जैसे [जज](courts-judges) किसी भी क़ानून के साथ करते हैं।
 
 **"बँटे हुए वोट का मतलब है आयोग टूट गया।"** तीन लोगों के समूह में असहमति की छूट है, और क़ानून इसकी उम्मीद करता है, इसीलिए बहुमत फ़ैसला करता है। लोग असल में यह देखते हैं कि फ़ैसले से पहले हर सदस्य से पूछा गया या नहीं।
 

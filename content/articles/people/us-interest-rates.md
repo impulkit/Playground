@@ -35,22 +35,26 @@ links:
   type: home
   why: What happened when India nearly ran out of dollars in 1991?
 sources:
-- Fox Business, 'Federal Reserve interest rate decision', 16 September 2026.
-- Newsweek, 'Fed raises interest rates', 16 September 2026.
-- Trading Economics, 'Rupee breaches 96 as hawkish Fed, oil weigh', 17 September 2026.
+- Fox Business, 'Federal Reserve hikes interest rates for first time since 2023 amid stubborn inflation', 16 September 2026.
+- Euronews, 'Fed raises rates for the first time since 2023 in unanimous vote, defying Trump', 16 September 2026.
+- Associated Press via OPB, 'Federal Reserve hikes key rate for 1st time in 3 years, defying Trump demands for a cut', 16 September 2026.
 - ThePrint (PTI), 'Rupee settles 2 paise up at 95.89 against US dollar after breaching 96 level', 17 September 2026.
+- Telangana Today, 'Rupee slips below 96, recovers to settle 3 paise lower at 95.94', 17 September 2026.
+- Trading Economics, 'Rupee breaches 96 as hawkish Fed, oil weigh', 17 September 2026.
 - Board of Governors of the Federal Reserve System, 'The Fed Explained'.
 - Reserve Bank of India, annual reports and foreign exchange reserve data.
 - International Monetary Fund, Currency Composition of Official Foreign Exchange Reserves (COFER).
 news:
   date: 2026-09-17
   headline: US Fed raises interest rates for the first time since 2023, and the rupee slides
-  text: On 16 September 2026, the US Federal Reserve raised its main interest rate by a quarter of a percentage point, to a range of 3.75% to 4%. It was the Fed's first rise since July 2023, and the committee voted for it 12 to 0. Fed chair Kevin Warsh said that "inflation is too high and has been for too long". On 17 September, the rupee slipped past 96 to the dollar during the day for the first time since July, as foreign investors pulled money out and oil prices stayed high, before closing at 95.89. This entry explains why a decision in Washington moves money in India.
+  text: On 16 September 2026, the US Federal Reserve raised its main interest rate by a quarter of a percentage point, to a range of 3.75% to 4%. It was the Fed's first rise since July 2023, and the committee voted for it 12 to 0. Fed chair Kevin Warsh said that "inflation is too high and has been for too long". On 17 September, the rupee slipped past 96 to the dollar during the day for the first time since July, touching about 96.10 as foreign investors pulled money out and oil prices stayed high, before recovering a little by the close. This entry explains why a decision in Washington moves money in India.
   sources:
   - Fox Business, 16 September 2026
-  - Newsweek, 16 September 2026
-  - Trading Economics, 17 September 2026
+  - Euronews, 16 September 2026
+  - Associated Press via OPB, 16 September 2026
   - ThePrint (PTI), 17 September 2026
+  - Telangana Today, 17 September 2026
+  - Trading Economics, 17 September 2026
 quiz:
   t: predict
   prompt: America's central bank raises its interest rate. Nothing else changes in India. What usually happens to the rupee?
@@ -115,7 +119,7 @@ In 2022, the Fed raised rates faster than it had in decades. The rupee crossed 8
 
 **Should India copy the Fed?** Some economists say the RBI must move with the Fed, or money will flow out and the rupee will fall. Others say the RBI's job is India's own prices and jobs, and it should not raise rates just because America does.
 
-**Should big countries think of others?** Leaders from countries like India have said the Fed should consider how its choices hit poorer countries. The Fed's own law tells it to look after American jobs and prices first.
+**Should big countries think of others?** Officials from countries like India, including a former RBI governor, have said the Fed should consider how its choices hit poorer countries. The Fed's own law tells it to look after American jobs and prices first.
 
 **Who should control interest rates?** Some US presidents have publicly pushed the Fed to cut rates. Many economists say central banks work best when free from political pressure. Others say elected leaders should have more say over decisions this big.
 

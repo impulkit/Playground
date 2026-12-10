@@ -36,7 +36,9 @@ links:
   why: Why would anyone give away their code for free?
 sources:
 - ThePrint, 'Why Altman and Musk backed Anthropic CEO's call to slow the AI race, but some see a corporate motive', 13 September 2026.
-- NYU Shanghai RITS, 'Amodei calls to pace the frontier; Altman and Musk agree', September 2026.
+- NYU Shanghai RITS, 'Amodei calls to "pace the frontier"; Altman and Musk agree', 12 September 2026.
+- Dario Amodei, 'We Must Pace the Frontier', darioamodei.com, 12 September 2026.
+- VKTR, 'Amodei's AI slowdown plan draws rare industry unity', 14 September 2026.
 - Paul Berg and others, 'Potential biohazards of recombinant DNA molecules', Science, 1974.
 - Future of Life Institute, 'Pause Giant AI Experiments: An Open Letter', March 2023.
 - UK Government, The Bletchley Declaration, November 2023.
@@ -48,7 +50,9 @@ news:
   text: On Saturday 12 September 2026, Anthropic chief executive Dario Amodei published an essay called "We Must Pace the Frontier". He asked the AI industry to slow the pace at which it makes its models more capable, though not to stop. His plan had three steps, starting with independent evaluators working inside AI companies, then coordination among democratic countries, and in time global agreements. The same day, OpenAI's Sam Altman wrote that he agreed and said OpenAI would also accept independent evaluators, and Elon Musk posted "Dario is right". Some critics questioned the plan and the companies' motives. This entry explains why anyone building a technology would ask for it to go slower.
   sources:
   - ThePrint, 13 September 2026
-  - NYU Shanghai RITS, September 2026
+  - NYU Shanghai RITS, 12 September 2026
+  - Dario Amodei, darioamodei.com, 12 September 2026
+  - VKTR, 14 September 2026
 quiz:
   t: predict
   prompt: In 1974, biologists had just learned to cut DNA from one living thing and paste it into another. Some worried it could create dangerous germs by accident. What did the leading scientists do?

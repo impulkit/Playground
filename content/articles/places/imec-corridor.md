@@ -14,7 +14,7 @@ facts:
 - "Eastern corridor: by sea, from India to the Gulf"
 - "Northern corridor: by rail across the Gulf region, then by sea to Europe"
 - "Also planned: electricity cables, data cables and a pipeline for clean hydrogen"
-- "Claimed savings, by India's commerce minister in 2025: up to 40% less time and 30% lower cost"
+- "Claimed savings, by India's commerce minister in 2025: 40% less time and up to 30% lower cost"
 - "The route most India-Europe cargo uses today: the Red Sea and the Suez Canal, opened in 1869"
 links:
 - to: suez-canal
@@ -37,16 +37,21 @@ links:
   why: How did black pepper change the world?
 sources:
 - News On AIR, 'US President backs IMEC, stresses on shifting energy infrastructure away from Iranian checkpoints', 23 September 2026.
-- ThePrint, 'IMEC gets a Trump boost as the India-Middle East-Europe trade route remains a work in progress', 26 September 2026.
+- Gulf News, 'Trump touts India-Middle East-Europe Economic Corridor as Iran war exposes Hormuz risks', 23 September 2026.
+- Business Today, 'After annihilation threat for Iran, Donald Trump backs India-Middle East-Europe Corridor', 23 September 2026.
+- DD India, 'IMEC to slash logistics costs by 30%, transit time by 40%, says Goyal', 17 April 2025.
+- Maritime Executive, 'Adani Group Completes $1.15B Purchase of Haifa Port Company', 11 January 2023.
+- Encyclopaedia Britannica, Hejaz Railway.
 - Ministry of External Affairs, Government of India, Memorandum of Understanding on the Principles of an India-Middle East-Europe Economic Corridor, September 2023.
 - Suez Canal Authority, history of the canal.
 news:
   date: 2026-09-23
   headline: Trump says the US strongly supports the India-Middle East-Europe Economic Corridor
-  text: At a meeting with Gulf Cooperation Council and other Arab leaders on the sidelines of the UN General Assembly in New York, US President Donald Trump said his administration strongly supported the India-Middle East-Europe Economic Corridor, known as IMEC. He linked it to the war with Iran, saying attacks on shipping showed the need for other ways to move the region's energy. IMEC was announced at the G20 summit in New Delhi in September 2023 by India, the US, Saudi Arabia, the UAE, France, Germany, Italy and the European Union. It plans a sea route from India to the Gulf and a rail route from the Gulf towards the Mediterranean and Europe. Wars in the region had slowed it, and it remained a work in progress. This entry explains what the corridor is and why countries want it.
+  text: On 22 September 2026, at a meeting with Gulf Cooperation Council and other Arab leaders on the sidelines of the UN General Assembly in New York, US President Donald Trump said his administration strongly supported the India-Middle East-Europe Economic Corridor, known as IMEC. He linked it to the war with Iran, saying Iranian attacks on shipping showed the need for other ways to move the region's energy. IMEC was announced at the G20 summit in New Delhi in September 2023 by India, the US, Saudi Arabia, the UAE, France, Germany, Italy and the European Union. It plans a sea route from India to the Gulf and a rail route from the Gulf towards the Mediterranean and Europe. This entry explains what the corridor is and why countries want it.
   sources:
   - News On AIR, 23 September 2026
-  - ThePrint, 26 September 2026
+  - Gulf News, 23 September 2026
+  - Business Today, 23 September 2026
 quiz:
   t: predict
   prompt: On the planned corridor, a container leaves India for Europe. How many times does it change from one kind of transport to another on the main journey?
@@ -98,7 +103,7 @@ IMEC itself was announced in September 2023, when India hosted the [G20](g20) su
 
 India sends a large share of its [exports](?export) to Europe: medicines, clothes, machinery and refined fuels. Nearly all of India's trade by weight moves by sea, so the safety of sea routes matters to Indian factories and farms.
 
-Indian companies already have a foothold along the route. In 2023, India's Adani group, with an Israeli partner, bought the port of Haifa on the Mediterranean, one of the ports planners talk about for IMEC. India also has close trade ties with the UAE, the corridor's main gateway in the Gulf, home to the busy port city of [Dubai](dubai).
+Indian companies already have a foothold along the route. In 2023, India's Adani group, with an Israeli partner, bought the company that runs the port of Haifa on the Mediterranean, one of the ports planners talk about for IMEC. India also has close trade ties with the UAE, the corridor's main gateway in the Gulf, home to the busy port city of [Dubai](dubai).
 
 IMEC is not India's only corridor plan. Since 2000, India, Iran and Russia have worked on the International North-South Transport Corridor, a route through Iran to Russia and northern Europe.
 

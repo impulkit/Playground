@@ -35,22 +35,26 @@ links:
   type: home
   why: 1991 में जब भारत के डॉलर लगभग ख़त्म हो गए थे, तब क्या हुआ?
 sources:
-- Fox Business, 'Federal Reserve interest rate decision', 16 September 2026.
-- Newsweek, 'Fed raises interest rates', 16 September 2026.
-- Trading Economics, 'Rupee breaches 96 as hawkish Fed, oil weigh', 17 September 2026.
+- Fox Business, 'Federal Reserve hikes interest rates for first time since 2023 amid stubborn inflation', 16 September 2026.
+- Euronews, 'Fed raises rates for the first time since 2023 in unanimous vote, defying Trump', 16 September 2026.
+- Associated Press via OPB, 'Federal Reserve hikes key rate for 1st time in 3 years, defying Trump demands for a cut', 16 September 2026.
 - ThePrint (PTI), 'Rupee settles 2 paise up at 95.89 against US dollar after breaching 96 level', 17 September 2026.
+- Telangana Today, 'Rupee slips below 96, recovers to settle 3 paise lower at 95.94', 17 September 2026.
+- Trading Economics, 'Rupee breaches 96 as hawkish Fed, oil weigh', 17 September 2026.
 - Board of Governors of the Federal Reserve System, 'The Fed Explained'.
 - Reserve Bank of India, annual reports and foreign exchange reserve data.
 - International Monetary Fund, Currency Composition of Official Foreign Exchange Reserves (COFER).
 news:
   date: 2026-09-17
   headline: अमेरिकी फ़ेड ने 2023 के बाद पहली बार ब्याज दरें बढ़ाईं, रुपया फिसला
-  text: 16 सितंबर 2026 को अमेरिका के फ़ेडरल रिज़र्व ने अपनी मुख्य ब्याज दर एक प्रतिशत अंक के चौथाई हिस्से से बढ़ाकर 3.75% से 4% के दायरे में कर दी। जुलाई 2023 के बाद फ़ेड ने पहली बार दर बढ़ाई, और कमेटी ने इसके पक्ष में 12-0 से वोट दिया। फ़ेड के चेयरमैन केविन वॉर्श ने कहा कि "महँगाई बहुत ज़्यादा है और बहुत लंबे समय से ज़्यादा है"। 17 सितंबर को दिन के कारोबार में रुपया जुलाई के बाद पहली बार एक डॉलर के 96 के पार फिसला, क्योंकि विदेशी निवेशक पैसा निकाल रहे थे और तेल के दाम ऊँचे बने हुए थे। दिन के आख़िर में वह 95.89 पर बंद हुआ। यह लेख बताता है कि वॉशिंगटन का एक फ़ैसला भारत में पैसे को कैसे हिलाता है।
+  text: 16 सितंबर 2026 को अमेरिका के फ़ेडरल रिज़र्व ने अपनी मुख्य ब्याज दर एक प्रतिशत अंक के चौथाई हिस्से से बढ़ाकर 3.75% से 4% के दायरे में कर दी। जुलाई 2023 के बाद फ़ेड ने पहली बार दर बढ़ाई, और कमेटी ने इसके पक्ष में 12-0 से वोट दिया। फ़ेड के चेयरमैन केविन वॉर्श ने कहा कि "महँगाई बहुत ज़्यादा है और बहुत लंबे समय से ज़्यादा है"। 17 सितंबर को दिन के कारोबार में रुपया जुलाई के बाद पहली बार एक डॉलर के 96 के पार फिसला, और लगभग 96.10 तक गया, क्योंकि विदेशी निवेशक पैसा निकाल रहे थे और तेल के दाम ऊँचे बने हुए थे। दिन ख़त्म होते-होते वह थोड़ा सँभल गया। यह लेख बताता है कि वॉशिंगटन का एक फ़ैसला भारत में पैसे को कैसे हिलाता है।
   sources:
   - Fox Business, 16 September 2026
-  - Newsweek, 16 September 2026
-  - Trading Economics, 17 September 2026
+  - Euronews, 16 September 2026
+  - Associated Press via OPB, 16 September 2026
   - ThePrint (PTI), 17 September 2026
+  - Telangana Today, 17 September 2026
+  - Trading Economics, 17 September 2026
 quiz:
   t: predict
   prompt: अमेरिका का केंद्रीय बैंक अपनी ब्याज दर बढ़ाता है। भारत में और कुछ नहीं बदलता। रुपये का आमतौर पर क्या होता है?
@@ -115,7 +119,7 @@ myth:
 
 **क्या भारत को फ़ेड की नक़ल करनी चाहिए?** कुछ अर्थशास्त्री कहते हैं कि आरबीआई को फ़ेड के साथ चलना ही होगा, वरना पैसा बाहर बहेगा और रुपया गिरेगा। दूसरे कहते हैं कि आरबीआई का काम भारत के अपने दाम और नौकरियाँ हैं, और सिर्फ़ इसलिए दरें नहीं बढ़ानी चाहिए कि अमेरिका ने बढ़ाईं।
 
-**क्या बड़े देशों को दूसरों का ख़याल रखना चाहिए?** भारत जैसे देशों के नेताओं ने कहा है कि फ़ेड को सोचना चाहिए कि उसके फ़ैसले ग़रीब देशों पर कैसी चोट करते हैं। पर फ़ेड का अपना क़ानून उससे पहले अमेरिका की नौकरियों और दामों का ध्यान रखने को कहता है।
+**क्या बड़े देशों को दूसरों का ख़याल रखना चाहिए?** भारत जैसे देशों के अधिकारियों ने, जिनमें आरबीआई के एक पूर्व गवर्नर भी हैं, कहा है कि फ़ेड को सोचना चाहिए कि उसके फ़ैसले ग़रीब देशों पर कैसी चोट करते हैं। पर फ़ेड का अपना क़ानून उससे पहले अमेरिका की नौकरियों और दामों का ध्यान रखने को कहता है।
 
 **ब्याज दरों पर किसका ज़ोर चले?** कुछ अमेरिकी राष्ट्रपतियों ने खुलेआम फ़ेड पर दरें घटाने का दबाव डाला है। बहुत-से अर्थशास्त्री कहते हैं कि केंद्रीय बैंक तब सबसे अच्छा काम करते हैं जब उन पर राजनीतिक दबाव न हो। दूसरे कहते हैं कि इतने बड़े फ़ैसलों में चुने हुए नेताओं की ज़्यादा चलनी चाहिए।
 

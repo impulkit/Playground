@@ -36,7 +36,10 @@ links:
   why: खाने के दाम उछलें तो रिज़र्व बैंक क्या करता है?
 sources:
 - India Meteorological Department, monsoon rainfall categories and long-period average.
-- India Meteorological Department, 'Salient Features of the 2026 Southwest Monsoon', 30 September 2026.
+- India Meteorological Department, press release on the start of monsoon withdrawal, 19 September 2026.
+- The Bridge Chronicle, 'Monsoon Withdrawal Begins From Rajasthan; Maharashtra May See Rain From September 25', 21 September 2026.
+- Outlook, 'Monsoon Withdrawal To Begin From September 19 Amid 15% Rain Deficit', 14 September 2026.
+- News On AIR, 'India's retail inflation accelerates to 4.82% in August', 14 September 2026.
 - Reserve Bank of India Bulletin, 'Weather Events and their Impact on Growth and Inflation in India', June 2023.
 - Ministry of Statistics and Programme Implementation, Consumer Price Index.
 - Business Today (Bloomberg), 'India's monsoon heads for weakest in 17 years, raising crop and food inflation fears', 18 September 2026.
@@ -44,11 +47,14 @@ sources:
 news:
   date: 2026-09-20
   headline: कमज़ोर बारिश वाले सीज़न के बाद मानसून की वापसी शुरू
-  text: भारत मौसम विज्ञान विभाग ने बताया कि दक्षिण-पश्चिम मानसून 19 सितंबर 2026 को पश्चिमी राजस्थान से लौटना शुरू हुआ, जो 17 सितंबर की सामान्य तारीख़ से दो दिन देर है। सितंबर के बीच तक सीज़न की बारिश लंबे समय के औसत से करीब 15% कम थी, क्योंकि मज़बूत होते अल नीनो ने बारिश रोक रखी थी। 30 सितंबर को सीज़न ख़त्म होने पर विभाग ने जून-सितंबर की कुल बारिश लंबी अवधि के औसत का 87% बताई, जिसे "कम" (डेफ़िशिएंट) माना जाता है। खाने के दाम पहले से चढ़ रहे थे, और अगस्त में खाने की महँगाई 5.95% थी, जो जुलाई में 5.52% थी। यह लेख बताता है कि कमज़ोर मानसून सूखे खेतों से चलकर परिवार के राशन के बिल तक कैसे पहुँचता है।
+  text: भारत मौसम विज्ञान विभाग ने बताया कि दक्षिण-पश्चिम मानसून 19 सितंबर 2026 को पश्चिमी राजस्थान के कुछ हिस्सों से लौटना शुरू हुआ, जो 17 सितंबर की सामान्य तारीख़ से दो दिन देर है। सितंबर के बीच तक सीज़न की बारिश लंबे समय के औसत से करीब 15% कम थी, क्योंकि मज़बूत होते अल नीनो ने बारिश रोक रखी थी। खाने के दाम पहले से चढ़ रहे थे, और अगस्त में खाने की महँगाई 5.95% थी, जो जुलाई में 5.52% थी। यह लेख बताता है कि कमज़ोर मानसून सूखे खेतों से चलकर परिवार के राशन के बिल तक कैसे पहुँचता है।
   sources:
-  - India Meteorological Department, 30 September 2026
+  - India Meteorological Department, 19 September 2026
+  - The Bridge Chronicle, 21 September 2026
+  - Outlook, 14 September 2026
   - Business Today (Bloomberg), 18 September 2026
   - Business Today, 14 September 2026
+  - News On AIR, 14 September 2026
 quiz:
   t: predict
   prompt: एक मानसून पूरे सीज़न में लगभग सामान्य बारिश के साथ ख़त्म होता है, पर जुलाई, जब छोटे पौधों को सबसे ज़्यादा पानी चाहिए, बहुत सूखा रहा। फ़सल का आमतौर पर क्या होता है?

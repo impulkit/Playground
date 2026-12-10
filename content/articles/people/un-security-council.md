@@ -42,14 +42,18 @@ sources:
 - News On AIR, 'EAM S Jaishankar calls upon all warring nations to de-escalate tensions', 27 September 2026.
 - The Quint, 'India at UNGA: Jaishankar on terrorism, Global South, UNSC reform', 27 September 2026.
 - Free Press Journal, 'Russia Backs India's Permanent UNSC Bid, Opposes Germany And Japan At UNGA', 27 September 2026.
+- UN News, report on Russia's address to the General Debate of the 81st General Assembly, 26 September 2026.
+- ThePrint (PTI), 'Case for reformed multilateralism getting stronger day by day: Jaishankar at UNGA', 27 September 2026.
 news:
   date: 2026-09-27
-  headline: Jaishankar calls for reform of the UN Security Council, as Russia backs India for a permanent seat
-  text: External Affairs Minister S Jaishankar gave India's national statement at the UN General Assembly in New York on 26 September 2026. He called for reform of the UN Security Council and said India would use its right to defend itself against terrorism. He described a "4F crisis" of food, fuel, fertiliser and finance that was hurting the Global South hardest. On the same day, Russian Foreign Minister Sergey Lavrov told the 81st General Assembly that Russia supported India and Brazil for permanent seats on the Council. This entry explains how the Council works and why changing it is so hard.
+  headline: At the UN, Jaishankar calls for reform as Russia backs India for a permanent Security Council seat
+  text: External Affairs Minister S Jaishankar gave India's national statement at the UN General Assembly in New York on 26 September 2026. He said "the case for reformed multilateralism only gets stronger day after day", India's phrase for changing global bodies such as the Security Council, and that India would use its right to defend itself against terrorism. He described a "4F crisis" of food, fuel, fertiliser and finance that was hurting the Global South hardest. On the same day, Russian Foreign Minister Sergey Lavrov told the 81st General Assembly that Russia supported India and Brazil for permanent seats on the Council. This entry explains how the Council works and why changing it is so hard.
   sources:
   - News On AIR, 27 September 2026
   - The Quint, 27 September 2026
   - Free Press Journal, 27 September 2026
+  - UN News, 26 September 2026
+  - ThePrint (PTI), 27 September 2026
 quiz:
   t: predict
   prompt: In a Security Council vote, 14 members say yes. One permanent member does not vote no, but abstains (stays out of the vote). What happens?

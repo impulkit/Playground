@@ -36,7 +36,8 @@ links:
   why: Why do we pay taxes, and where does the money go?
 sources:
 - Business Today, 'UPI MDR rules: Rs 12 on Rs 3,000, Rs 200 on Rs 50,000 and Rs 300 cap on Rs 75,000 payments', 15 September 2026.
-- Free Press Journal (PTI), 'Govt introduces 0.4% MDR on large UPI merchant payments, caps fee at Rs 300', 15 September 2026.
+- Inc42, 'NPCI sets 0.4% MDR on P2M UPI transactions over Rs 2,000', 15 September 2026.
+- Khaleej Times (ANI), 'India to charge some merchants up to Rs300 for UPI transactions over Rs2,000', 16 September 2026.
 - Al Jazeera, 'India to impose controversial fee for UPI instant payments: Who benefits?', 17 September 2026.
 - National Payments Corporation of India (NPCI), UPI product statistics.
 - Reserve Bank of India, Payment Systems Vision documents and annual reports.
@@ -44,10 +45,11 @@ sources:
 news:
   date: 2026-09-15
   headline: UPI payments to shops above Rs 2,000 will carry a 0.4% fee for the shop
-  text: On 15 September 2026, the National Payments Corporation of India (NPCI) announced that shops would pay a fee of 0.4% on UPI payments above Rs 2,000 from 15 October 2026, capped at Rs 300 for payments of Rs 75,000 and above. Payments up to Rs 2,000, all transfers between people, and small shops receiving up to Rs 1 lakh a month through UPI QR codes stayed free. Bigger payments for railways, telecom and fuel got a flat Rs 5 fee instead. Customers were not to pay anything extra, and UPI apps were not allowed to add a platform fee. The change ended the zero-fee rule for UPI shop payments that began in January 2020. This entry explains who has been paying for "free" UPI all along.
+  text: On 15 September 2026, the National Payments Corporation of India (NPCI) announced that shops would pay a fee of 0.4% on UPI payments above Rs 2,000 from 15 October 2026, capped at Rs 300 for payments of Rs 75,000 and above. Payments up to Rs 2,000, all transfers between people, and small shops receiving up to Rs 1 lakh a month through UPI QR codes stayed free. Bigger payments for railways, telecom and fuel got a flat Rs 5 fee instead. Customers were not to pay anything extra, and UPI apps were not allowed to add a platform fee. It was the first fee on UPI shop payments since a zero-fee rule began in January 2020. This entry explains who has been paying for "free" UPI all along.
   sources:
   - Business Today, 15 September 2026
-  - Free Press Journal (PTI), 15 September 2026
+  - Inc42, 15 September 2026
+  - Khaleej Times (ANI), 16 September 2026
   - Al Jazeera, 17 September 2026
 quiz:
   t: predict
@@ -124,7 +126,7 @@ But someone was still paying. Banks ran the [servers](?server) that handle billi
 
 **"The app holds my money, so the app charges me."** UPI apps don't hold your money. It stays in your bank account. The app only sends the instruction.
 
-**"A shop fee means I pay more at the counter."** Not directly. In India, the rules say shops should not add a card or UPI fee to your bill. But over time, any business cost can show up a little in prices, just like rent or electricity.
+**"A shop fee means I pay more at the counter."** Not directly. In India, the rules say shops should not add a UPI fee to your bill. But over time, any business cost can show up a little in prices, just like rent or electricity.
 
 ## What it means for you
 

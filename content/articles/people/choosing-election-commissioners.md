@@ -40,23 +40,22 @@ sources:
 - Supreme Court of India, Anoop Baranwal v. Union of India, 2 March 2023.
 - Supreme Court of India, T. N. Seshan v. Union of India, 1995.
 - Election Commission of India (eci.gov.in), history of the Commission.
-- Outlook India, 'ECI says all decisions unanimous after report flags internal objections', 23 September 2026.
-- The Daily Pioneer, 'ECI calls objections by two commissioners part of normal decision-making process', 24 September 2026.
-- Telangana Today (PTI), 'Opposition attacks CEC Gyanesh Kumar over SIR, demands removal', 23 September 2026.
-- Free Press Journal, 'Supreme Court split on Election Commissioner appointment law, CJI to consider Constitution Bench', 23 September 2026.
+- ThePrint, 'EC reacts to report on dissent in poll body', 23 September 2026.
+- Business Today, 'All decisions including SIR taken unanimously: Election Commission denies dissent report', 23 September 2026.
+- Business Standard, 'Remove Gyanesh Kumar: Opposition after report flags major rift in ECI', 23 September 2026.
+- Outlook India, 'Why two Election Commissioners objected to SIR exercises under Gyanesh Kumar', 23 September 2026.
+- ThePrint, 'SC bench split on who should hear challenge to EC appointments law', 23 September 2026.
 - Supreme Court Observer, 'SC delivers split verdict, sends ECI appointments law challenge to larger bench', 23 September 2026.
-- Business Standard, 'Gyanesh Kumar removal row: how can a Chief Election Commissioner be removed?', 25 September 2026.
 news:
   date: 2026-09-24
   headline: A report of dissent inside the Election Commission and a split Supreme Court verdict put the poll panel's appointments in focus
-  text: On 23 September 2026, an Indian Express investigation reported that Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi had formally objected at least 14 times in 10 months to decisions about voter lists. The Election Commission said differing views were a normal part of its discussions and that its final decisions, including on the Special Intensive Revision of voter lists, had been unanimous. Opposition parties demanded the removal of Chief Election Commissioner Gyanesh Kumar. On the same day, two Supreme Court judges, Justices Dipankar Datta and Satish Chandra Sharma, disagreed on whether challenges to the 2023 law on choosing election commissioners should go to a larger Constitution Bench, so the question was sent to the Chief Justice of India. This entry explains how commissioners are chosen and removed, and why the choosing panel is argued about.
+  text: On 23 September 2026, an Indian Express investigation reported that Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi had formally objected at least 14 times in 10 months to decisions about voter lists. The Election Commission said differing views were a normal part of its discussions and that its final decisions, including on the Special Intensive Revision of voter lists, had been unanimous. Opposition leaders called for the removal of Chief Election Commissioner Gyanesh Kumar. On the same day, two Supreme Court judges, Justices Dipankar Datta and Satish Chandra Sharma, disagreed on whether challenges to the 2023 law on choosing election commissioners should go to a larger Constitution Bench, so the question was sent to the Chief Justice of India. This entry explains how commissioners are chosen and removed, and why the choosing panel is argued about.
   sources:
+  - ThePrint, 23 September 2026
+  - Business Today, 23 September 2026
+  - Business Standard, 23 September 2026
   - Outlook India, 23 September 2026
-  - The Daily Pioneer, 24 September 2026
-  - Telangana Today (PTI), 23 September 2026
-  - Free Press Journal, 23 September 2026
   - Supreme Court Observer, 23 September 2026
-  - Business Standard, 25 September 2026
 quiz:
   t: predict
   prompt: For more than 70 years after 1950, there was no law saying how India's election commissioners should be chosen. So who picked them?
@@ -135,7 +134,7 @@ Supporters of the 2023 law say the Constitution left this choice to Parliament, 
 
 **"Voters elect the Chief Election Commissioner."** No. Commissioners are appointed, never elected, so that they are not tied to any party's campaign.
 
-**"The Supreme Court picks the commissioners."** Only for a short time in 2023, before Parliament passed its law. The court can still check whether appointments follow the Constitution, as [judges](courts-judges) do with any law.
+**"The Supreme Court picks the commissioners."** No. For a short time in 2023, before Parliament passed its law, the Chief Justice sat on the choosing panel. The court can still check whether appointments follow the Constitution, as [judges](courts-judges) do with any law.
 
 **"A split vote means the Commission is broken."** Disagreement inside a group of three is allowed, and the law expects it, which is why the majority decides. What people watch is whether every member is consulted before a decision is made.
 

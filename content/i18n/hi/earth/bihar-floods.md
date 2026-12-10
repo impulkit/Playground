@@ -3,7 +3,7 @@ id: bihar-floods
 title: बिहार में बार-बार बाढ़ क्यों आती है?
 short: बिहार की बाढ़
 subject: earth
-hook: बिहार में उस साल भी भयंकर बाढ़ आ सकती है जब बिहार में मुश्किल से बारिश हुई हो। पानी अक्सर दूसरे देश के पहाड़ों से आता है।
+hook: बिहार में उस साल भी भयंकर बाढ़ आ सकती है जब ख़ुद बिहार में आम से कम बारिश हुई हो। पानी अक्सर दूसरे देश के पहाड़ों से आता है।
 certainty: mixed
 certainty_note: बिहार की बाढ़ का पानी कहाँ से आता है, और उसकी नदियाँ इतनी मिट्टी क्यों ढोती हैं, यह अच्छी तरह समझा जा चुका है। तटबंधों, बराजों और बाँधों से कितना फ़ायदा या नुक़सान होता है, इस पर इंजीनियरों, वैज्ञानिकों और सरकार के बीच बहस है।
 surprising_fact: उत्तर बिहार में बाढ़ लाने वाली कोसी नदी का कुछ पानी माउंट एवरेस्ट की ढलानों से शुरू होता है। क़रीब 200 सालों में यह मैदानों में 100 किलोमीटर से ज़्यादा पश्चिम की ओर खिसक गई।
@@ -35,20 +35,22 @@ links:
   type: surprise
   why: मिथिला की औरतों ने दीवारों की चित्रकारी को दुनिया भर में मशहूर कला कैसे बना दिया?
 sources:
-- PTI via The Pioneer, 'Bihar floods: 49 lakh affected in 15 districts, rivers above danger mark', 14 September 2026.
-- Swarajya, 'Water levels recede in Bihar but 48 lakh people remain affected across 15 districts', 14 September 2026.
-- Oneindia, 'Bihar: A drought year, a record flood', 14 September 2026.
+- PTI via The Pioneer, 'Bihar floods affect over 49 lakh people in 15 districts as rivers swell', 14 September 2026.
+- National Herald, 'Bihar floods affect more than 49 lakh people across 15 districts', 14 September 2026.
+- DT Next, 'Over 48 lakh people affected in Bihar flood; water levels of rivers start to recede', 13 September 2026.
+- All India Radio News, 'Bihar floods: Over 48 lakh people affected', 13 September 2026.
 - Disaster Management Department and Water Resources Department, Government of Bihar, flood reports.
 - Central Water Commission, Government of India, Ganga basin reports.
 - Dinesh Kumar Mishra, Trapped! Between the Devil and Deep Waters, 2008.
 news:
   date: 2026-09-14
   headline: बिहार के 15 ज़िलों में बाढ़ से क़रीब 49 लाख लोग प्रभावित
-  text: 13 और 14 सितंबर 2026 तक बिहार के 15 ज़िलों में बाढ़ से लगभग 48 से 49 लाख लोग प्रभावित हो चुके थे। यह जानकारी राज्य के आपदा प्रबंधन विभाग ने दी। लगभग 575 ग्राम पंचायतें चपेट में आईं, और पटना, भोजपुर, सारण, वैशाली, भागलपुर और बेगूसराय जैसे ज़िले इनमें शामिल थे। कोसी और बूढ़ी गंडक ख़तरे के निशान से ऊपर बनी रहीं, जबकि गंगा कई जगहों पर उतरने लगी। लगभग 1,250 सामुदायिक रसोई चल रही थीं, और राष्ट्रीय आपदा मोचन बल (एनडीआरएफ़) की 10 टीमें तैनात थीं। यह लेख बताता है कि बिहार की नदियों में इतनी बार बाढ़ क्यों आती है, उन सालों में भी जब बिहार में ख़ुद कम बारिश होती है।
+  text: 13 और 14 सितंबर 2026 तक बिहार के 15 ज़िलों में बाढ़ से लगभग 48 से 49 लाख लोग प्रभावित हो चुके थे। यह जानकारी राज्य के आपदा प्रबंधन विभाग ने दी। लगभग 575 ग्राम पंचायतें चपेट में आईं, और पटना, भोजपुर, सारण, वैशाली, भागलपुर और बेगूसराय जैसे ज़िले इनमें शामिल थे। कोसी और बूढ़ी गंडक ख़तरे के निशान से ऊपर बनी रहीं, जबकि उफनती ज़्यादातर बाक़ी नदियों का पानी उतरने लगा। लगभग 1,250 सामुदायिक रसोई चल रही थीं, और राष्ट्रीय आपदा मोचन बल (एनडीआरएफ़) की 10 टीमें तैनात थीं। यह लेख बताता है कि बिहार की नदियों में इतनी बार बाढ़ क्यों आती है, उन सालों में भी जब बिहार में ख़ुद कम बारिश होती है।
   sources:
   - PTI via The Pioneer, 14 September 2026
-  - Swarajya, 14 September 2026
-  - Oneindia, 14 September 2026
+  - National Herald, 14 September 2026
+  - DT Next, 13 September 2026
+  - All India Radio News, 13 September 2026
 quiz:
   t: predict
   prompt: अगस्त 2008 में कोसी ने उत्तर बिहार के ऐसे गाँव डुबो दिए जहाँ लोगों की याद में कभी बाढ़ नहीं आई थी। इसकी वजह क्या थी?

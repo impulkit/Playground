@@ -36,17 +36,21 @@ links:
   why: शेयर बाज़ार क्या है, और पेंशन फ़ंड शेयर क्यों ख़रीदता है?
 sources:
 - Business Today, 'EPFO wage ceiling hike: Rs 15,000 to Rs 25,000, 51 lakh more employees to get social security cover', 16 September 2026.
-- The Pioneer, 'Cabinet raises EPFO wage ceiling to Rs 25K', 17 September 2026.
+- The Pioneer, 'Cabinet raises EPFO wage ceiling to Rs 25k', 17 September 2026.
+- PM India (Prime Minister's Office), 'Cabinet approves enhancement of EPFO wage ceiling from Rs 15,000 to Rs 25,000 per month', 16 September 2026.
+- All India Radio News, 'Cabinet raises EPFO mandatory coverage wage ceiling from Rs 15,000 to Rs 25,000', 17 September 2026.
 - Employees' Provident Fund Organisation (EPFO), scheme documents for EPF 1952, EDLI 1976 and EPS 1995.
 - Government of India, Employees' Provident Funds and Miscellaneous Provisions Act, 1952.
 - Ministry of Labour and Employment, annual reports.
 news:
   date: 2026-09-16
   headline: कैबिनेट ने ईपीएफ़ की तनख़्वाह सीमा बढ़ाकर 25,000 रुपये की, 51 लाख और कामगार दायरे में आएँगे
-  text: बुधवार 16 सितंबर 2026 को केंद्रीय कैबिनेट ने कर्मचारी भविष्य निधि संगठन (ईपीएफ़ओ) की ज़रूरी सदस्यता के लिए तनख़्वाह की सीमा 15,000 रुपये महीने से बढ़ाकर 25,000 रुपये महीना कर दी, जो 17 सितंबर से लागू हुई। सितंबर 2014 के बाद यह पहला बदलाव था, जब सीमा 15,000 रुपये की गई थी। उम्मीद थी कि महीने में 15,000 से 25,000 रुपये कमाने वाले 51 लाख से ज़्यादा कामगार ईपीएफ़ बचत, ईपीएस पेंशन और ईडीएलआई बीमा के दायरे में आएँगे। सरकार ने इन स्कीमों पर अपना सालाना ख़र्च लगभग 11,339 करोड़ रुपये आँका। ईपीएफ़ओ के लगभग 7.98 करोड़ सदस्य पैसा जमा कर रहे थे। यह लेख बताता है कि प्रॉविडेंट फ़ंड कैसे काम करता है।
+  text: बुधवार 16 सितंबर 2026 को केंद्रीय कैबिनेट ने कर्मचारी भविष्य निधि संगठन (ईपीएफ़ओ) की ज़रूरी सदस्यता के लिए तनख़्वाह की सीमा 15,000 रुपये महीने से बढ़ाकर 25,000 रुपये महीना कर दी, जो 17 सितंबर से लागू हुई। सितंबर 2014 के बाद यह पहला बदलाव था, जब सीमा 15,000 रुपये की गई थी। उम्मीद थी कि महीने में 15,000 से 25,000 रुपये कमाने वाले 51 लाख से ज़्यादा कामगार ईपीएफ़ बचत, ईपीएस पेंशन और ईडीएलआई बीमा के दायरे में आएँगे। सरकार ने बदलाव के बाद इन स्कीमों की मदद पर अपना सालाना ख़र्च लगभग 11,339 करोड़ रुपये आँका, जो पहले लगभग 10,250 करोड़ रुपये था। ईपीएफ़ओ के लगभग 7.98 करोड़ सदस्य पैसा जमा कर रहे थे। यह लेख बताता है कि प्रॉविडेंट फ़ंड कैसे काम करता है।
   sources:
   - Business Today, 16 September 2026
   - The Pioneer, 17 September 2026
+  - PM India, 16 September 2026
+  - All India Radio News, 17 September 2026
 quiz:
   t: predict
   prompt: रिया हर महीने 1,000 रुपये एक ऐसे फ़ंड में डालती है जिस पर साल का 8% ब्याज मिलता है, और ऐसा 30 साल तक करती है। कुल मिलाकर वह 3.6 लाख रुपये डालती है। आख़िर में उसके लिए लगभग कितना पैसा जमा होगा?

@@ -5,7 +5,7 @@ Each batch also has Hindi files at content/i18n/hi/<subject>/<id>.md and may hav
 
 ## News batches (one entry per day; files listed)
 
-### news-1: 2026-09-09 to 2026-09-18 | draft
+### news-1: 2026-09-09 to 2026-09-18 | published 2026-12-10
 - content/articles/people/oil-price.md
 - content/articles/tech/foldable-phones.md
 - content/articles/places/bab-el-mandeb.md
@@ -17,7 +17,7 @@ Each batch also has Hindi files at content/i18n/hi/<subject>/<id>.md and may hav
 - content/articles/people/us-interest-rates.md
 - content/articles/people/election-symbols.md
 
-### news-2: 2026-09-19 to 2026-09-28 | draft
+### news-2: 2026-09-19 to 2026-09-28 | published 2026-12-10
 - content/articles/people/sanctions.md
 - content/articles/earth/weak-monsoon.md
 - content/articles/people/tata-group.md
@@ -51,6 +51,13 @@ Each batch also has Hindi files at content/i18n/hi/<subject>/<id>.md and may hav
 - content/articles/earth/northeast-monsoon.md
 - content/articles/tech/indian-it-industry.md
 - content/articles/tech/kids-social-media.md
+
+## Notes from publishing (2026-12-10)
+
+- news-1/news-2 backlinks are live in kyun-source. Still pending in shared files: earth/monsoon.md (northeast-monsoon sentence, news-4) and people/stock-market.md (foreign-investors clause, news-3): apply only those parts onto the kyun-source version.
+- kyun-source link lists trimmed to 8: election-commission (dropped computers-how), stock-market (dropped banyan, probability, mumbai), unions (dropped chicago). Do not copy the older kyun-backfill versions of these files over kyun-source.
+- people/brics: the link to rupee-value (news-3, unpublished) was replaced by trade-deficit and the inline link unlinked. When rupee-value is published, the inline link may be restored.
+- Photo lines for news entries are in content/plan/staging/news-bf-NN/photos.yml; copy them to kyun-source and run tools/merge_staging.py (it adds only ids that exist).
 
 ## Library batches
 

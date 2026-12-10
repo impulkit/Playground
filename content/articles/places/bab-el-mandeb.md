@@ -37,8 +37,9 @@ sources:
 - Euronews, 'Houthis seize Red Sea port city in push to seize Bab el-Mandeb', 10 September 2026.
 - Reuters via Khaleej Times, 'Houthis seize control of Yemen's Red Sea port city Mocha, military sources say', 10 September 2026.
 - AP via ABC News, 'Iran-backed Houthi rebels take strategic port city in Yemen', 10 September 2026.
-- Al Jazeera, 'Red Sea nations watch as Houthis seize Bab al-Mandeb strait', 13 September 2026.
-- AP via ABC News, 'The Houthi advance in Yemen raises concerns about a key shipping choke point', 11 September 2026.
+- Al Jazeera, 'Yemen's Houthis seize strategic Red Sea city of Mocha', 10 September 2026.
+- Al Jazeera, 'Houthis control key shipping route after gains along Yemen's Red Sea coast', 11 September 2026.
+- Council on Foreign Relations, 'Another Hormuz? The Red Sea's threat to the global economy' (reference).
 - Encyclopaedia Britannica, Bab el-Mandeb Strait.
 - US Energy Information Administration, World Oil Transit Chokepoints (reference).
 - The Periplus of the Erythraean Sea, translated by Lionel Casson, Princeton University Press, 1989.
@@ -50,8 +51,8 @@ news:
   - Euronews, 10 September 2026
   - Reuters via Khaleej Times, 10 September 2026
   - AP via ABC News, 10 September 2026
-  - AP via ABC News, 11 September 2026
-  - Al Jazeera, 13 September 2026
+  - Al Jazeera, 10 September 2026
+  - Al Jazeera, 11 September 2026
 quiz:
   t: predict
   prompt: The coffee drink called "mocha" got its name from somewhere near the Bab el-Mandeb. What was it?

@@ -41,15 +41,17 @@ sources:
 - Supreme Court of India, Swaraj Abhiyan v. Union of India, 2016.
 - Business Standard (PTI), 'Maharashtra declares drought in 265 talukas, announces relief measures', 26 September 2026.
 - Down To Earth, 'Maharashtra declares drought in 265 talukas as crop losses mount after weak monsoon', 26 September 2026.
-- Khaleej Times (AFP), 'Drought in three-quarters of India's richest state Maharashtra', 26 September 2026.
+- ThePrint (PTI), 'Maharashtra declares drought in 265 talukas, or nearly three-fourths of state, announces relief measures', 26 September 2026.
+- The Week, 'Karnataka drought situation: total number of affected taluks rises to 177', 22 September 2026.
 news:
   date: 2026-09-26
   headline: महाराष्ट्र ने अपने 358 में से 265 तालुकों में सूखा घोषित किया
-  text: 26 सितंबर 2026 को महाराष्ट्र सरकार ने राज्य के 358 में से 265 तालुकों में सूखा घोषित किया, जो राज्य का करीब 74% है और 32 ज़िलों में फैला है। आदेश ने इन तालुकों को "ट्रिगर-1" में रखा, जो राज्य की सूखा प्रक्रिया का पहला चरण है और बारिश की कमी व दूसरे संकेतों पर टिका है। जून से सितंबर के मध्य तक राज्य में सामान्य से करीब 18% कम बारिश हुई थी, और सोलापुर व बीड जैसे ज़िलों में लगभग आधी या उससे भी ज़्यादा कमी रही। राहत में ज़मीन के लगान में छूट, फ़सल कर्ज़ों की नई किस्तें, खेती के पंपों के बिजली बिल में छूट, परीक्षा फ़ीस माफ़ी और पानी के टैंकर शामिल थे, जबकि फ़सल नुक़सान का मुआवज़ा खेतों के सर्वे के बाद मिलना था। कर्नाटक 22 सितंबर तक अपने 240 में से 177 तालुकों को सूखाग्रस्त घोषित कर चुका था।
+  text: 26 सितंबर 2026 को महाराष्ट्र सरकार ने राज्य के 358 में से 265 तालुकों में सूखा घोषित किया, जो राज्य का करीब 74% है और 32 ज़िलों में फैला है। आदेश ने इन तालुकों को "ट्रिगर-1" में रखा, जो राज्य की सूखा प्रक्रिया का पहला चरण है और बारिश की कमी व दूसरे संकेतों पर टिका है। जून से सितंबर के मध्य तक राज्य में सामान्य से करीब 18% कम बारिश हुई थी। राहत में ज़मीन के लगान में छूट, फ़सल कर्ज़ों की नई किस्तें, खेती के पंपों के बिजली बिल में छूट, परीक्षा फ़ीस माफ़ी और पानी के टैंकर शामिल थे, जबकि फ़सल नुक़सान का मुआवज़ा खेतों के सर्वे के बाद मिलना था। कर्नाटक 22 सितंबर तक 177 तालुकों को, यानी राज्य के करीब तीन-चौथाई हिस्से को, सूखाग्रस्त घोषित कर चुका था।
   sources:
   - Business Standard (PTI), 26 September 2026
   - Down To Earth, 26 September 2026
-  - Khaleej Times (AFP), 26 September 2026
+  - ThePrint (PTI), 26 September 2026
+  - The Week, 22 September 2026
 quiz:
   t: predict
   prompt: भारत में किसी तालुका को सरकारी तौर पर सूखाग्रस्त कौन घोषित करता है?

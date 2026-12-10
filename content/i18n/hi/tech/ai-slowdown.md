@@ -36,7 +36,9 @@ links:
   why: कोई अपना कोड मुफ़्त में क्यों दे देगा?
 sources:
 - ThePrint, 'Why Altman and Musk backed Anthropic CEO's call to slow the AI race, but some see a corporate motive', 13 September 2026.
-- NYU Shanghai RITS, 'Amodei calls to pace the frontier; Altman and Musk agree', September 2026.
+- NYU Shanghai RITS, 'Amodei calls to "pace the frontier"; Altman and Musk agree', 12 September 2026.
+- Dario Amodei, 'We Must Pace the Frontier', darioamodei.com, 12 September 2026.
+- VKTR, 'Amodei's AI slowdown plan draws rare industry unity', 14 September 2026.
 - Paul Berg and others, 'Potential biohazards of recombinant DNA molecules', Science, 1974.
 - Future of Life Institute, 'Pause Giant AI Experiments: An Open Letter', March 2023.
 - UK Government, The Bletchley Declaration, November 2023.
@@ -48,7 +50,9 @@ news:
   text: शनिवार 12 सितंबर 2026 को एंथ्रोपिक के मुख्य कार्यकारी डारियो अमोडेई ने "We Must Pace the Frontier" नाम का एक लेख छापा। उन्होंने एआई उद्योग से कहा कि वह अपने मॉडलों को ज़्यादा क़ाबिल बनाने की रफ़्तार धीमी करे, पर रुके नहीं। उनके प्लान में तीन क़दम थे। पहले, स्वतंत्र जाँचकर्ता एआई कंपनियों के अंदर रहकर काम करें, फिर लोकतांत्रिक देश आपस में तालमेल बिठाएँ, और आगे चलकर दुनिया भर के समझौते हों। उसी दिन ओपनएआई के सैम ऑल्टमैन ने लिखा कि वे सहमत हैं और ओपनएआई भी स्वतंत्र जाँचकर्ताओं को अंदर आने देगा, और ईलॉन मस्क ने पोस्ट किया, "Dario is right"। कुछ आलोचकों ने इस प्लान पर और कंपनियों की नीयत पर सवाल उठाए। यह लेख बताता है कि कोई अपनी ही बनाई तकनीक को धीमा करने की माँग क्यों करेगा।
   sources:
   - ThePrint, 13 September 2026
-  - NYU Shanghai RITS, September 2026
+  - NYU Shanghai RITS, 12 September 2026
+  - Dario Amodei, darioamodei.com, 12 September 2026
+  - VKTR, 14 September 2026
 quiz:
   t: predict
   prompt: 1974 में जीवविज्ञानियों ने अभी-अभी सीखा था कि एक जीव का डीएनए काटकर दूसरे में कैसे जोड़ें। कुछ को डर था कि ग़लती से कोई ख़तरनाक कीटाणु बन सकता है। बड़े वैज्ञानिकों ने क्या किया?

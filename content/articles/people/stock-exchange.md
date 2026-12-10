@@ -40,13 +40,16 @@ sources:
 - Securities and Exchange Board of India, studies on profits and losses of individual traders in equity futures and options, 2023 and 2024.
 - Futures Industry Association, annual volume reports.
 - New York Stock Exchange, history of the Buttonwood Agreement, 1792.
+- Free Press Journal, 'NSE IPO listing: shares rise 5% after flat market debut', 24 September 2026.
+- Free Press Journal, 'NSE IPO listing met expectations, delivered gains to investors: CEO Ashish Chauhan', 24 September 2026.
 - Kotak Neo, 'NSE shares list at Rs 1,800 and enter India's top 10 listed companies', 24 September 2026.
 - Moneylife, 'NSE joins world's top exchanges after shares debut with Rs 4.5 lakh crore valuation', 25 September 2026.
 news:
   date: 2026-09-25
   headline: The National Stock Exchange lists its own shares and joins India's most valuable companies
-  text: On 24 September 2026, shares of the National Stock Exchange of India (NSE) began trading for the first time, on its rival exchange, BSE. They opened at ₹1,800, a little above the IPO price of ₹1,785, and rose as high as ₹1,878 during the day. That valued the exchange at about ₹4.5 lakh crore, among the ten or so most valuable listed companies in India. NSE chief executive Ashish Kumar Chauhan said Indian rules require a stock exchange to be listed on another exchange. This entry explains how a stock exchange like NSE earns its money.
+  text: On 24 September 2026, shares of the National Stock Exchange of India (NSE) began trading for the first time, on its rival exchange, BSE. They opened at ₹1,800, a little above the IPO price of ₹1,785, and rose as high as ₹1,878 during the day. That valued the exchange at about ₹4.5 lakh crore, among the ten or so most valuable listed companies in India. NSE chief executive Ashish Kumar Chauhan said that while many exchanges abroad list on themselves, Indian rules require a stock exchange to be listed on another exchange. This entry explains how a stock exchange like NSE earns its money.
   sources:
+  - Free Press Journal, 24 September 2026
   - Kotak Neo, 24 September 2026
   - Moneylife, 25 September 2026
 quiz:

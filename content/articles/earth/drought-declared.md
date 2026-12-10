@@ -41,15 +41,17 @@ sources:
 - Supreme Court of India, Swaraj Abhiyan v. Union of India, 2016.
 - Business Standard (PTI), 'Maharashtra declares drought in 265 talukas, announces relief measures', 26 September 2026.
 - Down To Earth, 'Maharashtra declares drought in 265 talukas as crop losses mount after weak monsoon', 26 September 2026.
-- Khaleej Times (AFP), 'Drought in three-quarters of India's richest state Maharashtra', 26 September 2026.
+- ThePrint (PTI), 'Maharashtra declares drought in 265 talukas, or nearly three-fourths of state, announces relief measures', 26 September 2026.
+- The Week, 'Karnataka drought situation: total number of affected taluks rises to 177', 22 September 2026.
 news:
   date: 2026-09-26
   headline: Maharashtra declares drought in 265 of its 358 talukas
-  text: On 26 September 2026, the Maharashtra government declared drought in 265 of the state's 358 talukas, about 74% of the state, across 32 districts. The order placed these talukas under "Trigger-1", the first stage of the state's drought process, based on rainfall shortfall and other signs. Between June and mid-September the state had about 18% less rain than normal, and districts such as Solapur and Beed were short by roughly half or more. Relief included land revenue concessions, rescheduled crop loans, cheaper power bills for farm pumps, waived exam fees and water tankers, with crop-loss payments to follow field surveys. Karnataka had declared 177 of its 240 taluks drought-hit by 22 September.
+  text: On 26 September 2026, the Maharashtra government declared drought in 265 of the state's 358 talukas, about 74% of the state, across 32 districts. The order placed these talukas under "Trigger-1", the first stage of the state's drought process, based on rainfall shortfall and other signs. Between June and mid-September the state had about 18% less rain than normal. Relief included land revenue concessions, rescheduled crop loans, cheaper power bills for farm pumps, waived exam fees and water tankers, with crop-loss payments to follow field surveys. Karnataka had already declared 177 taluks, nearly three-quarters of the state, drought-hit by 22 September.
   sources:
   - Business Standard (PTI), 26 September 2026
   - Down To Earth, 26 September 2026
-  - Khaleej Times (AFP), 26 September 2026
+  - ThePrint (PTI), 26 September 2026
+  - The Week, 22 September 2026
 quiz:
   t: predict
   prompt: In India, who officially declares that a taluka is in drought?

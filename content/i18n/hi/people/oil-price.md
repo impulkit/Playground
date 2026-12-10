@@ -37,7 +37,8 @@ links:
 sources:
 - Reuters via Al-Monitor, 'Brent settles over $100 a barrel as Middle East conflict intensifies', 9 September 2026.
 - Al Jazeera, 'Global stocks slide as Brent crude surpasses $100 a barrel', 9 September 2026.
-- Free Press Journal, 'Rupee takes a sharp hit as crude crosses $100', 9 September 2026.
+- Al Jazeera, 'US strikes five Iranian oil tankers, as Iran attacks 10 ships, Jordan base', 9 September 2026.
+- UNI (United News of India), 'Stock markets end in red amid rising crude oil prices, Sensex sheds over 800 pts', 9 September 2026.
 - The Pioneer, 'Sensex tumbles 813 points to 3-month low amid West Asia tension', 10 September 2026.
 - Organization of the Petroleum Exporting Countries (OPEC), Brief History.
 - US Energy Information Administration, Oil and petroleum products explained (reference).
@@ -45,11 +46,11 @@ sources:
 news:
   date: 2026-09-09
   headline: अमेरिका और ईरान के टैंकरों पर हमलों के बीच तेल फिर 100 डॉलर प्रति बैरल के पार
-  text: बुधवार 9 सितंबर 2026 को ब्रेंट कच्चे तेल का दाम जुलाई के बाद पहली बार 100 डॉलर प्रति बैरल से ऊपर चला गया। यह उछाल तब आया जब अमेरिकी सेना ने ईरान के पाँच तेल टैंकरों पर हमला किया और ईरान ने कहा कि उसने होर्मुज़ स्ट्रेट के पास 10 जहाज़ों पर हमला किया। यह अमेरिका और ईरान के बीच फ़रवरी में शुरू हुए युद्ध का हिस्सा था। भारत में सेंसेक्स 813 अंक गिर गया, क्योंकि निवेशकों को चिंता थी कि महँगे तेल से देश का आयात बिल बढ़ेगा और चीज़ें महँगी होंगी। यह लेख बताता है कि तेल का दाम कौन, और क्या, तय करता है।
+  text: बुधवार 9 सितंबर 2026 को ब्रेंट कच्चे तेल का दाम 100 डॉलर प्रति बैरल से ऊपर बंद हुआ। यह उछाल तब आया जब अमेरिकी सेना ने ईरान के पाँच तेल टैंकरों पर हमला किया और ईरान ने कहा कि उसने होर्मुज़ स्ट्रेट के पास 10 जहाज़ों पर हमला किया। यह अमेरिका और ईरान के बीच चल रहे युद्ध का हिस्सा था, जिसे तब तक लगभग छह महीने हो चुके थे। भारत में सेंसेक्स 813 अंक गिर गया, क्योंकि निवेशकों को चिंता थी कि महँगे तेल से देश का आयात बिल बढ़ेगा और चीज़ें महँगी होंगी। यह लेख बताता है कि तेल का दाम कौन, और क्या, तय करता है।
   sources:
   - Reuters via Al-Monitor, 9 September 2026
   - Al Jazeera, 9 September 2026
-  - Free Press Journal, 9 September 2026
+  - UNI, 9 September 2026
   - The Pioneer, 10 September 2026
 quiz:
   t: predict

@@ -37,7 +37,8 @@ links:
 sources:
 - Reuters via Al-Monitor, 'Brent settles over $100 a barrel as Middle East conflict intensifies', 9 September 2026.
 - Al Jazeera, 'Global stocks slide as Brent crude surpasses $100 a barrel', 9 September 2026.
-- Free Press Journal, 'Rupee takes a sharp hit as crude crosses $100', 9 September 2026.
+- Al Jazeera, 'US strikes five Iranian oil tankers, as Iran attacks 10 ships, Jordan base', 9 September 2026.
+- UNI (United News of India), 'Stock markets end in red amid rising crude oil prices, Sensex sheds over 800 pts', 9 September 2026.
 - The Pioneer, 'Sensex tumbles 813 points to 3-month low amid West Asia tension', 10 September 2026.
 - Organization of the Petroleum Exporting Countries (OPEC), Brief History.
 - US Energy Information Administration, Oil and petroleum products explained (reference).
@@ -45,11 +46,11 @@ sources:
 news:
   date: 2026-09-09
   headline: Oil crosses $100 a barrel again as the US and Iran attack tankers
-  text: On Wednesday 9 September 2026, the price of Brent crude oil rose above 100 dollars a barrel for the first time since July. The jump came after the US military struck five Iranian oil tankers and Iran said it attacked 10 ships near the Strait of Hormuz. It was part of the war between the US and Iran that began in February. In India, the Sensex fell 813 points, as investors worried that costlier oil would raise the country's import bill and push up prices. This entry explains who, and what, decides the price of oil.
+  text: On Wednesday 9 September 2026, the price of Brent crude oil closed above 100 dollars a barrel. The jump came after the US military struck five Iranian oil tankers and Iran said it attacked 10 ships near the Strait of Hormuz. It was part of the war between the US and Iran, which by then had gone on for about six months. In India, the Sensex fell 813 points, as investors worried that costlier oil would raise the country's import bill and push up prices. This entry explains who, and what, decides the price of oil.
   sources:
   - Reuters via Al-Monitor, 9 September 2026
   - Al Jazeera, 9 September 2026
-  - Free Press Journal, 9 September 2026
+  - UNI, 9 September 2026
   - The Pioneer, 10 September 2026
 quiz:
   t: predict

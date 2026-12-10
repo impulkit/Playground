@@ -37,7 +37,8 @@ links:
 sources:
 - Moneylife, 'Tata Trusts reject casting-vote argument, call Chandrasekaran's reappointment void', 20 September 2026.
 - Business Today, 'Noel Tata vs Chandrasekaran: How Tata Sons' boardroom battle turned into a public fight', 21 September 2026.
-- Free Press Journal, 'Tata battle takes a new turn: can Chandra's five-year reappointment survive the Trusts' challenge?', 20 September 2026.
+- Outlook Business, 'Tata Trusts Rejects "Deadlock" Claim, Says Chandrasekaran Reappointment Vote Is "Void"', 20 September 2026.
+- Moneylife, 'Chandrasekaran Gets 5-year Term at Tata Sons as Board Backs Listing Plan; Noel Tata Terms Reappointment "Illegal"', 18 September 2026.
 - ThePrint (PTI), 'RBI rejects Tata Sons' bid to surrender NBFC licence, setting stage for mandatory listing', 12 September 2026.
 - Morningstar (Dow Jones Newswires), 'India's Tata Group shareholder dispute sends stocks tumbling', 18 September 2026.
 - Reserve Bank of India, Scale Based Regulation framework for non-banking financial companies, October 2021.
@@ -46,11 +47,12 @@ sources:
 news:
   date: 2026-09-21
   headline: Tata Trusts say the reappointment of Tata Sons' chairman is void
-  text: On 17 September 2026, the board of Tata Sons voted 4-1 to give N Chandrasekaran another five-year term as chairman and backed steps towards a stock-market listing. Earlier that month, the Reserve Bank of India had refused to let Tata Sons give up the registration that brings a duty to list. Tata Trusts, which own about 66% of Tata Sons, said the decision was void because their two nominee directors split 1-1, with Trusts chairman Noel Tata voting against. On 20 September the Trusts said the company's rules need a majority of Trust nominees, so the overall 4-1 vote did not settle it. Shares of Tata companies swung as the row spread, and Tata Chemicals fell 11% on 18 September. This entry explains who owns the Tata group and how that ownership works.
+  text: On 17 September 2026, the board of Tata Sons voted 4-1 to give N Chandrasekaran another five-year term as chairman and backed steps to meet Reserve Bank of India rules that could lead to a stock-market listing. Earlier that month, the Reserve Bank of India had refused to let Tata Sons give up the registration that brings a duty to list. Tata Trusts, which own about 66% of Tata Sons, said the decision was void because their two nominee directors split 1-1, with Trusts chairman Noel Tata voting against. On 20 September the Trusts said the company's rules need a majority of Trust nominees, so the overall 4-1 vote did not settle it. Shares of Tata companies swung as the row spread, and Tata Chemicals fell 11% on 18 September. This entry explains who owns the Tata group and how that ownership works.
   sources:
   - Moneylife, 20 September 2026
   - Business Today, 21 September 2026
-  - Free Press Journal, 20 September 2026
+  - Outlook Business, 20 September 2026
+  - Moneylife, 18 September 2026
   - ThePrint (PTI), 12 September 2026
   - Morningstar (Dow Jones Newswires), 18 September 2026
 quiz:
@@ -102,7 +104,7 @@ The Indian Institute of Science opened in Bangalore in 1909, built with money Ja
 
 ## India's story
 
-Under J R D Tata, chairman for over 50 years, the group started Tata Airlines in 1932, which became Air India. The government took it over in 1953. The Tata trusts also helped fund the Tata Memorial Hospital in Mumbai and the Tata Institute of Fundamental Research, where [Homi Bhabha](homi-bhabha) began India's nuclear research.
+J R D Tata, who later chaired the group for over 50 years, started Tata Airlines in 1932, which became Air India. The government took it over in 1953. The Tata trusts also helped fund the Tata Memorial Hospital in Mumbai and the Tata Institute of Fundamental Research, where [Homi Bhabha](homi-bhabha) began India's nuclear research.
 
 In 1968 the group set up Tata Consultancy Services, which grew into one of India's biggest software companies. Under Ratan Tata, chairman from 1991 to 2012, Tata companies bought famous foreign firms, including the British carmaker Jaguar Land Rover in 2008. In 2022, Air India came back to the group.
 

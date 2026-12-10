@@ -28,14 +28,19 @@ links:
 - to: china-today
   type: home
   why: How did China become the world's factory?
-- to: rupee-value
+- to: trade-deficit
   type: surprise
-  why: What decides how many rupees buy one dollar?
+  why: Why does India buy more from the world than it sells?
 - to: cold-war
   type: surprise
   why: Why did India refuse to pick a side in the Cold War?
 sources:
-- Al Jazeera, 'BRICS summit 2026: What are the key takeaways?', 13 September 2026.
+- Al Jazeera, 'BRICS nations urge "restraint" in Middle East, smooth flow of global trade', 12 September 2026.
+- Al Jazeera, 'Putin lands in India for BRICS summit, shadowed by Iran and Ukraine wars', 11 September 2026.
+- Business Standard, 'PM Modi announces adoption of BRICS Delhi Declaration', 12 September 2026.
+- News On AIR (All India Radio), 'BRICS nations unanimously adopted New Delhi Declaration on 1st day of BRICS Summit 2026', 12 September 2026.
+- News On AIR (All India Radio), 'Russian President Vladimir Putin arrives in India to participate in 18th BRICS Summit', 11 September 2026.
+- Prime Minister's Office (pmindia.gov.in), 'BRICS New Delhi Declaration: Building for Resilience, Innovation, Cooperation and Sustainability', 12 September 2026.
 - Jim O'Neill, 'Building Better Global Economic BRICs', Goldman Sachs Global Economics Paper No. 66, 2001.
 - Ministry of External Affairs, Government of India, BRICS briefs.
 - New Development Bank, 'About NDB' and Articles of Agreement, 2014.
@@ -43,9 +48,14 @@ sources:
 news:
   date: 2026-09-12
   headline: BRICS leaders adopt the New Delhi Declaration as India hosts the summit
-  text: On 12 September 2026, leaders of the BRICS group, including China's Xi Jinping and Russia's Vladimir Putin, met in New Delhi for the 18th BRICS Summit, hosted by Prime Minister Narendra Modi. On the first day they unanimously adopted the New Delhi Declaration. The bloc, now 11 countries, holds nearly half the world's people and about 40% of the world's economic output. The declaration urged "maximum restraint" in the Middle East and raised concern over "unilateral tariff and non-tariff measures", without naming any country. This entry explains what BRICS is, how it began, and why its members agree on some things and not on others.
+  text: On 12 September 2026, leaders of the BRICS group, including China's Xi Jinping and Russia's Vladimir Putin, met in New Delhi for the 18th BRICS Summit, hosted by Prime Minister Narendra Modi. On the first day they unanimously adopted the New Delhi Declaration. The declaration urged "maximum restraint" in the Middle East and raised concern over "unilateral tariff and non-tariff measures", without naming any country. This entry explains what BRICS is, how it began, and why its members agree on some things and not on others.
   sources:
-  - Al Jazeera, 13 September 2026
+  - Al Jazeera, 12 September 2026
+  - Business Standard, 12 September 2026
+  - News On AIR, 12 September 2026
+  - Prime Minister's Office (pmindia.gov.in), 12 September 2026
+  - Al Jazeera, 11 September 2026
+  - News On AIR, 11 September 2026
 quiz:
   t: predict
   prompt: When the five BRICS countries set up their own bank in 2014, China's economy was bigger than the other four put together. How did they share out the voting power?
@@ -106,7 +116,7 @@ BRICS also seats India at the same table as China, its biggest neighbour and a r
 
 **Is BRICS against the West?** Some members, such as Russia and Iran, are under Western [sanctions](?sanction) and want BRICS to push back hard. Others, like India, Brazil and the UAE, trade a lot with America and Europe and prefer a softer tone. Many experts say this mix is why BRICS statements are cautious.
 
-**Can it replace the dollar?** Most world trade is priced in US dollars. Some members want more trade in their own [currencies](?currency), and the idea of a shared BRICS currency comes up often. India has said it is not trying to replace the dollar, and economists point out that a common currency would need a level of trust these countries do not yet have. The dollar's pull shows up every day in [how the rupee's value is set](rupee-value).
+**Can it replace the dollar?** Most world trade is priced in US dollars. Some members want more trade in their own [currencies](?currency), and the idea of a shared BRICS currency comes up often. India has said it is not trying to replace the dollar, and economists point out that a common currency would need a level of trust these countries do not yet have. The dollar's pull shows up every day in how the rupee's value is set.
 
 **Is bigger better?** Supporters say new members give BRICS more weight in [world trade](trade-world) and oil. Critics say that with more members, all needing to agree, it may get even harder to say anything firm.
 
