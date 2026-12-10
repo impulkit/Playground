@@ -37,7 +37,8 @@ links:
   why: What does India's Constitution say about you?
 sources:
 - CP24 (AP), 'The winner of the 2026 Nobel Peace Prize has just been revealed', 9 October 2026.
-- Times of Oman (DW), 'Nobel Peace Prize 2026 announced', 9 October 2026.
+- UN News, 'Navi Pillay' (2026 Nobel Peace Prize report), 9 October 2026.
+- Nobel Prize outreach, nobelprize.org, 'Navi Pillay: Facts / Speed read', 2026 Peace Prize.
 - Al Jazeera, '2026 Nobel Peace Prize awarded to Navi Pillay', 9 October 2026.
 - United Nations, Charter of the United Nations, 1945, and the United Nations Treaty Collection.
 - International Committee of the Red Cross, the Geneva Conventions of 1949 and their history.
@@ -50,7 +51,7 @@ news:
   text: On Friday 9 October 2026, the Norwegian Nobel Committee in Oslo awarded the Nobel Peace Prize to Navanethem "Navi" Pillay, 85, for her efforts to promote peace and international law. Born in Durban in 1941 to a family of Indian origin, she defended anti-apartheid activists and became the first non-white woman to serve as a judge on South Africa's High Court. She later served as a judge at the international tribunal for Rwanda and at the International Criminal Court, and was the UN's human rights chief from 2008 to 2014. Committee chair Jørgen Watne Frydnes said judges guard "the thin red line between order and chaos". This entry explains the rules she spent her life defending, and how they work without a world police.
   sources:
   - CP24 (AP), 9 October 2026
-  - Times of Oman (DW), 9 October 2026
+  - UN News, 9 October 2026
   - Al Jazeera, 9 October 2026
 quiz:
   t: predict
@@ -110,7 +111,7 @@ Thousands of Indian soldiers have served as UN [peacekeepers](peacekeepers), one
 - **193**: countries in the United Nations, almost every country on Earth.
 - **15**: judges on the International Court of Justice, each from a different country.
 - **200 nautical miles**: about 370 km. Under the UN treaty on the seas, a country has special rights to the fish, oil and gas in the water up to this far from its coast.
-- **More than 120**: countries that have joined the International Criminal Court, about two in every three.
+- **More than 120**: countries that have joined the International Criminal Court (2026 count), well over half the world's countries.
 - **1949**: the year of the Geneva Conventions, which the [Red Cross](red-cross) helps countries follow in every war.
 
 ## What people argue about

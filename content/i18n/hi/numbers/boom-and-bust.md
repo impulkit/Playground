@@ -35,7 +35,8 @@ links:
   type: surprise
   why: लोगों ने कभी एक फूल की गाँठ के लिए एक घर जितने पैसे क्यों दिए?
 sources:
-- The Star (Reuters), 'Americans Hall and Woodford win 2026 Nobel economics prize', 12 October 2026.
+- Reuters (via TimesLive), 'Nobel economics prize awarded to Hall and Woodford for economic cycles model', 12 October 2026.
+- Associated Press (via The Irish News), 'American economists win Nobel for overturning assumptions about economic shocks', 12 October 2026.
 - Al Jazeera, 'Nobel economics prize awarded to Robert Hall and Michael Woodford', 12 October 2026.
 - John Maynard Keynes, The General Theory of Employment, Interest and Money, 1936.
 - National Bureau of Economic Research (USA), US business cycle expansions and contractions (reference).
@@ -44,9 +45,10 @@ sources:
 news:
   date: 2026-10-13
   headline: अर्थशास्त्र का नोबेल दो अमेरिकियों को, जिनके मॉडल अर्थव्यवस्था को सँभालने में मदद करते हैं
-  text: सोमवार 12 अक्टूबर 2026 को रॉयल स्वीडिश एकेडमी ऑफ़ साइंसेज़ ने अर्थशास्त्र का पुरस्कार दो अमेरिकी अर्थशास्त्रियों, रॉबर्ट हॉल और माइकल वुडफ़ोर्ड, को दिया। उनके मॉडल लाखों परिवारों और कारोबारों के फ़ैसलों से जोड़कर बनाए गए हैं, और नीति बनाने वालों को यह तय करने में मदद करते हैं कि अर्थव्यवस्था के नुक़सानदेह उतार-चढ़ाव को कैसे शांत करें। समिति के अध्यक्ष जॉन हैसलर ने कहा कि ऐसे मॉडल अब दुनिया भर के केंद्रीय बैंक और सरकारें इस्तेमाल करती हैं, और इनकी मदद से "हम अर्थव्यवस्था के झटकों से निपटने के लिए बेहतर तैयार हैं"। यह पुरस्कार क़रीब 12 लाख डॉलर का है और इसे स्वीडन के केंद्रीय बैंक ने शुरू किया था, जिसने पहली बार इसे 1969 में दिया। यह लेख उन तेज़ियों और मंदियों के बारे में है, जिन्हें क़ाबू में रखने की कोशिश उनका काम करता है।
+  text: सोमवार 12 अक्टूबर 2026 को रॉयल स्वीडिश एकेडमी ऑफ़ साइंसेज़ ने अर्थशास्त्र का पुरस्कार दो अमेरिकी अर्थशास्त्रियों, रॉबर्ट हॉल और माइकल वुडफ़ोर्ड, को दिया। उनके मॉडल लाखों परिवारों और कारोबारों के फ़ैसलों से जोड़कर बनाए गए हैं, और नीति बनाने वालों को यह तय करने में मदद करते हैं कि अर्थव्यवस्था के नुक़सानदेह उतार-चढ़ाव को कैसे शांत करें। समिति के अध्यक्ष जॉन हैसलर ने कहा कि उनके काम ने उन मॉडलों को मज़बूत आधार दिया है जिन्हें अब केंद्रीय बैंक इस्तेमाल करते हैं, और इनकी मदद से "हम अर्थव्यवस्था के झटकों से निपटने के लिए बेहतर तैयार हैं"। यह पुरस्कार 1.2 करोड़ स्वीडिश क्रोनर, यानी क़रीब 12 लाख डॉलर, का है और इसे स्वीडन के केंद्रीय बैंक ने शुरू किया था, जिसने पहली बार इसे 1969 में दिया। यह लेख उन तेज़ियों और मंदियों के बारे में है, जिन्हें क़ाबू में रखने की कोशिश उनका काम करता है।
   sources:
-  - The Star (Reuters), 12 October 2026
+  - Reuters (via TimesLive), 12 October 2026
+  - Associated Press (via The Irish News), 12 October 2026
   - Al Jazeera, 12 October 2026
 quiz:
   t: predict

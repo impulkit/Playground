@@ -40,15 +40,17 @@ sources:
 - Andrew Bernard and Meghan Busse, 'Who Wins the Olympic Games: Economic Resources and Medal Totals', Review of Economics and Statistics, 2004.
 - Susan Brownell, Beijing's Games: What the Olympics Mean to China, Rowman and Littlefield, 2008.
 - Ministry of Youth Affairs and Sports (India), Target Olympic Podium Scheme and Khelo India.
-- Outlook, 3 October 2026.
-- News On AIR, 4 October 2026.
-- Onmanorama, 4 October 2026.
+- The Week, 'Asian Games 2026: India finish fourth with 85 medals after late gold rush', 3 October 2026.
+- Outlook, 'India finish fourth at Asian Games 2026 with 85 medals', 4 October 2026.
+- News On AIR, 'Asian Games 2026 conclude in Nagoya, India finishes 4th with 85 medals', 4 October 2026.
+- Onmanorama, 'Asian Games officially conclude: India cherish fourth-place finish', 4 October 2026.
 news:
   date: 2026-10-04
   headline: Asian Games close in Nagoya with India fourth on 85 medals and China far ahead
-  text: The 20th Asian Games in Aichi-Nagoya, Japan, ended on 4 October 2026 with a closing ceremony in Nagoya, and the flag passed to Doha in Qatar for the 2030 Games. India finished fourth with 85 medals, 21 of them gold, 27 silver and 37 bronze. It edged Uzbekistan, which also won 21 golds, by having more silvers. China topped the table with 341 medals, including 169 golds, ahead of hosts Japan with 269. This entry explains why China has won so much for so long.
+  text: The 20th Asian Games in Aichi-Nagoya, Japan, ended on 4 October 2026 with a closing ceremony in Nagoya. The next Games go to Doha in Qatar in 2030. India finished fourth with 85 medals, 21 of them gold, 27 silver and 37 bronze. It edged Uzbekistan, which also won 21 golds, by having more silvers. China topped the table with 341 medals, including 169 golds, ahead of hosts Japan with 269. This entry explains why China has won so much for so long.
   sources:
-  - Outlook, 3 October 2026
+  - The Week, 3 October 2026
+  - Outlook, 4 October 2026
   - News On AIR, 4 October 2026
   - Onmanorama, 4 October 2026
 quiz:
@@ -63,7 +65,7 @@ quiz:
 try_this: Make a medal table for your family or class. Pick five quick contests, like a spelling round, a skipping count and a paper-plane throw. Rank everyone two ways, first by number of golds, then by total medals. Does the winner change? Real medal tables have the same puzzle.
 myth:
   myth: China wins so much just because it has so many people.
-  truth: Population helps, but India has about as many people and wins far fewer medals. China's success comes mostly from decades of planned, state-funded training, and from focusing on sports where one country can win many medals.
+  truth: Population helps, but India has about as many people and wins far fewer medals. Most researchers point to decades of planned, state-funded training, and to a focus on sports where one country can win many medals.
 ---
 
 ## The short answer
@@ -106,7 +108,7 @@ India is strong in [wrestling](wrestling-india), [shooting](shooting-sport), box
 ## The numbers that matter
 
 - **More than 400 events** at a typical Asian Games. A country strong in many sports can win a mountain of medals, while one strong in a few will struggle to keep up.
-- **Dozens of medals** in swimming alone at an Olympics, because there are so many strokes and distances. Diving, shooting and weightlifting each offer many more.
+- **Dozens of medals** in swimming alone at an Olympics, because there are so many strokes and distances. Diving, shooting and weightlifting add many more.
 - **1984**: China's first Olympic gold. Within one lifetime, it went from none to the top of the table.
 - **2 numbers**: population and national wealth. A famous 2004 study found these alone predict much of a country's Olympic medal count, with hosting adding a boost.
 - **Home advantage**: host countries usually win noticeably more medals than in the Games before or after. Familiar venues, cheering crowds and extra spending before the Games all help, which is one reason China planned so hard for Beijing.
@@ -121,7 +123,7 @@ India is strong in [wrestling](wrestling-india), [shooting](shooting-sport), box
 
 ## Myths and mix-ups
 
-**"China just has more people."** India has nearly the same [population](population). The difference is mostly in how talent is found and trained.
+**"China just has more people."** India has nearly the same [population](population). Much of the difference lies in how talent is found and trained.
 
 **"Chinese athletes only win in a few sports."** China is famous for table tennis and diving, but it also wins in swimming, athletics, shooting, weightlifting and more.
 

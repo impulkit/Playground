@@ -35,22 +35,20 @@ links:
   type: deeper
   why: What can a supreme court do when it thinks a government got it wrong?
 sources:
-- Al Jazeera, "India's 'cockroach' leaders detained, New Delhi in lockdown", 10 October 2026 (updated 11 October).
-- NewsBytes, 'Cockroach Janata Party protest at Jantar Mantar', 11 October 2026.
-- Business Today, 'Delhi Police denotifies Jantar Mantar as protest site, designates 3 alternative venues', 12 October 2026.
-- South China Morning Post, "India's cockroach movement leaders arrested again as voter roll dispute grows", 13 October 2026.
+- Al Jazeera, "India's 'Cockroach' leaders detained; New Delhi in lockdown", 10 October 2026 (updated 11 October).
+- South China Morning Post (Reuters), "India's 'cockroach' movement leader detained as capital locks down", 10 October 2026.
+- The Kathmandu Post (Reuters), "India detains hundreds, locks down Delhi to foil election chief protest", 10 October 2026.
 - Government of India, The Constitution of India, Article 19.
 - Supreme Court of India, In Re: Ramlila Maidan Incident, 2012; Mazdoor Kisan Shakti Sangathan v. Union of India, 2018; Anuradha Bhasin v. Union of India, 2020; Amit Sahni v. Commissioner of Police, 2020.
 - United Nations, Universal Declaration of Human Rights, Article 20, 1948.
 news:
   date: 2026-10-11
   headline: Central Delhi locked down as police stop a youth protest demanding the Chief Election Commissioner's resignation
-  text: On Saturday 10 October 2026, police sealed off Jantar Mantar, central Delhi's designated protest site, before a planned protest by the youth-led Cockroach Janta Party (CJP). The group wants Chief Election Commissioner Gyanesh Kumar to resign over a revision of voter lists; the Election Commission and the BJP deny any wrongdoing. Police detained about 2,000 people or more, including the group's founder Abhijeet Dipke, according to figures reported by Reuters and The Hindu. Dozens of metro stations were shut and mobile internet was suspended in parts of central Delhi. In an order dated 11 October and made public the next day, Delhi Police removed Jantar Mantar's status as a protest site and named Ramlila Ground, Burari Ground and CBD Ground instead. This entry explains what the Constitution says about the right to protest, and its limits.
+  text: On Saturday 10 October 2026, police sealed off Jantar Mantar, central Delhi's designated protest site, before a planned protest by the youth-led Cockroach Janta Party (CJP). The group wants Chief Election Commissioner Gyanesh Kumar to resign over a revision of voter lists; the Election Commission and the BJP deny any wrongdoing. Police detained about 2,000 people or more, including the group's founder Abhijeet Dipke, news reports said. Dozens of metro stations were shut and mobile internet was suspended in parts of central Delhi. This entry explains what the Constitution says about the right to protest, and its limits.
   sources:
   - Al Jazeera, 10 October 2026
-  - NewsBytes, 11 October 2026
-  - Business Today, 12 October 2026
-  - South China Morning Post, 13 October 2026
+  - South China Morning Post (Reuters), 10 October 2026
+  - The Kathmandu Post (Reuters), 10 October 2026
 quiz:
   t: predict
   prompt: India's Constitution gives every citizen the right to gather in groups. Which conditions are written into that very line?

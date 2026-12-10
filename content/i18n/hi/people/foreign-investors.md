@@ -38,21 +38,22 @@ sources:
 - Securities and Exchange Board of India, rules for foreign portfolio investors.
 - Reserve Bank of India, Handbook of Statistics on the Indian Economy.
 - Association of Mutual Funds in India, monthly SIP data.
-- Kotak Neo, 'Indian Stocks Post Longest Weekly Losing Run In 25 Years As Sensex, Nifty Slide Over 2% Again', 3 October 2026.
 - Business Today, 'Rs 20,000 crore FPI outflows in 2 days! Stock market headed for more pain?', 1 October 2026.
+- Business Today, 'Nifty extends slide to eighth straight week, longest in 25 years', 1 October 2026.
 - Business Today, 'Stock market sell-off: Nifty, Sensex log 8th straight weekly loss', 2 October 2026.
+- The Wire, 'Benchmark indices Sensex and Nifty record longest weekly losing streak in 25 years', 2 October 2026.
+- The Hans India, 'Domestic investors absorb FII selling pressure', 3 October 2026.
 - News On AIR, 'FPIs Withdraw Rs 35,861 Crore from Indian Equities in September', 4 October 2026.
-- Kotak Neo, 'FPI Outflow 2026 Nears $30 Billion as Foreign Selling Heads for Record Year', 6 October 2026.
 news:
   date: 2026-10-02
   headline: भारतीय शेयर लगातार आठवें हफ़्ते गिरे, 25 साल में सबसे लंबा गिरावट का दौर, विदेशी निवेशकों की बिकवाली जारी
-  text: 1 अक्टूबर 2026 को ख़त्म हुए हफ़्ते में भारतीय शेयर लगातार आठवें हफ़्ते गिरे, जो 25 साल में गिरावट का सबसे लंबा दौर था। छुट्टी की वजह से छोटे रहे इस हफ़्ते में लगभग 2.7% और 3.1% गिरने के बाद सेंसेक्स 71,909.70 पर और निफ़्टी 22,421.95 पर बंद हुआ। उस हफ़्ते विदेशी संस्थागत निवेशकों ने लगभग 35,000 करोड़ रुपये के भारतीय शेयर बेचे, जबकि भारतीय फ़ंड ख़रीदते रहे। विदेशी निवेशकों ने सिर्फ़ सितंबर में भारतीय शेयरों से लगभग 35,860 करोड़ रुपये निकाले थे, और 2026 में उनकी बिकवाली पूरे 2025 के कुल आँकड़े को पार कर चुकी थी। ख़बरों में इसकी वजह अमेरिकी बॉन्ड पर ऊँचा मुनाफ़ा, महँगा कच्चा तेल और कमज़ोर रुपया बताई गई। यह लेख बताता है कि विदेशी निवेशक किसी देश से पैसा क्यों निकालते हैं और बाक़ी सबके लिए इसका क्या मतलब है।
+  text: 1 अक्टूबर 2026 को ख़त्म हुए हफ़्ते में भारतीय शेयर लगातार आठवें हफ़्ते गिरे, जो 25 साल में गिरावट का सबसे लंबा दौर था। छुट्टी की वजह से छोटे रहे इस हफ़्ते में लगभग 2.7% और 3.1% गिरने के बाद सेंसेक्स 71,909.70 पर और निफ़्टी 22,421.95 पर बंद हुआ। उस हफ़्ते भी विदेशी संस्थागत निवेशक जमकर शेयर बेचते रहे, जबकि भारतीय फ़ंड ख़रीदते रहे। विदेशी निवेशकों ने सिर्फ़ सितंबर में भारतीय शेयरों से लगभग 35,860 करोड़ रुपये निकाले थे, और 2026 में उनकी बिकवाली पूरे 2025 के कुल आँकड़े को पार कर चुकी थी। ख़बरों में इसकी वजह अमेरिकी बॉन्ड पर ऊँचा मुनाफ़ा, महँगा कच्चा तेल और कमज़ोर रुपया बताई गई। यह लेख बताता है कि विदेशी निवेशक किसी देश से पैसा क्यों निकालते हैं और बाक़ी सबके लिए इसका क्या मतलब है।
   sources:
-  - Kotak Neo, 3 October 2026
   - Business Today, 1 October 2026
   - Business Today, 2 October 2026
+  - The Wire, 2 October 2026
+  - The Hans India, 3 October 2026
   - News On AIR, 4 October 2026
-  - Kotak Neo, 6 October 2026
 quiz:
   t: predict
   prompt: एक अमेरिकी फ़ंड भारतीय शेयर ख़रीदता है। एक साल बाद शेयर 10% चढ़ जाते हैं, पर डॉलर के मुक़ाबले रुपया 10% गिर जाता है। डॉलर में गिनें तो फ़ंड को कितना फ़ायदा हुआ?

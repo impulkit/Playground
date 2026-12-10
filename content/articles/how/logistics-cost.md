@@ -6,10 +6,10 @@ subject: how
 hook: A freight train can often move a tonne of goods for about half what a truck charges. Yet most of India's goods still travel by road.
 certainty: mixed
 certainty_note: How goods move, and the history here, are well recorded. How much India really spends on moving goods is argued over. Older, widely quoted estimates said 13 to 14% of GDP, while a government study by the economists at NCAER put it near 8%, and experts still debate which measure is fairer.
-surprising_fact: Around 1951, trains carried about 85% of India's goods. By the 2020s, trucks carried about 70% and trains only about a quarter.
+surprising_fact: Around 1951, trains carried about 85 to 90% of India's goods. By the 2020s, trucks carried about 70% and trains only about a quarter.
 facts:
 - "Share of India's freight moved by road: about 70% (2020s)"
-- "Share moved by rail: about 25% (2020s), down from about 85% around 1951"
+- "Share moved by rail: about 25% (2020s), down from about 85 to 90% around 1951"
 - "India's logistics cost: about 8% of GDP, roughly ₹24 lakh crore (NCAER study for 2023-24)"
 - "Older, widely quoted estimate: 13–14% of GDP"
 - "Western Dedicated Freight Corridor: Dadri (Uttar Pradesh) to JNPT near Mumbai, about 1,500 km"
@@ -36,11 +36,13 @@ links:
   type: surprise
   why: Why do mangoes cost more in some months?
 sources:
-- Swarajya, 'Centre clears Integrated Transport Authority to bring road, rail, port, aviation and logistics planning under one framework', 6 October 2026.
-- Maritime Gateway, 'Integrated Transport & Logistics Authority', 7 October 2026.
+- Prime Minister's Office (pmindia.gov.in), 'Cabinet approves setting up of Integrated Transport & Logistics Authority', 6 October 2026.
+- DD News, 'Cabinet approves setting up of Integrated Transport & Logistics Authority', 6 October 2026.
+- The Pioneer, 'Cabinet approves Integrated Transport and Logistics Authority to coordinate transport planning', 6 October 2026.
 - National Council of Applied Economic Research for DPIIT, Assessment of Logistics Cost in India, September 2025.
-- Press Information Bureau, Government of India, release on the Assessment of Logistics Cost in India, 2025.
-- World Bank, End Poverty in South Asia blog, post on shifting India's freight from road to rail.
+- Press Information Bureau, Government of India, release on the Assessment of Logistics Cost in India, 20 September 2025.
+- PRS Legislative Research, State of Indian Railways.
+- World Bank, End Poverty in South Asia blog, post on moving India's freight from road to rail, 19 November 2025.
 - NITI Aayog, Improving Rail Efficiency and Share in India's Freight Transport, 2023.
 - Marc Levinson, The Box, Princeton University Press, 2006.
 news:
@@ -48,8 +50,9 @@ news:
   headline: Cabinet sets up one national authority to plan India's roads, railways, ports, airports and waterways together
   text: On Tuesday 6 October 2026, the Union Cabinet approved a new body called the Integrated Transport & Logistics Authority (ITLA). It was set up to plan roads, railways, ports and shipping, airports, inland waterways, city transport and logistics together instead of separately. The authority was asked to prepare a National Transport Master Plan looking at least 10 years ahead, and to technically check central government transport projects costing ₹500 crore or more. It was also asked to build a national transport data store using information from GST e-way bills, FASTag, the Vahan vehicle database, GPS systems and city traffic systems. The government said the aim was to bring down the cost of moving goods. This entry explains why moving goods costs what it does, and what makes it cheaper.
   sources:
-  - Swarajya, 6 October 2026
-  - Maritime Gateway, 7 October 2026
+  - Prime Minister's Office (pmindia.gov.in), 6 October 2026
+  - DD News, 6 October 2026
+  - The Pioneer, 6 October 2026
 quiz:
   t: predict
   prompt: A cement factory must send 1,000 tonnes of cement to a city 800 km away. Which way is usually cheapest for each tonne?
@@ -62,7 +65,7 @@ quiz:
 try_this: Pick one packaged thing at home, like a biscuit packet or a bottle of oil. Read where it was made, then find that place on a map and measure roughly how far it travelled to your town. List every step you think it took (factory, truck, warehouse, shop) and every person who handled it. Which step do you think cost the most?
 myth:
   myth: Trains carry most of India's goods.
-  truth: Trains did around 1951, when they moved about 85% of freight. By the 2020s trucks carried about 70% and trains about a quarter, though new freight-only railway lines are trying to win some back.
+  truth: Trains did around 1951, when they moved about 85 to 90% of freight. By the 2020s trucks carried about 70% and trains about a quarter, though new freight-only railway lines are trying to win some back.
 ---
 
 ## The short answer
@@ -86,7 +89,7 @@ Waiting is a hidden cost too. A truck stuck at a busy port or a crowded warehous
 
 ## Where it came from
 
-For most of history, moving goods meant bullock carts, boats and camels. The railways changed that. After the first trains ran in 1853, [India's railways](indian-railways) became the main way to carry coal, grain and cotton. Around 1951, trains carried about 85% of the country's freight.
+For most of history, moving goods meant bullock carts, boats and camels. The railways changed that. After the first trains ran in 1853, [India's railways](indian-railways) became the main way to carry coal, grain and cotton. Around 1951, trains carried about 85 to 90% of the country's freight.
 
 Then trucks and highways grew. Trucks could go door to door and leave whenever the customer wanted. The Golden Quadrilateral, a highway project launched in 1999, linked Delhi, Mumbai, Chennai and Kolkata with wide roads. Slowly, road took the lead.
 
@@ -114,7 +117,7 @@ Rivers matter too. Cargo boats on the Ganga, part of National Waterway 1, carry 
 
 ## What people argue about
 
-**How costly is it, really?** For years, leaders and reports said India spent 13 to 14% of its GDP on logistics, far more than rich countries. The newer government study says it is closer to 8%. Supporters say the new method is careful and was checked by the World Bank. Critics say a single percentage hides real pain, such as slow ports in some places or high costs for small businesses.
+**How costly is it, really?** For years, leaders and reports said India spent 13 to 14% of its GDP on logistics, far more than rich countries. The newer government study says it is closer to 8%. Supporters say the new method is careful and uses national data. Critics say a single percentage hides real pain, such as slow ports in some places or high costs for small businesses.
 
 **Road or rail?** Railway planners want goods to shift to trains, which use less fuel and cause less [pollution](?pollution). Truck owners point out that trains still struggle with the first and last mile, and that millions of drivers and small transport firms depend on road freight.
 

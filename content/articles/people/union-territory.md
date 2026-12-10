@@ -40,15 +40,17 @@ sources:
 - The States Reorganisation Act, 1956, and the Constitution (Seventh Amendment) Act, 1956.
 - The Jammu and Kashmir Reorganisation Act, 2019.
 - Supreme Court of India, In Re: Article 370 of the Constitution, judgment of 11 December 2023.
-- UNI, 'J&K Assembly passes resolution for urgent restoration of full statehood', 28 September 2026.
-- NewsGram, 'Statehood Resolution Passed in Jammu & Kashmir Assembly Amid BJP's Opposition', 29 September 2026.
+- ThePrint (PTI), 'J-K Assembly passes statehood resolution amid protests by BJP', 28 September 2026.
+- Khaleej Times (AFP), 'Indian-administered Kashmir assembly backs return to statehood', 28 September 2026.
+- The Tribune, 'Ruckus in J-K Assembly after CM Omar moves statehood resolution, House adjourned', 25 September 2026.
 news:
   date: 2026-09-29
   headline: Jammu and Kashmir Assembly passes a resolution asking for full statehood to be restored
-  text: On 28 September 2026, the Jammu and Kashmir Legislative Assembly passed a resolution calling on the Government of India for the "immediate and urgent restoration of full statehood". It was passed by voice vote, with about 60 of the 90 members backing it. Chief Minister Omar Abdullah had moved it on 25 September, a day of uproar in the House. BJP members walked out and called the resolution unconstitutional, and amendments seeking special status were withdrawn. Jammu and Kashmir has been a union territory since 2019, and only Parliament can make it a state again. This entry explains what a union territory is and how it differs from a state.
+  text: On 28 September 2026, the Jammu and Kashmir Legislative Assembly passed a resolution calling on the Government of India for the "immediate and urgent restoration of full statehood". It was passed by voice vote. Chief Minister Omar Abdullah had moved it on 25 September, a day of uproar in the House. BJP members walked out before the vote, and many of them called the resolution unconstitutional. The resolution is not binding. Jammu and Kashmir has been a union territory since 2019, and only Parliament can make it a state again. This entry explains what a union territory is and how it differs from a state.
   sources:
-  - UNI, 28 September 2026
-  - NewsGram, 29 September 2026
+  - ThePrint (PTI), 28 September 2026
+  - Khaleej Times (AFP), 28 September 2026
+  - The Tribune, 25 September 2026
 quiz:
   t: predict
   prompt: People in a union territory want it to become a full state. Their elected assembly votes yes, all together. What happens next?
@@ -61,7 +63,7 @@ quiz:
 try_this: Take a blank outline map of India and colour the 28 states in one colour and the union territories in another. You will need a sharp eye for Lakshadweep, the four pieces of Puducherry and tiny Chandigarh. Then count how many union territories are islands, how many are cities, and how many are on a border. What do you notice?
 myth:
   myth: A union territory is simply a place too small to be a state.
-  truth: Size is not the rule. Ladakh covers more land than Kerala, and Delhi has more people than most states. Territories exist for reasons such as defence, a capital city, a separate history or a political decision.
+  truth: Size is not the rule. Ladakh covers more land than Kerala, and Delhi has more people than many states, such as Himachal Pradesh or Uttarakhand. Territories exist for reasons such as defence, a capital city, a separate history or a political decision.
 ---
 
 ## The short answer
@@ -107,7 +109,7 @@ In 2020, two small territories, Dadra and Nagar Haveli and Daman and Diu, were m
 - **28 and 8.** India had 28 states and 8 union territories in the mid-2020s. The numbers have changed many times since 1956.
 - **3 assemblies.** Only Delhi, Puducherry, and Jammu and Kashmir elect their own legislatures.
 - **About 32 square kilometres.** The land area of Lakshadweep, the smallest union territory, smaller than many Indian cities.
-- **About 1.7 crore people.** Delhi's population at the 2011 census, more than most Indian states.
+- **About 1.7 crore people.** Delhi's population at the 2011 census, more than about ten of India's states.
 - **6 promotions, 1 demotion.** Six states began as union territories. Only one state has ever become a union territory.
 
 ## What people argue about
@@ -116,7 +118,7 @@ In 2020, two small territories, Dadra and Nagar Haveli and Daman and Diu, were m
 
 **Statehood for Jammu and Kashmir.** Its elected assembly and most of its parties want full statehood back quickly. The central government has said statehood will be restored at an appropriate time. Critics say an elected government needs full powers now, while others say the timing should depend on conditions on the ground.
 
-**More say for Ladakh.** Groups in Ladakh have asked for statehood or for special protections under the Sixth Schedule of the Constitution, to guard land, jobs and culture. The Centre has held talks but has not agreed to these demands.
+**More say for Ladakh.** Groups in Ladakh have asked for statehood or for special protections under the Sixth Schedule of the Constitution, to guard land, jobs and culture. The Centre has held talks and offered some other safeguards, but has not agreed to statehood or the Sixth Schedule.
 
 ## Myths and mix-ups
 

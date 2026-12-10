@@ -35,7 +35,8 @@ links:
   type: surprise
   why: Why did people once pay the price of a house for a flower bulb?
 sources:
-- The Star (Reuters), 'Americans Hall and Woodford win 2026 Nobel economics prize', 12 October 2026.
+- Reuters (via TimesLive), 'Nobel economics prize awarded to Hall and Woodford for economic cycles model', 12 October 2026.
+- Associated Press (via The Irish News), 'American economists win Nobel for overturning assumptions about economic shocks', 12 October 2026.
 - Al Jazeera, 'Nobel economics prize awarded to Robert Hall and Michael Woodford', 12 October 2026.
 - John Maynard Keynes, The General Theory of Employment, Interest and Money, 1936.
 - National Bureau of Economic Research (USA), US business cycle expansions and contractions (reference).
@@ -44,9 +45,10 @@ sources:
 news:
   date: 2026-10-13
   headline: Economics Nobel goes to two Americans whose models help steady economies
-  text: On Monday 12 October 2026, the Royal Swedish Academy of Sciences awarded the economics prize to two American economists, Robert Hall and Michael Woodford. Their models are built up from the choices of millions of households and businesses, and help policymakers plan how to calm damaging swings in the economy. The committee's chair, John Hassler, said such models are now used by central banks and governments around the world, and that with them "we are better equipped to deal with shocks in the economy". The prize is worth about $1.2 million and was set up by Sweden's central bank, which first gave it in 1969. This entry explains the booms and slumps their work tries to tame.
+  text: On Monday 12 October 2026, the Royal Swedish Academy of Sciences awarded the economics prize to two American economists, Robert Hall and Michael Woodford. Their models are built up from the choices of millions of households and businesses, and help policymakers plan how to calm damaging swings in the economy. The committee's chair, John Hassler, said their work gave a firm base for the models now used by central banks, and that with them "we are better equipped to deal with shocks in the economy". The prize is worth 12 million Swedish kronor, about $1.2 million, and was set up by Sweden's central bank, which first gave it in 1969. This entry explains the booms and slumps their work tries to tame.
   sources:
-  - The Star (Reuters), 12 October 2026
+  - Reuters (via TimesLive), 12 October 2026
+  - Associated Press (via The Irish News), 12 October 2026
   - Al Jazeera, 12 October 2026
 quiz:
   t: predict

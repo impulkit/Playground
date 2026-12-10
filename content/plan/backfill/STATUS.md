@@ -31,7 +31,7 @@ Each batch also has Hindi files at content/i18n/hi/<subject>/<id>.md and may hav
 - content/articles/people/un-security-council.md
 - content/articles/how/power-cuts.md
 
-### news-3: 2026-09-29 to 2026-10-08 | draft (publish only the lines not marked held)
+### news-3: 2026-09-29 to 2026-10-08 | published 2026-12-10 (lines not marked held)
 - content/articles/people/union-territory.md
 - content/articles/people/ageing-india.md
 - content/articles/food/msp.md
@@ -43,7 +43,7 @@ Each batch also has Hindi files at content/i18n/hi/<subject>/<id>.md and may hav
 - content/articles/numbers/rupee-value.md
 - content/articles/wild/wildlife-decline.md
 
-### news-4: 2026-10-09 to 2026-10-17 | draft (publish only the lines not marked held)
+### news-4: 2026-10-09 to 2026-10-17 | published 2026-12-10 (lines not marked held)
 - content/articles/tech/spectrum.md
 - content/articles/people/international-law.md
 - content/articles/people/right-to-protest.md
@@ -64,9 +64,9 @@ Fact-check notes: womens-hockey left out Lovlina's boxing gold and the venue (so
 
 ## Notes from publishing (2026-12-10)
 
-- news-1/news-2 backlinks are live in kyun-source. foreign-investors is held (replaced), so do not apply its clause in people/stock-market.md. The northeast-monsoon sentence in earth/monsoon.md belongs to a held entry: do not apply it; right-to-protest and rupee-value were released; apply their backlinks (free-speech, trade-deficit) when they publish, and restore the brics inline link to rupee-value then.
-- kyun-source link lists trimmed to 8: election-commission (dropped computers-how), stock-market (dropped banyan, probability, mumbai), unions (dropped chicago). Do not copy the older kyun-backfill versions of these files over kyun-source.
-- people/brics: the link to rupee-value (news-3, unpublished) was replaced by trade-deficit and the inline link unlinked. rupee-value was released: restore the inline link when it publishes.
+- news-1 to news-4 backlinks are live in kyun-source (free-speech, trade-deficit and the others; brics inline link to rupee-value restored). Held entries (foreign-investors, logistics-cost, boom-and-bust, northeast-monsoon) are not in kyun-source: they were briefly published on 2026-12-10 before the variety hold landed and were withdrawn the same hour; their backlinks (stock-market clause, fastag-tolls, great-depression, monsoon) are NOT applied.
+- kyun-source link lists trimmed to 8: election-commission (dropped computers-how), stock-market (dropped banyan, probability, mumbai), unions (dropped chicago), fastag-tolls (dropped money-banks), social-media (dropped emojis; 2026-12-10). Do not copy the older kyun-backfill versions of these files over kyun-source.
+- people/brics: inline link to rupee-value restored 2026-12-10 (front-matter link stays trade-deficit).
 - Photo lines for news entries are in content/plan/staging/news-bf-NN/photos.yml; copy them to kyun-source and run tools/merge_staging.py (it adds only ids that exist).
 
 ## Library batches

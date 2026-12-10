@@ -9,7 +9,7 @@ certainty_note: कॉकपिट के दरवाज़े और क्र
 surprising_fact: कई यात्री विमानों में अंदर बैठा पायलट क़रीब पाँच मिनट तक किसी को भी अंदर आने से रोक सकता है, उसे भी जो दरवाज़े का गुप्त कोड जानता हो।
 facts:
 - "कॉकपिट के दरवाज़े गोली-रोधी बनाना ज़रूरी हुआ: अमेरिका में अप्रैल 2003 से, और ICAO के नियम से पूरी दुनिया में नवंबर 2003 से"
-- "किन विमानों में ज़रूरी: 60 से ज़्यादा सीटों वाले यात्री विमान, या उड़ान भरते समय 45,500 किलो से भारी विमान"
+- "किन विमानों में ज़रूरी (दुनिया भर का नियम): 60 से ज़्यादा सीटों वाले यात्री विमान, और कम सीटों वाले भारी जेट भी"
 - "ज़्यादातर यात्री विमानों में पायलट: 2, एक कैप्टन और एक फ़र्स्ट ऑफ़िसर (को-पायलट)"
 - "भारत का नियम, 2010 से: एक पायलट कॉकपिट से बाहर जाए, तो केबिन क्रू का एक सदस्य अंदर जाएगा"
 - "इमरजेंसी कोड: पायलट जवाब न दें तो केबिन क्रू इससे अंदर जा सकता है, बशर्ते अंदर बैठा पायलट इसे रोक न दे"
@@ -37,20 +37,24 @@ sources:
 - International Civil Aviation Organization, Annex 6 to the Chicago Convention, Chapter 13 (Security).
 - US Federal Aviation Administration, rule on reinforced flight deck doors (14 CFR 121.313), 2002.
 - SKYbrary Aviation Safety, 'Flight Deck Security'.
-- Directorate General of Civil Aviation (India), Air Safety Circular 3 of 2010 on manning of the cockpit.
+- DNA India, 'Alps crash: 2 crew members in cockpit rule already exists in India' (on the DGCA's June 2010 circular), March 2015.
 - European Union Aviation Safety Agency, temporary recommendation on cockpit crew presence, March 2015.
 - Bureau d'Enquêtes et d'Analyses (France), final report on Germanwings Flight 9525, 2016.
-- Al Jazeera, 2 October 2026.
-- Khaleej Times, 2 October 2026.
-- Khaleej Times, 'Initial probe indicates flydubai pilot was assaulted by co-pilot'.
-- AirlineRatings, 'What happened on flydubai flight FZ1073?'
+- Al Jazeera, 'Flydubai co-pilot assaulted captain before landing: Initial Saudi probe', 1 October 2026.
+- Khaleej Times, 'Initial probe indicates flydubai pilot was assaulted by co-pilot: Saudi ministry', 1 October 2026.
+- Al Jazeera, 'Flydubai pilot recounts cockpit stabbing in call with Indian PM Modi', 2 October 2026.
+- Khaleej Times, 'UAE diplomat Gargash praises flydubai pilot for courage during dangerous terrorist act', 2 October 2026.
+- Business Standard, 'PM Modi speaks to flydubai pilot Smit Machchhar, hails his bravery', 2 October 2026.
 news:
   date: 2026-10-03
   headline: फ़्लाईदुबई की उड़ान के कॉकपिट में हमला झेलने वाले भारतीय कैप्टन की हीरो जैसी तारीफ़
-  text: 30 सितंबर 2026 को दुबई से तेल अवीव जा रही फ़्लाईदुबई की उड़ान FZ1073 को कॉकपिट में हुई लड़ाई के बाद सऊदी अरब के तबूक की ओर मोड़ना पड़ा। को-पायलट ने कैप्टन स्मित मच्छर पर हमला किया था, जो भारतीय पायलट हैं। बुरी तरह घायल होने के बावजूद कैप्टन ने कॉकपिट का दरवाज़ा खोल दिया, ताकि क्रू और यात्री अंदर आकर सँभाल सकें। फिर विमान में सवार फ़्लाईदुबई के दो ऑफ़-ड्यूटी पायलटों ने उसे उतारा। 2 अक्टूबर को प्रधानमंत्री नरेंद्र मोदी ने उनसे वीडियो पर बात की, और यूएई के राष्ट्रपति के सलाहकार अनवर गरगाश ने इसे आतंकी हरकत बताया। यूएई के अटॉर्नी-जनरल ने जाँच शुरू की। यह लेख बताता है कि कॉकपिट का दरवाज़ा बंद क्यों रखा जाता है, और उस दिन वह दरवाज़ा इतना अहम क्यों था।
+  text: 30 सितंबर 2026 को दुबई से तेल अवीव जा रही फ़्लाईदुबई की उड़ान FZ1073 को कॉकपिट में हुई लड़ाई के बाद सऊदी अरब के तबूक की ओर मोड़ना पड़ा। को-पायलट ने कैप्टन स्मित मच्छर पर हमला किया था, जो भारतीय पायलट हैं। बुरी तरह घायल होने के बावजूद कैप्टन ने कॉकपिट का दरवाज़ा खोल दिया, ताकि क्रू और यात्री अंदर आकर सँभाल सकें। फिर विमान में सवार फ़्लाईदुबई के दो दूसरे पायलटों ने कमान सँभाली और उसे उतारा। 2 अक्टूबर को प्रधानमंत्री नरेंद्र मोदी ने उनसे वीडियो पर बात की, और यूएई के राष्ट्रपति के सलाहकार अनवर गरगाश ने इसे आतंकी हरकत बताया। यूएई के अटॉर्नी-जनरल ने जाँच शुरू की। यह लेख बताता है कि कॉकपिट का दरवाज़ा बंद क्यों रखा जाता है, और उस दिन वह दरवाज़ा इतना अहम क्यों था।
   sources:
+  - Al Jazeera, 1 October 2026
+  - Khaleej Times, 1 October 2026
   - Al Jazeera, 2 October 2026
   - Khaleej Times, 2 October 2026
+  - Business Standard, 2 October 2026
 quiz:
   t: predict
   prompt: एक पायलट टॉयलेट जाने के लिए कॉकपिट से बाहर निकलता है। किसी भारतीय एयरलाइन में, उसके पीछे दरवाज़ा बंद होने से पहले क्या होना ज़रूरी है?
@@ -109,7 +113,7 @@ myth:
 ## काम के आँकड़े
 
 - **2 पायलट**: लगभग हर यात्री जेट में एक कैप्टन और एक फ़र्स्ट ऑफ़िसर, यानी को-पायलट होता है। दूसरा बीमार पड़ जाए, तो दोनों में से हर कोई अकेले विमान उड़ा सकता है।
-- **60 सीटें**: दुनिया भर के नियम के मुताबिक़, इससे ज़्यादा सीटों वाले यात्री विमान में, या उड़ान भरते समय 45,500 किलो से भारी विमान में, मज़बूत दरवाज़ा ज़रूरी है। तुम जिस भी जेट में बैठोगे, लगभग हर उस पर यह लागू होता है।
+- **60 सीटें**: दुनिया भर के नियम के मुताबिक़, इससे ज़्यादा सीटों वाले यात्री विमान में मज़बूत दरवाज़ा ज़रूरी है, और कम सीटों वाले भारी जेट में भी। तुम जिस भी जेट में बैठोगे, लगभग हर उस पर यह लागू होता है।
 - **क़रीब 30 सेकंड**: कई विमानों में इमरजेंसी कोड डालने के बाद इतनी देर बज़र बजता है। कोई पायलट कुछ न करे, तो फिर दरवाज़ा अपने-आप खुल जाता है।
 - **क़रीब 5 मिनट**: इतनी देर तक पायलट अंदर से दरवाज़ा रोक सकता है, कोड डालने पर भी।
 

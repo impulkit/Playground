@@ -36,16 +36,18 @@ links:
   why: How can you stay safe online?
 sources:
 - Free Press Journal, 'Children have fundamental right to access and use the internet: SC rejects blanket age-based bans', 17 October 2026.
-- Swarajya, 'Internet access is a fundamental right for children too, Supreme Court rules out blanket bans', 17 October 2026.
+- The Pioneer, 'Internet access is a fundamental right for everyone, including children: Supreme Court', 17 October 2026.
+- The News Minute, 'Supreme Court calls internet access a fundamental right for children, rejects blanket ban', 18 October 2026.
 - United Nations, Convention on the Rights of the Child, 1989.
 - Government of India, Digital Personal Data Protection Act, 2023.
 news:
   date: 2026-10-17
   headline: Supreme Court rules that children have a fundamental right to the internet and rejects blanket bans
-  text: In a judgment dated 15 October 2026 and made public around 17 October, a Supreme Court bench of Justices J.B. Pardiwala and K. Vinod Chandran held that access to and use of the internet is a fundamental right of every person, including children, under Articles 21 and 19(1)(a) of the Constitution. The court called blanket bans on children's internet use "unproven measures of proven disproportionality", warning that they could push children to unregulated sites and stop them telling adults about abuse. It said age-appropriate safeguards were allowed, such as parental consent and a "child mode" with private accounts by default and limits on contact from unknown adults. It also issued directions to strengthen the detection and removal of child sexual abuse material online. "The safety of our children and their freedom are not at odds with each other. Our children are entitled to both," the court said.
+  text: In a judgment delivered on 15 October 2026, a Supreme Court bench of Justices J.B. Pardiwala and K. Vinod Chandran held that access to and use of the internet is a fundamental right of every person, including children, under Articles 21 and 19(1)(a) of the Constitution. The court said blanket bans on children's internet use were disproportionate and had not been shown to keep children safer, warning that they could push children to unregulated sites and stop them telling adults about abuse. It said age-appropriate safeguards were allowed, such as parental consent and a "child mode" with private accounts by default and limits on contact from unknown adults. It also issued directions to strengthen the detection and removal of child sexual abuse material online. "The safety of our children and their freedom are not at odds with each other. Our children are entitled to both," the court said.
   sources:
   - Free Press Journal, 17 October 2026
-  - Swarajya, 17 October 2026
+  - The Pioneer, 17 October 2026
+  - The News Minute, 18 October 2026
 quiz:
   t: predict
   prompt: Most big social media apps say you must be at least 13 to join. Where did that number come from?
@@ -95,7 +97,7 @@ India's courts have treated the internet as part of basic freedoms for years. In
 
 India's Digital Personal Data Protection Act of 2023 took a different angle. It does not ban children from apps. Instead, it says companies need a parent's verified consent before handling the personal data of anyone under 18.
 
-Later, the Supreme Court held that the right to use the internet belongs to children of any age, under Article 21 (life and liberty) and Article 19(1)(a) (free speech). The judges said the government may still block clearly harmful material, like adult websites.
+Later, the Supreme Court held that the right to use the internet belongs to children of any age, under Article 21 (life and liberty) and Article 19(1)(a) (free speech). The judges said the government may still restrict children's access to clearly harmful material, like adult websites.
 
 {{story:social-media}}
 

@@ -35,8 +35,8 @@ links:
   type: surprise
   why: भारत की रेलगाड़ियाँ आज भी सरकार ही क्यों चलाती है?
 sources:
-- The Federal, 'IDBI Bank privatisation: Fairfax to buy 60.72% stake from govt, LIC', 14 October 2026.
-- Kotak Neo, 'Fairfax IDBI Bank stake sale', 14 October 2026.
+- Business Today, 'Centre approves Fairfax Financial's Rs 52,878 crore bid for 60.72% stake in IDBI Bank', 14 October 2026.
+- Deccan Herald, 'Canadian firm to buy IDBI Bank's 60% stake', 15 October 2026.
 - Department of Investment and Public Asset Management (DIPAM), Government of India, disinvestment policy (reference).
 - Life Insurance Corporation of India, history (reference).
 - Reserve Bank of India, history of bank nationalisation (reference).
@@ -45,10 +45,10 @@ sources:
 news:
   date: 2026-10-14
   headline: सरकार आईडीबीआई बैंक का कंट्रोल कनाडा की फ़ेयरफ़ैक्स को बेचने पर राज़ी
-  text: बुधवार 14 अक्टूबर 2026 को सरकार ने आईडीबीआई बैंक का 60.72% हिस्सा कनाडा की फ़ेयरफ़ैक्स फ़ाइनेंशियल होल्डिंग्स की एक कंपनी को क़रीब 52,878 करोड़ रुपये में बेचने को मंज़ूरी दी। इसमें 30.48% हिस्सा सरकार बेच रही है और 30.24% सरकारी बीमा कंपनी एलआईसी, 81 रुपये प्रति शेयर के भाव पर, जो 75.99 रुपये की तय न्यूनतम क़ीमत से ऊपर है। इसके बाद सरकार के पास क़रीब 15% और एलआईसी के पास क़रीब 19% हिस्सा रहेगा। इस सौदे को भारत के वित्तीय क्षेत्र में अब तक का सबसे बड़ा विदेशी निवेश बताया गया, और इसके मार्च 2027 तक पूरा होने की उम्मीद है। यह लेख बताता है कि सरकारें अपनी कंपनियाँ क्यों बेचती हैं।
+  text: बुधवार 14 अक्टूबर 2026 को सरकार ने आईडीबीआई बैंक का 60.72% हिस्सा कनाडा की फ़ेयरफ़ैक्स फ़ाइनेंशियल होल्डिंग्स की एक कंपनी को क़रीब 52,878 करोड़ रुपये में बेचने को मंज़ूरी दी। इसमें 30.48% हिस्सा सरकार बेच रही है और 30.24% सरकारी बीमा कंपनी एलआईसी, 81 रुपये प्रति शेयर के भाव पर, जो 75.99 रुपये की तय न्यूनतम क़ीमत से ऊपर है। इसके बाद सरकार के पास क़रीब 15% और एलआईसी के पास क़रीब 19% हिस्सा रहेगा। इस सौदे को भारत के वित्तीय क्षेत्र में अब तक का सबसे बड़ा विदेशी निवेश बताया गया। यह लेख बताता है कि सरकारें अपनी कंपनियाँ क्यों बेचती हैं।
   sources:
-  - The Federal, 14 October 2026
-  - Kotak Neo, 14 October 2026
+  - Business Today, 14 October 2026
+  - Deccan Herald, 15 October 2026
 quiz:
   t: predict
   prompt: एक सरकारी बैंक किसी प्राइवेट कंपनी को बेच दिया जाता है। आम लोगों ने उसमें जो पैसा बचाकर रखा है, उसका क्या होता है?

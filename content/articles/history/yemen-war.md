@@ -6,7 +6,7 @@ subject: history
 hook: Yemen sits beside one of the busiest sea lanes on Earth. A fight that began over who rules its capital has pulled in its neighbours, and shaken ships far away.
 certainty: mixed
 certainty_note: The main events and dates of Yemen's war are well recorded. How many people have died is an estimate, and who is most to blame is argued over by the groups involved and the countries backing them.
-surprising_fact: For almost a hundred years, from 1839 to 1937, the port of Aden in Yemen was run as part of British India and governed from Bombay, and the Indian rupee was used there.
+surprising_fact: For almost a hundred years, from 1839 to 1937, the port of Aden in Yemen was run as part of British India, for most of that time from Bombay, and the Indian rupee was used there.
 facts:
 - "Capital: Sanaa, held by the Houthis since 2014"
 - "North and South Yemen joined into one country: 1990"
@@ -35,9 +35,10 @@ links:
   type: evidence
   why: Can the United Nations stop a war?
 sources:
-- Al Jazeera, 'Attack on airport in Saudi capital Riyadh leaves several injured', 11 October 2026.
-- The Wire, 'One Indian Killed, 10 Others Injured in Riyadh Airport Attack; India Condemns Strikes', 11 October 2026.
-- Deccan Herald, 'Indian national killed, at least 10 others among over 300 injured in attack on Saudi airport', 11 October 2026.
+- Al Jazeera, 'Saudi Arabia says 12 killed, 300 wounded in Houthi attack on Riyadh airport', 11 October 2026.
+- The Express Tribune (Reuters), 'Houthi strike on Saudi airport kills 12, worst attack on kingdom in a decade', 11 October 2026.
+- Deccan Herald (PTI), 'Indian national killed, at least 10 others among over 300 injured in attack on Saudi airport', 12 October 2026.
+- The Tribune (ANI), 'Indian national dies following Houthi strike on Riyadh airport; Indian Embassy coordinates for early repatriation of mortal remains', 11 October 2026.
 - News On AIR, 'Riyadh airport hit again, Dammam also targeted; an Indian injured in Saturday's attack dies', 12 October 2026.
 - United Nations Development Programme, 'Assessing the Impact of War in Yemen: Pathways for Recovery', 2021.
 - Ministry of External Affairs, Government of India, Operation Rahat (evacuation from Yemen), 2015.
@@ -45,11 +46,12 @@ sources:
 news:
   date: 2026-10-12
   headline: Missile attacks shut Riyadh's main airport, and an Indian is among those killed
-  text: On Saturday 10 October 2026, an attack on King Khalid International Airport in Riyadh, Saudi Arabia, killed at least 12 people and injured at least 309, Saudi Arabia's civil aviation authority said. Saudi Arabia blamed Yemen's Houthis, who are fighting Yemen's government and a Saudi-led coalition that backs it. It was the third attack on the airport that week, and Saudi Arabia kept the airport closed afterwards. The Indian Embassy said 11 Indians were among the injured and that one of them died on Sunday 11 October, and India condemned the attacks on civilians. This entry explains how Yemen's war began and why it reaches far beyond Yemen.
+  text: On Saturday 10 October 2026, an attack on King Khalid International Airport in Riyadh, Saudi Arabia, killed at least 12 people and injured more than 300, Saudi authorities said. Saudi Arabia blamed Yemen's Houthis, who are fighting Yemen's government and a Saudi-led coalition that backs it. It was the third attack on the airport that week, and flights there were suspended. The Indian Embassy said 11 Indians were among the injured and that one of them died on Sunday 11 October, and India condemned the attacks on civilians. This entry explains how Yemen's war began and why it reaches far beyond Yemen.
   sources:
   - Al Jazeera, 11 October 2026
-  - The Wire, 11 October 2026
-  - Deccan Herald, 11 October 2026
+  - The Express Tribune (Reuters), 11 October 2026
+  - Deccan Herald (PTI), 12 October 2026
+  - The Tribune (ANI), 11 October 2026
   - News On AIR, 12 October 2026
 quiz:
   t: predict
@@ -84,7 +86,7 @@ When a [ceasefire](?ceasefire) calms one layer, another can flare up. Fighting o
 
 ## Where it came from
 
-For about a thousand years, the mountains of north Yemen were ruled by imams of the Zaidi community, a branch of Shia Islam. A revolution in 1962 ended their rule and made the north a republic.
+For about a thousand years, on and off, the mountains of north Yemen were ruled by imams of the Zaidi community, a branch of Shia Islam. A revolution in 1962 ended their rule and made the north a republic.
 
 The south took a different road. Britain held the port of Aden from 1839, and Aden became independent as South Yemen in 1967. It was the only communist-run country in the Arab world, with friends in the Soviet Union during the [Cold War](cold-war). North and South Yemen finally joined in 1990.
 
@@ -94,7 +96,7 @@ Unity was shaky. In the 2000s, a movement led by the al-Houthi family rose in th
 
 Yemen and India are old neighbours across the Arabian Sea. Traders sailed between Yemen's ports and Gujarat and Malabar for centuries, carrying spices, cloth and incense. The Yemeni port of Mocha gave its name to a kind of [coffee](coffee).
 
-Under British rule, Aden was run from Bombay until 1937. Indian soldiers, clerks and merchants lived there, and shops priced goods in rupees.
+Under British rule, Aden was run from Bombay until 1932, and stayed part of British India until 1937. Indian soldiers, clerks and merchants lived there, and shops priced goods in rupees.
 
 When the war broke out in 2015, thousands of Indians, many of them nurses, were stuck in Yemen. In Operation Rahat, Indian Navy ships and Air India planes carried about 4,600 Indians to safety, along with about 960 people from other countries. The ships ferried people across the sea to Djibouti, where planes waited to fly them home.
 

@@ -10,7 +10,7 @@ surprising_fact: A tiger's stripes are as unique as a fingerprint, so a computer
 facts:
 - "Living Planet Index: run by WWF and the Zoological Society of London, first published in 1998"
 - "What it tracks: tens of thousands of populations of several thousand vertebrate species, measured from 1970"
-- "Hardest-hit group in every edition: freshwater animals, such as river fish, frogs and turtles"
+- "Hardest-hit group in recent editions: freshwater animals, such as river fish, frogs and turtles"
 - "Biggest threat to wildlife worldwide: loss and damage of habitat"
 - "India's tigers in the 2022 count: about 3,682, roughly three-quarters of the world's wild tigers"
 - "India's tiger count: every four years since 2006, using camera traps and field surveys"
@@ -37,7 +37,8 @@ links:
   why: Could your bird list help scientists?
 sources:
 - Down To Earth, 'Global wildlife populations decline by 73% but India records conservation gains: WWF report', 8 October 2026.
-- The Sentinel (Assam), 'WWF report reveals 73% drop in global wildlife populations, urges conservation action', 14 October 2026.
+- Aaj Tak, report on the WWF Living Planet Report 2026 and India's tigers, lions and rhinos, 9 October 2026.
+- WWF, 2026 Living Planet Report (worldwildlife.org), 7 October 2026.
 - WWF and Zoological Society of London, Living Planet Report and Living Planet Index.
 - National Tiger Conservation Authority and Wildlife Institute of India, Status of Tigers, Co-predators and Prey in India (All India Tiger Estimation reports).
 - National Audubon Society, history of the Christmas Bird Count.
@@ -45,10 +46,11 @@ sources:
 news:
   date: 2026-10-08
   headline: Monitored wildlife populations have shrunk by 73% since 1970, but India's tigers, lions and rhinos are recovering
-  text: On Thursday 8 October 2026, WWF released its Living Planet Report 2026, prepared with the Zoological Society of London. Its Living Planet Index, built from 35,803 population trends covering 5,790 species of animals with backbones, found that monitored wildlife populations were on average 73% smaller in 2022 than in 1970. Freshwater populations fell most, by 85%, followed by land animals at 69% and ocean animals at 59%, and habitat loss was named the biggest threat. The report pointed to India as a bright spot, citing 3,682 tigers in the 2022 count, Asiatic lions rising from 674 in 2020 to 891 in 2025, and 6,324 Ganges river dolphins in the first range-wide survey. This entry explains how scientists count wild animals and turn those counts into a trend.
+  text: In early October 2026, WWF released its Living Planet Report 2026, prepared with the Zoological Society of London. Its Living Planet Index, built from 35,803 population trends covering 5,790 species of animals with backbones, found that monitored wildlife populations were on average 73% smaller in 2022 than in 1970. Freshwater populations fell most, by 85%, followed by land animals at 69% and ocean animals at 59%, and habitat loss was named the biggest threat. The report pointed to India as a bright spot, citing 3,682 tigers in the 2022 count, Asiatic lions rising from 674 in 2020 to 891 in 2025, and 6,324 Ganges river dolphins in the first range-wide survey. This entry explains how scientists count wild animals and turn those counts into a trend.
   sources:
+  - WWF, 7 October 2026
   - Down To Earth, 8 October 2026
-  - The Sentinel (Assam), 14 October 2026
+  - Aaj Tak, 9 October 2026
 quiz:
   t: predict
   prompt: Scientists catch 100 fish in a lake, tag them and let them go. A week later they catch 100 again, and 10 have tags. About how many fish live in the lake?
@@ -68,7 +70,7 @@ myth:
 
 Scientists cannot count every animal on Earth. Instead, they count carefully chosen groups, called populations, again and again over many years: the elephants of one forest, the frogs of one stream, the seabirds of one cliff.
 
-Then they compare each population with its own past. Did it grow, stay steady or shrink? The Living Planet Index, run by WWF and the Zoological Society of London, gathers tens of thousands of these records from around the world and averages the changes. Every edition has found a steep average fall since 1970, worst for animals in rivers and lakes. The main cause is the loss of the forests, grasslands and wetlands animals need to live.
+Then they compare each population with its own past. Did it grow, stay steady or shrink? The Living Planet Index, run by WWF and the Zoological Society of London, gathers tens of thousands of these records from around the world and averages the changes. Every edition has found a steep average fall since 1970, and recent editions find it worst for animals in rivers and lakes. The main cause is the loss of the forests, grasslands and wetlands animals need to live.
 
 ## How it works
 
@@ -108,9 +110,9 @@ High in the Himalaya, counting is even harder. India's first nationwide survey o
 
 - **1970**: the starting line for the Living Planet Index, chosen because good records for enough populations begin around then.
 - **Several thousand species**: the index covers only a share of the world's animals. Insects, which make up most animal species, are not in it.
-- **Freshwater first**: river and lake animals have fallen the most in every edition, because rivers are dammed, drained and polluted.
+- **Freshwater first**: river and lake animals have fallen the most in recent editions, because rivers are dammed, drained and polluted.
 - **About 3 in 4**: the share of the world's wild tigers living in India in the 2022 count.
-- **Half or so**: in recent editions, roughly half the monitored populations were stable or growing, even as the average fell.
+- **Many held steady**: in recent editions, a large share of the monitored populations, by some counts about half, were stable or growing, even as the average fell.
 
 ## What people argue about
 

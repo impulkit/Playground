@@ -9,7 +9,7 @@ certainty_note: The rules for cockpit doors and crew are written down by aviatio
 surprising_fact: On many airliners, a pilot inside the cockpit can refuse to let anyone in for about five minutes, even someone who knows the secret door code.
 facts:
 - "Cockpit doors made bulletproof: required in the USA from April 2003 and worldwide by ICAO from November 2003"
-- "Planes that must have them: passenger planes with more than 60 seats, or heavier than 45,500 kg at take-off"
+- "Planes that must have them (worldwide standard): passenger planes with more than 60 seats, and heavy jets with fewer seats"
 - "Pilots on most airliners: 2, a captain and a first officer (co-pilot)"
 - "India's rule since 2010: if one pilot leaves the cockpit, a cabin crew member must go in"
 - "Emergency door code: lets cabin crew get in if the pilots do not answer, unless a pilot inside blocks it"
@@ -37,20 +37,24 @@ sources:
 - International Civil Aviation Organization, Annex 6 to the Chicago Convention, Chapter 13 (Security).
 - US Federal Aviation Administration, rule on reinforced flight deck doors (14 CFR 121.313), 2002.
 - SKYbrary Aviation Safety, 'Flight Deck Security'.
-- Directorate General of Civil Aviation (India), Air Safety Circular 3 of 2010 on manning of the cockpit.
+- DNA India, 'Alps crash: 2 crew members in cockpit rule already exists in India' (on the DGCA's June 2010 circular), March 2015.
 - European Union Aviation Safety Agency, temporary recommendation on cockpit crew presence, March 2015.
 - Bureau d'Enquêtes et d'Analyses (France), final report on Germanwings Flight 9525, 2016.
-- Al Jazeera, 2 October 2026.
-- Khaleej Times, 2 October 2026.
-- Khaleej Times, 'Initial probe indicates flydubai pilot was assaulted by co-pilot'.
-- AirlineRatings, 'What happened on flydubai flight FZ1073?'
+- Al Jazeera, 'Flydubai co-pilot assaulted captain before landing: Initial Saudi probe', 1 October 2026.
+- Khaleej Times, 'Initial probe indicates flydubai pilot was assaulted by co-pilot: Saudi ministry', 1 October 2026.
+- Al Jazeera, 'Flydubai pilot recounts cockpit stabbing in call with Indian PM Modi', 2 October 2026.
+- Khaleej Times, 'UAE diplomat Gargash praises flydubai pilot for courage during dangerous terrorist act', 2 October 2026.
+- Business Standard, 'PM Modi speaks to flydubai pilot Smit Machchhar, hails his bravery', 2 October 2026.
 news:
   date: 2026-10-03
   headline: Indian captain attacked in the cockpit of a flydubai flight is hailed as a hero
-  text: On 30 September 2026, flydubai flight FZ1073 from Dubai to Tel Aviv was diverted to Tabuk in Saudi Arabia after a fight in the cockpit. The co-pilot had attacked the captain, Smit Machchhar, an Indian pilot. Badly hurt, the captain managed to open the cockpit door so the crew and passengers could step in, and two off-duty flydubai pilots on board landed the plane. On 2 October Prime Minister Narendra Modi spoke to him by video, and UAE presidential adviser Anwar Gargash called it a terrorist act. The UAE Attorney-General opened an investigation. This entry explains why cockpit doors are locked, and why that door mattered so much.
+  text: On 30 September 2026, flydubai flight FZ1073 from Dubai to Tel Aviv was diverted to Tabuk in Saudi Arabia after a fight in the cockpit. The co-pilot had attacked the captain, Smit Machchhar, an Indian pilot. Badly hurt, the captain managed to open the cockpit door so the crew and passengers could step in, and two other flydubai pilots on board took over and landed the plane. On 2 October Prime Minister Narendra Modi spoke to him by video, and UAE presidential adviser Anwar Gargash called it a terrorist act. The UAE Attorney-General opened an investigation. This entry explains why cockpit doors are locked, and why that door mattered so much.
   sources:
+  - Al Jazeera, 1 October 2026
+  - Khaleej Times, 1 October 2026
   - Al Jazeera, 2 October 2026
   - Khaleej Times, 2 October 2026
+  - Business Standard, 2 October 2026
 quiz:
   t: predict
   prompt: A pilot steps out of the cockpit to use the toilet. On an Indian airline, what has to happen before the door closes behind them?
@@ -109,7 +113,7 @@ No one may simply walk in, either. Only crew and a small list of authorised offi
 ## The numbers that matter
 
 - **2 pilots**: almost every passenger jet has a captain and a first officer, or co-pilot. Each one can fly the plane alone if the other is unwell.
-- **60 seats**: passenger planes with more than this many seats, or heavier than 45,500 kg at take-off, must have a reinforced door under the worldwide standard. That covers nearly every jet you are likely to board.
+- **60 seats**: passenger planes with more than this many seats must have a reinforced door under the worldwide standard, and so must heavy jets with fewer seats. That covers nearly every jet you are likely to board.
 - **About 30 seconds**: on many airliners, how long the buzzer sounds after the emergency code is typed, before the door opens by itself if no pilot reacts.
 - **About 5 minutes**: how long a pilot can block the door from inside, even against the code.
 

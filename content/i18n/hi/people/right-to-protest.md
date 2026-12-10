@@ -35,22 +35,20 @@ links:
   type: deeper
   why: जब सुप्रीम कोर्ट को लगे कि सरकार ने ग़लती की है, तो वह क्या कर सकती है?
 sources:
-- Al Jazeera, "India's 'cockroach' leaders detained, New Delhi in lockdown", 10 October 2026 (updated 11 October).
-- NewsBytes, 'Cockroach Janata Party protest at Jantar Mantar', 11 October 2026.
-- Business Today, 'Delhi Police denotifies Jantar Mantar as protest site, designates 3 alternative venues', 12 October 2026.
-- South China Morning Post, "India's cockroach movement leaders arrested again as voter roll dispute grows", 13 October 2026.
+- Al Jazeera, "India's 'Cockroach' leaders detained; New Delhi in lockdown", 10 October 2026 (updated 11 October).
+- South China Morning Post (Reuters), "India's 'cockroach' movement leader detained as capital locks down", 10 October 2026.
+- The Kathmandu Post (Reuters), "India detains hundreds, locks down Delhi to foil election chief protest", 10 October 2026.
 - Government of India, The Constitution of India, Article 19.
 - Supreme Court of India, In Re: Ramlila Maidan Incident, 2012; Mazdoor Kisan Shakti Sangathan v. Union of India, 2018; Anuradha Bhasin v. Union of India, 2020; Amit Sahni v. Commissioner of Police, 2020.
 - United Nations, Universal Declaration of Human Rights, Article 20, 1948.
 news:
   date: 2026-10-11
   headline: मुख्य चुनाव आयुक्त के इस्तीफ़े की माँग वाला युवाओं का प्रदर्शन रोकने के लिए मध्य दिल्ली में तालाबंदी
-  text: शनिवार 10 अक्टूबर 2026 को पुलिस ने मध्य दिल्ली में विरोध के लिए तय जगह, जंतर मंतर, को सील कर दिया। वहाँ युवाओं के नेतृत्व वाले समूह कॉकरोच जनता पार्टी (CJP) का प्रदर्शन होने वाला था। यह समूह चाहता है कि मुख्य चुनाव आयुक्त ज्ञानेश कुमार वोटर लिस्ट के संशोधन को लेकर इस्तीफ़ा दें; चुनाव आयोग और बीजेपी किसी भी गड़बड़ी से इनकार करते हैं। रॉयटर्स और द हिंदू के बताए आँकड़ों के मुताबिक़ पुलिस ने लगभग 2,000 या उससे ज़्यादा लोगों को हिरासत में लिया, जिनमें समूह के संस्थापक अभिजीत दिपके भी थे। दर्जनों मेट्रो स्टेशन बंद रहे और मध्य दिल्ली के कुछ हिस्सों में मोबाइल इंटरनेट रोक दिया गया। 11 अक्टूबर की तारीख़ वाले और अगले दिन सार्वजनिक किए गए एक आदेश में दिल्ली पुलिस ने जंतर मंतर का विरोध स्थल का दर्जा ख़त्म कर दिया और उसकी जगह रामलीला ग्राउंड, बुराड़ी ग्राउंड और सीबीडी ग्राउंड के नाम दिए। यह लेख बताता है कि विरोध के अधिकार के बारे में संविधान क्या कहता है, और उसकी सीमाएँ क्या हैं।
+  text: शनिवार 10 अक्टूबर 2026 को पुलिस ने मध्य दिल्ली में विरोध के लिए तय जगह, जंतर मंतर, को सील कर दिया। वहाँ युवाओं के नेतृत्व वाले समूह कॉकरोच जनता पार्टी (CJP) का प्रदर्शन होने वाला था। यह समूह चाहता है कि मुख्य चुनाव आयुक्त ज्ञानेश कुमार वोटर लिस्ट के संशोधन को लेकर इस्तीफ़ा दें; चुनाव आयोग और बीजेपी किसी भी गड़बड़ी से इनकार करते हैं। ख़बरों के मुताबिक़ पुलिस ने लगभग 2,000 या उससे ज़्यादा लोगों को हिरासत में लिया, जिनमें समूह के संस्थापक अभिजीत दिपके भी थे। दर्जनों मेट्रो स्टेशन बंद रहे और मध्य दिल्ली के कुछ हिस्सों में मोबाइल इंटरनेट रोक दिया गया। यह लेख बताता है कि विरोध के अधिकार के बारे में संविधान क्या कहता है, और उसकी सीमाएँ क्या हैं।
   sources:
   - Al Jazeera, 10 October 2026
-  - NewsBytes, 11 October 2026
-  - Business Today, 12 October 2026
-  - South China Morning Post, 13 October 2026
+  - South China Morning Post (Reuters), 10 October 2026
+  - The Kathmandu Post (Reuters), 10 October 2026
 quiz:
   t: predict
   prompt: भारत का संविधान हर नागरिक को लोगों के साथ इकट्ठा होने का अधिकार देता है। उसी पंक्ति में कौन-सी शर्तें लिखी हैं?

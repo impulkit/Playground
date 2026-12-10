@@ -38,21 +38,22 @@ sources:
 - Securities and Exchange Board of India, rules for foreign portfolio investors.
 - Reserve Bank of India, Handbook of Statistics on the Indian Economy.
 - Association of Mutual Funds in India, monthly SIP data.
-- Kotak Neo, 'Indian Stocks Post Longest Weekly Losing Run In 25 Years As Sensex, Nifty Slide Over 2% Again', 3 October 2026.
 - Business Today, 'Rs 20,000 crore FPI outflows in 2 days! Stock market headed for more pain?', 1 October 2026.
+- Business Today, 'Nifty extends slide to eighth straight week, longest in 25 years', 1 October 2026.
 - Business Today, 'Stock market sell-off: Nifty, Sensex log 8th straight weekly loss', 2 October 2026.
+- The Wire, 'Benchmark indices Sensex and Nifty record longest weekly losing streak in 25 years', 2 October 2026.
+- The Hans India, 'Domestic investors absorb FII selling pressure', 3 October 2026.
 - News On AIR, 'FPIs Withdraw Rs 35,861 Crore from Indian Equities in September', 4 October 2026.
-- Kotak Neo, 'FPI Outflow 2026 Nears $30 Billion as Foreign Selling Heads for Record Year', 6 October 2026.
 news:
   date: 2026-10-02
   headline: Indian shares fall for an eighth straight week, the longest losing run in 25 years, as foreign investors sell
-  text: Indian shares fell for the eighth week in a row in the week ending 1 October 2026, their longest losing streak in 25 years. The Sensex closed at 71,909.70 and the Nifty at 22,421.95, after falling about 2.7% and 3.1% in a week shortened by a holiday. Foreign institutional investors sold about Rs 35,000 crore of Indian shares that week, while Indian funds kept buying. Foreign investors had taken about Rs 35,860 crore out of Indian shares in September alone, and their selling in 2026 had already passed the total for the whole of 2025. Reports blamed high US bond yields, costly crude oil and a weaker rupee. This entry explains why foreign investors pull money out of a country and what that means for everyone else.
+  text: Indian shares fell for the eighth week in a row in the week ending 1 October 2026, their longest losing streak in 25 years. The Sensex closed at 71,909.70 and the Nifty at 22,421.95, after falling about 2.7% and 3.1% in a week shortened by a holiday. Foreign institutional investors kept selling heavily that week, while Indian funds kept buying. Foreign investors had taken about Rs 35,860 crore out of Indian shares in September alone, and their selling in 2026 had already passed the total for the whole of 2025. Reports blamed high US bond yields, costly crude oil and a weaker rupee. This entry explains why foreign investors pull money out of a country and what that means for everyone else.
   sources:
-  - Kotak Neo, 3 October 2026
   - Business Today, 1 October 2026
   - Business Today, 2 October 2026
+  - The Wire, 2 October 2026
+  - The Hans India, 3 October 2026
   - News On AIR, 4 October 2026
-  - Kotak Neo, 6 October 2026
 quiz:
   t: predict
   prompt: An American fund buys Indian shares. A year later the shares are up 10%, but the rupee has fallen 10% against the dollar. Counted in dollars, how did the fund do?

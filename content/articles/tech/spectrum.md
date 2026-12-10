@@ -37,6 +37,8 @@ links:
 sources:
 - Business Today, 'Satcom rules apply equally to all: Govt rejects Musk's claim of Starlink being blocked in India', 8 October 2026.
 - The Star (Reuters), 'India denies bias in satellite internet approvals after Musk's "oligarchs" jab', 8 October 2026.
+- Al Jazeera, 'India defends satellite internet approval process after Elon Musk jab', 8 October 2026.
+- ThePrint (PTI), 'Govt slams Elon Musk's allegations; says fair, non-discriminatory rules in place for satcom', 8 October 2026.
 - International Telecommunication Union, history of the ITU and the Radio Regulations.
 - Government of India, The Telecommunications Act, 2023.
 - Supreme Court of India, Centre for Public Interest Litigation v. Union of India (2G spectrum case), judgment of 2 February 2012.
@@ -45,10 +47,12 @@ sources:
 news:
   date: 2026-10-09
   headline: Elon Musk says "oligarchs" are blocking Starlink in India; the government calls the claim baseless
-  text: On Wednesday 7 October 2026, Elon Musk wrote on X that Starlink was being blocked in India by "certain oligarchs" to keep a "monopolistic chokehold" on Indian people. He did not name anyone. On Thursday 8 October, the Ministry of Communications called the claim "baseless and misconceived" and said its rules for satellite services were fair and the same for everyone. It said three licensed satellite internet companies were at broadly the same stage, with security checks under way, and that a company can ask for spectrum only after clearing those checks. Reuters reported that Starlink, Reliance Jio and Bharti Airtel all hold early approvals and are waiting for spectrum, after Starlink's four-year wait. This entry explains who hands out the airwaves, and why it causes so many fights.
+  text: On Wednesday 7 October 2026, Elon Musk wrote on X that Starlink was being blocked in India by "certain oligarchs" to keep a "monopolistic chokehold" on Indian people. He did not name anyone. On Thursday 8 October, the Ministry of Communications called the claim "baseless and misconceived" and said its rules for satellite services were fair and the same for everyone. It said three licensed satellite internet companies were at broadly the same stage, with security checks under way, and that a company can ask for spectrum only after clearing those checks. Reuters and Al Jazeera reported that Reliance Jio and Bharti Airtel's satellite ventures also hold early approvals and await final clearances, while Starlink has been waiting since 2022. This entry explains who hands out the airwaves, and why it causes so many fights.
   sources:
   - Business Today, 8 October 2026
   - The Star (Reuters), 8 October 2026
+  - Al Jazeera, 8 October 2026
+  - ThePrint (PTI), 8 October 2026
 quiz:
   t: predict
   prompt: A phone company wants its signal to reach far-off villages and pass through thick walls. Which kind of airwaves should it try to win?
@@ -116,7 +120,7 @@ Since then, India has sold most mobile spectrum by auction. The 5G auction of 20
 
 **Auction or assignment?** Supporters of auctions say they are open and fair, and they bring the government money that belongs to the public. Critics say high prices push companies into debt and make phone bills costlier, and that a cheap licence which spreads networks fast can help a country more.
 
-**Should satellites pay the same as towers?** Mobile companies that bought spectrum at auction argue that [satellite internet](starlink) companies offering a similar service should bid too. Satellite companies reply that their frequencies are shared between many operators across the sky, so a single winner cannot own them. The ITU's rules lean towards sharing, which is why many countries assign satellite bands rather than auction them.
+**Should satellites pay the same as towers?** Mobile companies that bought spectrum at auction argue that [satellite internet](starlink) companies offering a similar service should bid too. Satellite companies reply that their frequencies are shared between many operators across the sky, so a single winner cannot own them. They point out that the ITU coordinates satellite frequencies as a resource many operators share, and many countries assign satellite bands rather than auction them.
 
 **How few is too few?** When only two or three companies hold the airwaves, people worry about a [duopoly](?duopoly) or a [monopoly](?monopoly), where customers have little choice. Others say mobile networks cost so much to build that only a few big players can survive.
 

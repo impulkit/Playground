@@ -4,10 +4,6 @@
 - unit-83 (lost): NO online checks (search limit used up before start). Full fact-check needed. lost-first-dinosaur-found retitled "What was the first dinosaur ever named?" (Megalosaurus).
 - unit-76 (sky): partly checked (limit hit mid-way). Check UV vision in birds, magnetic sense (cryptochrome/robin, radio noise), black-box facts; "Delhi recorder lab (2025)" least certain.
 - unit-95 (wild): partly checked. From memory: gorilla, chimp, polar bear, panda, hibernation, porcupine facts.
-- news 2026-10-11 right-to-protest: news block mentions the Jantar Mantar order made public on 12 Oct (day after entry date): drop it or move it. Detention count "about 2,000 or more" rests on Al Jazeera citing Reuters/The Hindu: confirm. Writer's search ran out partway (10-09, 10-10, 10-11 second sources).
-- news 10-15..10-17 group: search ran out partway. content/articles/*/social-media.md has 9 front-matter links (checker max 8): fix before publish.
-- news 10-08 wildlife-decline: 2018 tiger camera-trap record (~27,000 locations) from memory. fastag-tolls has 9 links (pre-existing).
-- stock-market.md: trimmed to 8 links on 2026-12-10 (09-25 backlink live; 10-02 foreign-investors backlink still to apply). Some 09-30..10-02 sources are dated after their news day: acceptable only if they report the same event.
 - unit-77 (sky): check peacock vs bustard national-bird story ("often told"); Air India's first 747 name (1971); 787 wing flex ~7.6 m; ~18 bustards/yr killed by power lines (WII).
 - RESOLVED 2026-12-10: BRICS second source; 09-21..09-23 background (checked and fixed); unions.md, election-commission.md, stock-market.md trimmed to 8 in kyun-source.
-- NOTE: social-media.md, fastag-tolls.md were already over the 8-link limit before this work.
+- RESOLVED 2026-12-10: news-3/news-4 flags (right-to-protest 12 Oct order dropped, detention count confirmed by Al Jazeera + Reuters/SCMP; 10-09..10-17 second sources found; tiger camera-trap 26,838 locations per PIB; stock-market later-dated sources report the same event; social-media and fastag-tolls trimmed to 8 links).

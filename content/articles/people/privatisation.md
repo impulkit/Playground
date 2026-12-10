@@ -35,8 +35,8 @@ links:
   type: surprise
   why: Why does the government still run India's trains?
 sources:
-- The Federal, 'IDBI Bank privatisation: Fairfax to buy 60.72% stake from govt, LIC', 14 October 2026.
-- Kotak Neo, 'Fairfax IDBI Bank stake sale', 14 October 2026.
+- Business Today, 'Centre approves Fairfax Financial's Rs 52,878 crore bid for 60.72% stake in IDBI Bank', 14 October 2026.
+- Deccan Herald, 'Canadian firm to buy IDBI Bank's 60% stake', 15 October 2026.
 - Department of Investment and Public Asset Management (DIPAM), Government of India, disinvestment policy (reference).
 - Life Insurance Corporation of India, history (reference).
 - Reserve Bank of India, history of bank nationalisation (reference).
@@ -45,10 +45,10 @@ sources:
 news:
   date: 2026-10-14
   headline: Government agrees to sell control of IDBI Bank to Canada's Fairfax
-  text: On Wednesday 14 October 2026, the government approved the sale of 60.72% of IDBI Bank to a company owned by Fairfax Financial Holdings of Canada, for about ₹52,878 crore. The government is selling 30.48% of the bank and the state-owned insurer LIC is selling 30.24%, at ₹81 a share, above a benchmark price of ₹75.99. Afterwards, the government will keep about 15% and LIC about 19%. The deal was described as the largest foreign investment yet in India's financial sector, and is expected to be completed by March 2027. This entry explains why governments sell the companies they own.
+  text: On Wednesday 14 October 2026, the government approved the sale of 60.72% of IDBI Bank to a company owned by Fairfax Financial Holdings of Canada, for about ₹52,878 crore. The government is selling 30.48% of the bank and the state-owned insurer LIC is selling 30.24%, at ₹81 a share, above a benchmark price of ₹75.99. Afterwards, the government will keep about 15% and LIC about 19%. The deal was described as the largest foreign investment yet in India's financial sector. This entry explains why governments sell the companies they own.
   sources:
-  - The Federal, 14 October 2026
-  - Kotak Neo, 14 October 2026
+  - Business Today, 14 October 2026
+  - Deccan Herald, 15 October 2026
 quiz:
   t: predict
   prompt: A government-owned bank is sold to a private company. What happens to the money ordinary people have saved in it?

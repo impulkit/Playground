@@ -29,9 +29,6 @@ links:
 - to: youtube
   type: surprise
   why: How did YouTube start with a video at a zoo?
-- to: emojis
-  type: surprise
-  why: Who invented the first emoji?
 - to: internet-citizens
   type: deeper
   why: What does it mean to be a good citizen online?

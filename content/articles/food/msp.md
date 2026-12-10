@@ -42,15 +42,17 @@ sources:
 - National Commission on Farmers (Swaminathan Commission), reports, 2004–06.
 - The Federal, 'Cabinet approves Rs 25 hike in wheat MSP to Rs 2,610 per quintal for 2027-28', 30 September 2026.
 - Outlook, 'Cabinet Approves Rs 2.79 Lakh Crore Package: Rabi MSP, Renewable Energy And Delhi Traffic System', 30 September 2026.
-- India TV, report on the wheat MSP increase for 2027-28, 30 September 2026.
+- Business Today, 'Cabinet clears Rs 2.79 lakh crore package: Rabi MSP hike, PM DHARA and Delhi traffic system', 30 September 2026.
+- News On AIR (All India Radio), 'Cabinet hikes MSP for all rabi crops; safflower gets Rs 675 increase', 30 September 2026.
 news:
   date: 2026-10-01
   headline: Government raises support prices for winter crops, with wheat up just Rs 25 a quintal
-  text: On 30 September 2026, the Union Cabinet approved higher minimum support prices for all six rabi crops for the 2027-28 marketing season. Wheat's MSP went up by Rs 25 to Rs 2,610 per quintal, the smallest rise of the six, while safflower rose by Rs 675, mustard by Rs 413 and masoor by Rs 390. Minister Ashwini Vaishnaw said growing a quintal of wheat cost Rs 1,264, so its MSP was more than double the cost. The prices followed the recommendations of the Commission for Agricultural Costs and Prices. The government estimated it would pay farmers about Rs 90,962 crore for about 324 lakh tonnes of these crops. This entry explains what an MSP is and why farmers watch it so closely.
+  text: On 30 September 2026, the Union Cabinet approved higher minimum support prices for all six rabi crops for the 2027-28 marketing season. Wheat's MSP went up by Rs 25 to Rs 2,610 per quintal, the smallest rise of the six, while safflower rose by Rs 675, mustard by Rs 413 and masoor by Rs 390. Minister Ashwini Vaishnaw said growing a quintal of wheat cost Rs 1,264, so its MSP was more than double the cost. The government estimated it would pay farmers about Rs 90,962 crore for these crops. This entry explains what an MSP is and why farmers watch it so closely.
   sources:
-  - The Federal, 30 September 2026
+  - Business Today, 30 September 2026
   - Outlook, 30 September 2026
-  - India TV, 30 September 2026
+  - News On AIR, 30 September 2026
+  - The Federal (PTI), 30 September 2026
 quiz:
   t: predict
   prompt: A farmer brings wheat to her local market, but traders offer less than the MSP. What does the MSP actually promise her?
@@ -80,7 +82,7 @@ The process runs like a yearly calendar.
 
 1. **Counting the cost.** The Commission for Agricultural Costs and Prices (CACP) studies what it costs to grow each crop in different states. It counts seeds, fertiliser, diesel, hired workers and the value of the family's own work.
 2. **Recommending a price.** The CACP suggests an MSP for each crop, also thinking about market prices, stocks in government stores and prices abroad.
-3. **The Cabinet decides.** The Union Cabinet announces MSPs before each season. Kharif (summer) crops like rice and cotton are announced before the [monsoon](monsoon). Rabi (winter) crops like wheat, mustard and gram are announced before sowing in October and November.
+3. **The Cabinet decides.** The Union Cabinet announces MSPs before each season. Kharif (summer) crops like rice and cotton are announced around the start of the [monsoon](monsoon). Rabi (winter) crops like wheat, mustard and gram are announced before sowing in October and November.
 4. **Buying the harvest.** At harvest time, the Food Corporation of India and state agencies open buying centres. Farmers bring their grain, it is checked for quality, and they are paid at MSP.
 5. **Storing and sharing.** The grain goes into government stores. Much of it is then sent to ration shops and school [mid-day meals](mid-day-meal).
 

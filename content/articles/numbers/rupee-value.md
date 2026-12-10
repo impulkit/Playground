@@ -13,7 +13,7 @@ facts:
 - "Rupee per US dollar after the 1966 devaluation: 7.50 (from 4.76)"
 - "1991: the rupee was devalued in two steps, by nearly 20%, during a payments crisis"
 - "Rupee's value set mainly by the market since: 1993"
-- "Share of India's crude oil that is imported: about 85%"
+- "Share of India's crude oil that is imported: almost 90% (about 89% in 2025-26)"
 - "World system of fixed exchange rates: Bretton Woods, agreed in 1944, ended in the early 1970s"
 links:
 - to: money-worth
@@ -36,19 +36,23 @@ links:
   why: How does the RBI try to keep prices steady?
 sources:
 - Business Today, 'Rupee nears record low at 96.84 but RBI Governor says currency may be undervalued', 7 October 2026.
-- Moneylife, 'Repo rate raised to 5.50% by RBI amid challenging global uncertainty, inflation', 7 October 2026.
-- Moneylife, 'Rupee slides to 96.57 as RBI hikes rate; Governor Malhotra says currency may be undervalued', 7 October 2026.
-- HDFC Sky, 'Rupee slumps 43 paise to close at 96.78 against US dollar post RBI policy decision', 7 October 2026.
+- Deccan Herald, 'RBI hikes policy rates by 25 bps to 5.5%; growth, inflation projections revised up', 7 October 2026.
+- The Pioneer, 'Rupee slumps 43 paise to close at 96.78 against US dollar', 8 October 2026.
+- Outlook Money, 'Rupee may be undervalued, will extend support for orderly movement: RBI Governor', 8 October 2026.
+- Deccan Chronicle, 'Rupee undervalued after its recent depreciation, says RBI Governor Sanjay Malhotra', 25 May 2026.
+- ThePrint, 'India's crude import dependence rises to record 88.7% as domestic output continues to decline', 27 July 2026.
 - Reserve Bank of India, History of the RBI, volumes on 1967–1981 and 1981–1997.
 - International Monetary Fund, The end of the Bretton Woods System (1972–81).
 news:
   date: 2026-10-07
   headline: RBI raises interest rates for the first time in nearly four years as the rupee nears a record low
-  text: On Wednesday 7 October 2026, the Reserve Bank of India's Monetary Policy Committee raised the repo rate by 0.25 percentage points to 5.50% and changed its stance to "calibrated tightening". It was the RBI's first rate rise since February 2023, and the committee pointed to higher food and energy prices, tensions in West Asia and swinging crude oil prices. The same day, the rupee fell to about 96.8 per US dollar during trading, close to its record low of 96.96 hit in May 2026, as higher oil prices raised India's need for dollars. RBI Governor Sanjay Malhotra said the rupee was not overvalued and may be undervalued, and that the RBI would let it find its "correct value" while preventing excessive swings. This entry explains what makes a currency's value go up and down.
+  text: On Wednesday 7 October 2026, the Reserve Bank of India's Monetary Policy Committee raised the repo rate by 0.25 percentage points to 5.50% and changed its stance to "calibrated tightening". It was the RBI's first rate rise since February 2023, and the reasons given included rising food and fuel prices, a weak monsoon and swinging crude oil prices, which the conflict in West Asia had pushed up. The same day, the rupee fell to about 96.8 per US dollar during trading, close to its record low of 96.96 hit in May 2026, as higher oil prices raised India's need for dollars. RBI Governor Sanjay Malhotra said the rupee was not overvalued and may be undervalued, and that the RBI would let it find its right value while acting against excessive swings. This entry explains what makes a currency's value go up and down.
   sources:
   - Business Today, 7 October 2026
-  - Moneylife, 7 October 2026
-  - HDFC Sky, 7 October 2026
+  - Deccan Herald, 7 October 2026
+  - The Pioneer, 8 October 2026
+  - Outlook Money, 8 October 2026
+  - Deccan Chronicle, 25 May 2026
 quiz:
   t: predict
   prompt: The price of crude oil jumps sharply around the world. India buys most of its oil from abroad, paying in dollars. What usually happens to the rupee?
@@ -103,7 +107,7 @@ In 1991, India nearly ran out of dollars. It had only enough foreign money to pa
 
 Since then the RBI has kept a large store of foreign money, called foreign exchange reserves, mostly in dollars, with some gold. When the rupee falls too fast, the RBI sells dollars from this store, which slows the fall. When dollars pour in, it can buy them. The RBI says it does not defend any fixed level. It aims only to stop wild swings.
 
-India buys about 85% of the crude oil it uses from other countries, paying in dollars. So when [world oil prices](india-oil) climb, India needs more dollars, and the rupee usually weakens. Remittances help on the other side: India has for years received more money from workers abroad than any other country.
+India buys almost 90% of the crude oil it uses from other countries, paying in dollars. So when [world oil prices](india-oil) climb, India needs more dollars, and the rupee usually weakens. Remittances help on the other side: India has for years received more money from workers abroad than any other country.
 
 {{story:economic-reforms-1991}}
 
@@ -111,7 +115,7 @@ India buys about 85% of the crude oil it uses from other countries, paying in do
 
 - **7.50**: rupees per dollar after the 1966 devaluation, up from 4.76. People holding rupees suddenly found imports far dearer.
 - **About 3 weeks**: how many weeks of imports India's foreign money could pay for in the 1991 crisis. That fear pushed big changes.
-- **About 85%**: the share of India's crude oil that comes from abroad, which ties the rupee closely to oil prices.
+- **Almost 90%**: the share of India's crude oil that comes from abroad, which ties the rupee closely to oil prices.
 - **25 [basis points](?basis-point)**: the usual size of an RBI rate change, equal to 0.25%. Small moves like this can still shift where investors put their money.
 
 ## What people argue about
@@ -124,7 +128,7 @@ India buys about 85% of the crude oil it uses from other countries, paying in do
 
 ## Myths and mix-ups
 
-**"A falling rupee means India's economy is failing."** Not always. When the dollar gets stronger, many currencies fall against it at once. In 2025, for example, [India's economy](india-economy) grew strongly in rupees but looked smaller in dollars, because the rupee had weakened.
+**"A falling rupee means India's economy is failing."** Not always. When the dollar gets stronger, many currencies fall against it at once. In 2025, for example, [India's economy](india-economy) grew strongly in rupees but more slowly when measured in dollars, because the rupee had weakened.
 
 **"The government sets the rate every morning."** Markets set it. The RBI only buys or sells dollars to smooth big jumps.
 

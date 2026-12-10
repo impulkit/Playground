@@ -29,9 +29,6 @@ links:
 - to: youtube
   type: surprise
   why: यूट्यूब चिड़ियाघर के एक वीडियो से कैसे शुरू हुआ?
-- to: emojis
-  type: surprise
-  why: पहला इमोजी किसने बनाया?
 - to: internet-citizens
   type: deeper
   why: ऑनलाइन अच्छा नागरिक होने का क्या मतलब है?

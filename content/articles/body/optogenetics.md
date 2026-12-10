@@ -11,7 +11,7 @@ facts:
 - "What it is: a way to turn chosen nerve cells on or off using light"
 - "Where the key protein came from: a single-celled green alga called Chlamydomonas"
 - "The protein: channelrhodopsin, a gate in the cell that opens when blue light hits it"
-- "First used in nerve cells: 2005, at Stanford University in the USA"
+- "Channelrhodopsin first used in nerve cells: 2005, at Stanford University in the USA"
 - "Name 'optogenetics' first used: 2006"
 - "Nobel Prize in Physiology or Medicine: shared by Karl Deisseroth, Peter Hegemann and Georg Nagel"
 - "How fast it works: within thousandths of a second, as fast as a real nerve signal"
