@@ -10,7 +10,7 @@ facts:
 - "Colour: bright orange, so searchers can spot it"
 - "Two recorders: the flight data recorder and the cockpit voice recorder"
 - "Built to survive: an impact of 3,400 g and a fire of about 1,100 °C"
-- "Underwater beacon: pings for at least 30 days, 90 days on newer planes"
+- "Underwater beacon: pings for at least 30 days, 90 days under newer rules"
 - "Inventor: David Warren, Aeronautical Research Laboratories, Melbourne, 1950s"
 links:
 - to: air-traffic
@@ -35,7 +35,7 @@ links:
   type: home
   why: How is a plane built, piece by piece?
 sources:
-- Australian Government, Defence Science and Technology Group, The black box flight recorder.
+- Australian Government, Defence Science and Technology Group, Black box flight recorder.
 - International Civil Aviation Organization (ICAO), Annex 6, flight recorder requirements.
 - Bureau d'Enquêtes et d'Analyses (BEA, France), final report on Air France flight 447 (2012).
 interactive:
@@ -63,7 +63,7 @@ If a plane crashes, investigators use these recordings to work out what happened
 
 The recorders' memory chips sit inside a crash-protected case of steel or titanium, padded with layers of insulation. They are tested hard. A recorder must survive an impact of 3,400 g, which means a force 3,400 times its own weight, and a fire of about 1,100 °C, hotter than molten copper. It must also survive the crushing water pressure at 6,000 metres down.
 
-Each one has an underwater beacon. When it gets wet, it starts sending a high-pitched ping that ships can listen for. Older beacons last 30 days. Since 2020, newer planes must carry beacons that last 90 days.
+Each one has an underwater beacon. When it gets wet, it starts sending a high-pitched ping that ships can listen for. Older beacons last 30 days. Newer rules, brought in after the Air France 447 search, require beacons that last 90 days.
 
 ## The boy who lost his father
 
@@ -81,6 +81,6 @@ Not every search succeeds. Malaysia Airlines flight MH370 vanished in 2014 and i
 
 ## Black boxes in India
 
-In India, crashes are investigated by the Aircraft Accident Investigation Bureau. In 2025, it opened a laboratory in New Delhi to read damaged recorders at home, instead of sending them abroad. In June that year, investigators used it after the Air India crash in Ahmedabad.
+In India, crashes are investigated by the Aircraft Accident Investigation Bureau. In April 2025, it opened a laboratory in New Delhi to read damaged recorders at home, instead of sending them abroad. In June that year, investigators used it after the Air India crash in Ahmedabad.
 
 Recorders now hold far more than before. Many newer large planes must keep 25 hours of cockpit sound instead of the old 2 hours. Every lesson learned feeds into the rules that [air traffic controllers](air-traffic), pilots and engineers follow, one reason flying is among the safest ways to travel. And the strangest part? Some engineers want future planes to send their flight data live [through satellites](satellites-help), so no box would ever need finding.

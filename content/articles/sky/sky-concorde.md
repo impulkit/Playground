@@ -17,9 +17,9 @@ links:
 - to: sky-sonic-boom
   type: deeper
   why: Why does breaking the sound barrier make a bang?
-- to: lost-diplodocus-tail
+- to: birds-dinosaurs
   type: surprise
-  why: Could a dinosaur's tail break the sound barrier?
+  why: Are birds really living dinosaurs?
 - to: plane-jet
   type: deeper
   why: How does a jet engine work?
@@ -82,6 +82,6 @@ Both airlines grounded their fleets. Engineers added tougher tyres and lined the
 
 ## Last flights and new dreams
 
-British Airways' last passenger flight landed on 24 October 2003. A month later, one Concorde made a final short hop to Bristol, where many of its parts had been built. Today most of the surviving planes sit in museums in Britain, France, the USA and Barbados.
+British Airways' last passenger flight landed on 24 October 2003. A month later, one Concorde made a final short hop to Bristol, where many of its parts had been built. Today most of the surviving planes sit in museums in Britain, France, Germany, the USA and Barbados.
 
-Engineers have not given up on faster travel. NASA built a test jet called the X-59. Its long, needle-like shape is meant to turn the boom into a soft thump. It first flew in October 2025 and went faster than sound for the first time in June 2026. And the strangest part? Concorde's boom may have had a very ancient cousin: some scientists think the long, whip-like [tail of Diplodocus](lost-diplodocus-tail) could crack faster than sound.
+Engineers have not given up on faster travel. NASA built a test jet called the X-59. Its long, needle-like shape is meant to turn the boom into a soft thump. It first flew in October 2025 and went faster than sound for the first time in June 2026. And the strangest part? Concorde's boom may have had a very ancient cousin: some scientists once suggested that the long, whip-like tail of Diplodocus could crack faster than sound. A 2022 computer study, though, found it probably could not.

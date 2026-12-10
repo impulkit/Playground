@@ -32,9 +32,9 @@ links:
   type: deeper
   why: चिड़ियाँ हर साल हज़ारों किलोमीटर क्यों उड़ती हैं?
 sources:
-- Cornell Lab of Ornithology, All About Birds, molt.
+- Cornell Lab of Ornithology, All About Birds, The Basics: Feather Molt.
 - Handbook of Australian, New Zealand and Antarctic Birds (1990), Volume 1, penguins.
-- RSPB (UK), Why do birds moult?
+- Ehrlich P.R., Dobkin D.S. and Wheye D., Molting, Stanford Birds essays (from The Birder's Handbook, 1988).
 interactive:
   t: predict
   prompt: ज़्यादातर छोटी चिड़ियाँ पंख-झड़ाई में अपने उड़ान वाले पंख बदलती हैं। फिर वे उड़ती कैसे रहती हैं?

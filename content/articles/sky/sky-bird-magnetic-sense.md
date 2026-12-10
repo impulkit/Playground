@@ -6,7 +6,7 @@ subject: sky
 hook: A robin may "see" Earth's magnetism with its eyes, using a molecule so sensitive that radio noise from a city's electronics can scramble it.
 certainty: mixed
 certainty_note: Experiments clearly show many birds use Earth's magnetic field to find direction. How they sense it, through a light-sensitive molecule in the eye, iron particles, or both, is still being worked out.
-surprising_fact: In 2014, robins in a German university town lost their magnetic sense inside wooden huts, and got it back when scientists lined the huts with aluminium to block weak radio noise.
+surprising_fact: In a study published in 2014, robins in a German university town lost their magnetic sense inside wooden huts, and got it back when scientists lined the huts with aluminium to block weak radio noise.
 facts:
 - "First shown in birds: 1960s, European robins in Frankfurt, Germany"
 - "Type of compass: an inclination compass, which reads the angle of the field lines"
@@ -56,7 +56,7 @@ myth:
 
 ## The short answer
 
-Yes, many birds can. In the 1960s, German scientist Wolfgang Wiltschko put European robins in cages in Frankfurt during their migration season. The restless birds, in rooms where they couldn't see the sky, hopped mostly in the direction they would have flown. When he used electric coils to twist the magnetic field around them, the robins turned to follow it.
+Yes, many birds can. In the 1960s, German scientists Friedrich Merkel and Wolfgang Wiltschko put European robins in cages in Frankfurt during their migration season. The restless birds, in rooms where they couldn't see the sky, hopped mostly in the direction they would have flown. When they used electric coils to twist the magnetic field around them, the robins turned to follow it.
 
 Since then, experiments on dozens of species, from tiny warblers to pigeons and ducks, have shown the same thing. Birds carry a built-in compass. The big question is where it is and how it works, and the answer may involve some of the strangest physics there is.
 

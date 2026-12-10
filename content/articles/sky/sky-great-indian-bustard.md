@@ -5,11 +5,11 @@ short: Great Indian bustard
 subject: sky
 hook: The great Indian bustard is one of the heaviest birds that can fly, and power lines across the Thar Desert have become one of its deadliest enemies.
 certainty: mixed
-certainty_note: Counting a shy bird across huge deserts is hard. The widely used 2018 estimate was about 150 birds, and later surveys suggest numbers may have edged up slightly, but scientists give different figures.
-surprising_fact: In the 1960s, the great Indian bustard was suggested as India's national bird. The peacock was chosen instead in 1963, and one reason often told is that officials feared the name "bustard" would be misspelt or mocked.
+certainty_note: Counting a shy bird across huge deserts is hard. A 2017–18 survey suggested about 150 birds in India. The Wildlife Institute of India's 2024–25 survey estimated about 130 in Rajasthan (somewhere between 110 and 150) and called the numbers stable, but scientists give different figures.
+surprising_fact: In the 1960s, the great Indian bustard was suggested as India's national bird. The peacock was chosen instead in 1963, and one reason often told is that officials feared the name "bustard" would be mispronounced or mocked.
 facts:
 - "Weight: large males can reach about 15 kg"
-- "Wild population: about 150 (2018 estimate), mostly in Rajasthan"
+- "Wild population: about 130 in Rajasthan (2024–25 survey), a handful elsewhere"
 - "Status: Critically Endangered (IUCN); state bird of Rajasthan, where it is called godawan"
 - "Eggs: usually one at a time, laid on bare ground"
 - "Birds in breeding centres near Jaisalmer: about 97 (October 2026)"
@@ -59,7 +59,7 @@ myth:
 
 ## The short answer
 
-The great Indian bustard is a tall, brown and white bird that stalks across dry grasslands, about a metre tall and, in big males, around 15 kilograms. It once lived across much of India, from Punjab to Tamil Nadu. It is now [endangered](?endangered) in the worst way. Today about 150 remain in the wild, according to a 2018 estimate, most of them in and around the Desert National Park near Jaisalmer in Rajasthan.
+The great Indian bustard is a tall, brown and white bird that stalks across dry grasslands, about a metre tall and, in big males, around 15 kilograms. It once lived across much of India, from Punjab to Tamil Nadu. It is now [endangered](?endangered) in the worst way. A 2024–25 survey estimated that about 130 remain in Rajasthan, most of them in and around the Desert National Park near Jaisalmer in Rajasthan.
 
 Three problems have pushed it to the edge. Its grasslands have been ploughed, built on and covered with solar and wind farms. It breeds slowly, usually laying a single egg. And it collides with overhead power lines, which crisscross its last homes.
 
@@ -73,7 +73,7 @@ In 2021, the Supreme Court of India ordered that power lines in key bustard area
 
 ## Nearly the national bird
 
-When India was choosing a national bird in the 1960s, the famous ornithologist Salim Ali supported the great Indian bustard. It was a bird of the Indian plains, found almost nowhere else. In 1963, the government picked the peacock. One reason often given is the fear that the name "bustard" might be misspelt or mocked.
+When India was choosing a national bird in the 1960s, the famous ornithologist Salim Ali supported the great Indian bustard. It was a bird of the Indian plains, found almost nowhere else. In 1963, the government picked the peacock. One reason often given is the fear that the name "bustard" might be mispronounced or mocked.
 
 Rajasthan made it the state bird, the *godawan*. It also lived in Gujarat, Maharashtra, Karnataka and Andhra Pradesh, but only a handful are left outside Rajasthan.
 
@@ -83,7 +83,7 @@ Rajasthan made it the state bird, the *godawan*. It also lived in Gujarat, Mahar
 
 In 2019, the Wildlife Institute of India and Rajasthan's forest department started a breeding centre at Sam, near Jaisalmer, and later a second one at Ramdevra. Scientists collected eggs from wild nests, which would otherwise face foxes, dogs and trampling cattle, and hatched them in incubators.
 
-The birds raised there began laying eggs of their own. In 2024, the team bred the first chick by artificial insemination, a first for this species. The centres hatched 24 chicks in 2025 and 29 in 2026. By October 2026, they held about 97 birds, and the first two captive-bred bustards were released into the wild near Ramdevra.
+The birds raised there began laying eggs of their own. In 2024, the team bred the first chick by artificial insemination, a first for this species. The centres hatched 24 chicks in 2025 and 29 in 2026. By October 2026, they held about 97 birds, and the first two captive-bred bustards were released into the wild at Sam, in the Desert National Park.
 
 Some captive-laid eggs have even been slipped into the nests of wild females, who hatched them as their own, in Rajasthan and in Kutch in Gujarat.
 

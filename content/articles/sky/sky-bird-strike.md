@@ -7,7 +7,7 @@ hook: In 2009, a flock of geese knocked out both engines of a jet over New York.
 certainty: sure
 surprising_fact: Scientists at the Smithsonian in Washington, D.C. identify which bird hit a plane from the smeared remains left behind, which they call "snarge".
 facts:
-- "Reported wildlife strikes in the USA: 22,372 (2024)"
+- "Reported wildlife strikes in the USA: about 22,400 (2024)"
 - "Most strikes happen: during take-off, climb and landing, below about 1,000 m"
 - "US Airways flight 1549: hit Canada geese on 15 January 2009; all 155 people survived"
 - "Highest known bird strike: a vulture at about 11,300 m over Ivory Coast, 1973"

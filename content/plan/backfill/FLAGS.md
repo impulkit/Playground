@@ -8,3 +8,4 @@
 - RESOLVED 2026-12-10: BRICS second source; 09-21..09-23 background (checked and fixed); unions.md, election-commission.md, stock-market.md trimmed to 8 in kyun-source.
 - RESOLVED 2026-12-10: news-3/news-4 flags (right-to-protest 12 Oct order dropped, detention count confirmed by Al Jazeera + Reuters/SCMP; 10-09..10-17 second sources found; tiger camera-trap 26,838 locations per PIB; stock-market later-dated sources report the same event; social-media and fastag-tolls trimmed to 8 links).
 - RESOLVED 2026-12-10: news-5 notes (Lovlina and venue kept out; leap-second 15 Oct confirmed by Euronews + Xinhua).
+- RESOLVED 2026-12-10 (units 76, 77 published): Delhi recorder lab opened April 2025; Emperor Ashoka 747 (1971), 787 wing flex 7.6 m, ~18 bustards/yr confirmed; bustard count updated to ~130 (2024-25 WII); albatross distance now up to ~900 km/day (Jouventin & Weimerskirch 1990). Still open: WII bustard report title/year in sky-great-indian-bustard sources.

@@ -36,7 +36,7 @@ links:
   why: What is chewing gum made of?
 sources:
 - Mayo Clinic, Airplane ear: symptoms and causes.
-- NHS (UK), Ear problems when flying.
+- Patient.info (UK), Ears and flying.
 - Federal Aviation Administration, Medical facts for pilots: ears, altitude and flying.
 interactive:
   t: predict

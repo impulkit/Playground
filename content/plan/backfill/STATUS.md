@@ -84,7 +84,7 @@ Earlier fact-check notes: womens-hockey left out Lovlina's boxing gold and the v
 - content/articles/earth/earth-waterspouts.md
 - content/articles/earth/earth-western-disturbance.md
 
-### unit-76 | draft (staging: content/plan/staging/unit-76/)
+### unit-76 | published 2026-12-10 (log-unit-76.md; staging merged)
 - content/articles/sky/sky-albatross.md
 - content/articles/sky/sky-biggest-flyers.md
 - content/articles/sky/sky-bird-magnetic-sense.md
@@ -96,7 +96,7 @@ Earlier fact-check notes: womens-hockey left out Lovlina's boxing gold and the v
 - content/articles/sky/sky-moulting.md
 - content/articles/sky/sky-v-formation.md
 
-### unit-77 | draft (staging: content/plan/staging/unit-77/)
+### unit-77 | published 2026-12-10 (log-unit-77.md; staging merged; sky-concorde's Diplodocus link was swapped to birds-dinosaurs and the sentence left unlinked: restore [tail of Diplodocus](lost-diplodocus-tail) in EN and HI when unit-83 publishes)
 - content/articles/sky/sky-autopilot.md
 - content/articles/sky/sky-bird-strike.md
 - content/articles/sky/sky-concorde.md
@@ -143,6 +143,8 @@ Earlier fact-check notes: womens-hockey left out Lovlina's boxing gold and the v
 - content/articles/wild/wild-polar-bear.md
 - content/articles/wild/wild-porcupine.md
 - content/articles/wild/wild-zebra-stripes.md
+
+## PAUSED by owner (2026-12-10): do not write any new units; no new batches. Units 83, 89, 95 remain draft.
 
 ## Library units not written yet
 

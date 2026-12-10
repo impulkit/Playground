@@ -51,14 +51,14 @@ interactive:
 try_this: Fold two paper planes from the same kind of paper, one from a full sheet and one from a quarter sheet. Tape two coins to each plane's nose. Throw them the same way and see which glides better. Then try three coins and watch which plane struggles first.
 myth:
   myth: The ostrich is the biggest bird, so it must be the biggest flying bird too.
-  truth: Ostriches can't fly at all. The heaviest birds that can fly are bustards, swans and condors, which weigh less than a tenth of a big ostrich.
+  truth: Ostriches can't fly at all. The heaviest birds that can fly are bustards, swans and condors, which weigh about a tenth of a big ostrich, or less.
 ---
 
 ## The short answer
 
 It depends on how you measure. The bird with the widest wings is the wandering [albatross](sky-albatross), whose wingtips can be about 3.5 metres apart, longer than a small car. The heaviest bird that can fly is the kori bustard of Africa. The heaviest one on record was a male of about 18 kilograms, weighed in South Africa in 1936. That's about as heavy as a four-year-old child.
 
-Close behind come the great bustard of Europe and Asia, the mute swan and South America's Andean condor, the biggest bird of prey. India has its own giant, the great Indian bustard, which can weigh up to about 18 kilograms.
+Close behind come the great bustard of Europe and Asia, the mute swan and South America's Andean condor, the biggest bird of prey. India has its own giant, the great Indian bustard, whose biggest males weigh about 15 kilograms.
 
 ## Why flying birds can't get much bigger
 

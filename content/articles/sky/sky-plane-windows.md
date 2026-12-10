@@ -67,7 +67,7 @@ Then, in January 1954, a Comet broke apart over the sea near the island of Elba,
 
 ## A plane in a tank of water
 
-To find the cause, engineers in Farnborough, England, put a whole Comet body inside a giant water tank. They filled the cabin with water and drained it again and again to copy the pressure of take-offs and landings. After about 3,000 cycles, the metal split open.
+To find the cause, engineers in Farnborough, England, put a whole Comet body inside a giant water tank. They filled the cabin with water and drained it again and again to copy the pressure of take-offs and landings. After about 1,800 cycles in the tank, on top of some 1,200 real flights, the metal split open.
 
 The crack began at the corner of an opening in the body. Each flight had stretched the metal slightly, and the corners took the worst of it. This slow weakening is called [metal fatigue](?metal-fatigue), the same thing that happens when you bend a paper clip back and forth until it snaps. Later investigations of the wreckage found a crack at the corner of a window for a radio aerial in the roof.
 

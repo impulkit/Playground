@@ -36,7 +36,7 @@ links:
   why: च्युइंग गम किस चीज़ से बनती है?
 sources:
 - Mayo Clinic, Airplane ear: symptoms and causes.
-- NHS (UK), Ear problems when flying.
+- Patient.info (UK), Ears and flying.
 - Federal Aviation Administration, Medical facts for pilots: ears, altitude and flying.
 interactive:
   t: predict

@@ -10,7 +10,7 @@ surprising_fact: In a 2005 study of bird species whose males and females look th
 facts:
 - "Colour cells (cones) in human eyes: 3 kinds"
 - "Colour cells in most bird eyes: 4 kinds, one sensitive to ultraviolet or violet"
-- "Extra helpers: tiny coloured oil drops in bird cone cells sharpen colours"
+- "Extra helpers: tiny coloured oil drops in most bird cone cells sharpen colours"
 - "Blue tits: crown feathers reflect ultraviolet, important in choosing mates"
 - "Hummingbirds: can tell apart colour mixes involving ultraviolet (2020 study)"
 links:
@@ -64,7 +64,7 @@ Most birds have four kinds of cones. The extra one is tuned to violet or ultravi
 
 A rainbow runs from red to violet. [Ultraviolet](?ultraviolet) lies just past the violet end, invisible to us. The lens at the front of a human eye filters most of it out, which protects the [retina](?retina) behind it. Many birds let more of it through.
 
-Birds have one more trick. Each of their cones carries a tiny drop of coloured oil, like a filter on a camera. The drops sharpen the edges between colours, so birds can probably tell apart shades that look identical to us. People with [colour blindness](colour-blindness) see fewer colours than most people. To a bird, the rest of us might seem a little colour-blind too.
+Birds have one more trick. Most of their cones carry a tiny drop of coloured oil, like a filter on a camera. The drops sharpen the edges between colours, so birds can probably tell apart shades that look identical to us. People with [colour blindness](colour-blindness) see fewer colours than most people. To a bird, the rest of us might seem a little colour-blind too.
 
 ## Secret signals between birds
 

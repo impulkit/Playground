@@ -32,9 +32,9 @@ links:
   type: deeper
   why: Why do birds fly thousands of kilometres every year?
 sources:
-- Cornell Lab of Ornithology, All About Birds, molt.
+- Cornell Lab of Ornithology, All About Birds, The Basics: Feather Molt.
 - Handbook of Australian, New Zealand and Antarctic Birds (1990), Volume 1, penguins.
-- RSPB (UK), Why do birds moult?
+- Ehrlich P.R., Dobkin D.S. and Wheye D., Molting, Stanford Birds essays (from The Birder's Handbook, 1988).
 interactive:
   t: predict
   prompt: Most songbirds replace their wing feathers during a moult. How do they keep flying?

@@ -10,7 +10,7 @@ facts:
 - "Biggest wingspan of any living bird: wandering albatross, up to about 3.5 m"
 - "Flying trick: dynamic soaring, using faster wind higher up and slower wind near the waves"
 - "Fastest round-the-world trip tracked: 46 days (grey-headed albatross, study published 2005)"
-- "Oldest known wild bird: Wisdom, a Laysan albatross, about 75 (2025)"
+- "Oldest known wild bird: Wisdom, a Laysan albatross, at least 74 (2025)"
 - "Top airspeed in strong winds: about 20 metres a second (72 km/h)"
 links:
 - to: gliders
@@ -37,6 +37,7 @@ links:
 sources:
 - Croxall J.P. et al. (2005), Global circumnavigations, tracking year-round ranges of nonbreeding albatrosses, Science 307.
 - Weimerskirch H. et al. (2000), Fast and fuel efficient? Optimal use of wind by flying albatrosses, Proceedings of the Royal Society B.
+- Richardson P.L., Wakefield E.D. and Phillips R.A. (2018), Flight speed and performance of the wandering albatross with respect to wind, Movement Ecology 6.
 - U.S. Fish and Wildlife Service, Midway Atoll National Wildlife Refuge, Wisdom the Laysan albatross.
 interactive:
   t: predict
@@ -67,15 +68,15 @@ When French scientist Henri Weimerskirch and his team strapped heart monitors to
 
 ## Around the world in 46 days
 
-Because flight costs so little, albatrosses roam enormous distances. In 2005, scientists from the British Antarctic Survey reported on loggers fixed to the legs of 22 grey-headed albatrosses from South Georgia, an island near Antarctica. Most flew first to the southwest Indian Ocean, riding the [westerly winds](wind-patterns) that race around Antarctica. More than half then kept going, right around the planet. The fastest did it in 46 days, and three birds circled the globe twice in one season.
+Because flight costs so little, albatrosses roam enormous distances. In 2005, scientists from the British Antarctic Survey reported on loggers fixed to the legs of 22 grey-headed albatrosses from South Georgia, an island near Antarctica. Most flew first to the southwest Indian Ocean, riding the [westerly winds](wind-patterns) that race around Antarctica. More than half then kept going, right around the planet. The fastest did it in 46 days, and three birds circled the globe twice.
 
-Some albatrosses cover close to 1,000 kilometres in a day, about the distance from Delhi to Ahmedabad by road. In strong winds, a wandering albatross keeps its airspeed under about 72 km/h, probably to avoid straining its wings.
+Satellite-tracked wandering albatrosses have covered up to about 900 kilometres in a day, about the distance from Delhi to Ahmedabad by road. In strong winds, a wandering albatross keeps its airspeed under about 72 km/h, probably to avoid straining its wings.
 
 {{story:gliders}}
 
 ## Wisdom, the oldest bird we know
 
-On Midway Atoll, a speck of land in the Pacific Ocean, lives a Laysan albatross named Wisdom. An American scientist, Chandler Robbins, put a band on her leg in 1956, when she was already at least five years old. She was still returning to Midway in 2025, at about 75, the oldest known wild bird in the world. In late 2024 she laid an egg, and a chick hatched in early 2025.
+On Midway Atoll, a speck of land in the Pacific Ocean, lives a Laysan albatross named Wisdom. An American scientist, Chandler Robbins, put a band on her leg in 1956, when she was already at least five years old. She was still returning to Midway in 2025, at least 74 years old, the oldest known wild bird in the world. In late 2024 she laid an egg, and a chick hatched in early 2025.
 
 Albatrosses grow up slowly and pair for life. Parents take turns flying thousands of kilometres to fetch squid and fish for a single chick.
 

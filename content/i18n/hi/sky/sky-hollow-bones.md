@@ -36,7 +36,7 @@ links:
   why: उड़ने वाली चिड़िया कितनी बड़ी हो सकती है?
 sources:
 - Dumont E.R. (2010), Bone density and the lightweight skeletons of birds, Proceedings of the Royal Society B 277.
-- Natural History Museum (London), How birds breathe.
+- Ehrlich P.R., Dobkin D.S. and Wheye D., Adaptations for Flight, Stanford Birds essays (from The Birder's Handbook, 1988).
 - Brodkorb P. (1955), Number of feathers and weights of various systems in a bald eagle, The Wilson Bulletin 67.
 interactive:
   t: predict

@@ -3,11 +3,11 @@ id: sky-feathers
 title: What are bird feathers made of?
 short: Feathers
 subject: sky
-hook: A bald eagle's 7,000 feathers weigh more than twice as much as its whole skeleton, and every one of them is made of the same stuff as your fingernails.
+hook: A bald eagle's 7,000 feathers weigh more than twice as much as its whole skeleton, and every one of them is made of keratin, a tough protein that also makes your fingernails.
 certainty: sure
 surprising_fact: Someone once counted every feather on a tundra swan, one by one. The total was 25,216, and most of them were on its long neck.
 facts:
-- "Made of: keratin, a tough protein (the same family as hair, nails and reptile scales)"
+- "Made of: keratin, a tough protein (a harder kind than in hair and nails, closest to reptile scales)"
 - "Fewest feathers counted: 940 on a ruby-throated hummingbird"
 - "Most counted on a swan: 25,216 on a tundra swan"
 - "Bald eagle: about 7,000 feathers, weighing more than twice its skeleton"
@@ -35,7 +35,7 @@ links:
   type: home
   why: Why does a peacock carry such a heavy tail?
 sources:
-- Cornell Lab of Ornithology, All About Birds, feathers.
+- Cornell Lab of Ornithology, Bird Academy, Everything You Need To Know About Feathers.
 - Wetmore A. (1936), The number of contour feathers in passeriform and related birds, The Auk 53.
 - Brodkorb P. (1955), Number of feathers and weights of various systems in a bald eagle, The Wilson Bulletin 67.
 interactive:
@@ -55,7 +55,7 @@ myth:
 
 ## The short answer
 
-A feather is made almost entirely of keratin, a tough, light protein. It belongs to the same family of proteins as your [fingernails](nails), your hair and the scales of a lizard. Bird feathers use a particularly hard form of [keratin](?keratin), built from tiny flat sheets packed together. That's why a feather can bend in a storm and spring straight again.
+A feather is made almost entirely of keratin, a tough, light protein. Your [fingernails](nails) and hair are made of keratin too, but feathers use a harder kind, much closer to the keratin in a lizard's scales. This form of [keratin](?keratin) is built from tiny flat sheets packed together. That's why a feather can bend in a storm and spring straight again.
 
 Each feather grows from a pocket in the skin called a [follicle](?follicle), like a hair. While it grows, it has a blood supply. Once it is fully formed, the blood dries up and the feather becomes dead material, light and strong.
 
@@ -77,7 +77,7 @@ Some feathers have special tricks. Owls have soft, fringed edges on their wing f
 
 ## Counting every feather
 
-In the 1930s, an American scientist, Alexander Wetmore, collected feather counts and had an assistant count the feathers on many more birds. It was slow, dull work. One count found just 940 feathers on a ruby-throated hummingbird. Another found 25,216 on a tundra swan, most of them on its long neck. In 1955, Pierce Brodkorb counted 7,182 feathers on a bald eagle. They weighed more than twice as much as its skeleton.
+In the 1930s, an American scientist, Alexander Wetmore, and his helpers at the Smithsonian counted the feathers on many birds. It was slow, dull work. One count found just 940 feathers on a ruby-throated hummingbird. Another found 25,216 on a tundra swan, most of them on its long neck. In 1955, Pierce Brodkorb counted 7,182 feathers on a bald eagle. They weighed more than twice as much as its skeleton.
 
 ## Colour from chemicals and from light
 
