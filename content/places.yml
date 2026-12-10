@@ -1918,3 +1918,14 @@
 - {name: Yamba, lat: -29.44, lon: 153.36, note: Beach town buried in sea foam in 2007, article: ocean-sea-foam}
 - {name: Marina Beach, lat: 13.05, lon: 80.28, note: Polluted foam covered the beach in December 2019, article: ocean-sea-foam, india: true}
 - {name: Sargasso Sea, lat: 28.0, lon: -66.0, note: Famous for clear deep blue water, article: ocean-why-blue}
+- {name: Tarangire National Park, lat: -4.0, lon: 36.05, note: Where old matriarchs led families through the 1993 drought, article: wild-elephant-memory}
+- {name: Amboseli National Park, lat: -2.65, lon: 37.26, note: Elephants here recognise voices and smells of people, article: wild-elephant-memory}
+- {name: Havelock Island (Swaraj Dweep), lat: 11.97, lon: 92.99, note: Home of Rajan the swimming elephant, article: wild-elephant-trunk, india: true}
+- {name: Hacienda Nápoles, lat: 5.91, lon: -74.73, note: "Pablo Escobar's estate where Colombia's hippos began", article: wild-hippo}
+- {name: Bwindi Impenetrable National Park, lat: -1.05, lon: 29.7, note: "Forest home of about half the world's mountain gorillas", article: wild-gorilla}
+- {name: Virunga Mountains, lat: -1.47, lon: 29.53, note: Volcanoes where Dian Fossey studied mountain gorillas, article: wild-gorilla}
+- {name: Gombe Stream National Park, lat: -4.67, lon: 29.63, note: Where Jane Goodall saw a chimp make a tool in 1960, article: wild-chimp-tools}
+- {name: Taï National Park, lat: 5.75, lon: -7.12, note: Chimps here crack nuts with stone hammers, article: wild-chimp-tools}
+- {name: Churchill, lat: 58.77, lon: -94.17, note: Town where polar bears pass close to houses each autumn, article: wild-polar-bear}
+- {name: Mizoram, lat: 23.16, lon: 92.94, note: Bamboo here flowers about every 48 years (mautam), article: wild-giant-panda, india: true}
+- {name: Ladakh, lat: 34.15, lon: 77.58, note: Himalayan marmots hibernate here for more than half the year, article: wild-hibernation, india: true}

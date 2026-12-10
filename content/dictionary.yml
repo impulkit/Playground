@@ -1501,6 +1501,11 @@
   word: mass
   meaning: How much stuff something is made of.
   icon: ''
+- id: matriarch
+  word: matriarch
+  meaning: The oldest female who leads a family group of animals, such as elephants.
+  icon: ''
+  see: wild-elephant-memory
 - id: matter
   word: matter
   meaning: Anything that takes up space and has weight.
@@ -2164,6 +2169,11 @@
   word: ritual
   meaning: Actions done in the same way every time, often as part of a religion or ceremony.
   icon: ''
+- id: rodent
+  word: rodent
+  meaning: A mammal with front teeth that never stop growing, such as a rat, squirrel or porcupine.
+  icon: ''
+  see: wild-porcupine
 - id: rotor
   word: rotor
   meaning: The spinning part of a machine. On a helicopter, the rotor is the set of long blades that whirl round to lift it.
