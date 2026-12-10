@@ -1901,3 +1901,20 @@
 - {name: Etawah, lat: 26.78, lon: 79.02, note: One of the best districts for sarus cranes, article: sky-sarus-crane, india: true}
 - {name: Desert National Park, lat: 26.73, lon: 70.62, note: Last stronghold of the great Indian bustard and site of the first release of captive-bred birds (2026), article: sky-great-indian-bustard, india: true}
 - {name: Ramdevra, lat: 27.01, lon: 71.92, note: Second great Indian bustard breeding centre, article: sky-great-indian-bustard, india: true}
+- {name: Bahariya Oasis, lat: 28.35, lon: 28.86, note: Where the first Spinosaurus bones were found, article: lost-spinosaurus}
+- {name: Flaming Cliffs (Bayanzag), lat: 44.14, lon: 103.73, note: Where the first Oviraptor was found on a nest, article: lost-oviraptor}
+- {name: Villa El Chocón, lat: -39.26, lon: -68.78, note: Near where Giganotosaurus was found, article: lost-giganotosaurus}
+- {name: Cleveland-Lloyd Dinosaur Quarry, lat: 39.32, lon: -110.69, note: Thousands of Allosaurus bones in one quarry, article: lost-allosaurus}
+- {name: Bernissart, lat: 50.47, lon: 3.65, note: Coal mine where about 38 Iguanodon skeletons were found, article: lost-iguanodon}
+- {name: Crystal Palace Park, lat: 51.42, lon: -0.07, note: Victorian life-size dinosaur models, article: lost-iguanodon}
+- {name: Oxford University Museum of Natural History, lat: 51.759, lon: -1.256, note: Home of the Megalosaurus jaw, article: lost-first-dinosaur-found}
+- {name: Stonesfield, lat: 51.85, lon: -1.43, note: Village quarries that gave up Megalosaurus, article: lost-first-dinosaur-found}
+- {name: Saltstraumen, lat: 67.23, lon: 14.62, note: "One of the world's strongest tidal currents and its whirlpools", article: ocean-whirlpools}
+- {name: Moskstraumen, lat: 67.8, lon: 12.8, note: "The original maelstrom in Norway's Lofoten islands", article: ocean-whirlpools}
+- {name: Old Sow whirlpool, lat: 44.93, lon: -66.99, note: Largest whirlpool in the Western Hemisphere, article: ocean-whirlpools}
+- {name: Naruto Strait, lat: 34.24, lon: 134.65, note: Whirlpools watched from a bridge walkway in Japan, article: ocean-whirlpools}
+- {name: Draupner platform, lat: 58.19, lon: 2.47, note: Where the first rogue wave was measured in 1995, article: ocean-rogue-waves}
+- {name: Ucluelet, lat: 48.94, lon: -125.55, note: Record-breaking rogue wave measured offshore in 2020, article: ocean-rogue-waves}
+- {name: Yamba, lat: -29.44, lon: 153.36, note: Beach town buried in sea foam in 2007, article: ocean-sea-foam}
+- {name: Marina Beach, lat: 13.05, lon: 80.28, note: Polluted foam covered the beach in December 2019, article: ocean-sea-foam, india: true}
+- {name: Sargasso Sea, lat: 28.0, lon: -66.0, note: Famous for clear deep blue water, article: ocean-why-blue}

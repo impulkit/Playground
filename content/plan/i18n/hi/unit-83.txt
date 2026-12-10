@@ -1,0 +1,10 @@
+lost|lost-spinosaurus
+lost|lost-diplodocus-tail
+lost|lost-pachycephalosaurus
+lost|lost-parasaurolophus
+lost|lost-therizinosaurus
+lost|lost-oviraptor
+lost|lost-giganotosaurus
+lost|lost-allosaurus
+lost|lost-iguanodon
+lost|lost-first-dinosaur-found
