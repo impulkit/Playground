@@ -1,0 +1,14 @@
+- {name: Morecambe Bay, lat: 54.12, lon: -2.95, note: Tidal sands famous for quicksand, article: earth-quicksand}
+- {name: Keokuk, lat: 40.40, lon: -91.39, note: Famous geode-hunting area in Iowa, article: earth-geodes}
+- {name: Pulpí geode, lat: 37.38, lon: -1.75, note: Giant crystal-lined geode in an old Spanish mine, article: earth-geodes}
+- {name: Nashik, lat: 20.00, lon: 73.79, note: Deccan basalt quarries with crystal-filled cavities, article: earth-geodes, india: true}
+- {name: Naica mine, lat: 27.85, lon: -105.50, note: Home of the Cave of Crystals, article: earth-crystal-cave}
+- {name: Batagaika crater, lat: 67.58, lon: 134.77, note: Thaw crater nearly 1 km across in Siberia, article: earth-permafrost}
+- {name: Svalbard Global Seed Vault, lat: 78.24, lon: 15.49, note: Seed bank built inside permafrost, article: earth-permafrost}
+- {name: Davos, lat: 46.80, lon: 9.84, note: Swiss snow and avalanche research institute, article: earth-avalanches}
+- {name: Manali, lat: 32.24, lon: 77.19, note: Where India's snow and avalanche research began, article: earth-avalanches, india: true}
+- {name: Bodélé Depression, lat: 16.75, lon: 17.75, note: Dried lake bed that feeds Sahara dust to the Amazon, article: earth-dust-storms}
+- {name: Florida Keys, lat: 24.66, lon: -81.54, note: One of the world's waterspout hotspots, article: earth-waterspouts}
+- {name: Redding, lat: 40.59, lon: -122.39, note: Carr Fire tornado struck nearby in 2018, article: earth-fire-tornado}
+- {name: Lake Maracaibo, lat: 9.80, lon: -71.55, note: The place with the most lightning on Earth, article: earth-lightning-capital}
+- {name: Gulmarg, lat: 34.05, lon: 74.38, note: Ski resort that depends on western disturbance snow, article: earth-western-disturbance, india: true}

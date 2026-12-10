@@ -29,9 +29,6 @@ links:
 - to: national-symbols
   type: surprise
   why: Does India have an official national game?
-- to: plastic-made
-  type: surprise
-  why: How is plastic grass made?
 - to: wrestling-india
   type: deeper
   why: Which other sport has won India many Olympic medals?
@@ -96,4 +93,4 @@ Turf pitches were expensive, and India had only a handful. European and Australi
 
 Change came slowly. Better coaching, more turf pitches and sponsorship helped. In 2018 the state of Odisha began sponsoring India's national hockey teams, and later built a large new stadium in Rourkela for the 2023 World Cup.
 
-At the Tokyo Olympics, held in 2021, India's men beat Germany 5–4 to win bronze, their first Olympic medal in 41 years. The women's team finished fourth, their best ever result. In Paris in 2024 the men won bronze again, and Indian fans had a reason to cheer [Olympic](olympics-india) hockey once more.
+At the Tokyo Olympics, held in 2021, India's men beat Germany 5–4 to win bronze, their first Olympic medal in 41 years. The [women's team](womens-hockey) finished fourth, their best ever result. In Paris in 2024 the men won bronze again, and Indian fans had a reason to cheer [Olympic](olympics-india) hockey once more.

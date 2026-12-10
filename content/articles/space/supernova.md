@@ -83,7 +83,7 @@ In 1054, astronomers in China recorded a "guest star" that appeared suddenly and
 
 In 1572 the Danish astronomer Tycho Brahe watched a new star appear, and in 1604 Johannes Kepler saw another. That 1604 supernova is the last one definitely seen with bare eyes in our own galaxy.
 
-In February 1987, a supernova lit up in the Large Magellanic Cloud, a small galaxy near ours, about 168,000 [light-years](light-years) away. Detectors in Japan and the United States caught a burst of neutrinos a few hours before the light arrived, proving that a core really had collapsed.
+In February 1987, a supernova lit up in the Large Magellanic Cloud, a small galaxy near ours, about 168,000 [light-years](light-years) away. Detectors in Japan and the United States caught a burst of [neutrinos](neutrinos) a few hours before the light arrived, proving that a core really had collapsed.
 
 ## We are made of star stuff
 

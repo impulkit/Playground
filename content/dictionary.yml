@@ -1,17 +1,14 @@
 # Dictionary: words that open a 'What does this mean?' card when tapped in an article.
-# auto: false = never linked automatically (the word has another everyday meaning); link it by hand as [word](?id).
 - id: abandonment
   word: abandonment
   meaning: When a shipowner stops paying a crew and leaves them stuck on a ship, often far from home, with little food or money.
   icon: ''
   see: indian-seafarers
-  auto: false
 - id: abstract
   word: abstract
   meaning: Art that uses shapes, colours and lines instead of showing things as they look.
   icon: ''
   see: modern-art
-  auto: false
 - id: abugida
   word: abugida
   meaning: A kind of writing in which each consonant letter has a built-in vowel, changed by adding small marks.
@@ -117,7 +114,6 @@
   word: ancestor
   meaning: A person or animal from long ago that you are descended from.
   icon: ''
-  auto: false
 - id: anomaly
   word: anomaly
   meaning: How far something is from its normal or usual value. Weather scientists use it to say how much warmer or colder than normal it is.
@@ -166,7 +162,6 @@
   word: arch
   meaning: A curved structure that holds up weight above an opening.
   icon: ''
-  auto: false
 - id: archaeologist
   word: archaeologist
   meaning: A scientist who studies the past by digging up and examining things people left behind.
@@ -266,7 +261,6 @@
   meaning: A standard that other things are measured against. Many loan rates are set as a benchmark rate plus a fixed extra amount.
   icon: ''
   see: loan-emi
-  auto: false
 - id: bhakti
   word: bhakti
   meaning: Loving devotion to God. The Bhakti movement taught that anyone could reach God through love, whatever their caste.
@@ -277,7 +271,6 @@
   meaning: A proposed law that lawmakers debate and vote on before it can become a law.
   icon: ''
   see: parliament-india
-  auto: false
 - id: binary
   word: binary
   meaning: A way of writing numbers using only two digits, 0 and 1. Computers store everything this way.
@@ -368,7 +361,6 @@
   meaning: The most a factory, machine or place can make or hold. Excess capacity means being able to make much more than buyers want.
   icon: ''
   see: overcapacity
-  auto: false
 - id: capillary
   word: capillary
   meaning: The thinnest kind of blood vessel, finer than a hair, where blood passes oxygen to the body.
@@ -420,7 +412,6 @@
   meaning: The tiny living building block of every plant and animal. Most are far too small to see.
   icon: cell
   see: body-cells
-  auto: false
 - id: cellulose
   word: cellulose
   meaning: The tough stuff that plant cell walls are made of. Wood, cotton and paper are mostly cellulose.
@@ -449,7 +440,6 @@
   word: charge
   meaning: An amount of electricity carried by something.
   icon: ''
-  auto: false
 - id: chiaroscuro
   word: chiaroscuro
   meaning: Strong contrast between light and dark in a painting or drawing, used to make shapes look solid.
@@ -498,7 +488,6 @@
   word: citizen
   meaning: A person who belongs to a country and has rights there.
   icon: ''
-  auto: false
 - id: civilisation
   word: civilisation
   meaning: A large, organised society with cities, laws, writing and trade.
@@ -546,7 +535,6 @@
   meaning: A town or settlement set up by people far from their homeland, which keeps links with the place they came from.
   icon: ''
   see: phoenicians
-  auto: false
 - id: combustion
   word: combustion
   meaning: 'The scientific word for burning: a fast reaction between a fuel and oxygen that gives off heat and light.'
@@ -566,7 +554,6 @@
   word: compound
   meaning: A substance made of two or more elements joined together, like water.
   icon: ''
-  auto: false
 - id: condensation
   word: condensation
   meaning: When a gas, such as water vapour, cools and turns into a liquid, like the droplets on a cold glass.
@@ -576,17 +563,16 @@
   word: conductor
   meaning: A material that lets heat or electricity pass through easily, like copper.
   icon: ''
-  auto: false
-- id: conservator
-  word: conservator
-  meaning: A trained expert who studies, cleans and repairs old objects and artworks to keep them safe.
-  icon: ''
-  see: art-detective
 - id: consensus
   word: consensus
   meaning: When everyone in a group accepts a decision, even if it is not their first choice. Nobody objects, so no vote is needed.
   icon: ''
   see: climate-summits
+- id: conservator
+  word: conservator
+  meaning: A trained expert who studies, cleans and repairs old objects and artworks to keep them safe.
+  icon: ''
+  see: art-detective
 - id: constellation
   word: constellation
   meaning: A group of stars that people imagine as a picture in the sky.
@@ -616,7 +602,6 @@
   meaning: One of the seven huge areas of land on Earth, like Asia or Africa.
   icon: ''
   see: continents
-  auto: false
 - id: cooperative
   word: cooperative
   meaning: A business owned and run together by its members, who share what it earns.
@@ -632,7 +617,6 @@
   meaning: 'Earth''s centre: a liquid outer core and a solid inner core, both mostly iron.'
   icon: earthcut
   see: earth-magnet
-  auto: false
 - id: cornea
   word: cornea
   meaning: The clear front window of your eye.
@@ -651,13 +635,11 @@
   word: crust
   meaning: The thin, rocky outer layer of the Earth.
   icon: ''
-  auto: false
 - id: crystal
   word: crystal
   meaning: A solid whose tiny building blocks are stacked in a neat, repeating pattern, like salt or sugar grains.
   icon: ''
   see: gems-crystals
-  auto: false
 - id: cube-root
   word: cube root
   meaning: The number that, multiplied by itself three times, gives the number you started with. The cube root of 1,000 is 10, because 10 × 10 × 10 = 1,000.
@@ -671,13 +653,11 @@
   word: current
   meaning: A flow of water, air or electricity in one direction.
   icon: ''
-  auto: false
 - id: customs
   word: customs
   meaning: The officials at a border who check what goods people bring into a country, and collect any tax on them.
   icon: ''
   see: border-crossings
-  auto: false
 - id: cyclone
   word: cyclone
   meaning: A huge spinning storm. Near India it is called a cyclone.
@@ -701,7 +681,6 @@
   meaning: Flat land at the mouth of a river, built from mud and sand the river drops as it reaches the sea.
   icon: ''
   see: bangladesh
-  auto: false
 - id: democracy
   word: democracy
   meaning: A way of running a country where people choose leaders by voting.
@@ -772,7 +751,6 @@
   word: dome
   meaning: A rounded roof shaped like half a ball.
   icon: ''
-  auto: false
 - id: domesticate
   word: domesticate
   meaning: To tame a wild plant or animal over many generations so that it lives and grows with people.
@@ -798,7 +776,6 @@
   meaning: The push of air or water against something moving through it, which slows it down.
   icon: ''
   see: swimming
-  auto: false
 - id: drought
   word: drought
   meaning: A long time with much less rain than usual.
@@ -809,7 +786,6 @@
   meaning: Selling goods in another country for less than their normal value, usually less than the price at home.
   icon: ''
   see: overcapacity
-  auto: false
 - id: duopoly
   word: duopoly
   meaning: A market where just two big companies sell most of something, so they face little competition.
@@ -870,7 +846,6 @@
   word: emperor
   meaning: A ruler of an empire, usually more powerful than a king.
   icon: ''
-  auto: false
 - id: empire
   word: empire
   meaning: A group of countries or lands ruled by one ruler or country.
@@ -913,13 +888,11 @@
   word: energy
   meaning: The power to make things move, heat up or change.
   icon: ''
-  auto: false
 - id: engineer
   word: engineer
   meaning: A person who designs and builds machines, bridges or other structures.
   icon: ''
   see: jobs-engineer
-  auto: false
 - id: enzyme
   word: enzyme
   meaning: A protein that speeds up a chemical change in a living thing, such as breaking food into smaller pieces.
@@ -930,7 +903,6 @@
   meaning: A very long poem or story about heroes, gods and great deeds.
   icon: ''
   see: mahabharata
-  auto: false
 - id: epidemic
   word: epidemic
   meaning: When a disease spreads to many people in one area at the same time.
@@ -999,7 +971,6 @@
   meaning: A short story, often with animals as characters, that teaches a lesson.
   icon: ''
   see: panchatantra-tales
-  auto: false
 - id: famine
   word: famine
   meaning: A time when there is not enough food for many people.
@@ -1064,7 +1035,6 @@
   word: force
   meaning: A push or a pull.
   icon: ''
-  auto: false
 - id: fortress
   word: fortress
   meaning: A big building with strong walls, built to protect people from attack.
@@ -1079,19 +1049,16 @@
   meaning: A part of a whole, like a half or a quarter.
   icon: ''
   see: fractions
-  auto: false
 - id: frame-story
   word: frame story
   meaning: An outer story that holds many smaller stories inside it, like boxes inside a box.
   icon: ''
   see: vikram-betal
-  auto: false
 - id: frequency
   word: frequency
   meaning: How many times something repeats in one second, such as the ripples of a wave or the swings of a pendulum.
   icon: ''
   see: radio-waves
-  auto: false
 - id: fresco
   word: fresco
   meaning: A painting made on wet plaster, so the colour becomes part of the wall as it dries.
@@ -1117,7 +1084,6 @@
   meaning: When tiny atoms are squeezed together so hard that they join into a bigger atom, giving out a lot of energy. It is what makes stars shine.
   icon: ''
   see: sun-what
-  auto: false
 - id: galaxy
   word: galaxy
   meaning: A huge group of billions of stars held together by gravity.
@@ -1133,7 +1099,6 @@
   meaning: A machine that turns movement into electricity, usually by spinning magnets past coils of wire.
   icon: ''
   see: dams-power
-  auto: false
 - id: geologist
   word: geologist
   meaning: A scientist who studies rocks and how the Earth is made.
@@ -1151,7 +1116,6 @@
   word: germ
   meaning: A tiny living thing, like a bacterium or virus, that can make you ill.
   icon: ''
-  auto: false
 - id: glacier
   word: glacier
   meaning: A huge river of ice that moves slowly downhill.
@@ -1227,7 +1191,6 @@
   meaning: The moment, about every four years, when the number of new bitcoins paid out for each new block is cut in half.
   icon: ''
   see: bitcoin-price
-  auto: false
 - id: hemisphere
   word: hemisphere
   meaning: One half of a round thing. Your brain has a left and a right hemisphere.
@@ -1343,7 +1306,6 @@
   meaning: Extra money paid for borrowing money, or earned for saving it, usually worked out as a percentage each year.
   icon: ''
   see: money-banks
-  auto: false
 - id: interference
   word: interference
   meaning: 'What happens when two waves meet: they can add up to make a bigger wave or cancel each other out.'
@@ -1367,7 +1329,6 @@
   word: iris
   meaning: The coloured ring of your eye around the pupil.
   icon: ''
-  auto: false
 - id: irrigation
   word: irrigation
   meaning: Bringing water to fields through pipes, channels or sprinklers.
@@ -1448,13 +1409,6 @@
   word: lens
   meaning: A curved piece of glass or plastic that bends light, used in glasses and cameras.
   icon: ''
-  auto: false
-- id: leverage
-  word: leverage
-  meaning: Using borrowed money to make a bigger bet than your own money allows. It makes gains bigger, and losses bigger too.
-  icon: ''
-  see: bitcoin-price
-  auto: false
 - id: lessor
   word: lessor
   meaning: A person or company that rents out something it owns, such as a building or a plane, to someone else.
@@ -1465,6 +1419,11 @@
   meaning: A bar that turns on a fixed point to help lift or move things.
   icon: ''
   see: lever-lift
+- id: leverage
+  word: leverage
+  meaning: Using borrowed money to make a bigger bet than your own money allows. It makes gains bigger, and losses bigger too.
+  icon: ''
+  see: bitcoin-price
 - id: lexicographer
   word: lexicographer
   meaning: A person who writes and edits dictionaries.
@@ -1475,7 +1434,6 @@
   meaning: The upward push on a wing as it moves through air.
   icon: wing
   see: airplanes-fly
-  auto: false
 - id: ligament
   word: ligament
   meaning: A strong band that holds bones together at a joint.
@@ -1485,12 +1443,16 @@
   meaning: 'The distance light travels in one year: about 9.5 trillion kilometres. It measures distance, not time!'
   icon: star
   see: light-years
+- id: liquefaction
+  word: liquefaction
+  meaning: When soaked sand or soil is shaken and suddenly behaves like a liquid instead of a solid.
+  icon: ''
+  see: earth-quicksand
 - id: liquidation
   word: liquidation
   meaning: When a lender forcibly sells what a borrower bought with borrowed money, because its price fell so far that the loan is at risk.
   icon: ''
   see: bitcoin-price
-  auto: false
 - id: lithograph
   word: lithograph
   meaning: A print made by drawing on a flat stone or metal plate with greasy ink, then pressing paper onto it.
@@ -1501,7 +1463,6 @@
   meaning: A frame or machine that holds threads tight so they can be woven into cloth.
   icon: ''
   see: weaving-saree
-  auto: false
 - id: magma
   word: magma
   meaning: Melted rock that's still underground. When it comes out, we call it lava.
@@ -1522,7 +1483,6 @@
   meaning: The thick layer of hot rock under the crust. It flows extremely slowly, like very thick toffee.
   icon: earthcut
   see: inside-earth
-  auto: false
 - id: manuscript
   word: manuscript
   meaning: A book or document written by hand.
@@ -1536,12 +1496,10 @@
   word: mass
   meaning: How much stuff something is made of.
   icon: ''
-  auto: false
 - id: matter
   word: matter
   meaning: Anything that takes up space and has weight.
   icon: ''
-  auto: false
 - id: mausoleum
   word: mausoleum
   meaning: A large, grand building made as a tomb.
@@ -1627,7 +1585,6 @@
   meaning: A natural solid made of crystals, like quartz, salt or the calcite in shells.
   icon: crystal
   see: fossils-form
-  auto: false
 - id: molecule
   word: molecule
   meaning: A tiny group of atoms joined together. A water molecule is two hydrogen atoms and one oxygen atom.
@@ -1638,13 +1595,11 @@
   meaning: How hard it is to stop something that is moving. Heavier or faster things have more momentum.
   icon: ''
   see: gymnastics
-  auto: false
 - id: monarch
   word: monarch
   meaning: A king, queen or emperor who usually inherits the position from their family.
   icon: ''
   see: president-pm
-  auto: false
 - id: monarchy
   word: monarchy
   meaning: A country ruled by a king or queen.
@@ -1692,7 +1647,6 @@
   meaning: A body preserved after death, often by drying it and wrapping it.
   icon: ''
   see: mummies
-  auto: false
 - id: mural
   word: mural
   meaning: A large painting made directly on a wall.
@@ -1730,7 +1684,6 @@
   meaning: A bundle of long, thin cells that carry electrical messages between your brain or spinal cord and the rest of your body.
   icon: ''
   see: reflexes
-  auto: false
 - id: neuron
   word: neuron
   meaning: A nerve cell. Neurons carry messages around the brain and body as tiny electrical signals.
@@ -1789,7 +1742,6 @@
   word: organ
   meaning: A body part with a special job, like the heart or lungs.
   icon: ''
-  auto: false
 - id: organism
   word: organism
   meaning: Any living thing, from a bacterium to a blue whale.
@@ -1813,7 +1765,6 @@
   word: oxygen
   meaning: A gas in the air that people and animals need to breathe.
   icon: ''
-  auto: false
 - id: ozone
   word: ozone
   meaning: A form of oxygen with three oxygen atoms instead of two. High in the sky, it blocks harmful ultraviolet light.
@@ -1832,7 +1783,6 @@
   meaning: Running side by side and always the same distance apart, like the two rails of a railway track.
   icon: ''
   see: shapes-angles
-  auto: false
 - id: parasite
   word: parasite
   meaning: A living thing that lives on or inside another living thing and takes food from it, usually harming it.
@@ -1863,7 +1813,6 @@
   meaning: A rich or powerful person who pays artists to make work.
   icon: ''
   see: mughal-miniatures
-  auto: false
 - id: patronymic
   word: patronymic
   meaning: A name made from your father's first name, such as Jónsson, meaning son of Jón.
@@ -1939,7 +1888,6 @@
   word: pitch
   meaning: How high or low a sound is.
   icon: ''
-  auto: false
 - id: pixel
   word: pixel
   meaning: One of the tiny dots of colour that make up a picture on a screen.
@@ -1960,19 +1908,16 @@
   meaning: A sticky film of bacteria that builds up on teeth. It can lead to tooth decay if it isn't brushed away.
   icon: ''
   see: sugar-teeth
-  auto: false
 - id: plasma
   word: plasma
   meaning: A very hot, glowing state of matter in which atoms are broken apart into charged pieces. Stars and lightning are made of it.
   icon: ''
   see: nuclear-fusion
-  auto: false
 - id: plate
   word: plate
   meaning: One of the huge, slow-moving pieces of Earth's rocky outer shell. India sits on one.
   icon: quake
   see: earthquakes
-  auto: false
 - id: platelet
   word: platelet
   meaning: A tiny piece of a cell in your blood that helps stop bleeding by clumping together at a cut.
@@ -1996,7 +1941,6 @@
   word: pollution
   meaning: Harmful things like smoke, plastic or chemicals that dirty air, water or land.
   icon: ''
-  auto: false
 - id: polyhedron
   word: polyhedron
   meaning: A solid shape with flat faces and straight edges, like a cube or a pyramid. The plural is polyhedra.
@@ -2034,13 +1978,11 @@
   meaning: How hard something presses on an area. Deep in the ocean, the weight of all the water above pushes very hard.
   icon: sub
   see: ocean-zones
-  auto: false
 - id: principal
   word: principal
   meaning: The amount of money borrowed in a loan, not counting the interest charged on it.
   icon: ''
   see: loan-emi
-  auto: false
 - id: prism
   word: prism
   meaning: A clear, angled block that splits white light into a rainbow.
@@ -2060,7 +2002,6 @@
   meaning: A way of drawing the round Earth on a flat map. Every projection stretches something.
   icon: ''
   see: maps-flat
-  auto: false
 - id: propeller
   word: propeller
   meaning: Spinning blades that push a boat or plane forward.
@@ -2096,13 +2037,11 @@
   word: pupil
   meaning: The dark hole in the middle of your eye that lets light in.
   icon: ''
-  auto: false
 - id: pyramid
   word: pyramid
   meaning: A shape or building with a square base and triangle sides meeting at a point.
   icon: ''
   see: pyramids
-  auto: false
 - id: quarantine
   word: quarantine
   meaning: Keeping people or animals apart for a while so a disease does not spread.
@@ -2122,7 +2061,6 @@
   meaning: The distance from the centre of a circle to its edge. It is half the width of the circle.
   icon: ''
   see: circles
-  auto: false
 - id: raga
   word: raga
   meaning: A set of notes and rules that Indian classical music is built on.
@@ -2132,7 +2070,6 @@
   meaning: A thick forest in a hot, wet place with rain almost every day.
   icon: ''
   see: rainforests
-  auto: false
 - id: receptor
   word: receptor
   meaning: A part of a cell that catches a particular chemical or signal, like a lock that fits only certain keys.
@@ -2142,7 +2079,6 @@
   word: recycle
   meaning: To turn used things into new things instead of throwing them away.
   icon: ''
-  auto: false
 - id: referendum
   word: referendum
   meaning: A vote in which all the voters of a place decide one question directly, usually yes or no.
@@ -2153,7 +2089,6 @@
   meaning: To change the recipe of a product, for example to use less sugar or salt.
   icon: ''
   see: food-warning-labels
-  auto: false
 - id: refraction
   word: refraction
   meaning: The bending of light as it passes from one material into another, such as from air into water or glass.
@@ -2205,7 +2140,6 @@
   word: revolution
   meaning: A big, sudden change, often when people overthrow a government.
   icon: ''
-  auto: false
 - id: rhizome
   word: rhizome
   meaning: An underground stem that grows sideways and sends up new shoots, as in bamboo, ginger and turmeric.
@@ -2239,13 +2173,11 @@
   meaning: A smaller group picked from a bigger one, so you can learn about the whole group without checking every member.
   icon: ''
   see: surveys
-  auto: false
 - id: sanction
   word: sanction
   meaning: A punishment one country puts on another, such as refusing to trade with it or freezing its money, to make it change what it is doing.
   icon: ''
   see: russia-ukraine
-  auto: false
 - id: sanctuary
   word: sanctuary
   meaning: A safe place, especially one where wild animals are protected.
@@ -2275,7 +2207,6 @@
   meaning: A set of letters or signs used to write a language down.
   icon: ''
   see: scripts-india
-  auto: false
 - id: scripture
   word: scripture
   meaning: Holy writings of a religion.
@@ -2305,13 +2236,11 @@
   meaning: In maths, a sum of numbers that follow a pattern, like 1 + 1/2 + 1/4 + 1/8. Some series go on forever.
   icon: ''
   see: madhava
-  auto: false
 - id: server
   word: server
   meaning: A computer that stays switched on to store things and send them to other computers when they ask.
   icon: ''
   see: internet-how
-  auto: false
 - id: shareholder
   word: shareholder
   meaning: A person or group that owns one or more shares, small pieces of a company, and so owns part of it.
@@ -2325,7 +2254,6 @@
   word: skeleton
   meaning: The frame of bones that holds up a body.
   icon: ''
-  auto: false
 - id: sodium
   word: sodium
   meaning: A soft, silvery metal that is part of salt. On food labels, the sodium figure shows how much salt is inside.
@@ -2344,7 +2272,6 @@
   word: solution
   meaning: A liquid with something dissolved in it, like salt water.
   icon: ''
-  auto: false
 - id: sonnet
   word: sonnet
   meaning: A poem of 14 lines that follows a set pattern of rhyme and rhythm.
@@ -2355,7 +2282,6 @@
   meaning: A wobble that travels through air, water or solids. Your ears turn the wobble into what you hear.
   icon: sound
   see: sound-travel
-  auto: false
 - id: special-majority
   word: special majority
   meaning: A bigger-than-usual winning margin, such as two-thirds of the votes, needed for very important decisions like changing a constitution.
@@ -2379,7 +2305,6 @@
   meaning: A giant ball of hot glowing gas that makes its own light. The Sun is a star.
   icon: star
   see: stars-born
-  auto: false
 - id: starch
   word: starch
   meaning: A store of energy made by plants from long chains of sugar. Rice, wheat and potatoes are full of it.
@@ -2399,7 +2324,6 @@
   meaning: The sticky tip in the middle of a flower that catches pollen.
   icon: ''
   see: saffron
-  auto: false
 - id: strait
   word: strait
   meaning: A narrow strip of sea that joins two bigger seas, with land on both sides.
@@ -2474,7 +2398,6 @@
   word: technology
   meaning: Tools and machines people invent to solve problems.
   icon: ''
-  auto: false
 - id: tectonic-plates
   word: tectonic plates
   meaning: Huge slabs of rock that make up Earth's surface and slowly move.
@@ -2489,12 +2412,10 @@
   meaning: An instrument that makes faraway things look closer.
   icon: ''
   see: telescopes-how
-  auto: false
 - id: temperature
   word: temperature
   meaning: How hot or cold something is.
   icon: ''
-  auto: false
 - id: tendon
   word: tendon
   meaning: A tough cord that joins a muscle to a bone.
@@ -2521,18 +2442,15 @@
   meaning: The level at which something starts to count, like the line a food must cross to get a warning.
   icon: ''
   see: food-warning-labels
-  auto: false
 - id: thrust
   word: thrust
   meaning: The push that moves a rocket or jet forward, made by forcing gas out of the back very fast.
   icon: ''
   see: rockets-how
-  auto: false
 - id: tissue
   word: tissue
   meaning: A group of similar cells working together, like muscle.
   icon: ''
-  auto: false
 - id: torpor
   word: torpor
   meaning: A deep, cold sleep in which an animal's body temperature and heartbeat drop to save energy, usually for a night or a few days.
@@ -2645,7 +2563,6 @@
   meaning: A germ far smaller than a bacterium that can only make copies of itself inside the cells of a living thing.
   icon: ''
   see: cold-flu
-  auto: false
 - id: vitamin
   word: vitamin
   meaning: A substance in food your body needs in small amounts to stay healthy.
@@ -2655,7 +2572,6 @@
   word: volume
   meaning: How much space something takes up, or how loud a sound is.
   icon: ''
-  auto: false
 - id: vortex
   word: vortex
   meaning: A spinning whirl of air or water, like a whirlpool or the swirl of water going down a drain.

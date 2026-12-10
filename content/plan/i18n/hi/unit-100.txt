@@ -1,0 +1,10 @@
+earth|earth-quicksand
+earth|earth-geodes
+earth|earth-crystal-cave
+earth|earth-permafrost
+earth|earth-avalanches
+earth|earth-dust-storms
+earth|earth-waterspouts
+earth|earth-fire-tornado
+earth|earth-lightning-capital
+earth|earth-western-disturbance

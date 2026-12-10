@@ -94,4 +94,4 @@ In common years, most leaplings celebrate on 28 February or 1 March. Some joke t
 
 Leap days keep the calendar in step with the Sun. A different problem is the length of a single day. The Earth's spin is not perfectly steady, and over long periods it is slowly getting longer.
 
-Since 1972, timekeepers have occasionally added a "leap second" to the world's clocks to keep them matched with the Earth's spin. These extra seconds cause headaches for computers, so scientists have agreed to stop adding them by 2035. Other calendars solve the same kind of problem in their own way. Many [Indian calendars](indian-calendars) add a whole extra month every few years instead of a single day.
+From 1972, timekeepers occasionally added a "leap second" to the world's clocks to keep them matched with the Earth's spin. These extra seconds caused headaches for computers, so the world's timekeepers voted to [stop adding leap seconds](leap-second) from 2027. Other calendars solve the same kind of problem in their own way. Many [Indian calendars](indian-calendars) add a whole extra month every few years instead of a single day.

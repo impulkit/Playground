@@ -1,0 +1,20 @@
+# Fact-check log: unit 100 (part a)
+
+- earth-crystal-cave | WRONG | largest crystals "11 to 12 m", "more than 50 tonnes, eight elephants" → "about 11 m long, up to 1 m thick; weight estimates about 12 to 55 tonnes" (hook, surprising_fact, facts, body) | https://pmc.ncbi.nlm.nih.gov/articles/PMC3179101 ; https://en.wikipedia.org/wiki/Cave_of_the_Crystals ; https://www.nationalgeographic.com/science/article/giant-crystal-cave-mexico-mystery-solved
+- earth-crystal-cave | WRONG | "longer than a school bus" → "about as long as a school bus"; hook "make them collapse" → "make a person collapse" | same
+- earth-crystal-cave | CONSISTENCY | discoverers unnamed → brothers Juan and Pedro Sánchez (April 2000) in facts and body | https://en.wikipedia.org/wiki/Cave_of_the_Crystals
+- earth-crystal-cave | WRONG | air "50–58 °C, nearly 100% humidity" → "up to about 58 °C, 90–99% humidity" | https://en.wikipedia.org/wiki/Cave_of_the_Crystals
+- earth-crystal-cave | WRONG | unprotected stay "a few minutes" → "about ten minutes"; suited visits "under an hour" → cooling "about half an hour" | https://en.wikipedia.org/wiki/Cave_of_the_Crystals
+- earth-crystal-cave | WRONG | water "just above about 54 °C" → "about 54 °C, just below 58 °C" | https://www.scilit.net/publications/941acf207d2e8d3f9d4f1918d15cba76 (Garcia-Ruiz 2007 abstract)
+- earth-crystal-cave | DOUBTFUL | growth "hundreds of thousands / about half a million years" → "roughly half a million to a million years" (reveal, body) | https://pmc.ncbi.nlm.nih.gov/articles/PMC3179101
+- earth-crystal-cave | WRONG | microbes revived "after perhaps thousands of years" → "10,000 to 50,000 years" | https://www.sciencenews.org/article/microbes-survived-inside-giant-cave-crystals-50000-years
+- earth-crystal-cave | SOURCE | "National Geographic, Cave of Crystals coverage" → "National Geographic, Giant crystal cave's mystery solved (2007)" | https://www.nationalgeographic.com/science/article/giant-crystal-cave-mexico-mystery-solved
+- earth-geodes | DOUBTFUL | Pulpí "the biggest geode known that people can visit" → "Geologists describe it as the biggest geode in the world that people can visit" (8 m, ~2 m high, found 1999, opened 2019 confirmed) | https://www.euronews.com/2019/06/12/watch-europe-s-biggest-crystal-cave-to-open-to-public ; https://en.wikipedia.org/wiki/Pulp%C3%AD_Geode
+- earth-geodes | CONSISTENCY | crystal-cave link text/why "longer than a (school) bus" → "about as long as" | as above
+- earth-geodes | SOURCE | "Iowa's state rock, the geode" → "Iowa geodes" (real page, confirms 1967 and Keokuk); removed unconfirmable Smithsonian "Quartz and amethyst" line | https://iowageologicalsurvey.uiowa.edu/node/391
+- earth-dust-storms | WRONG | Atlantic crossing "about 5,000 km" → "more than 2,500 km of open water" (NASA: about 1,600 miles) | https://www.nasa.gov/missions/calipso/nasa-satellite-reveals-how-much-saharan-dust-feeds-amazons-plants
+- earth-dust-storms | DOUBTFUL | "heavier than thousands of loaded cargo ships" → NASA's comparison "about 689,000 big lorries" | same (182 Mt, 27.7 Mt, 22,000 t P, 2007–2013 confirmed)
+- earth-avalanches | DOUBTFUL | powder avalanches "can pass / more than 300 km/h, faster than many bullet trains" → "can reach / up to about 300 km/h, as fast as a bullet train" | https://www.slf.ch/en/avalanches/avalanche-science-and-prevention/avalanche-types/
+- earth-fire-tornado | DOUBTFUL | facts "Strongest measured" → "One of the strongest documented" (230 km/h, 26 July 2018 confirmed) | https://en.wikipedia.org/wiki/Carr_Fire_tornado
+- earth-fire-tornado | SOURCE | "Encyclopaedia Britannica, Fire whirl" (no such entry found) → Library of Congress, Everyday Mysteries: Can a tornado be made out of fire?; NWS source line made specific | https://www.loc.gov/everyday-mysteries/meteorology-climatology/item/can-a-tornado-be-made-out-of-fire/
+- all fixes mirrored in content/i18n/hi/earth/<id>.md. Staging (unit-100 timeline/places) entries for these ids checked: no errors; no dictionary entries for these ids.
