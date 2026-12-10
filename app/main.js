@@ -646,11 +646,11 @@ const TITLES = { progress: "Progress", brain: "Curiosity level",  today: "Today"
 const PILL = ["today", "daily", "explore"];
 function tabbar() {
   const tb = document.getElementById("tabs");
-  if (!tb.dataset.built) {
+  if (!tb._wired) {   /* a JS flag, not an attribute: the saved home-screen snapshot copies attributes but not handlers */
     tb.innerHTML = `<div class="pill" role="tablist"><span class="lens" aria-hidden="true"></span>${PILL.map(k => { const t = TABS.find(x => x[0] === k); return `<button role="tab" data-tab="${k}">${t[2]}<span>${t[1]}</span></button>`; }).join("")}</div>
       <button class="orb" data-tab="search" aria-label="Search">${ICON.search}</button>`;
     $$("[data-tab]", tb).forEach(b => b.onclick = () => { Sound.play("tab"); switchTab(b.dataset.tab); });
-    tb.dataset.built = 1;
+    tb._wired = 1; tb.removeAttribute("data-built");
   }
   $$("[data-tab]", tb).forEach(b => { const on = b.dataset.tab === tab; b.toggleAttribute("aria-current", on); b.setAttribute("aria-selected", on); });
   const i = PILL.indexOf(tab), lens = $(".lens", tb);
@@ -668,6 +668,7 @@ window.addEventListener("scroll", tabsOnScroll, { passive: true });
 function onScroll() { const bar = document.getElementById("nav"); if (!bar.hidden) bar.classList.toggle("solid", window.scrollY > (bar.classList.contains("over") ? window.innerHeight * .42 : bar.classList.contains("root") ? 56 : 4)); }
 window.addEventListener("scroll", onScroll, { passive: true });
 document.addEventListener("click", (ev) => {
+  const nb = ev.target.closest("[data-nb-more]"); if (nb) { ev.preventDefault(); const box = nb.closest(".newsbox"), on = box.classList.toggle("open"); nb.textContent = T(on ? "Show less" : "Read more"); Sound.play("tap"); return; }
   const me = ev.target.closest("[data-me]"); if (me) { ev.preventDefault(); Haptic.go("tap"); if (top_().s !== "library") push({ s: "library", title: "You" }); return; }
   const lp = ev.target.closest("[data-langpick]"); if (lp) { ev.preventDefault(); Haptic.go("tap"); I18N.sheet(); return; }
   const lg = ev.target.closest("[data-golang]"); if (lg) { ev.preventDefault(); I18N.go(lg.dataset.golang); return; }
@@ -1015,7 +1016,7 @@ SCREENS.article = (el, cur) => {
       <p class="art-kicker" style="--c:${W.color}">${T(W.name)}</p>
       <h1>${T(n.q)}</h1>
       <p class="art-hook">${T(n.hook)}</p>
-      ${fresh ? `<aside class="newsbox"><small>${ICON.news}<span>In the News</span><i>·</i><span class="no-tr">${Daily.day(NW[0].d)}</span></small><b>${T(NW[0].h)}</b>${NW[0].t ? `<p>${richText(NW[0].t)}</p>` : ""}</aside>` : ""}
+      ${fresh ? `<aside class="newsbox"><small><span class="nb-tag">${ICON.news}<span>In the News</span></span><span class="no-tr nb-day">${Daily.day(NW[0].d)}</span></small><b>${T(NW[0].h)}</b>${NW[0].t ? `<p class="nb-t">${richText(NW[0].t)}</p>${plain(NW[0].t).length > 220 ? `<button class="nb-more" data-nb-more>${T("Read more")}</button>` : ""}` : ""}</aside>` : ""}
       <div class="art-actions">
         <button class="act wow-btn" id="a-wow" aria-pressed="${Wow.has(n.id)}">${ICON.spark}<span>${Wow.has(n.id) ? "Mind-blowing" : "Mind-blowing?"}</span></button>
         <button class="act" id="a-save" aria-pressed="${Store.isSaved(n.id)}">${ICON.bookmark}<span>${Store.isSaved(n.id) ? "Saved" : "Save"}</span></button>
@@ -1458,7 +1459,7 @@ const Snap = {
       if (f) [...f.children].slice(4).forEach(c => c.remove());
       v.querySelectorAll(".coach, .navtip").forEach(c => c.remove());
       localStorage.setItem(this.key(), JSON.stringify({ d: new Date().toDateString(), view: v.innerHTML,
-        nav: document.getElementById("nav").outerHTML, tabs: document.getElementById("tabs").outerHTML }));
+        nav: document.getElementById("nav").outerHTML, tabs: document.getElementById("tabs").outerHTML.replace(/ data-built="1"/, "").replace(/ class="mini"/, "") }));
     } catch (e) {}
   }
 };
