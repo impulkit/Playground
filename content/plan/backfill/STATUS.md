@@ -35,11 +35,11 @@ Each batch also has Hindi files at content/i18n/hi/<subject>/<id>.md and may hav
 - content/articles/people/union-territory.md
 - content/articles/people/ageing-india.md
 - content/articles/food/msp.md
-- content/articles/people/foreign-investors.md
+- content/articles/people/foreign-investors.md | held 2026-12-10 (replaced by womens-hockey (2 Oct) for variety: too many economy entries)
 - content/articles/how/cockpit-security.md
 - content/articles/pop/china-medals.md
 - content/articles/body/optogenetics.md
-- content/articles/how/logistics-cost.md
+- content/articles/how/logistics-cost.md | held 2026-12-10 (replaced by neutrinos (6 Oct) for variety)
 - content/articles/numbers/rupee-value.md
 - content/articles/wild/wildlife-decline.md
 
@@ -48,15 +48,23 @@ Each batch also has Hindi files at content/i18n/hi/<subject>/<id>.md and may hav
 - content/articles/people/international-law.md
 - content/articles/people/right-to-protest.md
 - content/articles/history/yemen-war.md
-- content/articles/numbers/boom-and-bust.md
+- content/articles/numbers/boom-and-bust.md | held 2026-12-10 (replaced by animals-grieve (13 Oct) for variety)
 - content/articles/people/privatisation.md
 - content/articles/earth/northeast-monsoon.md | held 2026-12-10 (repeat: monsoon/drought thread; weak-monsoon (09-20), drought-declared (09-26), power-cuts (09-28))
 - content/articles/tech/indian-it-industry.md
 - content/articles/tech/kids-social-media.md
 
+### news-5: replacements 2026-10-02 to 2026-10-15 (sport, science, wildlife) | draft
+Picks in content/plan/backfill/news-D.yml (owner, 2026-12-10: more relevant non-politics, non-economy news). Photos: content/plan/staging/news-bf-14/photos.yml. Hindi list: content/plan/i18n/hi/news-bf-14.txt.
+- content/articles/pop/womens-hockey.md (2 Oct; backlink in pop/hockey-india, which has 9 front-matter links: trim to 8 before publish)
+- content/articles/space/neutrinos.md (6 Oct; backlink in space/supernova)
+- content/articles/wild/animals-grieve.md (13 Oct; backlink is in wild/wild-elephant-memory, part of unpublished unit-95: it goes live with unit-95; optionally add a backlink from an existing elephant story)
+- content/articles/numbers/leap-second.md (15 Oct; backlink in numbers/leap-years, which also corrects its outdated "by 2035" leap-second line)
+Fact-check notes: womens-hockey left out Lovlina's boxing gold and the venue (sources disagree); leap-second's 15 Oct vote date rests on Euronews and Paris Match Belgique (BIPM page gives the resolution, not the day): find a stronger second source or keep as is if both are reputable.
+
 ## Notes from publishing (2026-12-10)
 
-- news-1/news-2 backlinks are live in kyun-source. Still pending: the foreign-investors clause in people/stock-market.md (news-3): apply only that part onto the kyun-source version (its link list is already trimmed to 8). The northeast-monsoon sentence in earth/monsoon.md belongs to a held entry: do not apply it; right-to-protest and rupee-value were released; apply their backlinks (free-speech, trade-deficit) when they publish, and restore the brics inline link to rupee-value then.
+- news-1/news-2 backlinks are live in kyun-source. foreign-investors is held (replaced), so do not apply its clause in people/stock-market.md. The northeast-monsoon sentence in earth/monsoon.md belongs to a held entry: do not apply it; right-to-protest and rupee-value were released; apply their backlinks (free-speech, trade-deficit) when they publish, and restore the brics inline link to rupee-value then.
 - kyun-source link lists trimmed to 8: election-commission (dropped computers-how), stock-market (dropped banyan, probability, mumbai), unions (dropped chicago). Do not copy the older kyun-backfill versions of these files over kyun-source.
 - people/brics: the link to rupee-value (news-3, unpublished) was replaced by trade-deficit and the inline link unlinked. rupee-value was released: restore the inline link when it publishes.
 - Photo lines for news entries are in content/plan/staging/news-bf-NN/photos.yml; copy them to kyun-source and run tools/merge_staging.py (it adds only ids that exist).

@@ -1,0 +1,44 @@
+# Backfill picks D (owner feedback 2026-12-10: more relevant non-politics, non-economy news; replaces weaker economy picks)
+- date: 2026-10-02
+  bucket: society, culture and sport
+  replaces: foreign-investors
+  headline: India's women win their first Asian Games hockey gold since 1982, beating China 1-0
+  facts: "On 2 October 2026 at the Asian Games in Aichi-Nagoya, India's women's hockey team beat China 1-0 in the final (Lalremsiami scored), India's first women's hockey gold at the Asian Games since 1982. The same day Lovlina Borgohain won 75 kg boxing gold. On 3 October India's men beat Malaysia 5-1 for gold, the first time both Indian teams won hockey gold at the same Asian Games; both qualified for the 2028 Los Angeles Olympics. (Writer must confirm every detail in two reputable opened sources.)"
+  leads:
+  - https://www.outlookindia.com/sports/others/india-asian-games-2026-wrap-total-medals-final-position-missed-chances-highlights-new-success
+  - https://openthemagazine.com/sports/asian-games-2026-indias-85-medals-tell-a-story-of-historic-golds-a-smaller-haul
+  angle: the library already has hockey-india (men's Olympic history), hockey-rules, asian-games and asian-champions-trophy; answer a question they don't, e.g. how India's women's hockey team rose (from 1982 to now) or why a 44-year wait ended
+  id: womens-hockey
+  subject: pop
+- date: 2026-10-06
+  bucket: science, space and health
+  replaces: logistics-cost
+  headline: Physics Nobel goes to Francis Halzen for catching high-energy neutrinos from space with the IceCube detector at the South Pole
+  facts: "On 6 October 2026 the Royal Swedish Academy of Sciences awarded the 2026 Nobel Prize in Physics to Francis Halzen for the discovery of high-energy neutrinos from space with IceCube, a detector made of a cubic kilometre of Antarctic ice. (Writer must confirm the exact citation, nationality, and details on nobelprize.org and a second reputable source.)"
+  leads:
+  - https://www.nobelprize.org/prizes/physics/2026/summary/
+  - https://www.deccanherald.com/science/francis-halzen-wins-2026-nobel-physics-prize-for-neutrino-discovery-4172243
+  angle: how do you catch a ghost particle? (check the library for neutrino entries first)
+  id: neutrinos
+  subject: space
+- date: 2026-10-13
+  bucket: environment and wildlife
+  replaces: boom-and-bust
+  headline: A photo of an elephant carrying her dead calf wins Wildlife Photographer of the Year 2026
+  facts: "On the evening of 13 October 2026 at London's Natural History Museum, Italian photographer Federico Veronesi won Wildlife Photographer of the Year 2026 with 'The Aftermath', an elephant carrying her dead calf in Namibia's Huab valley. Young Wildlife Photographer of the Year: Oscar Whitfield (11-14 age band), dung beetle photo from Zimbabwe. About 65,000 entries from 121 countries. Sitaram Raul won invertebrate behaviour with 'Shifting Sand', shot in Rajasthan. (Writer must confirm each fact in two reputable opened sources; the NHM's own page is preferred.)"
+  leads:
+  - https://www.discoverwildlife.com/photography/wildlife-photographer-of-the-year-2026-winners
+  - https://explorersweb.com/image-of-elephant-carrying-dead-calf-wins-wildlife-photographer-of-the-year-2026/
+  angle: Do animals grieve? (not in the library; nearby elephants-talk, elephants-india, photography-art)
+  id: animals-grieve
+  subject: wild
+- date: 2026-10-15
+  bucket: science, space and health
+  replaces: northeast-monsoon (held)
+  headline: The world's timekeepers vote to scrap the leap second from 2027
+  facts: "On 15 October 2026 the General Conference on Weights and Measures (CGPM), at its 28th meeting in Versailles, voted that from 20 May 2027 UTC will run with no more leap seconds; clock time and Earth-rotation time may drift apart (up to about an hour) before any correction. 27 leap seconds have been added since 1972. (Writer must confirm in two reputable opened sources, preferably BIPM plus a major outlet.)"
+  leads:
+  - https://www.euronews.com/2026/10/16/global-timekeeping-rules-change-leap-second-scrapped-from-2027
+  angle: Why doesn't a day last exactly 24 hours? (library: leap-years and time-measure mention it only in passing)
+  id: leap-second
+  subject: numbers

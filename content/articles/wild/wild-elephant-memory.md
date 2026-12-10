@@ -91,7 +91,7 @@ A single story isn't proof. But it matches what scientists see in the wild: elep
 
 Like yours, an elephant's [brain](brain-works) has a part called the hippocampus, which helps store [memories](memory) of places and events. Elephants also seem to know themselves. In 2005, an Asian elephant named Happy at New York's Bronx Zoo looked into a giant mirror. She kept touching a painted mark on her own head, which she could only see in the reflection.
 
-Elephants pay special attention to the bones of dead elephants. They stop, sniff and gently touch skulls and tusks far more than other objects. Nobody knows what they are thinking at those moments.
+Elephants pay special attention to the bones of dead elephants. They stop, sniff and gently touch skulls and tusks far more than other objects. Nobody knows what they are thinking at those moments, and scientists still argue over [whether animals grieve](animals-grieve).
 
 ## Why it matters now
 
