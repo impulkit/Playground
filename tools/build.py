@@ -433,7 +433,8 @@ HTML = '''<!doctype html>
 <script>/* First frame: hide the no-JavaScript note and paint today's saved home screen (app/main.js: Snap), or a placeholder. */
 (function(){var nj=document.getElementById("nojs");if(nj)nj.style.display="none";try{if(location.hash||innerWidth>=768)return;
 var s=JSON.parse(localStorage.getItem("kyun.snap."+(document.documentElement.lang||"en"))||"null");
-if(!s||s.d!==new Date().toDateString()){var k='<span class="skel-line"></span>';document.getElementById("view").innerHTML='<div class="screen" aria-busy="true" style="padding:56px 16px 0;display:grid;gap:16px"><div class="kcover" style="background:var(--fill);min-height:56vh"></div><div class="card">'+k+k+'<span class="skel-line" style="width:60%"></span></div></div>';return;}
+var pre=document.querySelector('link[rel="preload"][as="script"]'),bld=pre?pre.getAttribute("href"):"";
+if(!s||s.d!==new Date().toDateString()||(s.b||"")!==bld){var k='<span class="skel-line"></span>';document.getElementById("view").innerHTML='<div class="screen" aria-busy="true" style="padding:56px 16px 0;display:grid;gap:16px"><div class="kcover" style="background:var(--fill);min-height:56vh"></div><div class="card">'+k+k+'<span class="skel-line" style="width:60%"></span></div></div>';return;}
 var n=document.getElementById("nav"),t=document.getElementById("tabs");if(s.nav&&n)n.outerHTML=s.nav;if(s.tabs&&t)t.outerHTML=s.tabs;
 document.getElementById("view").innerHTML=s.view;document.body.dataset.screen="today";}catch(e){}})();</script>
 <script>%EARLYJS%</script>

@@ -80,6 +80,14 @@ day = (datetime.datetime.utcnow() + datetime.timedelta(hours=5, minutes=30)).str
 cands = sorted((n['id'] for n in shell if n['id'] in PT and n.get('wow') and n.get('hook')),
                key=lambda i: hashlib.md5((day + i).encode()).hexdigest())
 pool |= set(cands[:160])
+# Today's issue also picks the background to the latest news (its links and closest related stories): ship those too
+_daily = sorted((n for n in shell if n.get('dt')), key=lambda n: n['dt'], reverse=True)[:3]
+for n in _daily:
+    pool |= {l['to'] for l in n.get('links', [])}
+    pool |= {r[0] for r in REL.get(n['id'], [])[:4]}
+for n in shell:
+    if n['id'] in pool:
+        n['p'] = 1   # in the page from the start: Today's issue only picks these, so its pages never depend on load timing
 LITE = ('hook', 'wow')
 core_n = {}
 for n in shell:
