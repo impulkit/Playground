@@ -78,7 +78,7 @@ The Indian Space Research Organisation, [ISRO](isro-launch), has its headquarter
 
 In 1985 the American chip company Texas Instruments opened a centre in Bengaluru, linked to the USA by satellite. It showed that work could be sent across the world over data links. Indian companies such as Infosys and Wipro grew fast. A planned industrial area called Electronic City filled with offices.
 
-Engineers here write code for banks, airlines and phone companies across the world, and design [computer chips](chips-silicon). In the 2010s, the city also became a hub for start-ups, building apps for food delivery, travel and [phone payments](upi-payments).
+Engineers here write code for banks, airlines and phone companies across the world, the work that [India's IT companies earn their money from](indian-it-industry), and design [computer chips](chips-silicon). In the 2010s, the city also became a hub for start-ups, building apps for food delivery, travel and [phone payments](upi-payments).
 
 {{story:chips-silicon}}
 

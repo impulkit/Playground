@@ -73,7 +73,7 @@ Farming depends on the weather, so food prices jump with it. In late 2019, heavy
 
 The USA had a similar shock in early 2025, when bird flu killed millions of egg-laying hens. With far fewer eggs for sale, prices hit a record. Shops limited how many cartons each customer could buy. A [farm-to-plate](farm-to-plate) chain is long, so a problem at the start shows up at the end.
 
-Some prices are not left entirely to the market. The Indian government buys wheat and rice from farmers at a minimum support price, so a bumper harvest doesn't ruin them. It also sells grain cheaply to poorer families through ration shops. These rules soften the seesaw, though economists argue about how well they work and what they cost.
+Some prices are not left entirely to the market. The Indian government buys wheat and rice from farmers at a [minimum support price](msp), so a bumper harvest doesn't ruin them. It also sells grain cheaply to poorer families through ration shops. These rules soften the seesaw, though economists argue about how well they work and what they cost.
 
 {{story:farm-to-plate}}
 

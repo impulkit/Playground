@@ -80,7 +80,7 @@ A commission then studied the whole country. The States Reorganisation Act of 19
 
 Language was not the only reason for new states. In 1960, Bombay State split into Maharashtra and Gujarat. Several states in the northeast were formed to give tribal communities their own governments. In 2000, Jharkhand, Chhattisgarh and [Uttarakhand](uttarakhand) were created, partly so that people in hilly or forested regions far from their old state capitals would be governed closer to home. Telangana, formed in 2014, is the newest.
 
-Union territories have changed too. In 2019, Jammu and Kashmir became a union territory, and [Ladakh](ladakh) became a separate one.
+[Union territories](union-territory) have changed too. In 2019, Jammu and Kashmir became a union territory, and [Ladakh](ladakh) became a separate one.
 
 ## Big and small
 

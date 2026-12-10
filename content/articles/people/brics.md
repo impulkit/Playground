@@ -116,7 +116,7 @@ BRICS also seats India at the same table as China, its biggest neighbour and a r
 
 **Is BRICS against the West?** Some members, such as Russia and Iran, are under Western [sanctions](?sanction) and want BRICS to push back hard. Others, like India, Brazil and the UAE, trade a lot with America and Europe and prefer a softer tone. Many experts say this mix is why BRICS statements are cautious.
 
-**Can it replace the dollar?** Most world trade is priced in US dollars. Some members want more trade in their own [currencies](?currency), and the idea of a shared BRICS currency comes up often. India has said it is not trying to replace the dollar, and economists point out that a common currency would need a level of trust these countries do not yet have. The dollar's pull shows up every day in how the rupee's value is set.
+**Can it replace the dollar?** Most world trade is priced in US dollars. Some members want more trade in their own [currencies](?currency), and the idea of a shared BRICS currency comes up often. India has said it is not trying to replace the dollar, and economists point out that a common currency would need a level of trust these countries do not yet have. The dollar's pull shows up every day in how [the rupee's value](rupee-value) is set.
 
 **Is bigger better?** Supporters say new members give BRICS more weight in [world trade](trade-world) and oil. Critics say that with more members, all needing to agree, it may get even harder to say anything firm.
 

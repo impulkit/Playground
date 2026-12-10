@@ -128,6 +128,6 @@ Gold is another debate. India mines very little [gold](gold-where) of its own. I
 
 ## What it means for you
 
-The trade balance affects the value of the rupee. When the deficit is large, the rupee can weaken, which makes imported things like phones, laptops and petrol dearer, and makes studying or travelling abroad cost more. A strong export sector creates jobs in factories, farms and offices across India.
+The trade balance affects [the value of the rupee](rupee-value). When the deficit is large, the rupee can weaken, which makes imported things like phones, laptops and petrol dearer, and makes studying or travelling abroad cost more. A strong export sector creates jobs in factories, farms and offices across India.
 
-So the next time your family buys gold for a festival or a new phone, remember you are part of India's trade story. Learning [why countries trade](trade-world) and [how big India's economy is](india-economy) helps make sense of that monthly number.
+So whenever your family buys gold for a festival or a new phone, remember you are part of India's trade story. Learning [why countries trade](trade-world) and [how big India's economy is](india-economy) helps make sense of that monthly number.

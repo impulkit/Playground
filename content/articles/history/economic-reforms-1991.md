@@ -62,7 +62,7 @@ That summer, India faced a money crisis. It had almost run out of foreign curren
 
 ## The licence raj
 
-After independence in 1947, India's leaders wanted to build industry quickly and keep it in Indian hands. The government ran steel plants, airlines, banks and much more. Private companies needed permission for almost everything, a system people nicknamed the "licence raj".
+After independence in 1947, India's leaders wanted to build industry quickly and keep it in Indian hands. The government ran steel plants, airlines, banks and much more, and decades later it would [sell some of them](privatisation). Private companies needed permission for almost everything, a system people nicknamed the "licence raj".
 
 This protected some industries, but it also made shortages common. Waiting lists for a Bajaj scooter or a phone line could run for years. There were only a few car models, and the Ambassador and the Fiat looked the same year after year. Taxes on imports were among the highest in the world.
 

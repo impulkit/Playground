@@ -59,7 +59,7 @@ myth:
 
 ## The short answer
 
-Free speech is the right to say what you think, write it, draw it or share it, without being punished by the government. It covers speeches, books, newspapers, films, art, protests and posts online. It also includes the right to criticise those in power.
+Free speech is the right to say what you think, write it, draw it or share it, without being punished by the government. It covers speeches, books, newspapers, films, art, [protests](right-to-protest) and posts online. It also includes the right to criticise those in power.
 
 Democracies treat it as basic, because people can't choose their leaders well without hearing different ideas. But no country allows every kind of speech. Threats, fraud and lies that harm someone's reputation are limited almost everywhere. The big arguments are about where else to draw the line.
 

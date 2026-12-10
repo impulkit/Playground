@@ -68,7 +68,7 @@ In this system, grandparents are much more than people to be cared for. They coo
 
 ## A country getting older
 
-India is still a young country. In 2021, only about one person in ten was 60 or older. But that share is growing fast, because people live longer and families have fewer children. A report by the UN Population Fund in 2023 projected that by 2050, about one in five Indians will be elderly. That's around 35 crore people, roughly the whole population of the US today.
+India is still a young country. In 2021, only about one person in ten was 60 or older. But that share is growing fast, because people live longer and [families have fewer children](ageing-india). A report by the UN Population Fund in 2023 projected that by 2050, about one in five Indians will be elderly. That's around 35 crore people, roughly the whole population of the US today.
 
 Some states are ageing faster than others. Kerala and Tamil Nadu already have a much higher share of older people than Bihar or Uttar Pradesh, where families are larger.
 
