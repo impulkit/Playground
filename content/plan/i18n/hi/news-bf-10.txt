@@ -1,3 +1,2 @@
-how|logistics-cost
 numbers|rupee-value
 wild|wildlife-decline

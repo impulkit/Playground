@@ -60,7 +60,7 @@ myth:
 
 A stock market is a place where people buy and sell shares in [companies](global-companies). A share is a tiny piece of a company. If a company is split into a crore shares and you own one, you own a crore-th of it.
 
-Companies sell shares to raise money to grow, build factories or develop new products. After that, investors trade the shares with each other on a [stock exchange](stock-exchange). Prices go up when more people want to buy a share than sell it, and down when more want to sell, as happens when [foreign investors pull money out](foreign-investors). Today almost all of this happens on computers, in fractions of a second.
+Companies sell shares to raise money to grow, build factories or develop new products. After that, investors trade the shares with each other on a [stock exchange](stock-exchange). Prices go up when more people want to buy a share than sell it, and down when more want to sell. Today almost all of this happens on computers, in fractions of a second.
 
 ## From ships to shares
 
