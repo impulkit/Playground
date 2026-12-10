@@ -342,10 +342,12 @@ const COACH = {
 };
 const Coach = {
   t: 0,
-  show(k, delay = 900, tries = 0) { if (quiet() || Tips.seen("c-" + k) || !COACH[k]) return; clearTimeout(this.t);
+  shown: 0,
+  show(k, delay = 900, tries = 0) { if (quiet() || Tips.seen("c-" + k) || !COACH[k] || this.shown) return; clearTimeout(this.t);
     this.t = setTimeout(() => { if (Tips.seen("c-" + k)) return;
-      if ($(".lvl-pop, .navtip, .coach") || !document.getElementById("overlay").hidden) { if (tries < 4) this.show(k, 3000, tries + 1); return; }
-      Tips.mark("c-" + k); const [icn, t, x] = COACH[k], ic = ICON[icn];
+      const tst = document.getElementById("toast");
+      if ($(".lvl-pop, .navtip, .coach") || !document.getElementById("overlay").hidden || (tst && !tst.hidden) || toastQ.length) { if (tries < 4) this.show(k, 3000, tries + 1); return; }
+      if (this.shown) return; this.shown = 1; Tips.mark("c-" + k); const [icn, t, x] = COACH[k], ic = ICON[icn];
       const d = document.createElement("div"); d.className = "coach"; d.setAttribute("role", "status");
       d.innerHTML = `<span class="coach-i">${ic}</span><span><b>${t}</b><small>${x}</small></span><button aria-label="Close">${ICON.close}</button>`;
       document.body.appendChild(d); requestAnimationFrame(() => d.classList.add("on"));
@@ -935,26 +937,27 @@ const Issue = {
   /* the page list is fixed for the day once built, so progress never jumps around */
   pages(age) {
     const k = dayKey(), saved = Store.s.iss;
-    if (saved && saved.day === k && saved.pages && saved.pages.every(p => p.k === "bigq" || (p.ids || [p.id]).every(id => NODE[id]))) return saved.pages;
+    if (saved && saved.v === 2 && saved.day === k && saved.pages && saved.pages.every(p => p.k === "bigq" || (p.ids || [p.id]).every(id => NODE[id]))) return saved.pages;
     const seed = seedOf() * 13 + (US() ? 5 : 0), used = new Set(), out = [];
     const photo = (n) => Photos.get(n.id) || PHOTO_TITLES[n.id];
     const fresh = (n) => !n.dt && !used.has(n.id) && !Store.s.visited[n.id];
     const favs = {}; Object.keys(Store.s.visited).forEach(id => { if (NODE[id]) favs[NODE[id].w] = (favs[NODE[id].w] || 0) + 1; });
     const fav = Object.keys(favs).sort((a, b) => favs[b] - favs[a])[0];
-    const pool = ownFirst(shuffle(NODES.filter(n => n.hook), seed), n => n.id);
+    const lite = !!document.getElementById("d-CORE");   // web build: only stories shipped in the page (n.p), so the issue is the same whenever the rest arrives
+    const pool = ownFirst(shuffle(NODES.filter(n => n.hook && (!lite || n.p)), seed), n => n.id);
     const take = (f) => { const n = pool.find(x => fresh(x) && f(x)) || pool.find(x => !used.has(x.id) && !x.dt && f(x)); if (n) used.add(n.id); return n; };
     const cover = take(n => photo(n) && (!fav || n.w === fav || seed % 3 === 0)) || take(photo);
     if (cover) out.push({ k: "cover", id: cover.id });
     const news = Daily.all()[0];
     if (news && Daily.ago(news.dt) <= 1) { out.push({ k: "paper", id: news.id }); used.add(news.id); }
-    if (age >= 3 && news) { const rel = (news.links || []).map(l => NODE[l.to]).concat((RELATED[news.id] || []).map(r => NODE[r[0]])).find(n => n && fresh(n) && n.hook && photo(n));
+    if (age >= 3 && news) { const rel = (news.links || []).map(l => NODE[l.to]).find(n => n && fresh(n) && n.hook && (!lite || n.p) && photo(n));
       if (rel) { used.add(rel.id); out.push({ k: "behind", id: rel.id, about: news.id }); } }
     out.push({ k: "bigq" });
     if (age >= 3) { const order = WORLD_ORDER.filter(w => w !== (cover && cover.w)), w = order[seed % order.length], ids = [];
       for (let j = 0; j < 3; j++) { const n = take(x => x.w === w); if (n) ids.push(n.id); }
       if (ids.length) out.push({ k: "subject", w, ids }); }
     const dyk = take(n => n.wow); if (dyk) out.push({ k: "dyk", id: dyk.id });
-    Store.s.iss = { day: k, pages: out }; Store.save();
+    Store.s.iss = { v: 2, day: k, pages: out }; Store.save();
     return out;
   },
   done(p) { if (p.k === "bigq") return (Store.s.bq || {}).day === dayKey(); return (p.ids || [p.id]).some(id => this.readToday(id)); },
@@ -1473,7 +1476,9 @@ function speak(text, btn) {
 function stopSpeaking() { try { if ("speechSynthesis" in window) speechSynthesis.cancel(); } catch (er) {} speaking = false; }
 let toastT = 0;
 const toastQ = [];
-function toast(msg) { const t = document.getElementById("toast"); if (!t.hidden && t.classList.contains("show") && t.textContent !== msg) { if (!toastQ.includes(msg)) toastQ.push(msg); return; } t.textContent = msg; t.hidden = false; requestAnimationFrame(() => t.classList.add("show")); clearTimeout(toastT); toastT = setTimeout(() => { t.classList.remove("show"); setTimeout(() => { t.hidden = true; const nx = toastQ.shift(); if (nx) setTimeout(() => toast(nx), 150); }, 250); }, 1800); }
+function toast(msg) { const t = document.getElementById("toast");
+  if ($(".lvl-pop")) { if (!toastQ.includes(msg)) toastQ.push(msg); setTimeout(() => { if (!$(".lvl-pop") && toastQ.length) toast(toastQ.shift()); }, 2500); return; }
+  if (!t.hidden && t.classList.contains("show") && t.textContent !== msg) { if (toastQ.length) { if (!toastQ[0].includes(msg)) toastQ[0] += " · " + msg; } else toastQ.push(msg); return; } t.textContent = msg; t.hidden = false; requestAnimationFrame(() => t.classList.add("show")); clearTimeout(toastT); toastT = setTimeout(() => { t.classList.remove("show"); setTimeout(() => { t.hidden = true; const nx = toastQ.shift(); if (nx) setTimeout(() => toast(nx), 150); }, 250); }, 1800); }
 
 /* ---------------- phone back button / swipe ----------------
    Kyun keeps its own screen stacks. We keep one extra browser-history entry "armed" whenever there is somewhere
@@ -1634,7 +1639,8 @@ const Snap = {
       const v = document.getElementById("view").cloneNode(true), f = v.querySelector("#feed");
       if (f) [...f.children].slice(4).forEach(c => c.remove());
       v.querySelectorAll(".coach, .navtip").forEach(c => c.remove());
-      localStorage.setItem(this.key(), JSON.stringify({ d: new Date().toDateString(), view: v.innerHTML,
+      const pre = document.querySelector('link[rel="preload"][as="script"]');
+      localStorage.setItem(this.key(), JSON.stringify({ d: new Date().toDateString(), b: pre ? pre.getAttribute("href") : "", view: v.innerHTML,
         nav: document.getElementById("nav").outerHTML, tabs: document.getElementById("tabs").outerHTML.replace(/ data-built="1"/, "").replace(/ class="mini"/, "") }));
     } catch (e) {}
   }
