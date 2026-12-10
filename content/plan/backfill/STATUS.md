@@ -2,7 +2,7 @@
 
 States: draft (written, not fact-checked) -> published (checked, merged into kyun-source, live). held = not to be published (reason given); held files are left out of every publish.
 
-Repeat rule (owner feedback, 2026-12-10: too many similar stories a couple of weeks apart): before publishing any news entry, list every news entry live or drafted within 21 days either side (grep -rh -A2 '^news:' content/articles in kyun-source and here) and apply the thread cooldown in kyun-source docs/IN_THE_NEWS.md. An entry on a story thread that already has an entry within 21 days is held when it goes in the same direction (more of the same development); a very different direction (a reversal, or a genuinely different story under the same broad topic) is fine (owner, 2026-12-10).
+Repeat rule (owner feedback, 2026-12-10: too many similar stories a couple of weeks apart): before publishing any news entry, list every news entry live or drafted within 21 days either side (grep -rh -A2 '^news:' content/articles in kyun-source and here) and apply the thread cooldown in kyun-source docs/IN_THE_NEWS.md. An entry on a story thread that already has an entry within 21 days is held when it goes in the same direction (more of the same development); a very different direction (a reversal, or a genuinely different story under the same broad topic) is fine, and a distinct new development of top importance (Election Commission, delimitation, constitutional or other Matters 9-10 news, see the importance exception in docs/IN_THE_NEWS.md) always features (owner, 2026-12-10).
 Each batch also has Hindi files at content/i18n/hi/<subject>/<id>.md and may have edited existing stories (backlinks).
 
 ## News batches (one entry per day; files listed)
@@ -40,13 +40,13 @@ Each batch also has Hindi files at content/i18n/hi/<subject>/<id>.md and may hav
 - content/articles/pop/china-medals.md
 - content/articles/body/optogenetics.md
 - content/articles/how/logistics-cost.md
-- content/articles/numbers/rupee-value.md | held 2026-12-10 (repeat: RBI/Fed rates and rupee thread; us-interest-rates (09-17) 20 days earlier)
+- content/articles/numbers/rupee-value.md
 - content/articles/wild/wildlife-decline.md
 
 ### news-4: 2026-10-09 to 2026-10-17 | draft (publish only the lines not marked held)
 - content/articles/tech/spectrum.md
 - content/articles/people/international-law.md
-- content/articles/people/right-to-protest.md | held 2026-12-10 (repeat: Election Commission thread; choosing-election-commissioners (09-24) and election-symbols (09-18))
+- content/articles/people/right-to-protest.md
 - content/articles/history/yemen-war.md
 - content/articles/numbers/boom-and-bust.md
 - content/articles/people/privatisation.md
@@ -56,9 +56,9 @@ Each batch also has Hindi files at content/i18n/hi/<subject>/<id>.md and may hav
 
 ## Notes from publishing (2026-12-10)
 
-- news-1/news-2 backlinks are live in kyun-source. Still pending: the foreign-investors clause in people/stock-market.md (news-3): apply only that part onto the kyun-source version (its link list is already trimmed to 8). The northeast-monsoon sentence in earth/monsoon.md belongs to a held entry: do not apply it; likewise skip free-speech -> right-to-protest and the rupee-value part of trade-deficit.
+- news-1/news-2 backlinks are live in kyun-source. Still pending: the foreign-investors clause in people/stock-market.md (news-3): apply only that part onto the kyun-source version (its link list is already trimmed to 8). The northeast-monsoon sentence in earth/monsoon.md belongs to a held entry: do not apply it; right-to-protest and rupee-value were released; apply their backlinks (free-speech, trade-deficit) when they publish, and restore the brics inline link to rupee-value then.
 - kyun-source link lists trimmed to 8: election-commission (dropped computers-how), stock-market (dropped banyan, probability, mumbai), unions (dropped chicago). Do not copy the older kyun-backfill versions of these files over kyun-source.
-- people/brics: the link to rupee-value (news-3, unpublished) was replaced by trade-deficit and the inline link unlinked. rupee-value is held, so leave it.
+- people/brics: the link to rupee-value (news-3, unpublished) was replaced by trade-deficit and the inline link unlinked. rupee-value was released: restore the inline link when it publishes.
 - Photo lines for news entries are in content/plan/staging/news-bf-NN/photos.yml; copy them to kyun-source and run tools/merge_staging.py (it adds only ids that exist).
 
 ## Library batches
