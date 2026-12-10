@@ -110,7 +110,7 @@ const Store = {
   load() { try { this.s = JSON.parse(localStorage.getItem(this.k)); } catch (er) { this.s = null; }
     this.s = Object.assign({ region: null, visited: {}, trail: [], saved: [], recent: [], plus: false, quiz: { day: "", n: 0, best: 0 }, pts: 0, sound: true }, this.s || {}); },
   save() { try { localStorage.setItem(this.k, JSON.stringify(this.s)); } catch (er) {} },
-  visit(id) { const before = Brain.level().i; if (typeof Stats !== "undefined") Stats.ev("story"); const v = this.s.visited[id] || (this.s.visited[id] = { n: 0 }); v.n++; v.last = Date.now(); setTimeout(() => { Brain.check(before); Streak.active(); Daily3.read(id); Trophies.check(); }, 600);
+  visit(id) { const before = Brain.level().i; if (typeof Stats !== "undefined") Stats.ev("story"); const v = this.s.visited[id] || (this.s.visited[id] = { n: 0 }); v.n++; v.last = Date.now(); setTimeout(() => { Brain.check(before); Streak.active(); Daily3.read(id); if (typeof Issue === "object") Issue.read(id); Trophies.check(); }, 600);
     const t = this.s.trail; if (!t.length || t[t.length - 1] !== id) t.push(id); if (t.length > 300) t.splice(0, t.length - 300); this.save(); },
   isSaved: (id) => Store.s.saved.includes(id),
   toggleSave(id) { const a = this.s.saved, k = a.indexOf(id); k >= 0 ? a.splice(k, 1) : a.unshift(id); this.save(); if (k < 0) setTimeout(() => Mission.tick("save"), 300); return k < 0; },
@@ -259,7 +259,7 @@ const BigQ = {
     const o = shuffle(st.options, seedOf()); host.innerHTML = `<div class="opts">${o.map((x, i) => `<button class="opt" data-k="${i}">${T(x.t)}</button>`).join("")}</div><p class="bq-r" hidden></p>`;
     $$(".opt", host).forEach(b => b.onclick = () => { const right = o[+b.dataset.k].ok; Sound.play(right ? "right" : "wrong"); Stats.ev("ans", right);
       $$(".opt", host).forEach((x, i) => { x.disabled = true; x.classList.toggle("right", !!o[i].ok); x.classList.toggle("wrong", x === b && !right); });
-      Store.s.bq = { day: dayKey(), right: !!right, n: ((Store.s.bq || {}).n || 0) + 1 }; Store.save(); if (right) Brain.right(); Streak.active();
+      Store.s.bq = { day: dayKey(), right: !!right, n: ((Store.s.bq || {}).n || 0) + 1 }; Store.save(); if (right) Brain.right(); Streak.active(); if (typeof Issue === "object") Issue.check();
       const r = $(".bq-r", host); r.hidden = false; r.innerHTML = `<b>${right ? "Correct! +1 curiosity point." : "Good try!"}</b> ${T(st.reveal || "")} <a href="#" class="link" data-open="${n.id}">Read the whole story →</a>`; }); }
 };
 const Daily3 = {
@@ -733,7 +733,7 @@ document.addEventListener("click", (ev) => {
   const lp = ev.target.closest("[data-langpick]"); if (lp) { ev.preventDefault(); Haptic.go("tap"); I18N.sheet(); return; }
   const lg = ev.target.closest("[data-golang]"); if (lg) { ev.preventDefault(); I18N.go(lg.dataset.golang); return; }
   const cv = ev.target.closest("[data-cover]"); if (cv && Zoom.ok()) { ev.preventDefault(); Zoom.open(cv); return; }
-  const a = ev.target.closest("[data-open]"); if (a) { ev.preventDefault(); Sound.play("open"); const jump = a.closest(".art"); open(a.dataset.open); if (jump) setTimeout(() => Mission.tick("link"), 500); return; }
+  const a = ev.target.closest("[data-open]"); if (a) { ev.preventDefault(); Sound.play("open"); if (a.closest("#feed") && typeof Issue === "object") Issue.explored(); const jump = a.closest(".art"); open(a.dataset.open); if (jump) setTimeout(() => Mission.tick("link"), 500); return; }
   const g = ev.target.closest("[data-push]"); if (g) { ev.preventDefault(); const [s, arg] = g.dataset.push.split(":"); push(s === "subject" ? { s, w: arg, title: WORLDS[arg].name } : { s, arg, title: TITLES[s] }); return; }
   if (ev.target.closest("[data-push], .opt, .btn, .back, .nav-btn")) Sound.play("tap");
   const a2 = ev.target.closest("[data-a2hs]"); if (a2) { ev.preventDefault(); A2HS.go(); return; }
@@ -904,23 +904,100 @@ const Daily = {
   full(dt) { return this.day(dt, { weekday: "long", day: "numeric", month: "long", year: "numeric" }); },
   /* the tall cover card: kicker, big question, one line; tapping zooms into the story */
   cover(n, kicker) { return `<a href="#" class="kcover" data-open="${n.id}" data-cover>${ph(n.id, 1080)}<span class="kcover-scrim"></span>
-    <span class="kcover-top"><small class="kc-line"><span>${kicker}</span><span class="no-tr">${this.noLabel(n.dt)}</span></small><b>${T(n.q)}</b></span><span class="kcover-foot">${n.nh ? `<em>${T(n.nh)}</em>` : T(n.hook)}</span></a>`; },
+    <span class="kcover-top"><small class="kc-line"><span>${kicker}</span><span class="no-tr">${this.day(n.dt, { day: "numeric", month: "short" })} · ${this.noLabel(n.dt)}</span></small><b>${T(n.q)}</b></span><span class="kcover-foot">${n.nh ? `<em>${T(n.nh)}</em>` : T(n.hook)}</span></a>`; },
   card() { const n = this.all()[0]; if (!n) return "";
-    return `<section class="cover-wrap">${this.cover(n, `<span class="no-tr">${this.full(n.dt)}</span>`)}</section>`; }
+    return `<section class="cover-wrap">${this.cover(n, n.dt === dayKeyISO() ? tr("Today in the news") : `${tr("In the news")} · ${this.rel(n.dt)}`)}</section>`; }
 };
 function dayKeyISO(d = new Date()) { const z = (x) => String(x).padStart(2, "0"); return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}`; }
 SCREENS.daily = (el) => {
   const xs = Daily.all(), [top, ...rest] = xs, read = (n) => !!Store.s.visited[n.id], today = dayKeyISO();
   const months = []; for (const n of rest) { const m = n.dt.slice(0, 7), last = months[months.length - 1]; if (last && last.m === m) last.xs.push(n); else months.push({ m, xs: [n] }); }
-  const row = (n) => `<a href="#" class="ed-row${read(n) ? " is-read" : ""}" data-open="${n.id}"><span class="ed-d no-tr">${read(n) ? "" : `<i class="dot" aria-label="Not read yet"></i>`}<b>${Daily.day(n.dt, { weekday: "short" })}<br>${Daily.day(n.dt, { day: "numeric", month: "short" })}</b><small>${Daily.noLabel(n.dt)}</small></span><span class="ed-t"><b>${T(n.q)}</b>${n.nh ? `<small>${T(n.nh)}</small>` : ""}</span>${ph(n.id, 160)}</a>`;
+  /* a native inset list; each row leads with its date, as the iOS Calendar list does: day number big, weekday small */
+  const row = (n) => `<a href="#" class="row d-row${read(n) ? " is-read" : ""}" data-open="${n.id}" aria-label="${esc(Daily.day(n.dt, { weekday: "long", day: "numeric", month: "long" }))}: ${esc(T(n.q))}">
+    <span class="dl no-tr${Daily.ago(n.dt) < 2 ? " recent" : ""}"><b>${+n.dt.slice(8, 10)}</b><small>${Daily.day(n.dt, { weekday: "short" }).replace(".", "")}</small></span>
+    <span class="row-t"><small class="d-date no-tr">${read(n) ? "" : `<i class="dot" aria-label="Not read yet"></i>`}${Daily.ago(n.dt) === 1 ? `${tr("Yesterday")} · ` : ""}${Daily.noLabel(n.dt)}</small><b>${T(n.q)}</b>${n.nh ? `<small class="d-nh">${T(n.nh)}</small>` : ""}</span>${ph(n.id, 160)}</a>`;
   el.innerHTML = `${largeTitle("In the News", tr("One big story, every day").toUpperCase(), accs())}
-    <header class="masthead"><span class="no-tr">${Daily.full(today)}</span><span class="no-tr">${Daily.noLabel(today)}</span></header>
-    ${top ? `<section class="cover-wrap">${Daily.cover(top, top.dt === today ? `${tr("Today’s edition")}${read(top) ? " · ✓" : ""}` : `<span class="no-tr">${Daily.full(top.dt)}</span>`)}</section>` : `<div class="card empty-card">${ICON.news}<b>Today's edition is on its way</b><p>Check back tomorrow morning.</p></div>`}
+    <div class="np-bar no-tr"><span>${Daily.full(today)}</span><span>${Daily.noLabel(today)}</span></div>
+    ${top ? `<section class="cover-wrap">${Daily.cover(top, top.dt === today ? tr("Today’s edition") : Daily.rel(top.dt))}</section>` : `<div class="card empty-card">${ICON.news}<b>Today's story is on its way</b><p>Check back tomorrow morning.</p></div>`}
     ${Mail.card()}
-    ${rest.length ? `<h2 class="ed-h">Past editions</h2>` : ""}
-    ${months.map(({ m, xs }) => `<h3 class="ed-m no-tr">${Daily.day(m + "-15", { month: "long", year: "numeric" })}</h3><div class="ed-list">${xs.map(row).join("")}</div>`).join("")}
-    <p class="d-foot">A new edition every morning: the why behind something in the news, checked against at least two sources.</p>`;
+    ${months.map(({ m, xs }) => `<section class="d-sec"><div class="h2row"><h2 class="h2 no-tr">${Daily.day(m + "-15", { month: "long", year: "numeric" })}</h2><span class="sub">${xs.length} ${xs.length === 1 ? "edition" : "editions"}</span></div><div class="list inset d-list">${xs.map(row).join("")}</div></section>`).join("")}
+    <p class="d-foot">A new story every morning: the why behind something in the news, checked against at least two sources.</p>`;
   Mail.bind(el);
+};
+/* ---------------- TODAY'S ISSUE: Home is a daily magazine issue made for each reader ----------------
+   Reading through the issue is the day's goal: finishing it closes the ring, keeps the streak and earns points.
+   Pages, in order: cover story, today's paper (the In the News story), behind the headlines (library background
+   to recent news), the Big Question, a subject of the day, and a surprising fact. Short issues on days 1-2.
+   After the issue, Keep exploring is endless; every 5 stories opened there earn a bonus point. */
+const Issue = {
+  today() { return dayKey(); },
+  readToday(id) { const v = Store.s.visited[id]; return !!(v && dayKey(new Date(v.last)) === dayKey()); },
+  /* the page list is fixed for the day once built, so progress never jumps around */
+  pages(age) {
+    const k = dayKey(), saved = Store.s.iss;
+    if (saved && saved.day === k && saved.pages && saved.pages.every(p => p.k === "bigq" || (p.ids || [p.id]).every(id => NODE[id]))) return saved.pages;
+    const seed = seedOf() * 13 + (US() ? 5 : 0), used = new Set(), out = [];
+    const photo = (n) => Photos.get(n.id) || PHOTO_TITLES[n.id];
+    const fresh = (n) => !n.dt && !used.has(n.id) && !Store.s.visited[n.id];
+    const favs = {}; Object.keys(Store.s.visited).forEach(id => { if (NODE[id]) favs[NODE[id].w] = (favs[NODE[id].w] || 0) + 1; });
+    const fav = Object.keys(favs).sort((a, b) => favs[b] - favs[a])[0];
+    const pool = ownFirst(shuffle(NODES.filter(n => n.hook), seed), n => n.id);
+    const take = (f) => { const n = pool.find(x => fresh(x) && f(x)) || pool.find(x => !used.has(x.id) && !x.dt && f(x)); if (n) used.add(n.id); return n; };
+    const cover = take(n => photo(n) && (!fav || n.w === fav || seed % 3 === 0)) || take(photo);
+    if (cover) out.push({ k: "cover", id: cover.id });
+    const news = Daily.all()[0];
+    if (news && Daily.ago(news.dt) <= 1) { out.push({ k: "paper", id: news.id }); used.add(news.id); }
+    if (age >= 3 && news) { const rel = (news.links || []).map(l => NODE[l.to]).concat((RELATED[news.id] || []).map(r => NODE[r[0]])).find(n => n && fresh(n) && n.hook && photo(n));
+      if (rel) { used.add(rel.id); out.push({ k: "behind", id: rel.id, about: news.id }); } }
+    out.push({ k: "bigq" });
+    if (age >= 3) { const order = WORLD_ORDER.filter(w => w !== (cover && cover.w)), w = order[seed % order.length], ids = [];
+      for (let j = 0; j < 3; j++) { const n = take(x => x.w === w); if (n) ids.push(n.id); }
+      if (ids.length) out.push({ k: "subject", w, ids }); }
+    const dyk = take(n => n.wow); if (dyk) out.push({ k: "dyk", id: dyk.id });
+    Store.s.iss = { day: k, pages: out }; Store.save();
+    return out;
+  },
+  done(p) { if (p.k === "bigq") return (Store.s.bq || {}).day === dayKey(); return (p.ids || [p.id]).some(id => this.readToday(id)); },
+  progress(age) { const ps = this.pages(age); return { ps, n: ps.filter(p => this.done(p)).length, of: ps.length }; },
+  points() { const k = dayKey(); let n = Object.values(Store.s.visited).filter(v => v && dayKey(new Date(v.last)) === k).length;
+    if ((Store.s.bq || {}).day === k && Store.s.bq.right) n++; return n + (((Store.s.fx || {}).day === k && Store.s.fx.bonus) || 0); },
+  read(id) { const s = Store.s.iss; if (!s || s.day !== dayKey()) return; if (s.pages.some(p => (p.ids || [p.id]).includes(id))) this.check(); },
+  check() { const s = Store.s.iss; if (!s || s.day !== dayKey() || s.done) return; const n = s.pages.filter(p => this.done(p)).length;
+    if (n >= s.pages.length) { s.done = 1; Store.s.issN = (Store.s.issN || 0) + 1; Store.save(); const sv = Streak.view();
+      setTimeout(() => { Sound.play("level"); popCard("Today's issue", "Issue complete", `${sv.n > 1 ? `${sv.n}-day streak kept. ` : ""}You earned ${this.points()} curiosity points today. Keep exploring for bonus points.`, "Keep exploring", "check"); }, 900); } },
+  explored() { const k = dayKey(), f = Store.s.fx && Store.s.fx.day === k ? Store.s.fx : (Store.s.fx = { day: k, n: 0, bonus: 0 }); f.n++;
+    if (f.n % 5 === 0) { f.bonus++; Store.s.pts = (Store.s.pts || 0) + 1; Sound.play("right"); setTimeout(() => toast(`+1 bonus point for exploring (${f.n} stories today)`), 700); }
+    Store.save(); },
+  /* the header: today's progress through the issue, the streak and the level, always visible */
+  bar(age) { const { ps, n, of } = this.progress(age), sv = Streak.view(), L = Brain.level();
+    return `<a href="#" class="issue-bar" data-push="brain" aria-label="Today's issue: ${n} of ${of} read. ${sv.n}-day streak. Level ${L.n}, ${esc(L.name)}.">
+      <span class="ib-l"><small>${n >= of ? `${ICON.check} Issue complete` : `Today's issue · ${n} of ${of}`}</small><span class="ib-seg">${ps.map(p => `<i${this.done(p) ? ' class="on"' : ""}></i>`).join("")}</span></span>
+      <span class="ib-chip${sv.done ? " lit" : ""}">${ICON.flame}<b>${sv.n}</b></span><span class="ib-lvl">${ring(L.pct, `<b>${L.n}</b>`, 34, 4)}</span></a>`; },
+  pageNo(i, of) { return `<small class="ip-no">${i + 1} / ${of}</small>`; },
+  /* one page of the issue; each has a small label saying what it is */
+  page(p, i, of) {
+    const tick = this.done(p) ? `<span class="ip-tick" aria-label="Read">${ICON.check}</span>` : "";
+    const head = (label) => `<header class="ip-h"><small>${label}</small>${tick}${this.pageNo(i, of)}</header>`;
+    const subjOf = (n) => T(WORLDS[n.w].name);
+    if (p.k === "cover") { const n = NODE[p.id];
+      return `<section class="ip">${head("Cover story")}<a href="#" class="story" data-open="${n.id}">${ph(n.id, 1080)}<span class="story-scrim"></span><span class="story-t"><small>${subjOf(n)}</small><b>${T(n.q)}</b><span>${T(n.hook)}</span></span></a></section>`; }
+    if (p.k === "paper") { const n = NODE[p.id];
+      return `<section class="ip">${head("Today’s paper")}<a href="#" class="paper-row" data-open="${n.id}">${ph(n.id, 160)}<span class="pr-t"><small class="no-tr">${Daily.day(n.dt, { weekday: "short", day: "numeric", month: "short" })} · ${Daily.noLabel(n.dt)}</small><b>${T(n.q)}</b>${n.nh ? `<span>${T(n.nh)}</span>` : ""}</span>${ICON.chev}</a><a href="#" class="ip-more" data-tab="daily">All of In the News ›</a></section>`; }
+    if (p.k === "behind") { const n = NODE[p.id], a = NODE[p.about];
+      return `<section class="ip">${head("Behind the headlines")}<a href="#" class="card behind" data-open="${n.id}">${ph(n.id, 500)}<span class="bh-t"><small>Because of: ${T(a.short || a.q)}</small><b>${T(n.q)}</b><span>${T(n.hook)}</span></span></a></section>`; }
+    if (p.k === "bigq") return `<section class="ip">${head("The Big Question")}${BigQ.card()}</section>`;
+    if (p.k === "subject") { const W = WORLDS[p.w];
+      return `<section class="ip">${head(`From ${T(W.name)}`)}<div class="pair three">${p.ids.map(id => `<a href="#" class="pair-c" data-open="${id}">${ph(id, 330, NODE[id].short)}<span><b>${T(NODE[id].q)}</b></span></a>`).join("")}</div><a href="#" class="ip-more" data-push-world="${p.w}">More from ${T(W.name)} ›</a></section>`; }
+    if (p.k === "dyk") { const n = NODE[p.id];
+      return `<section class="ip">${head("Surprising but true")}<a href="#" class="card dyk" data-open="${n.id}"><p>${T(n.wow)}</p><span class="dyk-foot">${ph(n.id, 120)}<span><b>${T(n.short)}</b><small>${subjOf(n)}</small></span></span></a></section>`; }
+    return "";
+  },
+  /* shown at the end of the issue once it is finished (and at the top when coming back the same day) */
+  doneCard(age) { const sv = Streak.view(), L = Brain.level(), din = Dinner.pick();
+    return `<section class="card issue-done"><span class="id-badge">${ICON.check}</span><b>Today’s issue, done</b>
+      <p>${sv.n > 1 ? `${sv.n}-day streak · ` : ""}+${this.points()} points today · ${L.next ? `${L.need} to ${T(L.next)}` : T(L.name)}</p>
+      ${din ? `<div class="id-din"><small>${ICON.spark} Tonight’s dinner question</small><b>${T(NODE[din].q)}</b><button class="btn tint" data-dinner="${din}">Send to family</button></div>` : ""}
+      <small class="id-next">New issue tomorrow morning. Keep exploring for bonus points.</small></section>`; }
 };
 SCREENS.today = (el, cur) => {
   const d = new Date(), seed = seedOf(d) + (US() ? 1 : 0) + (cur.rf || 0) * 104729;
@@ -935,6 +1012,27 @@ SCREENS.today = (el, cur) => {
   const hole = rabbitHole(seed + 21);
   const date = d.toLocaleDateString(LOC(), { weekday: "long", day: "numeric", month: "long" }).toUpperCase();
   const sv = Streak.view(), L = Brain.level();
+  if (age >= 1) {
+    const { ps, n: nDone, of } = Issue.progress(age), complete = nDone >= of, hr = d.getHours();
+    const st = Streak.get(), gap = st.last ? dayNum(dayKey()) - dayNum(st.last) : 0;
+    const missed = gap >= 2 ? Daily.all().filter(x => Daily.ago(x.dt) >= 1 && Daily.ago(x.dt) < gap).length : 0;
+    const atRisk = !sv.done && sv.n >= 2 && hr >= 18 && !complete;
+    const quick = atRisk ? ps.find(p => !Issue.done(p) && p.id) : null;
+    el.innerHTML = `${largeTitle("Today", date, accs())}
+      ${Issue.bar(age)}
+      ${atRisk ? `<a href="#" class="card nudge" data-open="${quick ? quick.id : ps[0].id}">${ICON.flame}<span><b>Keep your ${sv.n}-day streak</b><small>Read one story before midnight. This one takes about 2 minutes.</small></span>${ICON.chev}</a>` : ""}
+      ${missed ? `<a href="#" class="card catchup" data-tab="daily">${ICON.news}<span><b>Welcome back</b><small>You missed ${missed} ${missed === 1 ? "day" : "days"} of In the News. Catch up in a minute each.</small></span>${ICON.chev}</a>` : ""}
+      ${complete ? Issue.doneCard(age) : ""}
+      ${complete ? "" : ps.map((p, i) => Issue.page(p, i, of)).join("")}
+      ${complete ? `<details class="issue-again"><summary>Today’s issue (${of} pages)</summary>${ps.map((p, i) => Issue.page(p, i, of)).join("")}</details>` : ""}
+      ${age >= 2 ? A2HS.card() : ""}
+      ${age <= 4 ? Mission.card() : ""}
+      ${cont.length ? `<section class="shelf"><h2 class="h2">Continue reading</h2><div class="hscroll">${cont.map(id => tile(id, "s")).join("")}</div></section>` : ""}
+      <header class="ke-h"><h2 class="h2">Keep exploring</h2><p class="sub">Endless stories from all over Kyun. Every 5 you open earn a bonus point.</p></header>
+      <div id="feed"></div><div id="feed-more" class="feed-more" aria-hidden="true"><span></span><span></span><span></span></div>`;
+    $$("[data-tab]", el).forEach(x => x.addEventListener("click", (ev) => { ev.preventDefault(); switchTab(x.dataset.tab); }));
+    $$("[data-push-world]", el).forEach(x => x.addEventListener("click", (ev) => { ev.preventDefault(); push({ s: "subject", w: x.dataset.pushWorld }); }));
+  } else {
   el.innerHTML = `${largeTitle("Today", date, accs())}
     ${Daily.card()}
     <section class="sum-wrap"><a href="#" class="summary" data-push="brain">${ring(L.pct, `<b>${L.n}</b><small>LEVEL</small>`, 72, 8)}
@@ -952,6 +1050,7 @@ SCREENS.today = (el, cur) => {
     ${feedCard("dyk", 0)}
     ${cont.length ? `<section class="shelf"><h2 class="h2">Continue reading</h2><div class="hscroll">${cont.map(id => tile(id, "s")).join("")}</div></section>` : ""}
     <div id="feed"></div><div id="feed-more" class="feed-more" aria-hidden="true"><span></span><span></span><span></span></div>`;
+  }
   if (age >= 1) BigQ.wire(el);
   const nc = $("#next-ch", el); if (nc && nextQ) { guess(nc, { prompt: plain(nextQ.q), options: nextQ.o.map((t, i) => ({ t: plain(t), ok: i === nextQ.ok })), reveal: plain(nextQ.why) });
     const e = $(".eyebrow", nc); if (e) e.innerHTML = `${ICON.quiz} Next challenge`; const tip = $(".guess-tip", nc); if (tip) tip.textContent = "Another one from this week's news.";
@@ -973,11 +1072,19 @@ SCREENS.today = (el, cur) => {
 let cleanupFeed = null;
 
 /* ---------------- EXPLORE ---------------- */
+/* Explore groups the subjects under three headers so the grid reads as a library, not a wall of tiles */
+const EX_GROUPS = () => { const hi = typeof LANG === "object" && LANG.code === "hi";
+  const G = [[hi ? "प्रकृति और अंतरिक्ष" : "Nature & Space", ["lost", "earth", "space", "sky", "ocean", "wild", "body"]],
+             [hi ? "विज्ञान और तकनीक" : "Science & How Things Work", ["how", "tech", "numbers"]],
+             [hi ? "लोग और संस्कृति" : "People & Culture", ["people", "history", "places", "words", "art", "pop", "food"]]];
+  const seen = new Set(G.flatMap(g => g[1])), rest = WORLD_ORDER.filter(w => !seen.has(w));
+  if (rest.length) G[2][1].push(...rest);
+  return G.map(([h, ws]) => [h, ws.filter(w => WORLDS[w])]).filter(g => g[1].length); };
 SCREENS.explore = (el) => {
   Coach.show("explore", 700);
   el.innerHTML = `${largeTitle("Explore", "", accs())}
     <button class="searchfield fake" id="ex-s">${ICON.search}<span>Dinosaurs, planets, cricket…</span></button>
-    <section><h2 class="h2">Subjects</h2><div class="grid2">${WORLD_ORDER.map(w => { const W = WORLDS[w]; return `<a href="#" class="subj" data-push="subject:${w}">${ph(W.start, 480)}<span class="subj-scrim"></span><span class="subj-t"><b>${T(W.name)}</b><small>${byWorld(w).length} stories</small></span></a>`; }).join("")}</div></section>
+    ${EX_GROUPS().map(([h, ws]) => `<section class="ex-g"><h2 class="h2">${h}</h2><div class="grid2">${ws.map(w => { const W = WORLDS[w]; return `<a href="#" class="subj" data-push="subject:${w}">${ph(W.start, 480)}<span class="subj-scrim"></span><span class="subj-t"><b>${T(W.name)}</b><small>${byWorld(w).length} stories</small></span></a>`; }).join("")}</div></section>`).join("")}
     <section><h2 class="h2">Ways to explore</h2><div class="list inset">
       <a href="#" class="row icon-row" data-push="timeline"><span class="ri" style="--c:#ff9f0a">${ICON.time}</span><span class="row-t"><b>Through Time</b><small>From Earth's birth to Chandrayaan-3</small></span>${ICON.chev}</a>
       <a href="#" class="row icon-row" data-push="places"><span class="ri" style="--c:#30b0c7">${ICON.globe}</span><span class="row-t"><b>Around the World</b><small>${PLACES.length} places with a story</small></span>${ICON.chev}</a>
@@ -1084,7 +1191,7 @@ SCREENS.article = (el, cur) => {
       <p class="art-kicker" style="--c:${W.color}">${T(W.name)}</p>
       <h1>${T(n.q)}</h1>
       <p class="art-hook">${T(n.hook)}</p>
-      ${fresh ? `<aside class="newsbox"><small><span class="nb-tag">${ICON.news}<span>In the News</span></span><span class="no-tr nb-day">${Daily.day(NW[0].d, { day: "numeric", month: "short", year: "numeric" })} · ${Daily.noLabel(NW[0].d)}</span></small><b>${T(NW[0].h)}</b>${NW[0].t ? `<p class="nb-t">${richText(NW[0].t)}</p>${plain(NW[0].t).length > 220 ? `<button class="nb-more" data-nb-more>${T("Read more")}</button>` : ""}` : ""}</aside>` : ""}
+      ${fresh ? `<aside class="newsbox"><small><span class="nb-tag">${ICON.news}<span>In the News</span></span><span class="no-tr nb-day">${Daily.day(NW[0].d, { weekday: "short", day: "numeric", month: "short", year: "numeric" })} · ${Daily.noLabel(NW[0].d)}</span></small><b>${T(NW[0].h)}</b>${NW[0].t ? `<p class="nb-t">${richText(NW[0].t)}</p>${plain(NW[0].t).length > 220 ? `<button class="nb-more" data-nb-more>${T("Read more")}</button>` : ""}` : ""}</aside>` : ""}
       <div class="art-actions">
         <button class="act wow-btn" id="a-wow" aria-pressed="${Wow.has(n.id)}">${ICON.spark}<span>${Wow.has(n.id) ? "Mind-blowing" : "Mind-blowing?"}</span></button>
         <button class="act" id="a-save" aria-pressed="${Store.isSaved(n.id)}">${ICON.bookmark}<span>${Store.isSaved(n.id) ? "Saved" : "Save"}</span></button>
@@ -1100,6 +1207,7 @@ SCREENS.article = (el, cur) => {
       <aside class="wow" style="--c:${W.color}"><small class="eyebrow">${ICON.spark} Surprising but true</small><p>${T(n.wow)}</p>${n.certNote ? `<small class="wow-note">${T(n.certNote)}</small>` : ""}<button class="btn plain share-fact" data-sharecard="${n.id}">${ICON.chat} Send this fact</button></aside>
       ${(n.quiz || n.st.t === "predict") ? `${firstTime ? `<p class="hint">${ICON.quiz} <span><b>Guess first!</b> Wrong guesses help you remember. Right ones earn a curiosity point.</span></p>` : ""}<section class="card guess" id="guess"></section>` : ""}
       <section class="card send-card"><div><b>Who would love this?</b><p>Send the question to a friend or family and see if they know why.</p></div><button class="btn wa" data-wa="${n.id}">${ICON.chat} Send on WhatsApp</button><button class="link send-more" data-sharecard="${n.id}">More ways to share</button></section>
+      ${n.dt ? (() => { const deep = n.links.map(l => NODE[l.to]).filter(x => x && !x.dt).slice(0, 3); return deep.length ? `<section class="godeeper"><h2>Go deeper</h2><p class="sub">The background to this story, from the Kyun library.</p><div class="list inset">${deep.map(x => `<a href="#" class="row" data-open="${x.id}">${ph(x.id, 160)}<span class="row-t"><small class="row-k">${T(WORLDS[x.w].name)}</small><b>${T(x.q)}</b></span>${ICON.chev}</a>`).join("")}</div></section>` : ""; })() : ""}
       <section class="whatnext"><h2>What's next?</h2>${firstTime ? `<p class="hint">${ICON.spark} <span>Pick your next question. Every story leads to another!</span></p>` : ""}
         <div class="wn-list">${nextUp.map(id => `<a href="#" class="wn" data-open="${id}" style="--c:${WORLDS[NODE[id].w].color}">${ph(id, 250)}<span><small>${T(WORLDS[NODE[id].w].name)}</small><b>${T(NODE[id].q)}</b></span>${ICON.chev}</a>`).join("")}</div>
         <a href="#" class="btn plain wide wn-surprise" data-open="${surprise}">${ICON.spark} Surprise me</a></section>
