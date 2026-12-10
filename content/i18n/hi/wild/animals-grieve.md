@@ -16,18 +16,18 @@ facts:
 - "इस सवाल पर एक मशहूर किताब: How Animals Grieve, बारबरा जे. किंग (2013)"
 - "कितना पक्का: बर्ताव अच्छी तरह दर्ज है; जानवर क्या महसूस करते हैं, इस पर अभी बहस है"
 links:
-- to: wild-elephant-memory
+- to: elephants-talk
   type: deeper
-  why: क्या हाथी सच में दशकों तक चेहरे याद रखते हैं?
+  why: हाथी दूर-दूर तक आपस में बात कैसे करते हैं?
 - to: emotions
   type: evidence
   why: तुम्हारी अपनी भावनाएँ कहाँ से आती हैं?
 - to: empathy
   type: deeper
   why: हम किसी और का दुख-सुख कैसे महसूस कर लेते हैं?
-- to: wild-chimp-tools
+- to: elephants-india
   type: home
-  why: चिंपैंज़ी और क्या-क्या समझ लेते हैं?
+  why: भारत में हाथी और इंसान ज़मीन कैसे बाँटते हैं?
 - to: dolphins-click
   type: surprise
   why: क्या डॉल्फ़िन एक-दूसरे को नाम से बुलाती हैं?
@@ -96,7 +96,7 @@ myth:
 
 आज इस क्षेत्र का एक नाम भी है: कंपैरेटिव थैनेटोलॉजी, यानी यह अध्ययन कि अलग-अलग [प्रजातियाँ](?species) मौत पर कैसे बर्ताव करती हैं।
 
-{{story:wild-elephant-memory}}
+{{story:elephants-talk}}
 
 ## भारत की कहानी
 

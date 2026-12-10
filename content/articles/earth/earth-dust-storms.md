@@ -56,9 +56,9 @@ myth:
 
 ## The short answer
 
-Strong winds over the [Sahara](sahara) lift dust high into the air, sometimes several kilometres up. High-level winds that blow from east to west then carry it across the Atlantic Ocean, about 5,000 kilometres, in roughly a week. Some of it rains down on South America.
+Strong winds over the [Sahara](sahara) lift dust high into the air, sometimes several kilometres up. High-level winds that blow from east to west then carry it across the Atlantic Ocean, more than 2,500 kilometres of open water, in roughly a week. Some of it rains down on South America.
 
-In 2015, NASA scientists used a satellite called CALIPSO, which fires laser pulses through the atmosphere, to measure the dust. They found that, on average, about 182 million tonnes leave Africa each year. That's heavier than thousands of loaded cargo ships. About 28 million tonnes fall over the Amazon basin.
+In 2015, NASA scientists used a satellite called CALIPSO, which fires laser pulses through the atmosphere, to measure the dust. They found that, on average, about 182 million tonnes leave Africa each year. NASA worked out that this is as heavy as about 689,000 big lorries. About 28 million tonnes fall over the Amazon basin.
 
 The dust carries phosphorus, a nutrient that plants need to build leaves and roots. The Amazon's soil is poor in it, and rain keeps washing it out. Dust from Africa helps top it back up.
 

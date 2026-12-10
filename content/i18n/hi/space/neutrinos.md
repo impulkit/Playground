@@ -42,7 +42,7 @@ sources:
 - Physics Today, 'Francis Halzen to receive 2026 Nobel Prize in Physics for cosmic neutrino detection', 6 October 2026.
 - Astronomy, 'Francis Halzen wins the 2026 Nobel Prize in physics', 6 October 2026.
 - Deccan Herald, 'Francis Halzen wins 2026 Nobel physics prize for neutrino discovery', 6 October 2026.
-- Associated Press (via OPB), 'Francis Halzen wins Nobel Prize in physics for work on high-energy neutrinos from space', 6 October 2026.
+- Associated Press (via Anchorage Daily News), 'Scientist who hunts mysterious ghost particles in the Antarctic ice wins Nobel Prize for physics', 6 October 2026.
 news:
   date: 2026-10-06
   headline: फ़िज़िक्स का नोबेल फ़्रांसिस हाल्ज़ेन को, दक्षिणी ध्रुव पर आइसक्यूब डिटेक्टर से अंतरिक्ष के तेज़ ऊर्जा वाले न्यूट्रिनो पकड़ने के लिए
@@ -52,7 +52,7 @@ news:
   - Physics Today, 6 October 2026
   - Astronomy, 6 October 2026
   - Deccan Herald, 6 October 2026
-  - Associated Press (via OPB), 6 October 2026
+  - Associated Press (via Anchorage Daily News), 6 October 2026
 quiz:
   t: predict
   prompt: आइसक्यूब के सेंसर दक्षिणी ध्रुव पर बर्फ़ में बहुत गहरे लगे हैं। वैज्ञानिक किन न्यूट्रिनो पर सबसे ज़्यादा भरोसा करते हैं?
@@ -99,7 +99,7 @@ myth:
 
 1960 के दशक में रेमंड डेविस ने साउथ डकोटा की एक सोने की खदान में गहरे एक बड़ी टंकी रखी और [सूरज](sun-what) के केंद्र से आए न्यूट्रिनो पकड़े, जो वहाँ [फ़्यूज़न](?fusion) से बनते हैं। 1987 में जापान और अमेरिका के डिटेक्टरों ने फटते हुए एक तारे, यानी [सुपरनोवा](supernova), से आए करीब दो दर्जन न्यूट्रिनो पकड़े।
 
-1988 में वैज्ञानिक फ़्रांसिस हाल्ज़ेन ने सुझाया कि दक्षिणी ध्रुव की मोटी, साफ़ बर्फ़ को ही कुदरती डिटेक्टर बना लिया जाए। पहले एक छोटा परीक्षण वाला डिटेक्टर बना। ख़ुद आइसक्यूब 2005 से 2010 के बीच बना।
+1988 में वैज्ञानिक फ़्रांसिस हाल्ज़ेन ने सुझाया कि दक्षिणी ध्रुव की मोटी, साफ़ बर्फ़ को ही कुदरती डिटेक्टर बना लिया जाए। पहले एक छोटा परीक्षण वाला डिटेक्टर बना। आइसक्यूब के सेंसर वाले तार 2005 से 2010 के बीच बर्फ़ में उतारे गए।
 
 ## आइसक्यूब ने क्या खोजा
 

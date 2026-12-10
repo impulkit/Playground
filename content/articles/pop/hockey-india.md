@@ -29,9 +29,6 @@ links:
 - to: national-symbols
   type: surprise
   why: Does India have an official national game?
-- to: plastic-made
-  type: surprise
-  why: How is plastic grass made?
 - to: wrestling-india
   type: deeper
   why: Which other sport has won India many Olympic medals?

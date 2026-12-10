@@ -18,7 +18,7 @@ links:
   why: How do gemstones grow inside the Earth?
 - to: earth-crystal-cave
   type: surprise
-  why: Where can you walk among crystals longer than a bus?
+  why: Where can you walk among crystals as long as a bus?
 - to: deccan
   type: home
   why: Did India's giant volcanoes help end the dinosaurs?
@@ -36,8 +36,7 @@ links:
   why: Where does the water under our feet come from?
 sources:
 - Encyclopaedia Britannica, Geode.
-- Iowa Geological Survey, Iowa's state rock, the geode.
-- Smithsonian Institution, National Museum of Natural History, Quartz and amethyst.
+- Iowa Geological Survey, Iowa geodes.
 interactive:
   t: predict
   prompt: How do the crystals get inside a closed, hollow rock?
@@ -77,10 +76,10 @@ Quarry workers around Pune and Nashik regularly break open cavities lined with q
 
 ## A geode you can walk into
 
-In 1999, mineral collectors exploring an old silver mine near Pulpí in southern Spain broke into a hollow about 8 metres long and nearly 2 metres high. Its walls were covered in clear crystals of gypsum, some as long as an adult is tall. It is the biggest geode known that people can visit. After years of work to make it safe, it opened to the public in 2019, and small groups now stand inside a giant crystal-lined egg.
+In 1999, mineral collectors exploring an old silver mine near Pulpí in southern Spain broke into a hollow about 8 metres long and nearly 2 metres high. Its walls were covered in clear crystals of gypsum, some as long as an adult is tall. Geologists describe it as the biggest geode in the world that people can visit. After years of work to make it safe, it opened to the public in 2019, and small groups now stand inside a giant crystal-lined egg.
 
 ## The state that chose a geode
 
 In the American state of Iowa, farmers ploughing fields and children wading in creeks near the town of Keokuk have been picking up geodes for generations. The area is one of the most famous geode-hunting grounds in the world. In 1967 Iowa made the geode its official state rock.
 
-Cutting a geode in half, usually with a special saw, is part of the thrill. Nobody can tell from outside whether it holds a few dull grains or a full cave of crystals. Even the giant geode in Spain is not the most extreme crystal space on Earth. In Mexico, miners once found [crystals longer than a school bus](earth-crystal-cave) in a cave as hot as an oven.
+Cutting a geode in half, usually with a special saw, is part of the thrill. Nobody can tell from outside whether it holds a few dull grains or a full cave of crystals. Even the giant geode in Spain is not the most extreme crystal space on Earth. In Mexico, miners once found [crystals about as long as a school bus](earth-crystal-cave) in a cave as hot as an oven.

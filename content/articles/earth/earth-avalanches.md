@@ -8,7 +8,7 @@ certainty: sure
 surprising_fact: When an avalanche stops, the tumbling snow can set almost as hard as concrete within seconds, so people buried in it usually can't dig themselves out.
 facts:
 - "Most dangerous slopes: about 30 to 45 degrees steep"
-- "Speed: big powder avalanches can pass 300 km/h"
+- "Speed: big powder avalanches can reach about 300 km/h"
 - "Usual trigger in accidents: the victims or someone in their group"
 - "Rescue window: most buried people found within about 15 minutes survive"
 - "India's forecasters: DRDO's Defence Geoinformatics Research Establishment"
@@ -71,7 +71,7 @@ When a skier or climber crosses the slope, their weight can collapse that weak l
 
 ## Wet cement or flying powder
 
-Some avalanches tumble slowly, like wet cement. Others turn into a cloud of powder snow and air that can rush down at more than 300 km/h, faster than many [bullet trains](bullet-trains). A wall of air pushed ahead of a big powder avalanche can snap trees before the snow even arrives.
+Some avalanches tumble slowly, like wet cement. Others turn into a cloud of powder snow and air that can rush down at up to about 300 km/h, as fast as a [bullet train](bullet-trains). A wall of air pushed ahead of a big powder avalanche can snap trees before the snow even arrives.
 
 When the snow stops, friction has warmed and pressed the grains together. Within seconds, loose snow sets nearly as hard as concrete. A buried person often can't move a hand.
 

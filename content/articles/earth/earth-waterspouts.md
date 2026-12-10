@@ -10,7 +10,7 @@ facts:
 - "What it is: a spinning column of air over water, joined to a cloud"
 - "Two kinds: fair-weather waterspouts and tornadic waterspouts"
 - "Life stages: five, from a dark spot on the water to decay"
-- "Typical life: a few minutes, rarely more than about 20 minutes"
+- "Typical life: usually about 5 to 15 minutes"
 - "Famous hotspot: the Florida Keys, USA"
 links:
 - to: tornadoes
@@ -35,8 +35,8 @@ links:
   type: surprise
   why: How do lighthouses warn ships at night?
 sources:
-- NOAA National Weather Service, Waterspouts.
-- Golden J. H. (1974) The life cycle of Florida Keys' waterspouts. Journal of Applied Meteorology 13.
+- NOAA National Weather Service Key West, Waterspouts.
+- Golden J. H. (1974) Life cycle of Florida Keys' waterspouts. NOAA Technical Memorandum ERL NSSL-70.
 - Encyclopaedia Britannica, Waterspout.
 interactive:
   t: predict
@@ -75,7 +75,7 @@ First, a dark spot appears on the water. Next, light and dark bands spiral aroun
 
 ## Where they appear
 
-Waterspouts can show up wherever warm water meets unsettled air. The Florida Keys, with shallow, warm water and frequent summer clouds, see more than almost anywhere else. They also form over the Mediterranean Sea, around Australia and Japan, off the coasts of India, and over large lakes.
+Waterspouts can show up wherever warm water meets unsettled air. The Florida Keys, with shallow, warm water and frequent summer clouds, see them very often: weather watchers at Key West count roughly 20 to 70 a year. They also form over the Mediterranean Sea, around Australia and Japan, off the coasts of India, and over large lakes.
 
 Over the [Great Lakes](great-lakes) of North America, they often appear in late summer and autumn. The water is still warm, and cold air suddenly blows across it from Canada. Several waterspouts can sometimes be seen at once on a single day.
 

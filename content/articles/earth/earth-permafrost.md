@@ -3,16 +3,16 @@ id: earth-permafrost
 title: What is permafrost, and why is it thawing?
 short: Permafrost
 subject: earth
-hook: In Siberia, a crack in the frozen ground has grown into a crater about a kilometre long, and locals call it a doorway to the underworld.
+hook: In Siberia, a crack in the frozen ground has grown into a crater nearly a kilometre across, and locals call it a doorway to the underworld.
 certainty: mixed
 certainty_note: Scientists agree permafrost is warming and thawing as the Arctic heats up. How fast it will thaw, and how much carbon it will release this century, are still uncertain, so estimates vary widely.
-surprising_fact: In 2018, scientists brought back to life tiny worms that had been frozen in Siberian permafrost for tens of thousands of years.
+surprising_fact: In 2018, scientists reported bringing back to life tiny worms that had been frozen in Siberian permafrost for tens of thousands of years.
 facts:
 - "Definition: ground that stays at or below 0 °C for at least two years in a row"
 - "Covers: roughly a quarter of the land in the Northern Hemisphere"
 - "Carbon stored: about twice as much as there is in the air today"
 - "Arctic warming: nearly four times faster than the world average (since 1979)"
-- "Biggest thaw crater: Batagaika, Siberia, about 1 km long"
+- "World's largest permafrost slump: Batagaika, Siberia, nearly 1 km across"
 links:
 - to: tundra
   type: home
@@ -36,9 +36,9 @@ links:
   type: home
   why: Who lives in the Arctic, and how?
 sources:
-- NASA Earth Observatory, Permafrost and climate change.
-- National Snow and Ice Data Center (NSIDC), All about frozen ground.
-- Rantanen M. et al. (2022) The Arctic has warmed nearly four times faster than the globe since 1979. Communications Earth and Environment 3.
+- NASA Science, Just 5 Questions: What lies beneath (permafrost carbon).
+- National Snow and Ice Data Center (NSIDC), Frozen ground and permafrost.
+- Rantanen M. et al. (2022) The Arctic has warmed nearly four times faster than the globe since 1979. Communications Earth and Environment 3, 168.
 interactive:
   t: predict
   prompt: Why are some trees in Alaska and Siberia leaning in all directions, as if they were drunk?
@@ -68,15 +68,15 @@ While it stays frozen, that carbon is locked away. When it thaws, [microbes](?mi
 
 ## The doorway to the underworld
 
-In north-east Siberia, the Batagaika crater began as a small gully, around the 1960s, after a forest was cleared. Without trees to shade it, the frozen ground started to melt. Year after year, the edges collapsed. Today the scar is about a kilometre long and tens of metres deep, and it is still growing.
+In north-east Siberia, the Batagaika crater began as a small gully, around the 1960s, after a forest was cleared. Without trees to shade it, the frozen ground started to melt. Year after year, the edges collapsed. Today the scar is nearly a kilometre across and about 50 metres deep, and it is still growing.
 
-Its crumbling walls are like the pages of a history book. They reveal layers of ancient soil and the bones of animals from the [Ice Age](ice-ages). Some of the frozen ground at the bottom may be hundreds of thousands of years old, among the oldest permafrost found anywhere.
+Its crumbling walls are like the pages of a history book. They reveal layers of ancient soil and the bones of animals from the [Ice Age](ice-ages). Some of the frozen ground at the bottom is at least 650,000 years old, the oldest permafrost found in Europe and Asia.
 
 {{story:mammoths}}
 
 ## Frozen time capsules
 
-Permafrost keeps things astonishingly well. Miners and scientists in Siberia have found [woolly mammoths](mammoths) with skin and hair, and even preserved cave lion cubs. In 2018, Russian scientists thawed out microscopic worms called nematodes that had been frozen for tens of thousands of years. Some of them started to move and eat.
+Permafrost keeps things astonishingly well. Miners and scientists in Siberia have found [woolly mammoths](mammoths) with skin and hair, and even preserved cave lion cubs. In 2018, Russian scientists thawed out microscopic worms called nematodes that they said had been frozen for tens of thousands of years. Some of them started to move and eat, though other experts want more tests to rule out modern worms sneaking into the samples.
 
 Researchers have also revived giant ancient viruses from Siberian permafrost. These infect only amoebas, single-celled creatures, not people. Still, scientists want to understand what else is sleeping in the ice.
 
@@ -84,4 +84,4 @@ Researchers have also revived giant ancient viruses from Siberian permafrost. Th
 
 The Arctic has warmed nearly four times faster than the world as a whole since 1979. As snow and sea ice shrink, darker land and water soak up more sunlight, which warms things more.
 
-The effects are already visible. Houses tilt, pipelines crack, and in some forests trees lean every which way as the ground sinks unevenly. In 2017, meltwater even trickled into the entrance tunnel of the Svalbard Global Seed Vault in Norway, built inside permafrost to keep the world's crop seeds safe. No seeds were harmed. But it was a sign that the "permanent" in permafrost is no longer a promise. Out on the [tundra](tundra) above it, plants and animals are already feeling the change.
+The effects are already visible. Houses tilt, pipelines crack, and in some forests trees lean every which way as the ground sinks unevenly. In late 2016, meltwater even trickled into the entrance tunnel of the Svalbard Global Seed Vault in Norway, built inside permafrost to keep the world's crop seeds safe. No seeds were harmed. But it was a sign that the "permanent" in permafrost is no longer a promise. Out on the [tundra](tundra) above it, plants and animals are already feeling the change.

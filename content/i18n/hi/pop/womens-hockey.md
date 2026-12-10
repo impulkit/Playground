@@ -36,8 +36,8 @@ links:
 sources:
 - Outlook India, 'India End 44-Year Wait, Beat China To Win Asian Games 2026 Women's Hockey Gold And Seal LA 2028 Spot', 2 October 2026.
 - Onmanorama, 'India women's hockey team beat China to win Asian Games gold, seal 2028 Olympic spot', 2 October 2026.
-- The Tribune, 'Indian women end 44-year wait for Asian Games hockey gold', 3 October 2026.
-- The Pioneer, 'Women break 44-year jinx, win Asiad hockey gold', 3 October 2026.
+- ThePrint (PTI), 'Lalremsiami's strike, Bichu Devi's wall of resistance power India to hockey gold, LA Olympics berth', 2 October 2026.
+- National Herald, 'India beat China 1-0 to reclaim Asiad women's hockey gold after 44 years', 2 October 2026.
 - Olympics.com, 'Indian women's hockey team upsets Australia, create Olympics history', 2 August 2021.
 - Olympic Council of Asia, results of the 1982 Asian Games, New Delhi.
 - International Hockey Federation (FIH), Rules of Hockey.
@@ -48,8 +48,8 @@ news:
   sources:
   - Outlook India, 2 October 2026
   - Onmanorama, 2 October 2026
-  - The Tribune, 3 October 2026
-  - The Pioneer, 3 October 2026
+  - ThePrint (PTI), 2 October 2026
+  - National Herald, 2 October 2026
 quiz:
   t: predict
   prompt: 1982 में दिल्ली के एशियाई खेलों में भारत की महिलाओं ने स्वर्ण तक पहुँचने के लिए पाँच मैच खेले। उन्होंने कितने गोल खाए?

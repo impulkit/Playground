@@ -29,9 +29,6 @@ links:
 - to: national-symbols
   type: surprise
   why: क्या भारत का कोई सरकारी राष्ट्रीय खेल है?
-- to: plastic-made
-  type: surprise
-  why: प्लास्टिक की घास कैसे बनती है?
 - to: wrestling-india
   type: deeper
   why: और कौन-सा खेल भारत को ढेरों ओलंपिक पदक दिला चुका है?

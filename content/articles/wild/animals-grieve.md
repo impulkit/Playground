@@ -16,18 +16,18 @@ facts:
 - "A famous book on the question: How Animals Grieve, by Barbara J. King (2013)"
 - "Certainty: the behaviour is well recorded; what animals feel is still debated"
 links:
-- to: wild-elephant-memory
+- to: elephants-talk
   type: deeper
-  why: Do elephants really remember faces for decades?
+  why: How do elephants talk to each other over long distances?
 - to: emotions
   type: evidence
   why: Where do your own feelings come from?
 - to: empathy
   type: deeper
   why: How do we feel what someone else is feeling?
-- to: wild-chimp-tools
+- to: elephants-india
   type: home
-  why: What else can chimpanzees work out?
+  why: How do people and wild elephants share land in India?
 - to: dolphins-click
   type: surprise
   why: Do dolphins call each other by name?
@@ -96,7 +96,7 @@ That began to change through long field studies. In the 1970s, Jane Goodall watc
 
 Today this field even has a name: comparative thanatology, the study of how different [species](?species) respond to death.
 
-{{story:wild-elephant-memory}}
+{{story:elephants-talk}}
 
 ## India's story
 

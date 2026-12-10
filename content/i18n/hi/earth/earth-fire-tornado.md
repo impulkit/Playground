@@ -9,7 +9,7 @@ surprising_fact: 2016 में प्रयोगशाला में आग 
 facts:
 - "आग का भँवर: लपटों और गर्म हवा का घूमता स्तंभ, आम तौर पर कुछ मीटर से दसियों मीटर ऊँचा"
 - "आग का बवंडर: कहीं बड़ा भँवर, जो आग से बने तूफ़ानी बादल तक ऊपर पहुँचता है"
-- "सबसे ताक़तवर नापा गया: कार फ़ायर, कैलिफ़ोर्निया, 26 जुलाई 2018, हवाएँ लगभग 230 किमी/घंटा"
+- "अब तक दर्ज सबसे ताक़तवर में से एक: कार फ़ायर, कैलिफ़ोर्निया, 26 जुलाई 2018, हवाएँ लगभग 230 किमी/घंटा"
 - "ब्लू व्हर्ल: मैरीलैंड यूनिवर्सिटी में खोजा गया, 2016"
 - "मुख्य सामग्री: तेज़ गर्मी, ऊपर उठती हवा और हवा का घुमाव"
 links:
@@ -35,9 +35,9 @@ links:
   type: deeper
   why: आँधी-तूफ़ान कैसे बनते हैं?
 sources:
-- NOAA and US National Weather Service, Carr Fire tornado report (2018).
+- US National Weather Service Sacramento, Carr Fire damage survey (2018).
 - Xiao H., Gollner M. J. and Oran E. S. (2016) From fire whirls to blue whirls and combustion with reduced pollution. PNAS 113.
-- Encyclopaedia Britannica, Fire whirl.
+- Library of Congress, Everyday Mysteries: Can a tornado be made out of fire?
 interactive:
   t: predict
   prompt: आग के भँवर को घुमाता क्या है?

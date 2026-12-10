@@ -9,7 +9,7 @@ surprising_fact: Satellite counts show Lake Maracaibo gets about 233 lightning f
 facts:
 - "Lightning capital: Lake Maracaibo, Venezuela"
 - "Flash rate: about 233 flashes per square kilometre per year (satellite data, 1998–2013)"
-- "Storm nights: up to about 260 a year"
+- "Storm nights: about 297 a year (2016 study)"
 - "Whole Earth: about 40 to 50 flashes every second"
 - "Longest single flash on record: about 829 km, USA, 2017 (WMO, 2025)"
 links:
@@ -39,8 +39,8 @@ links:
   why: What are Earth's other weather records?
 sources:
 - Albrecht R. I. et al. (2016) Where are the lightning hotspots on Earth? Bulletin of the American Meteorological Society 97.
-- World Meteorological Organization, lightning extremes announcements (2020 and 2025).
-- Indian Institute of Tropical Meteorology, Pune, Damini lightning app.
+- World Meteorological Organization (2025) WMO certifies megaflash lightning record in USA.
+- Ministry of Earth Sciences / Indian Institute of Tropical Meteorology, Pune, Damini lightning app (PIB release).
 interactive:
   t: predict
   prompt: Why do storms build over Lake Maracaibo almost every night?
@@ -60,7 +60,7 @@ myth:
 
 The place with the most lightning on Earth is Lake Maracaibo in north-western Venezuela. In 2016, scientists studied 16 years of data from a NASA satellite that counted lightning flashes from space. Maracaibo came out on top, with about 233 flashes per square kilometre every year.
 
-The storms come mostly at night, on up to about 260 nights a year. Local people call it the Catatumbo lightning, after a river that flows into the lake. From a distance, it often seems silent, because the flashes are too far away for the thunder to be heard. The light can be seen many kilometres away, and sailors on the Caribbean once used it to find their way, calling it the Lighthouse of Maracaibo.
+The storms come mostly at night, on about 297 nights a year, according to the 2016 study. Local people call it the Catatumbo lightning, after a river that flows into the lake. From a distance, it often seems silent, because the flashes are too far away for the thunder to be heard. The light can be seen many kilometres away, and sailors on the Caribbean once used it to find their way, calling it the Lighthouse of Maracaibo.
 
 ## A lake that builds storms
 
@@ -68,7 +68,7 @@ Lake Maracaibo is a warm, shallow lake connected to the sea, with mountains, inc
 
 At night, the mountain slopes cool quickly. Cold, heavy air slides down into the basin and pushes under the warm, damp air over the lake. That air shoots upwards, cools, and forms giant [thunderstorm](thunderstorms) clouds. Inside them, ice and water bump together and build up electric charge until it releases as [lightning](lightning). Then it happens again the next night. At the peak of the season, a single storm can light up the sky every few seconds for hours.
 
-Even here, the lightning sometimes takes a break. In early 2010, during a severe drought, the storms almost stopped for several weeks, and people worried they were gone for good. They came back.
+Even here, the lightning sometimes takes a break. In early 2010, during a severe drought, the storms almost stopped for weeks, and people worried they were gone for good. They came back.
 
 ## A flag with lightning on it
 
@@ -80,7 +80,7 @@ The rest of the world's top lightning spots are mostly in Africa. The rainforest
 
 ## Lightning in India
 
-India gets plenty of lightning too, especially in the hot weeks before and during the monsoon. Odisha, West Bengal, Jharkhand and Bihar see a great deal of it. Lightning is the biggest natural killer in India, causing about 2,000 to 3,000 deaths a year in recent counts, often among farmers working in open fields.
+India gets plenty of lightning too, especially in the hot weeks before and during the monsoon. Odisha, West Bengal, Jharkhand and Bihar see a great deal of it. Lightning is the biggest natural killer in India, causing nearly 2,900 deaths in 2022 alone, according to the National Crime Records Bureau. Many were farmers working in open fields.
 
 To help, scientists at the Indian Institute of Tropical Meteorology in Pune built a free phone app called Damini. It warns people when lightning is likely within about 20 to 40 kilometres. On buildings, a simple [lightning rod](lightning-rods) gives the electricity a safe path to the ground.
 

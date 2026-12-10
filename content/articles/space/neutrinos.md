@@ -42,7 +42,7 @@ sources:
 - Physics Today, 'Francis Halzen to receive 2026 Nobel Prize in Physics for cosmic neutrino detection', 6 October 2026.
 - Astronomy, 'Francis Halzen wins the 2026 Nobel Prize in physics', 6 October 2026.
 - Deccan Herald, 'Francis Halzen wins 2026 Nobel physics prize for neutrino discovery', 6 October 2026.
-- Associated Press (via OPB), 'Francis Halzen wins Nobel Prize in physics for work on high-energy neutrinos from space', 6 October 2026.
+- Associated Press (via Anchorage Daily News), 'Scientist who hunts mysterious ghost particles in the Antarctic ice wins Nobel Prize for physics', 6 October 2026.
 news:
   date: 2026-10-06
   headline: Physics Nobel goes to Francis Halzen for catching high-energy neutrinos from space with the IceCube detector at the South Pole
@@ -52,7 +52,7 @@ news:
   - Physics Today, 6 October 2026
   - Astronomy, 6 October 2026
   - Deccan Herald, 6 October 2026
-  - Associated Press (via OPB), 6 October 2026
+  - Associated Press (via Anchorage Daily News), 6 October 2026
 quiz:
   t: predict
   prompt: IceCube's sensors sit deep in the ice at the South Pole. Which neutrinos do scientists trust most?
@@ -99,7 +99,7 @@ For 26 years, nobody could catch one. Then, in 1956, Clyde Cowan and Frederick R
 
 In the 1960s, Raymond Davis put a giant tank deep in a gold mine in South Dakota and caught neutrinos from the [Sun's](sun-what) core, made by [fusion](?fusion). In 1987, detectors in Japan and the USA caught about two dozen neutrinos from an exploding star, a [supernova](supernova).
 
-In 1988, the physicist Francis Halzen suggested using the thick, clear ice at the South Pole as a natural detector. A smaller test version came first. IceCube itself was built between 2005 and 2010.
+In 1988, the physicist Francis Halzen suggested using the thick, clear ice at the South Pole as a natural detector. A smaller test version came first. IceCube's strings of sensors were lowered into the ice between 2005 and 2010.
 
 ## What IceCube found
 

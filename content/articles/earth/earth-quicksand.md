@@ -34,7 +34,7 @@ links:
 sources:
 - Khaldoun A., Eiser E., Wegdam G. H. and Bonn D. (2005) Liquefaction of quicksand under stress. Nature 437.
 - Encyclopaedia Britannica, Quicksand.
-- USGS, What is soil liquefaction?
+- USGS, What is liquefaction?
 interactive:
   t: predict
   prompt: If you fall into deep quicksand and stay still, what happens?
@@ -56,7 +56,7 @@ No. Quicksand cannot swallow a person whole. It can trap you, though, and pullin
 
 Quicksand is ordinary sand, silt or clay soaked with so much water that the grains barely touch. It looks solid, but a sudden push makes it turn runny, and you sink. Then the grains settle around your legs and pack tightly, gripping like wet cement.
 
-The good news is that quicksand is about twice as dense as the human body. [Density](?density) is how much stuff is packed into a space. Anything less dense than a liquid floats in it, so a person stops sinking at about the waist. You can't be pulled under. In 2005 a team led by physicist Daniel Bonn at the University of Amsterdam proved this in the lab.
+The good news is that quicksand is about twice as dense as the human body. [Density](?density) is how much stuff is packed into a space. Anything less dense than a liquid floats in it, so a person stops sinking at about the waist. You can't be pulled under. In 2005 a team led by physicist Daniel Bonn at the University of Amsterdam showed this in the lab, using quicksand Bonn had scooped up near a salt lake in Iran.
 
 ## Solid one moment, soup the next
 
@@ -84,4 +84,4 @@ Since 1548 the crown has appointed an official Guide to the Sands there, who lea
 
 Film-makers loved quicksand. In the middle of the 20th century, adventure films and TV cartoons were full of villains and explorers sinking out of sight, often with a vine dangling just out of reach. Many children grew up thinking it was one of the biggest dangers in the world.
 
-Real quicksand is usually only knee-deep, and most people who step in it simply walk out with very muddy legs. Some sticky traps are far worse. Oozing natural tar glues animals in place like flypaper, which is why the [La Brea Tar Pits](la-brea) in Los Angeles are packed with the bones of sabre-toothed cats and giant wolves.
+Many real quicksand patches are only knee-deep, and most people who step in it simply walk out with very muddy legs. Some sticky traps are far worse. Oozing natural tar glues animals in place like flypaper, which is why the [La Brea Tar Pits](la-brea) in Los Angeles are packed with the bones of sabre-toothed cats and giant wolves.

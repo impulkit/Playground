@@ -9,7 +9,7 @@ surprising_fact: In 2016, scientists making fire whirls in a lab discovered a ne
 facts:
 - "Fire whirl: a spinning column of flame and hot air, usually a few metres to tens of metres tall"
 - "Fire tornado: a much larger vortex that reaches up into a fire-made storm cloud"
-- "Strongest measured: Carr Fire, California, 26 July 2018, winds about 230 km/h"
+- "One of the strongest documented: Carr Fire, California, 26 July 2018, winds about 230 km/h"
 - "Blue whirl: discovered at the University of Maryland, 2016"
 - "Main ingredients: intense heat, rising air and a swirl of wind"
 links:
@@ -35,9 +35,9 @@ links:
   type: deeper
   why: How do thunderstorms build up?
 sources:
-- NOAA and US National Weather Service, Carr Fire tornado report (2018).
+- US National Weather Service Sacramento, Carr Fire damage survey (2018).
 - Xiao H., Gollner M. J. and Oran E. S. (2016) From fire whirls to blue whirls and combustion with reduced pollution. PNAS 113.
-- Encyclopaedia Britannica, Fire whirl.
+- Library of Congress, Everyday Mysteries: Can a tornado be made out of fire?
 interactive:
   t: predict
   prompt: What makes a fire whirl spin?

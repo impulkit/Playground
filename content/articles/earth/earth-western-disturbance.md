@@ -5,7 +5,7 @@ short: Western disturbances
 subject: earth
 hook: The winter rain that soaks Delhi in January and the snow that blankets Kashmir often start as storms over the Mediterranean Sea, thousands of kilometres away.
 certainty: sure
-surprising_fact: In January 2024, so few western disturbances arrived that the ski slopes of Gulmarg in Kashmir were almost bare of snow in the middle of winter.
+surprising_fact: In January 2024, western disturbances brought so little snow that the ski slopes of Gulmarg in Kashmir were almost bare of snow in the middle of winter.
 facts:
 - "What they are: low-pressure storm systems that travel from the west"
 - "Where they start: mostly over the Mediterranean Sea and nearby regions"
@@ -38,8 +38,8 @@ links:
   type: evidence
   why: How do computers forecast the weather?
 sources:
-- India Meteorological Department, Western disturbances and winter weather.
-- Dimri A. P. et al. (2015) Western disturbances: a review. Reviews of Geophysics 53.
+- India Meteorological Department, western disturbance reports and press releases (mausam.imd.gov.in).
+- Dimri A. P. et al. (2015) Western disturbances: a review. Reviews of Geophysics 53, 225–246.
 - Encyclopaedia Britannica, Climate of India.
 interactive:
   t: predict
@@ -70,7 +70,7 @@ That is why Delhi's coldest, foggiest mornings often come right after a winter s
 
 ## Rain for the wheat
 
-Farmers in Punjab, Haryana, western Uttar Pradesh and Madhya Pradesh call winter rain a blessing. In Punjab and Haryana it has an old name, *mawat*. Wheat and other *rabi* (winter) crops are sown after the monsoon, and a few gentle showers in December and January help the grains fill out.
+Farmers in Punjab, Haryana, western Uttar Pradesh and Madhya Pradesh call winter rain a blessing. In Rajasthan and nearby areas it has an old name, *mavath*. Wheat and other *rabi* (winter) crops are sown after the monsoon, and a few gentle showers in December and January help the grains fill out.
 
 But timing is everything. A strong western disturbance in March or April, when wheat is nearly ripe, can flatten fields with wind and [hail](hailstorms-india). One kind of storm can feed a crop in January and ruin it in March.
 
@@ -80,7 +80,7 @@ But timing is everything. A strong western disturbance in March or April, when w
 
 In [Kashmir](kashmir), Himachal Pradesh, Uttarakhand and Ladakh, almost all the winter snow comes from western disturbances. That snow matters long after winter. It melts slowly through spring and summer, feeding streams and rivers such as the Jhelum, the Sutlej and the [Ganga's](rivers-himalaya) mountain tributaries. Apple orchards in Kashmir and Himachal also need a long, cold, snowy winter to fruit well.
 
-When western disturbances fail, everyone feels it. In January 2024, very few arrived. Gulmarg, one of India's best-known ski resorts, saw brown slopes in the middle of winter, and hotels and ski guides lost business.
+When western disturbances fail, everyone feels it. In January 2024, they brought almost no snow. Gulmarg, one of India's best-known ski resorts, saw brown slopes in the middle of winter, and hotels and ski guides lost business.
 
 ## When two weather systems meet
 

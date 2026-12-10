@@ -3,16 +3,16 @@ id: earth-crystal-cave
 title: Where is the cave of giant crystals?
 short: Cave of Crystals
 subject: earth
-hook: In 2000, miners in Mexico drilled into a cave full of crystal beams longer than a school bus, in air hot enough to make them collapse within minutes.
+hook: In 2000, miners in Mexico drilled into a cave full of crystal beams about as long as a school bus, in air hot enough to make a person collapse within minutes.
 certainty: sure
-surprising_fact: The biggest crystals in the Naica cave are about 11 to 12 metres long and may weigh more than 50 tonnes each, as much as eight elephants.
+surprising_fact: The biggest crystals in the Naica cave are about 11 metres long and up to 1 metre thick. Estimates of their weight range from about 12 to 55 tonnes, as heavy as several elephants.
 facts:
 - "Where: Naica mine, Chihuahua, northern Mexico"
 - "Depth: about 300 m below the surface"
-- "Found: 2000, by miners digging a tunnel"
+- "Found: 2000, by two miners, the brothers Juan and Pedro Sánchez"
 - "Crystal: selenite, a clear form of gypsum"
-- "Largest crystals: about 11–12 m long"
-- "Air inside: around 50–58 °C and nearly 100% humidity"
+- "Largest crystals: about 11 m long and up to 1 m thick"
+- "Air inside: up to about 58 °C and 90–99% humidity"
 links:
 - to: earth-geodes
   type: deeper
@@ -38,7 +38,7 @@ links:
 sources:
 - Garcia-Ruiz J. M. et al. (2007) Formation of natural gypsum megacrystals in Naica, Mexico. Geology 35.
 - Van Driessche A. E. S. et al. (2011) Ultraslow growth rates of giant gypsum crystals. PNAS 108.
-- National Geographic, Cave of Crystals coverage.
+- National Geographic, Giant crystal cave's mystery solved (2007).
 interactive:
   t: predict
   prompt: How long did the biggest Naica crystals take to grow?
@@ -47,7 +47,7 @@ interactive:
     ok: true
   - t: About a hundred years
   - t: A few weeks after the cave flooded
-  reveal: Scientists estimate the giant crystals grew over hundreds of thousands of years, perhaps about half a million. Their growth was so slow that it is one of the slowest crystal growth rates ever measured.
+  reveal: Scientists estimate the biggest crystals grew over roughly half a million to a million years. Their growth was so slow that it is one of the slowest crystal growth rates ever measured.
 try_this: Look closely at a piece of chalk or plaster with a magnifying glass. Many are made from gypsum, the same mineral as the Naica giants. Then dissolve a spoon of alum or salt in warm water, hang a thread in it, and see how big your crystals can get in a week.
 myth:
   myth: Crystals that big must be fake or made by people.
@@ -56,7 +56,7 @@ myth:
 
 ## The short answer
 
-The Cave of Crystals, or Cueva de los Cristales, lies about 300 metres underground in the Naica mine in northern [Mexico](mexico). Its giant crystal beams criss-cross the cave like fallen tree trunks. The longest are about 11 to 12 metres, longer than a school bus, and thick enough that an adult can walk along them. The heaviest may weigh more than 50 tonnes, as much as eight elephants.
+The Cave of Crystals, or Cueva de los Cristales, lies about 300 metres underground in the Naica mine in northern [Mexico](mexico). Its giant crystal beams criss-cross the cave like fallen tree trunks. The longest are about 11 metres, about as long as a school bus, and up to a metre thick, so an adult can walk along them. Estimates of the heaviest range from about 12 to 55 tonnes, as heavy as several elephants.
 
 They are made of selenite, a clear form of gypsum, the same mineral used in plaster and some classroom chalk. For hundreds of thousands of years the cave was flooded with hot water rich in minerals. The water stayed at almost exactly the same temperature, and the crystals grew slowly and steadily, with nothing to disturb them. The cave is not open to visitors. In fact, the air inside is dangerous.
 
@@ -64,23 +64,23 @@ They are made of selenite, a clear form of gypsum, the same mineral used in plas
 
 Naica is a mining town, and its mines have produced lead, zinc and silver for more than a century. In 1910, miners found a smaller crystal-filled space, the Cave of Swords, about 120 metres down.
 
-In 2000, two miners drilling a new tunnel broke into something far larger. The mining company was pumping water out of the rock so it could dig deeper. That pumping had drained the cave, and the crystals stood in the air for the first time in their long lives.
+In 2000, two miners, the brothers Juan and Pedro Sánchez, were drilling a new tunnel when they broke into something far larger. The mining company was pumping water out of the rock so it could dig deeper. That pumping had drained the cave, and the crystals stood in the air for the first time in their long lives.
 
 The cave itself sits in limestone, the same kind of rock in which water carves out most of the world's [caves](caves-form). What makes Naica different is what grew inside. Explorers who squeezed through the entrance found themselves climbing over crystals instead of rocks, like ants in a box of giant matchsticks.
 
 ## A cave hot enough to hurt
 
-The rock at Naica sits above a pocket of hot [magma](?magma) deep underground, so the cave is extremely hot. The air is around 50 to 58 °C, and the [humidity](?humidity) is close to 100%. Your sweat can't dry, so your body can't cool itself. Without protection, a person could stay only a few minutes before getting dizzy and confused.
+The rock at Naica sits above a pocket of hot [magma](?magma) deep underground, so the cave is extremely hot. The air can reach about 58 °C, and the [humidity](?humidity) is 90 to 99%. Your sweat can't dry, so your body can't cool itself. Without protection, a person could stay only about ten minutes before getting dizzy and confused.
 
-Scientists who explored the cave wore special suits packed with ice and breathed cooled air through a mask. Even then, visits lasted under an hour. Cameras fogged up the moment they were carried in.
+Scientists who explored the cave wore special suits packed with ice and breathed cooled air through a mask. Even then, the cooling lasted only about half an hour per visit. Cameras fogged up the moment they were carried in.
 
 {{story:body-cold-swimmers}}
 
 ## Why so huge?
 
-Most crystals stay small because many start growing at once and crowd each other out. At Naica the water sat just above about 54 °C for a very long time. At that temperature gypsum grows into selenite, but only a few crystals can get started. With little competition, each one kept growing.
+Most crystals stay small because many start growing at once and crowd each other out. At Naica the water sat at about 54 °C, just below 58 °C, for a very long time. Below 58 °C gypsum grows into selenite, but only a few crystals can get started. With little competition, each one kept growing.
 
-In 2011 a team measured how fast crystals grow in water from the mine. The answer was tiny: one of the slowest growth rates ever measured. At that pace, the biggest beams would need hundreds of thousands of years. Inside some crystals, scientists also found sleeping [microbes](?microbe) trapped in tiny bubbles of fluid. Researchers reported in 2017 that they woke some of them up, after perhaps thousands of years.
+In 2011 a team measured how fast crystals grow in water from the mine. The answer was tiny: one of the slowest growth rates ever measured. At that pace, the biggest beams would need roughly half a million to a million years. Inside some crystals, scientists also found sleeping [microbes](?microbe) trapped in tiny bubbles of fluid. Researchers reported in 2017 that they woke some of them up, after perhaps 10,000 to 50,000 years.
 
 ## Back underwater
 

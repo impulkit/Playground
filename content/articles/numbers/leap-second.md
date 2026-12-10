@@ -36,21 +36,20 @@ links:
   why: What would happen if the Earth stopped spinning?
 sources:
 - Bureau International des Poids et Mesures (BIPM), The International System of Units (SI Brochure).
-- BIPM, 28th General Conference on Weights and Measures (2026), Resolution 5, On the technical actions needed to ensure the continuity of UTC.
+- IBTimes Australia, 'World's Timekeepers Vote to Scrap Leap Seconds, Replace Them With a Leap Hour That May Not Come for Centuries', 17 October 2026.
 - F. R. Stephenson, L. V. Morrison and C. Y. Hohenkerk, 'Measurement of the Earth's rotation, 720 BC to AD 2015', Proceedings of the Royal Society A, 2016.
 - Niels de Winter and colleagues, study of a fossil rudist shell, Paleoceanography and Paleoclimatology, 2020.
 - Scientific American, 'The Leap Second's Time Is Up: World Votes to Stop Pausing Clocks', 18 November 2022.
 - ScienceAlert (AFP), 'The World Is Going to Lose The Leap Second. Here's Why', 21 November 2022.
 - Euronews, 'Global timekeeping rules change: leap second scrapped from 2027', 16 October 2026.
-- Paris Match Belgique, report on the end of the leap second, 16 October 2026.
+- Xinhua News Agency, report on the CGPM decision to abolish the leap second, 16 October 2026.
 news:
   date: 2026-10-15
   headline: The world's timekeepers vote to scrap the leap second from 2027
-  text: On Thursday 15 October 2026, the General Conference on Weights and Measures (CGPM), meeting for the 28th time in Versailles, France, voted to stop adding leap seconds to the world's clock time. From 20 May 2027, Coordinated Universal Time (UTC), the time the world's clocks are set by, will run on without any jumps. Clock time and the Earth's spin will be allowed to drift apart by up to one hour before anything is done, which the conference said should keep UTC steady for several centuries. Since 1972, 27 leap seconds have been added, the last one at the end of 2016. This entry explains why the Earth's day does not match the clock, and why leap seconds were added for so long.
+  text: On Thursday 15 October 2026, the General Conference on Weights and Measures (CGPM), meeting for the 28th time in Versailles, France, voted to stop adding leap seconds to the world's clock time. From 20 May 2027, Coordinated Universal Time (UTC), the time the world's clocks are set by, will run on without any jumps. Clock time and the Earth's spin will be allowed to drift apart by up to one hour before anything is done, which is expected to keep UTC steady for several centuries. Since 1972, 27 leap seconds have been added, the last one at the end of 2016. This entry explains why the Earth's day does not match the clock, and why leap seconds were added for so long.
   sources:
-  - BIPM, 28th CGPM Resolution 5, 15 October 2026
   - Euronews, 16 October 2026
-  - Paris Match Belgique, 16 October 2026
+  - Xinhua, 16 October 2026
 quiz:
   t: predict
   prompt: A leap second was always added just before midnight in London, at 23:59:60 UTC. India's clocks are 5 hours 30 minutes ahead of UTC. When did the extra second appear on clocks in India?

@@ -54,13 +54,14 @@ Each batch also has Hindi files at content/i18n/hi/<subject>/<id>.md and may hav
 - content/articles/tech/indian-it-industry.md
 - content/articles/tech/kids-social-media.md
 
-### news-5: replacements 2026-10-02 to 2026-10-15 (sport, science, wildlife) | draft
+### news-5: replacements 2026-10-02 to 2026-10-15 (sport, science, wildlife) | published 2026-12-10
 Picks in content/plan/backfill/news-D.yml (owner, 2026-12-10: more relevant non-politics, non-economy news). Photos: content/plan/staging/news-bf-14/photos.yml. Hindi list: content/plan/i18n/hi/news-bf-14.txt.
 - content/articles/pop/womens-hockey.md (2 Oct; backlink in pop/hockey-india, which has 9 front-matter links: trim to 8 before publish)
 - content/articles/space/neutrinos.md (6 Oct; backlink in space/supernova)
 - content/articles/wild/animals-grieve.md (13 Oct; backlink is in wild/wild-elephant-memory, part of unpublished unit-95: it goes live with unit-95; optionally add a backlink from an existing elephant story)
 - content/articles/numbers/leap-second.md (15 Oct; backlink in numbers/leap-years, which also corrects its outdated "by 2035" leap-second line)
-Fact-check notes: womens-hockey left out Lovlina's boxing gold and the venue (sources disagree); leap-second's 15 Oct vote date rests on Euronews and Paris Match Belgique (BIPM page gives the resolution, not the day): find a stronger second source or keep as is if both are reputable.
+Published notes (2026-12-10): fact-checked by independent agents (logs content/plan/factcheck/log-news-5a.md, log-news-5b.md); hockey-india trimmed to 8 links (dropped plastic-made); animals-grieve front-matter links/embed switched from unit-95 ids to elephants-talk and elephants-india so it could go live now (no backlink to it from a live story yet: wild-elephant-memory adds one when unit-95 publishes); leap-second second source is now Xinhua (Paris Match and BIPM resolution page dropped as unopened); womens-hockey sources now Outlook, Onmanorama, ThePrint (PTI), National Herald.
+Earlier fact-check notes: womens-hockey left out Lovlina's boxing gold and the venue (sources disagree); leap-second's 15 Oct vote date rests on Euronews and Paris Match Belgique (BIPM page gives the resolution, not the day): find a stronger second source or keep as is if both are reputable.
 
 ## Notes from publishing (2026-12-10)
 
@@ -71,7 +72,7 @@ Fact-check notes: womens-hockey left out Lovlina's boxing gold and the venue (so
 
 ## Library batches
 
-### unit-100 | draft (staging: content/plan/staging/unit-100/)
+### unit-100 | published 2026-12-10 (fact-check logs log-unit-100a.md, log-unit-100b.md; staging: content/plan/staging/unit-100/, merged)
 - content/articles/earth/earth-avalanches.md
 - content/articles/earth/earth-crystal-cave.md
 - content/articles/earth/earth-dust-storms.md

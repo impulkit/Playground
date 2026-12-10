@@ -36,21 +36,20 @@ links:
   why: अगर धरती घूमना बंद कर दे तो क्या होगा?
 sources:
 - Bureau International des Poids et Mesures (BIPM), The International System of Units (SI Brochure).
-- BIPM, 28th General Conference on Weights and Measures (2026), Resolution 5, On the technical actions needed to ensure the continuity of UTC.
+- IBTimes Australia, 'World's Timekeepers Vote to Scrap Leap Seconds, Replace Them With a Leap Hour That May Not Come for Centuries', 17 October 2026.
 - F. R. Stephenson, L. V. Morrison and C. Y. Hohenkerk, 'Measurement of the Earth's rotation, 720 BC to AD 2015', Proceedings of the Royal Society A, 2016.
 - Niels de Winter and colleagues, study of a fossil rudist shell, Paleoceanography and Paleoclimatology, 2020.
 - Scientific American, 'The Leap Second's Time Is Up: World Votes to Stop Pausing Clocks', 18 November 2022.
 - ScienceAlert (AFP), 'The World Is Going to Lose The Leap Second. Here's Why', 21 November 2022.
 - Euronews, 'Global timekeeping rules change: leap second scrapped from 2027', 16 October 2026.
-- Paris Match Belgique, report on the end of the leap second, 16 October 2026.
+- Xinhua News Agency, report on the CGPM decision to abolish the leap second, 16 October 2026.
 news:
   date: 2026-10-15
   headline: दुनिया के समय रखने वालों ने वोट देकर तय किया, 2027 से लीप सेकंड ख़त्म
-  text: गुरुवार 15 अक्टूबर 2026 को फ़्रांस के वर्साय में हुई माप-तौल की आम सभा (CGPM) की 28वीं बैठक में दुनिया की घड़ियों के समय में लीप सेकंड जोड़ना बंद करने का फ़ैसला हुआ। 20 मई 2027 से कोऑर्डिनेटेड यूनिवर्सल टाइम (UTC), यानी वह समय जिससे दुनिया भर की घड़ियाँ मिलाई जाती हैं, बिना किसी उछाल के लगातार चलेगा। घड़ी का समय और धरती का घूमना एक घंटे तक अलग हो सकेंगे, उसके बाद ही कुछ किया जाएगा। सभा ने कहा कि इससे UTC कई सदियों तक बिना रुकावट चलता रहेगा। 1972 से अब तक 27 लीप सेकंड जोड़े गए हैं, आख़िरी 2016 के आख़िर में। यह लेख बताता है कि धरती का दिन घड़ी से मेल क्यों नहीं खाता, और इतने साल लीप सेकंड क्यों जोड़े गए।
+  text: गुरुवार 15 अक्टूबर 2026 को फ़्रांस के वर्साय में हुई माप-तौल की आम सभा (CGPM) की 28वीं बैठक में दुनिया की घड़ियों के समय में लीप सेकंड जोड़ना बंद करने का फ़ैसला हुआ। 20 मई 2027 से कोऑर्डिनेटेड यूनिवर्सल टाइम (UTC), यानी वह समय जिससे दुनिया भर की घड़ियाँ मिलाई जाती हैं, बिना किसी उछाल के लगातार चलेगा। घड़ी का समय और धरती का घूमना एक घंटे तक अलग हो सकेंगे, उसके बाद ही कुछ किया जाएगा। उम्मीद है कि इससे UTC कई सदियों तक बिना रुकावट चलता रहेगा। 1972 से अब तक 27 लीप सेकंड जोड़े गए हैं, आख़िरी 2016 के आख़िर में। यह लेख बताता है कि धरती का दिन घड़ी से मेल क्यों नहीं खाता, और इतने साल लीप सेकंड क्यों जोड़े गए।
   sources:
-  - BIPM, 28th CGPM Resolution 5, 15 October 2026
   - Euronews, 16 October 2026
-  - Paris Match Belgique, 16 October 2026
+  - Xinhua, 16 October 2026
 quiz:
   t: predict
   prompt: लीप सेकंड हमेशा लंदन में आधी रात से ठीक पहले, 23:59:60 UTC पर जोड़ा जाता था। भारत की घड़ियाँ UTC से 5 घंटे 30 मिनट आगे चलती हैं। तो भारत की घड़ियों में यह अतिरिक्त सेकंड कब आता था?
