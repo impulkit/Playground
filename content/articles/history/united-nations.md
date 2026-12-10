@@ -74,7 +74,7 @@ The Charter came into force on 24 October 1945. That date is now celebrated as U
 
 Every member country has a seat and one vote in the General Assembly, whether it is as big as India or as small as [Tuvalu](extreme-smallest-countries). The Assembly meets in New York each September, and world leaders give speeches there.
 
-The Security Council has 15 members and deals with threats to peace. Five of them are permanent: China, France, Russia, the UK and the USA, the main winners of the war in 1945. Each has a veto. India and several other countries argue the Council should change to reflect today's world, and this debate continues.
+[The Security Council](un-security-council) has 15 members and deals with threats to peace. Five of them are permanent: China, France, Russia, the UK and the USA, the main winners of the war in 1945. Each has a veto. India and several other countries argue the Council should change to reflect today's world, and this debate continues.
 
 The Secretary-General runs the UN's day-to-day work, from the headquarters beside the East River in [New York](new-york).
 

@@ -25,9 +25,6 @@ links:
 - to: ink
   type: surprise
   why: How is ink made, and why does some never wash off?
-- to: computers-how
-  type: surprise
-  why: How does a machine store information?
 - to: vote-how
   type: home
   why: What happens when you cast a vote?
@@ -63,7 +60,7 @@ myth:
 
 The Election Commission of India is the independent body that [runs elections](elections-india) for the [Lok Sabha](lok-sabha-rajya-sabha), the Rajya Sabha, state assemblies, and the offices of President and Vice-President. It keeps the list of voters, sets the dates, supervises every polling station and announces the results.
 
-Article 324 of the [Constitution](constitution) gives it its powers. Until 1989 it had just one member. Today it has a Chief Election Commissioner and two Election Commissioners. During an election, crores of government employees, teachers and police officers work under its orders. Its job is to make sure every eligible citizen can vote freely and that every vote counts the same. Elections to village councils and town bodies are run separately by each state's own election commission.
+Article 324 of the [Constitution](constitution) gives it its powers. Until 1989 it had just one member. Today it has a Chief Election Commissioner and two Election Commissioners, [appointed by the President](choosing-election-commissioners). During an election, crores of government employees, teachers and police officers work under its orders. Its job is to make sure every eligible citizen can vote freely and that every vote counts the same. Elections to village councils and town bodies are run separately by each state's own election commission.
 
 ## Starting from scratch
 

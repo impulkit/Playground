@@ -87,6 +87,6 @@ Your skin conducts electricity. When your finger comes close, it disturbs the fi
 
 ## Screens that fold
 
-Folding phones need a screen that can bend thousands of times. Their top layer is a tough plastic film or glass so thin, sometimes around 30 micrometres, that it flexes like paper. The OLED layers underneath have no backlight, which helps them bend.
+[Folding phones](foldable-phones) need a screen that can bend thousands of times. Their top layer is a tough plastic film or glass so thin, sometimes around 30 micrometres, that it flexes like paper. The OLED layers underneath have no backlight, which helps them bend.
 
 All of this has to be assembled, tested and fitted into a phone. And the strangest part? The switches behind every pixel are made with the same kind of technology as computer chips, which is why countries like India are now racing to build [chip factories](semiconductors-india) of their own.

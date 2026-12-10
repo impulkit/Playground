@@ -81,7 +81,7 @@ Now it helps to see what each side says it wants.
 
 **Ukraine's view.** Ukraine says it is an independent country that has the right to choose its own government and friends. It says Russia's claims are an excuse to take its land, and that it cannot trust any deal without strong guarantees that Russia will not attack again.
 
-**The world's view.** Many countries condemned the invasion and put [sanctions](?sanction) on Russia, cutting trade and freezing money. Others, including India, China and Brazil, did not join the sanctions and called for talks.
+**The world's view.** Many countries condemned the invasion and put [sanctions](sanctions) on Russia, cutting trade and freezing money. Others, including India, China and Brazil, did not join the sanctions and called for talks.
 
 It is a bit like two neighbours with a shared past, quarrelling over where the fence goes, who may visit whom, and whether one of them may join a powerful group of friends. Except here, the quarrel involves armies, cities and millions of people.
 

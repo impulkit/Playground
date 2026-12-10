@@ -25,18 +25,9 @@ links:
 - to: startups-entrepreneurs
   type: deeper
   why: How do new companies raise money?
-- to: probability
-  type: surprise
-  why: Can maths predict the future?
 - to: graphs-charts
   type: surprise
   why: How do you read a line that goes up and down?
-- to: banyan
-  type: surprise
-  why: How can one banyan tree become a forest?
-- to: mumbai
-  type: home
-  why: How did seven islands become Mumbai?
 - to: ipo
   type: deeper
   why: What is an IPO?
@@ -69,7 +60,7 @@ myth:
 
 A stock market is a place where people buy and sell shares in [companies](global-companies). A share is a tiny piece of a company. If a company is split into a crore shares and you own one, you own a crore-th of it.
 
-Companies sell shares to raise money to grow, build factories or develop new products. After that, investors trade the shares with each other on a stock exchange. Prices go up when more people want to buy a share than sell it, and down when more want to sell. Today almost all of this happens on computers, in fractions of a second.
+Companies sell shares to raise money to grow, build factories or develop new products. After that, investors trade the shares with each other on a [stock exchange](stock-exchange). Prices go up when more people want to buy a share than sell it, and down when more want to sell. Today almost all of this happens on computers, in fractions of a second.
 
 ## From ships to shares
 

@@ -65,7 +65,7 @@ NPCI passes the message to your bank, which checks your PIN and balance and take
 
 Before UPI, sending money meant typing long account numbers and bank codes, and waiting. UPI gives every account a simple address, something like name@bankname. You can also pay to a phone number or by scanning a [QR code](qr-codes), which carries that address hidden in its pattern of squares.
 
-Because every bank speaks the same language, it doesn't matter which app you use or which bank the shopkeeper uses. Payments of a few rupees are just as easy as big ones, and ordinary users pay no fee.
+Because every bank speaks the same language, it doesn't matter which app you use or which bank the shopkeeper uses. Payments of a few rupees are just as easy as big ones, and ordinary users pay no fee, even though [someone still pays to run every payment](upi-charges).
 
 {{story:money-banks}}
 

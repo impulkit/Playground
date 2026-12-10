@@ -84,7 +84,7 @@ The [Western Ghats](western-ghats) force the wet winds upward, so the coast gets
 
 Most of India's rain falls in the four monsoon months. Farmers plant rice, cotton and other crops by it, and reservoirs fill for the rest of the year.
 
-About half of India's farmland depends directly on rain. A good monsoon can lift the whole economy, while a weak one can mean drought, higher food prices and worried governments. Rivers swell, wells refill, and in the Western Ghats the [frogs](frogs-monsoon) start their loud evening chorus.
+About half of India's farmland depends directly on rain. A good monsoon can lift the whole economy, while a weak one can mean drought, [higher food prices](weak-monsoon) and worried governments. Rivers swell, wells refill, and in the Western Ghats the [frogs](frogs-monsoon) start their loud evening chorus.
 
 {{story:trade-routes}}
 

@@ -74,7 +74,7 @@ Other countries followed. In the USA, the Great Depression of the 1930s left mil
 
 There are two main ways to fund pensions. In one, today's workers pay into a fund that is used to pay today's retirees. Social Security works mostly like this. In the other, each worker saves for their own old age, and the money grows over time through [interest](money-interest-loans) and investments.
 
-India's Employees' Provident Fund, started in 1952, works the second way. Each month, part of a worker's salary, plus a matching amount from the employer, goes into an account. Many government workers once received a guaranteed pension, but since 2004 most new central government staff join a savings-based system instead. Most Indian workers, though, have informal jobs with no employer pension at all. Since 2015, a scheme called Atal Pension Yojana has let them save small monthly amounts towards a fixed pension.
+India's [Employees' Provident Fund](provident-fund), started in 1952, works the second way. Each month, part of a worker's salary, plus a matching amount from the employer, goes into an account. Many government workers once received a guaranteed pension, but since 2004 most new central government staff join a savings-based system instead. Most Indian workers, though, have informal jobs with no employer pension at all. Since 2015, a scheme called Atal Pension Yojana has let them save small monthly amounts towards a fixed pension.
 
 ## Many families, many changes
 

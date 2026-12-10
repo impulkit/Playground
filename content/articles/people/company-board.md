@@ -116,7 +116,7 @@ India's first big company law after independence was the Companies Act, 1956. It
 
 Indian boards have made big headlines. In January 2009, Ramalinga Raju, the founder of the software company Satyam, admitted that about 7,000 crore rupees of the cash and other figures in its accounts were false. Several independent directors had quit shortly before, after the board approved, then cancelled, a deal to buy two companies linked to Raju's family. The government dissolved Satyam's board and appointed new directors.
 
-On 24 October 2016, the board of Tata Sons removed Cyrus Mistry as chairman, about four years after he took over. Six of the nine directors voted for it. Ratan Tata returned as interim chairman for four months.
+On 24 October 2016, the board of [Tata Sons](tata-group) removed Cyrus Mistry as chairman, about four years after he took over. Six of the nine directors voted for it. Ratan Tata returned as interim chairman for four months.
 
 In August 2017, Infosys's chief executive Vishal Sikka quit after a long public row between co-founder N. R. Narayana Murthy and the board. Murthy had questioned a pay rise, a large purchase of another company, and a payout to a former finance chief. Within days, the chairman and other directors resigned too, and co-founder Nandan Nilekani returned as non-executive chairman.
 

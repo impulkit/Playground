@@ -25,9 +25,6 @@ links:
 - to: cooperatives
   type: home
   why: How else can people join together for a fair deal?
-- to: chicago
-  type: surprise
-  why: Why did Chicago become a city of workers?
 - to: child-labour
   type: deeper
   why: Why is child labour wrong?
@@ -63,7 +60,7 @@ myth:
 
 A trade union is a group of workers who join together to deal with their employer as one. One worker asking for better pay or safer machines can easily be ignored or fired. Hundreds asking together are much harder to ignore.
 
-Unions bargain with employers over pay, working hours, holidays and safety. This is called collective bargaining. If talks fail, union members may go on strike, which means they stop working until a deal is reached. Unions also help members who are treated unfairly, and many campaign for laws that protect all workers, union members or not.
+Unions bargain with employers over pay, working hours, [holidays](bank-saturdays) and safety. This is called collective bargaining. If talks fail, union members may go on strike, which means they stop working until a deal is reached. Unions also help members who are treated unfairly, and many campaign for laws that protect all workers, union members or not.
 
 ## Born in the factories
 

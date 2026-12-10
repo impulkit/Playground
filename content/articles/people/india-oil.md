@@ -77,7 +77,7 @@ India is the world's third-biggest user of oil, after the USA and China. But it 
 
 ## How it works
 
-Oil is bought and sold all over the world, a bit like vegetables in one giant market. Prices are set in US dollars, and they go up and down every day.
+Oil is bought and sold all over the world, a bit like vegetables in one giant market. Prices are set in US dollars, and [traders around the world](oil-price) push them up and down every day.
 
 Here is the journey of the oil in a scooter's tank:
 

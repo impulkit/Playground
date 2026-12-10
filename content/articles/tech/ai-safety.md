@@ -83,6 +83,6 @@ Writing these [laws](laws-made) is hard, because the technology changes faster t
 
 ## The bigger argument
 
-Some well-known scientists worry that much more powerful AI could one day be hard to control, and say we should prepare now. Others think those fears are exaggerated and that attention should stay on today's problems: bias, [fake news](fake-news), [privacy](privacy) and [jobs](future-jobs-ai). Many researchers work on both.
+Some well-known scientists worry that much more powerful AI could one day be hard to control, and say we should prepare now. Some even ask AI makers to [slow down](ai-slowdown) until safety checks catch up. Others think those fears are exaggerated and that attention should stay on today's problems: bias, [fake news](fake-news), [privacy](privacy) and [jobs](future-jobs-ai). Many researchers work on both.
 
 What nearly everyone agrees on is a simple principle. A person, not a machine, should stay responsible for important decisions about people's lives, and anyone affected should be able to ask why.
