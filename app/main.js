@@ -837,22 +837,47 @@ const Daily = {
   day(dt, opt) { return new Date(dt + "T12:00:00").toLocaleDateString(LOC(), opt || { day: "numeric", month: "long" }); },
   ago(dt) { return Math.round((new Date(dayKeyISO() + "T12:00:00") - new Date(dt + "T12:00:00")) / 864e5); },
   rel(dt) { const a = this.ago(dt); return a === 0 ? tr("Today") : a === 1 ? tr("Yesterday") : a < 7 ? this.day(dt, { weekday: "long" }) : this.day(dt, { day: "numeric", month: "short" }); },
+  /* a tear-off calendar page: month on a red band, the day big underneath (one story a day, so the date leads) */
+  badge(dt, cls = "") { return `<span class="cal${cls ? " " + cls : ""}" aria-hidden="true"><small>${this.day(dt, { month: "short" }).replace(".", "")}</small><b>${+dt.slice(8, 10)}</b></span>`; },
   /* the tall cover card: kicker, big question, one line; tapping zooms into the story */
   cover(n, kicker) { return `<a href="#" class="kcover" data-open="${n.id}" data-cover>${ph(n.id, 1080)}<span class="kcover-scrim"></span>
-    <span class="kcover-top"><small>${kicker}</small><b>${T(n.q)}</b></span><span class="kcover-foot">${n.nh ? `<em>${T(n.nh)}</em>` : T(n.hook)}</span></a>`; },
+    <span class="kcover-top"><span class="kc-date">${this.badge(n.dt, "on-photo")}<small>${kicker}</small></span><b>${T(n.q)}</b></span><span class="kcover-foot">${n.nh ? `<em>${T(n.nh)}</em>` : T(n.hook)}</span></a>`; },
   card() { const n = this.all()[0]; if (!n) return "";
-    return `<section class="cover-wrap">${this.cover(n, `${tr("Today in the news")} <span class="no-tr">· ${this.day(n.dt)}</span>`)}</section>`; }
+    return `<section class="cover-wrap">${this.cover(n, n.dt === dayKeyISO() ? tr("Today in the news") : `${tr("In the news")} · ${this.rel(n.dt)}`)}</section>`; }
 };
 function dayKeyISO(d = new Date()) { const z = (x) => String(x).padStart(2, "0"); return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}`; }
-SCREENS.daily = (el) => {
-  const xs = Daily.all(), [top, ...rest] = xs, read = (n) => !!Store.s.visited[n.id];
-  const groups = []; for (const n of rest) { const a = Daily.ago(n.dt), g = a < 7 ? "This week" : a < 14 ? "Last week" : Daily.day(n.dt, { month: "long", year: "numeric" }); const last = groups[groups.length - 1]; if (last && last.g === g) last.xs.push(n); else groups.push({ g, xs: [n] }); }
-  el.innerHTML = `${largeTitle("In the News", Daily.day(dayKeyISO(), { weekday: "long", day: "numeric", month: "long" }).toUpperCase(), accs())}
-    ${top ? `<section class="cover-wrap">${Daily.cover(top, read(top) ? `${tr("Today in the news")} · ✓` : tr("Today in the news"))}</section>` : `<div class="card empty-card">${ICON.news}<b>Today's story is on its way</b><p>Check back tomorrow morning.</p></div>`}
+SCREENS.daily = (el, cur) => {
+  const xs = Daily.all(), read = (n) => !!Store.s.visited[n.id], by = {}, today = dayKeyISO();
+  for (const n of xs) if (!by[n.dt]) by[n.dt] = n;
+  const sel = cur.day && by[cur.day] ? cur.day : xs[0] && xs[0].dt;
+  const long = (dt) => Daily.day(dt, { weekday: "long", day: "numeric", month: "long" });
+  /* date strip: the last four weeks, today on the right; days with a story carry a dot (filled until read) */
+  const days = []; for (let i = 27; i >= 0; i--) { const d = new Date(); d.setDate(d.getDate() - i); days.push(dayKeyISO(d)); }
+  const strip = `<div class="dstrip" role="tablist" aria-label="Pick a day">${days.map(dt => { const n = by[dt];
+    return `<button type="button" class="dday${dt === sel ? " on" : ""}${dt === today ? " now" : ""}${n ? "" : " none"}" data-day="${dt}" role="tab" aria-selected="${dt === sel}"${n ? "" : " disabled"} aria-label="${long(dt)}"><small>${Daily.day(dt, { weekday: "narrow" })}</small><b>${+dt.slice(8, 10)}</b><i${n && read(n) ? ' class="rd"' : ""}></i></button>`; }).join("")}</div>`;
+  const coverFor = (dt) => { const n = by[dt]; if (!n) return `<div class="card empty-card">${ICON.news}<b>Today's story is on its way</b><p>Check back tomorrow morning.</p></div>`;
+    return Daily.cover(n, `${dt === today ? tr("Today in the news") : Daily.rel(dt)}${read(n) ? " · ✓" : ""}`); };
+  /* the archive, month by month: a small calendar (story days show their photo and open it), then the list */
+  const months = []; for (const n of xs) { const m = n.dt.slice(0, 7), last = months[months.length - 1]; if (last && last.m === m) last.xs.push(n); else months.push({ m, xs: [n] }); }
+  const wk = []; for (let i = 0; i < 7; i++) wk.push(new Date(2026, 1, 1 + i).toLocaleDateString(LOC(), { weekday: "narrow" }));   // 1 Feb 2026 was a Sunday
+  const mcal = (m) => { const f = new Date(m + "-01T12:00:00"), dim = new Date(f.getFullYear(), f.getMonth() + 1, 0).getDate(), cells = [];
+    for (let i = 0; i < f.getDay(); i++) cells.push("<span></span>");
+    for (let d = 1; d <= dim; d++) { const dt = `${m}-${String(d).padStart(2, "0")}`, n = by[dt], c = `mc-d${dt === today ? " now" : ""}`;
+      cells.push(n ? `<a href="#" class="${c} has${read(n) ? " rd" : ""}" data-open="${n.id}" aria-label="${long(dt)}: ${esc(T(n.q))}">${ph(n.id, 120)}<b>${d}</b></a>`
+                   : `<span class="${c}${dt > today ? " fut" : ""}" aria-hidden="true"><b>${d}</b></span>`); }
+    return `<div class="mcal"><div class="mc-wk" aria-hidden="true">${wk.map(w => `<span>${w}</span>`).join("")}</div><div class="mc-grid">${cells.join("")}</div></div>`; };
+  const row = (n) => `<a href="#" class="row d-row${read(n) ? " is-read" : ""}" data-open="${n.id}">${Daily.badge(n.dt)}<span class="row-t"><small class="d-date">${read(n) ? "" : `<i class="dot" aria-label="Not read yet"></i>`}${Daily.ago(n.dt) < 7 ? Daily.rel(n.dt) : Daily.day(n.dt, { weekday: "long" })}</small><b>${T(n.q)}</b>${n.nh ? `<small class="d-nh">${T(n.nh)}</small>` : ""}</span></a>`;
+  el.innerHTML = `${largeTitle("In the News", long(today).toUpperCase(), accs())}
+    ${strip}
+    <section class="cover-wrap" id="dcover">${coverFor(sel)}</section>
     ${Mail.card()}
-    ${groups.map(({ g, xs }) => `<h2 class="h2">${g}</h2><div class="list inset d-list">${xs.map(n => `<a href="#" class="row${read(n) ? " is-read" : ""}" data-open="${n.id}">${ph(n.id, 160)}<span class="row-t"><small class="d-date">${read(n) ? "" : `<i class="dot" aria-label="Not read yet"></i>`}${Daily.rel(n.dt)}</small><b>${T(n.q)}</b>${n.nh ? `<small class="d-nh">${T(n.nh)}</small>` : ""}</span>${ICON.chev}</a>`).join("")}</div>`).join("")}
+    ${months.map(({ m, xs }) => `<h2 class="h2">${Daily.day(m + "-15", { month: "long", year: "numeric" })}</h2>${mcal(m)}<div class="list inset d-list">${xs.map(row).join("")}</div>`).join("")}
     <p class="d-foot">A new story every morning: the why behind something in the news, checked against at least two sources.</p>`;
   Mail.bind(el);
+  const st = el.querySelector(".dstrip"); if (st) { const on = st.querySelector(".on"); st.scrollLeft = on ? on.offsetLeft - st.clientWidth + on.offsetWidth + 16 : st.scrollWidth; }
+  el.querySelectorAll("[data-day]").forEach(b => b.onclick = () => { if (b.disabled) return; cur.day = b.dataset.day; Sound.play("tap");
+    el.querySelectorAll(".dday.on").forEach(x => { x.classList.remove("on"); x.setAttribute("aria-selected", "false"); }); b.classList.add("on"); b.setAttribute("aria-selected", "true");
+    PH_USED = new Set(); el.querySelector("#dcover").innerHTML = coverFor(cur.day); upgradePhotos(); });
 };
 SCREENS.today = (el, cur) => {
   const d = new Date(), seed = seedOf(d) + (US() ? 1 : 0) + (cur.rf || 0) * 104729;
