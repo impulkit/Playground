@@ -292,8 +292,54 @@ const FLAME = (on = true) => `<svg class="flame${on ? " on" : ""}" viewBox="0 0 
 /* Apple system colours only: one per kind of badge (light and dark variants live in style.css) */
 const BADGE_SYS = (k) => /^s\d/.test(k) ? "orange" : /^(mo|wk|pw|wr)/.test(k) ? "indigo" : /^rec/.test(k) ? "yellow" : /^rh|^day/.test(k) ? "teal" : /^bq|^r10/.test(k) ? "purple" : /^m\d+-/.test(k) ? "green" : /^w5|^wall|^c50/.test(k) ? "blue" : k === "wow10" ? "pink" : "red";
 const BADGE_C = (k) => `var(--sys-${BADGE_SYS(k)})`;
+/* one fitting glyph per badge, drawn like SF Symbols (24-unit grid, 2px rounded strokes) */
+const G = (d, extra = "") => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}${extra}</svg>`;
+const GLYPH = {
+  book: G('<path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5v13"/>'),
+  flag: G('<path d="M5 21V4"/><path d="M5 4.5c4-2 7 2 11 0v8c-4 2-7-2-11 0"/>'),
+  list: G('<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/>'),
+  flame: G('<path d="M12 2.5c1 4 6 6 6 11.5a6 6 0 0 1-12 0c0-3 1.6-4.6 2.5-6.8 1.3 1.1 1.8 2.4 1.7 3.8 2-1.8 2.5-5 1.8-8.5z"/>'),
+  question: G('<circle cx="12" cy="12" r="9.5"/><path d="M9.3 9.3a2.8 2.8 0 1 1 3.9 2.6c-.8.4-1.2 1-1.2 1.9v.4"/><path d="M12 17.3h.01"/>'),
+  bulb: G('<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/>'),
+  burst: G('<path d="M12 2.5l1.6 4.4 4.4-1.6-1.6 4.4 4.4 1.6-4.4 1.6 1.6 4.4-4.4-1.6L12 21.5l-1.6-4.4-4.4 1.6 1.6-4.4-4.4-1.6 4.4-1.6L6 5.3l4.4 1.6z"/>'),
+  globe: G('<circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5S14.6 18.7 12 21.5C9.4 18.7 8.1 15.5 8.1 12S9.4 5.3 12 2.5z"/>'),
+  map: G('<path d="M9 4.5l-6 2v13l6-2 6 2 6-2v-13l-6 2-6-2z"/><path d="M9 4.5v13M15 6.5v13"/>'),
+  books: G('<path d="M4 4h4v16H4zM10 4h4v16h-4z"/><path d="M16.2 5.1l3.8-1 3.1 15.5-3.8 1z" transform="translate(-2.2 .3)"/>'),
+  spiral: G('<path d="M12 12a1.5 1.5 0 1 1 1.5 1.5A3 3 0 0 1 10.5 10.5 4.5 4.5 0 0 1 15 6a6 6 0 0 1 6 6 7.5 7.5 0 0 1-7.5 7.5A9 9 0 0 1 4.5 10.5"/>'),
+  dive: G('<path d="M12 3v11M8 10.5l4 4 4-4"/><path d="M3 18.5c1.5 0 1.5 1.5 3 1.5s1.5-1.5 3-1.5 1.5 1.5 3 1.5 1.5-1.5 3-1.5 1.5 1.5 3 1.5 1.5-1.5 3-1.5"/>'),
+  compass: G('<circle cx="12" cy="12" r="9.5"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>'),
+  calendar: G('<rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/>'),
+  calcheck: G('<rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M8.5 15l2.3 2.2 4.7-4.4"/>'),
+  medal: G('<circle cx="12" cy="15" r="6"/><path d="M8.5 10.2L6 3h4l2 4.5L14 3h4l-2.5 7.2"/><path d="M12 12.5l.9 1.8 2 .3-1.5 1.4.4 2-1.8-1-1.8 1 .4-2-1.5-1.4 2-.3z"/>'),
+  heart: G('<path d="M12 20.5s-8-4.7-8-10.5A4.5 4.5 0 0 1 12 7.3 4.5 4.5 0 0 1 20 10c0 5.8-8 10.5-8 10.5z"/>'),
+  /* subjects */
+  lost: G('<path d="M12 21c-2.5 0-4-1.6-4-3.6 0-1.6 1.2-2.4 1.2-4 0-1 .8-1.8 1.8-1.8h2c1 0 1.8.8 1.8 1.8 0 1.6 1.2 2.4 1.2 4 0 2-1.5 3.6-4 3.6z"/><path d="M9.3 11.8L5.5 4.5M12 11.6V3M14.7 11.8l3.8-7.3"/>'),
+  earth: G('<path d="M2.5 20.5h19L14.5 9l-2.5 3.5L9.5 9z"/><path d="M12 6.5c.5-1.5 1.7-2.5 3.5-2.5M10 4.5c-.5-1-1.3-1.5-2.5-1.5"/>'),
+  space: G('<circle cx="12" cy="12" r="5.5"/><path d="M5.2 14.8C2.6 16.6 1.6 18.2 2.3 19c1.4 1.4 7.4-1.6 13.3-7.5S24.4 3.4 23 2c-.7-.7-2.3.2-4.1 2.8" transform="translate(-.6 .6) scale(.98)"/>'),
+  sky: G('<path d="M2.5 12.5l8-2 6-6.5c1-1 2.6-1 3.5 0 .9.9.9 2.5 0 3.5L13.5 13.5l-2 8-2.5-.5.5-5.5-4 1-1.5 2H2.5l1-4z"/>'),
+  ocean: G('<path d="M2.5 9c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 3-1.5M2.5 14c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 3-1.5M2.5 19c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 3-1.5"/>'),
+  wild: G('<ellipse cx="12" cy="16" rx="4.5" ry="3.8"/><circle cx="5.5" cy="10.5" r="1.8"/><circle cx="9.2" cy="6.5" r="1.8"/><circle cx="14.8" cy="6.5" r="1.8"/><circle cx="18.5" cy="10.5" r="1.8"/>'),
+  how: G('<circle cx="12" cy="12" r="3"/><path d="M12 2.5l1.5 2.2 2.6-.5.8 2.5 2.5.8-.5 2.6 2.2 1.5-2.2 1.5.5 2.6-2.5.8-.8 2.5-2.6-.5L12 21.5l-1.5-2.2-2.6.5-.8-2.5-2.5-.8.5-2.6L2.5 12l2.2-1.5-.5-2.6 2.5-.8.8-2.5 2.6.5z"/>'),
+  art: G('<path d="M12 3a9 9 0 0 0 0 18c1.2 0 1.8-.8 1.8-1.7 0-1.4-1-1.6-1-2.8 0-1 .8-1.7 1.8-1.7H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z"/><circle cx="7.5" cy="11.5" r="1"/><circle cx="10" cy="7.5" r="1"/><circle cx="14.5" cy="7.5" r="1"/>'),
+  people: G('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-3.6 3.2-6 6.5-6s6 2.4 6.5 6"/><circle cx="17" cy="9" r="2.8"/><path d="M17 14c2.6 0 4.3 2 4.5 5"/>'),
+  numbers: G('<path d="M9 3.5L7 20.5M17 3.5l-2 17M3.5 8.5h17M3 15.5h17"/>'),
+  pop: G('<path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/>'),
+  body: G('<path d="M12 20.5s-8-4.7-8-10.5A4.5 4.5 0 0 1 12 7.3 4.5 4.5 0 0 1 20 10c0 5.8-8 10.5-8 10.5z"/><path d="M5 12h3.5l1.5-2.5 2.5 5 1.5-2.5H19"/>'),
+  history: G('<path d="M4 20.5h16M5.5 20.5v-10M9.5 20.5v-10M14.5 20.5v-10M18.5 20.5v-10M3 10.5h18L12 4z"/>'),
+  places: G('<path d="M12 21.5s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9.5" r="2.5"/>'),
+  tech: G('<rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx=".5"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/>'),
+  food: G('<path d="M7 3v7a2.5 2.5 0 0 0 5 0V3M9.5 3v18"/><path d="M17.5 21V3c-2 1-3.5 3.5-3.5 7 0 2 1 3 3.5 3"/>'),
+  words: G('<path d="M3.5 19L8 5h1l4.5 14M5 14.5h7"/><path d="M15.5 12.5c.5-1.3 1.7-2 3-2 1.8 0 2.8 1 2.8 2.8V19M21.3 15.3c-3.5 0-5.8.8-5.8 2.2 0 1 .8 1.7 2 1.7 2 0 3.8-1.4 3.8-3.9"/>')
+};
+/* tier number shown on badges that come in steps (3, 7, 30 days; 5, 10 deep...) */
+const BADGE_TIER = { s3: "3", s7: "7", s30: "30", rh5: "5", rh10: "10", day20: "20", c50: "50", r10: "10", bq7: "7", wow10: "10", w5: "5", wr: "15" };
+const badgeGlyph = (k) => {
+  if (/^m(10|50)-/.test(k)) return GLYPH[k.replace(/^m\d+-/, "")] || GLYPH.globe;
+  return GLYPH[{ first: "book", mission: "flag", d3: "list", s3: "flame", s7: "flame", s30: "flame", bq7: "question", r10: "bulb", wow10: "burst", w5: "globe", wall: "map", c50: "books",
+    rh5: "spiral", rh10: "dive", day20: "compass", mo: "calendar", pw: "calcheck", wr: "book", rec: "medal" }[k.replace(/-.*$/, "")]] || GLYPH.medal; };
 const badgeIcon = (k) => /^(mo|wk|pw|wr)/.test(k) ? "today" : /^rec/.test(k) ? "spark" : Trophies.icon(k);
-const badgeTile = (k, got, size = 64) => `<span class="bdg${got ? " got" : ""}" style="--bc:${BADGE_C(k)};--bs:${size}px">${ICON[badgeIcon(k)] || ICON.trophy}</span>`;
+const badgeTile = (k, got, size = 64) => { const base = k.replace(/-.*$/, ""), tier = /^m10-/.test(k) ? "10%" : /^m50-/.test(k) ? "½" : BADGE_TIER[base];
+  return `<span class="bdg${got ? " got" : ""}" style="--bc:${BADGE_C(k)};--bs:${size}px">${badgeGlyph(k)}${tier && size >= 40 ? `<em class="bdg-t">${tier}</em>` : ""}</span>`; };
 /* the streak, big: flame and number, the week as circles that fill on days read */
 function streakHero() { const sv = Streak.view(), st = Streak.get(), today = new Date(), dow = (today.getDay() + 6) % 7, lastN = st.last ? dayNum(st.last) : -1, runFrom = lastN - sv.n + 1;
   const week = []; for (let i = 0; i < 7; i++) { const d = new Date(today); d.setDate(today.getDate() - dow + i); const dn = dayNum(dayKey(d)), lit = sv.n > 0 && dn >= runFrom && dn <= lastN;
@@ -1226,11 +1272,13 @@ let cleanupFeed = null;
 /* ---------------- EXPLORE ---------------- */
 /* Explore groups the subjects under three headers so the grid reads as a library, not a wall of tiles */
 const EX_GROUPS = () => { const hi = typeof LANG === "object" && LANG.code === "hi";
-  const G = [[hi ? "प्रकृति और अंतरिक्ष" : "Nature & Space", ["lost", "earth", "space", "sky", "ocean", "wild", "body"]],
-             [hi ? "विज्ञान और तकनीक" : "Science & How Things Work", ["how", "tech", "numbers"]],
-             [hi ? "लोग और संस्कृति" : "People & Culture", ["people", "history", "places", "words", "art", "pop", "food"]]];
+  const G = [[hi ? "जीव-जंतु और हम" : "Living things", ["wild", "sky", "ocean", "body"]],
+             [hi ? "धरती और अंतरिक्ष" : "Earth & space", ["earth", "space", "lost"]],
+             [hi ? "दुनिया कैसे चलती है" : "How the world works", ["how", "tech", "numbers"]],
+             [hi ? "लोग और इतिहास" : "People & the past", ["history", "people", "places"]],
+             [hi ? "संस्कृति और रोज़मर्रा" : "Culture & everyday life", ["food", "words", "art", "pop"]]];
   const seen = new Set(G.flatMap(g => g[1])), rest = WORLD_ORDER.filter(w => !seen.has(w));
-  if (rest.length) G[2][1].push(...rest);
+  if (rest.length) G[4][1].push(...rest);
   return G.map(([h, ws]) => [h, ws.filter(w => WORLDS[w])]).filter(g => g[1].length); };
 SCREENS.explore = (el) => {
   Coach.show("explore", 700);
