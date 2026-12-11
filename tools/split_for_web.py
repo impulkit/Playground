@@ -184,7 +184,7 @@ plainify = lambda t: re.sub(r'\*+', '', re.sub(r'\[\[@?[a-z0-9-]+\|?([^\]]*)\]\]
 for n in NODES:
     i, w = n['id'], n.get('w', '')
     title, desc = plainify(n.get('q', n.get('short', ''))), plainify(n.get('wow') or n.get('hook', ''))
-    img = ROOT_BASE + 'og/' + (w if os.path.exists(os.path.join(web, 'og', w + '.jpg')) else 'kyun') + '.jpg'
+    img = ROOT_BASE + 'og/' + ('news/' + i if os.path.exists(os.path.join(web, 'og', 'news', i + '.jpg')) else w if os.path.exists(os.path.join(web, 'og', w + '.jpg')) else 'kyun') + '.jpg'
     page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{H.escape(title)} · Kyun</title><meta name="description" content="{H.escape(desc)}">
 <meta property="og:type" content="article"><meta property="og:site_name" content="Kyun"><meta property="og:title" content="{H.escape(title)}">
@@ -197,8 +197,8 @@ for n in NODES:
 # preview tags for the app itself
 idx = os.path.join(d, 'index.html'); t = open(idx, encoding='utf-8').read()
 if 'og:title' not in t:
-    t = t.replace('</title>', '''</title><meta name="description" content="Free encyclopedia for curious kids aged 8 to 13: thousands of big questions answered with checked facts, real photos and quizzes. No ads."><link rel="canonical" href="''' + BASE + '''"><meta property="og:type" content="website"><meta property="og:site_name" content="Kyun"><meta property="og:title" content="Kyun: big questions, real answers">
-<meta property="og:description" content="Free stories for curious kids aged 8 to 13. Space, dinosaurs, history, how things work and more."><meta property="og:image" content="''' + ROOT_BASE + '''og/kyun.jpg"><meta name="twitter:card" content="summary_large_image">''', 1)
+    t = t.replace('</title>', '''</title><meta name="description" content="Big things, explained simply, for anyone curious from 8 to 80: thousands of big questions answered with checked facts, real photos and quizzes. No ads."><link rel="canonical" href="''' + BASE + '''"><meta property="og:type" content="website"><meta property="og:site_name" content="Kyun"><meta property="og:title" content="Kyun: big things, explained simply">
+<meta property="og:description" content="Today’s news and the world’s big ideas, for anyone curious from 8 to 80. Free, no ads."><meta property="og:image" content="''' + ROOT_BASE + '''og/kyun.jpg"><meta name="twitter:card" content="summary_large_image">''', 1)
     open(idx, 'w', encoding='utf-8').write(t)
 import gzip
 gz = lambda p: len(gzip.compress(open(p, 'rb').read())) / 1e6

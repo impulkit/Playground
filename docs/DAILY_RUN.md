@@ -71,3 +71,9 @@ If something is big today (a match, a launch, a festival), add `content/trending
 - {id: chandrayaan-3, why: "ISRO's launch this morning"}
 ```
 Up to 3 picks; ids must be existing stories. They show first, with the `why` line.
+
+
+## Share picture for the new edition
+After adding the day's story and building once, run `node tools/make_og.js`, then build again before publishing.
+It draws `web/og/news/<id>.jpg` (the WhatsApp preview for that edition) and refreshes the home and subject cards.
+Positioning on every card and page: "Big things, explained simply. For anyone curious, 8 to 80."

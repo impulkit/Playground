@@ -118,7 +118,7 @@ def page(path_up, title, desc, canon, body, ld, og_img, app_link, head=''):
 <link rel="icon" href="{path_up}icon-192.png"><link rel="apple-touch-icon" href="{path_up}apple-touch-icon.png"><meta name="theme-color" content="#ff7a1a">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script><style>{CSS}</style></head><body>
 <header><a class="brand" href="{path_up}topics/"><span class="logo">?</span>{NAME}</a><a class="cta" href="{app_link}">Open the app</a></header>
-<main>{body}</main><footer>{NAME} is a free encyclopedia for curious kids aged 8 to 13. Real answers, checked facts, no ads.</footer><script>{G2_JS}</script></body></html>'''
+<main>{body}</main><footer>{NAME}: big things, explained simply. For anyone curious, 8 to 80. Checked facts, real photos, no ads.</footer><script>{G2_JS}</script></body></html>'''
 
 
 def org():
@@ -129,7 +129,8 @@ def crumbs(items):
     return {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': u} for i, (n, u) in enumerate(items)]}
 
 
-def og(w):
+def og(w, i=None):
+    if i and os.path.exists(os.path.join(ROOT, 'web', 'og', 'news', i + '.jpg')): return ROOT_BASE + 'og/news/' + i + '.jpg'
     return ROOT_BASE + 'og/' + (w if os.path.exists(os.path.join(ROOT, 'web', 'og', w + '.jpg')) else 'kyun') + '.jpg'
 
 
@@ -162,16 +163,16 @@ def story(n):
         body.append('<p class="src"><b>Sources:</b> ' + E('; '.join(plain(x) for x in n['src'])) + '</p>')
     body.append(f'<a class="app" href="../../#s={i}">Read this in the {NAME} app, with quizzes and more</a>')
     ld = [{'@context': 'https://schema.org', '@type': 'Article', 'headline': q[:110], 'description': desc, 'inLanguage': 'en', 'url': canon,
-           'mainEntityOfPage': canon, 'isAccessibleForFree': True, 'educationalLevel': 'Ages 8 to 13', 'learningResourceType': 'Explainer',
-           'audience': {'@type': 'EducationalAudience', 'educationalRole': 'student'}, 'about': W['name'], 'image': og(w),
+           'mainEntityOfPage': canon, 'isAccessibleForFree': True, 'educationalLevel': 'All ages, 8 and up', 'learningResourceType': 'Explainer',
+           'about': W['name'], 'image': og(w),
            'author': org(), 'publisher': org()},
           dict({'@context': 'https://schema.org'}, **crumbs([('Subjects', BASE + 'topics/'), (W['name'], f'{BASE}topics/{w}/'), (q, canon)]))]
-    title = f'{q} | {NAME}' if (len(q) > 52 or LANG != 'en') else f'{q} Explained for kids | {NAME}'
+    title = f'{q} | {NAME}' if (len(q) > 52 or LANG != 'en') else f'{q} Explained simply | {NAME}'
     langs = ['en'] + sorted(l for l, ids in TRANSLATED.items() if i in ids)
     head = ''.join(f'<link rel="alternate" hreflang="{l}" href="{ROOT_BASE}{"" if l == "en" else l + "/"}q/{i}/">' for l in langs) + f'<link rel="alternate" hreflang="x-default" href="{ROOT_BASE}q/{i}/">' if len(langs) > 1 else ''
     if n.get('en'):   # not translated yet in this language: point search engines at the English page
         canon = f'{ROOT_BASE}q/{i}/'; head = '<meta name="robots" content="noindex,follow">'
-    return page('../../', title, desc, canon, ''.join(body), ld, og(w), f'../../#s={i}', head)
+    return page('../../', title, desc, canon, ''.join(body), ld, og(w, i), f'../../#s={i}', head)
 
 
 def main():
@@ -191,19 +192,19 @@ def main():
     for w in ws:
         W, items = WORLDS[w], sorted(by_w[w], key=lambda n: plain(n['q']))
         canon = f'{BASE}topics/{w}/'
-        body = (f'<nav class="crumbs"><a href="../">Subjects</a></nav><h1>{E(W["name"])}</h1><p class="hook">{E(W.get("tag", ""))}. {len(items)} questions, answered for curious kids.</p>'
+        body = (f'<nav class="crumbs"><a href="../">Subjects</a></nav><h1>{E(W["name"])}</h1><p class="hook">{E(W.get("tag", ""))}. {len(items)} big things, explained simply.</p>'
                 '<div class="card list">' + ''.join(f'<a href="{qhref(n["id"], "../../")}">{E(plain(n["q"]))}<small>{E(plain(n.get("hook", "")))}</small></a>' for n in items) + '</div>')
         ld = [{'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': W['name'], 'url': canon, 'about': W['name'], 'publisher': org()},
               dict({'@context': 'https://schema.org'}, **crumbs([('Subjects', BASE + 'topics/'), (W['name'], canon)]))]
         dd = os.path.join(OUT, 'topics', w); os.makedirs(dd)
-        open(os.path.join(dd, 'index.html'), 'w', encoding='utf-8').write(page('../../', f'{W["name"]} for kids: {len(items)} questions answered | {NAME}', f'{W.get("tag", "")}. Real answers to {len(items)} big questions, written for kids aged 8 to 13.', canon, body, ld, og(w), '../../'))
+        open(os.path.join(dd, 'index.html'), 'w', encoding='utf-8').write(page('../../', f'{W["name"]}, simply explained: {len(items)} questions answered | {NAME}', f'{W.get("tag", "")}. Real answers to {len(items)} big questions, written for kids aged 8 to 13.', canon, body, ld, og(w), '../../'))
         urls.append(canon)
-    body = (f'<h1>Big questions, real answers</h1><p class="hook">{len(NODES):,} questions curious kids ask, answered with checked facts and real photos. Free, no ads.</p>'
+    body = (f'<h1>Big things, explained simply</h1><p class="hook">{len(NODES):,} big questions, answered simply with checked facts and real photos. Free, no ads.</p>'
             '<div class="grid">' + ''.join(f'<a href="{w}/">{E(WORLDS[w]["name"])}<small>{len(by_w[w])} questions</small></a>' for w in ws) + '</div>'
             '<a class="app" href="../">Open the app</a>')
     ld = [{'@context': 'https://schema.org', '@type': 'WebSite', 'name': NAME, 'url': BASE, 'publisher': org()}]
     os.makedirs(os.path.join(OUT, 'topics'), exist_ok=True)
-    open(os.path.join(OUT, 'topics', 'index.html'), 'w', encoding='utf-8').write(page('../', f'{NAME}: answers to {len(NODES):,} questions kids ask', f'Free encyclopedia for kids aged 8 to 13: space, animals, history, the human body, how things work and more. {len(NODES):,} questions answered.', BASE + 'topics/', body, ld, og('kyun'), '../'))
+    open(os.path.join(OUT, 'topics', 'index.html'), 'w', encoding='utf-8').write(page('../', f'{NAME}: big things, explained simply', f'For anyone curious, 8 to 80: space, animals, history, the human body, how things work and more. {len(NODES):,} questions answered.', BASE + 'topics/', body, ld, og('kyun'), '../'))
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>\n'
     open(os.path.join(OUT, 'sitemap.xml'), 'w', encoding='utf-8').write(sm)
     open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n')

@@ -1,5 +1,5 @@
 /* =====================================================================
-   KYUN: the encyclopedia for curious kids. India + United States.
+   KYUN: big things, explained simply, for anyone curious (8 to 80). India + United States.
    Tabs: Today · Explore · Search · Library. Photos only (no drawn art):
    article front-matter photos first, otherwise the free-licence lead photo
    of a mapped Wikipedia page, with credits read live from Commons.
@@ -1526,7 +1526,7 @@ const Trending = {
     if (P) { const rd = (fresh && P.read.length && P.read[0][1] >= MIN ? P.read : P.yread) || [], lv = (fresh && P.loved.length && P.loved[0][1] >= MIN ? P.loved : P.yloved) || [], tdy = rd === P.read;
       /* alternate most read and most loved so neither list takes over; skip what this reader already finished */
       const R = rd.filter(([id, n]) => n >= MIN && !Store.s.visited[id]), Lv = lv.filter(([id, n]) => n >= MIN && !Store.s.visited[id]);
-      for (let i = 0; i < 3; i++) { if (R[i]) add(R[i][0], `📖 Most read ${tdy ? "today" : "yesterday"} · ${fmt(R[i][1])} kids`); if (Lv[i]) add(Lv[i][0], `🤯 Most loved ${lv === P.loved ? "today" : "yesterday"} · ${fmt(Lv[i][1])} mind-blown`); } }
+      for (let i = 0; i < 3; i++) { if (R[i]) add(R[i][0], `📖 Most read ${tdy ? "today" : "yesterday"} · ${fmt(R[i][1])} readers`); if (Lv[i]) add(Lv[i][0], `🤯 Most loved ${lv === P.loved ? "today" : "yesterday"} · ${fmt(Lv[i][1])} mind-blown`); } }
     (TR.d[day] || []).forEach(([id, why]) => add(id, why || "Trending today"));
     const news = NODES.filter(n => n.dt && n.dt <= day).sort((a, b) => a.dt < b.dt ? 1 : -1);
     if (news[0]) { add(news[0].id, "Today’s big story"); (news[0].links || []).forEach(l => add(l.to, `Behind “${T(news[0].short)}”`)); }
