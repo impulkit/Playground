@@ -1023,12 +1023,15 @@ const Issue = {
           return `${k ? `<i class="rl${idx <= L.i ? " done" : ""}"${idx === L.i + 1 ? ` style="--p:${L.pct}%"` : ""}></i>` : ""}<span class="rk ${cls}"><em></em><small>${T(r)}</small></span>`; }).join("")}</span></a>
     </section>`; },
   /* Home keeps the game to one quiet line so the magazine leads; the full hub lives on the progress page */
-  strip(age) { const { ps, n, of } = this.progress(age), sv = Streak.view(), nb = Trophies.closest(1)[0];
-    return `<a href="#" class="hub-strip" data-push="brain" aria-label="${sv.n}-day streak. Today's issue ${n} of ${of}.${nb ? ` Next badge ${esc(nb.t[1])}, ${nb.b - nb.a} to go.` : ""}">
-      <span class="hs-s${sv.done ? " on" : ""}">${FLAME(sv.done)}<b>${sv.n}</b></span>
-      <span class="hs-i"><span class="hs-pages">${ps.map(p => `<i${this.done(p) ? ' class="on"' : ""}></i>`).join("")}</span><b>${n >= of ? "Done" : `${n}/${of}`}</b></span>
-      ${nb ? `<span class="hs-b">${badgeTile(nb.t[0], false, 26)}<span><b>${nb.t[1]}</b><small>${nb.b - nb.a} to go</small></span></span>` : ""}
-      ${ICON.chev}</a>`; },
+  /* "Your day": three plain, labelled numbers (streak, today's issue, next badge); tap for the full progress page */
+  strip(age) { const { n, of } = this.progress(age), sv = Streak.view(), nb = Trophies.closest(1)[0];
+    return `<section class="yd" aria-label="Your day">
+      <div class="yd-h"><b>Your day</b><a href="#" data-push="brain">See progress ›</a></div>
+      <div class="yd-cols">
+        <a href="#" class="yd-c${sv.done ? " on" : ""}" data-push="brain">${FLAME(sv.n > 0)}<b>${sv.n} ${sv.n === 1 ? "day" : "days"}</b><small>Streak · ${sv.n === 0 ? "start today" : sv.done ? "kept today" : "read 1 to keep"}</small></a>
+        <a href="#" class="yd-c" data-push="brain"><span class="yd-ring">${ring(of ? n / of * 100 : 0, "", 34, 5)}</span><b>${n} of ${of}</b><small>Today’s issue${n >= of ? " · done" : ""}</small></a>
+        ${nb ? `<a href="#" class="yd-c" data-push="brain">${badgeTile(nb.t[0], false, 34)}<b>${nb.b - nb.a} to go</b><small>${nb.t[1]}</small></a>` : ""}
+      </div></section>`; },
   pageNo(i, of) { return `<small class="ip-no">${i + 1} / ${of}</small>`; },
   /* one page of the issue; each has a small label saying what it is */
   page(p, i, of) {
@@ -1075,11 +1078,10 @@ SCREENS.today = (el, cur) => {
     const atRisk = !sv.done && sv.n >= 2 && hr >= 18 && !complete;
     const quick = atRisk ? ps.find(p => !Issue.done(p) && p.id) : null;
     el.innerHTML = `${largeTitle("Home", date, accs())}
-      ${Issue.strip(age)}
       ${atRisk ? `<a href="#" class="card nudge" data-open="${quick ? quick.id : ps[0].id}">${ICON.flame}<span><b>Keep your ${sv.n}-day streak</b><small>Read one story before midnight. This one takes about 2 minutes.</small></span>${ICON.chev}</a>` : ""}
       ${missed ? `<a href="#" class="card catchup" data-tab="daily">${ICON.news}<span><b>Welcome back</b><small>You missed ${missed} ${missed === 1 ? "day" : "days"} of In the News. Catch up in a minute each.</small></span>${ICON.chev}</a>` : ""}
       ${complete ? Issue.doneCard(age) : ""}
-      ${complete ? "" : ps.map((p, i) => Issue.page(p, i, of)).join("")}
+      ${complete ? Issue.strip(age) : ps.map((p, i) => Issue.page(p, i, of) + (i === 0 ? Issue.strip(age) : "")).join("")}
       ${Hole.card()}
       ${complete ? `<details class="issue-again"><summary>Today’s issue (${of} pages)</summary>${ps.map((p, i) => Issue.page(p, i, of)).join("")}</details>` : ""}
       ${age >= 2 ? A2HS.card() : ""}

@@ -1450,3 +1450,20 @@ a.hub-band:active { background: var(--fill); }
 /*g2*/@supports (corner-shape: squircle) { .ach-bar i { corner-shape: squircle; border-radius: 16px; } }/*/g2*/
 .ach-bar em { position: absolute; inset: 0; display: grid; place-items: center; font-size: 11px; font-weight: 800; font-style: normal; color: var(--label); font-variant-numeric: tabular-nums; }
 .ach-done { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; font-weight: 800; color: var(--ok); } .ach-done svg { width: 14px; height: 14px; }
+
+/* Home "Your day": a full card, three labelled numbers, placed after the cover story */
+.yd { display: grid; gap: 12px; padding: 14px 14px 12px; border-radius: var(--r); background: var(--card); box-shadow: var(--shadow); }
+/*g2*/@supports (corner-shape: squircle) { .yd { corner-shape: squircle; border-radius: calc(2 * var(--r)); } }/*/g2*/
+.yd-h { display: flex; align-items: baseline; justify-content: space-between; padding: 0 2px; }
+.yd-h b { font-size: 17px; font-weight: 700; letter-spacing: -.01em; }
+.yd-h a { font-size: 15px; font-weight: 600; color: var(--tint); text-decoration: none; }
+.yd-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.yd-c { display: grid; justify-items: center; align-content: start; gap: 4px; padding: 12px 6px 11px; border-radius: 14px; background: var(--fill); text-align: center; color: var(--label); text-decoration: none; }
+/*g2*/@supports (corner-shape: squircle) { .yd-c { corner-shape: squircle; border-radius: 28px; } }/*/g2*/
+.yd-c .flame { width: 26px; height: 33px; }
+.yd-c > b { font: 800 19px/1.15 var(--f-d); letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+.yd-c.on > b { color: #ff8a00; }
+.yd-c small { font-size: 12.5px; line-height: 1.3; color: var(--label2); }
+.yd-ring { height: 33px; display: grid; place-items: center; } .yd-ring .ring-fg { stroke: var(--tint); }
+.yd-c .bdg { margin: 0 0 -1px; filter: none; background: color-mix(in srgb, var(--bc) 60%, var(--card)); }
+.yd-c:active { opacity: .7; }
