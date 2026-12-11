@@ -50,7 +50,7 @@ const Store = {
   load() { try { this.s = JSON.parse(localStorage.getItem(this.k)); } catch (er) { this.s = null; }
     this.s = Object.assign({ region: null, visited: {}, trail: [], saved: [], recent: [], plus: false, quiz: { day: "", n: 0, best: 0 }, pts: 0, sound: true }, this.s || {}); },
   save() { try { localStorage.setItem(this.k, JSON.stringify(this.s)); } catch (er) {} },
-  visit(id) { const before = Brain.level().i; if (typeof Stats !== "undefined") Stats.ev("story"); const v = this.s.visited[id] || (this.s.visited[id] = { n: 0 }); v.n++; v.last = Date.now(); const first = v.n === 1; setTimeout(() => { const wasKept = Streak.view().done; Brain.check(before); Streak.active(); Daily3.read(id); if (typeof Issue === "object") Issue.read(id); Trophies.check(); if (typeof Period === "object") Period.check();
+  visit(id) { const before = Brain.level().i; if (typeof Stats !== "undefined") Stats.ev("story"); const v = this.s.visited[id] || (this.s.visited[id] = { n: 0 }); v.n++; v.last = Date.now(); const first = v.n === 1; if (first) Pop.ev("r", id); setTimeout(() => { const wasKept = Streak.view().done; Brain.check(before); Streak.active(); Daily3.read(id); if (typeof Issue === "object") Issue.read(id); Trophies.check(); if (typeof Period === "object") Period.check();
       if (first) { const sv = Streak.view(), pr = (typeof Issue === "object" && Store.s.iss && Store.s.iss.day === dayKey()) ? Issue.progress(Store.s.since ? 9 : 0) : null;
         toast(`+1 curiosity point${pr && pr.of && pr.ps.some(p => (p.ids || [p.id]).includes(id)) ? ` · ${pr.n} of ${pr.of} in today’s issue` : ""}`);
         if (!wasKept && sv.done) setTimeout(() => toast(`🔥 Streak kept · ${sv.n} ${sv.n === 1 ? "day" : "days"}`), 200); } }, 600);
@@ -412,7 +412,7 @@ const Trophies = {
       ${recent.length ? `<div class="recent-badges">${recent.map(t => `<a href="#" class="rb" data-push="brain"><span class="award got">${ICON[this.icon(t[0])] || ICON.trophy}</span><small>${t[1]}</small></a>`).join("")}</div>` : ""}</section>`; }
 };
 const Wow = { has(id) { return (Store.s.wow || []).includes(id); },
-  toggle(id) { const a = Store.s.wow || (Store.s.wow = []), k = a.indexOf(id); k >= 0 ? a.splice(k, 1) : a.unshift(id); Store.save(); if (k < 0) Trophies.check(); return k < 0; } };
+  toggle(id) { const a = Store.s.wow || (Store.s.wow = []), k = a.indexOf(id); k >= 0 ? a.splice(k, 1) : a.unshift(id); Store.save(); if (k < 0) Pop.ev("l", id); if (k < 0) Trophies.check(); return k < 0; } };
 function greeting() { const h = new Date().getHours(); return h < 12 ? "Good morning" : h < 17 ? "Good afternoon" : "Good evening"; }
 
 /* ---------------- ADD TO HOME SCREEN ----------------
@@ -535,7 +535,19 @@ const ShareCard = {
 };
 
 /* ---------------- PILOT STATS: counted on this device; shared only when a grown-up sends a report ---------------- */
-const PILOT_URL = ""; /* optional: a Google Apps Script web-app URL that receives anonymous daily totals (see docs/PILOT.md) */
+const PILOT_URL = "";
+/* Most read / most loved today, across all readers: anonymous {k, id} counts sent to docs/popular-sheet.gs. Empty = off. */
+const POP_URL = "";
+const Pop = { q: [], t: 0,
+  ev(k, id) { if (!POP_URL || !NODE[id]) return; this.q.push({ k, id }); clearTimeout(this.t); this.t = setTimeout(() => this.flush(), 4000); },
+  flush() { if (!this.q.length) return; const body = JSON.stringify({ e: this.q.splice(0, 40) });
+    try { if (!(navigator.sendBeacon && navigator.sendBeacon(POP_URL, body))) fetch(POP_URL, { method: "POST", body, mode: "no-cors", keepalive: true }).catch(() => {}); } catch (e) {} },
+  /* today's lists, cached for 15 minutes; Home re-renders the Trending card when fresh numbers arrive */
+  top() { if (!POP_URL) return null; let c = null; try { c = JSON.parse(localStorage.getItem("kyun.pop") || "null"); } catch (e) {}
+    if (!c || Date.now() - c.at > 9e5) this.load(); return c && c.v; },
+  load() { if (this.busy) return; this.busy = 1; fetch(POP_URL).then(r => r.json()).then(v => { try { localStorage.setItem("kyun.pop", JSON.stringify({ at: Date.now(), v })); } catch (e) {}
+      const el = document.querySelector(".trend"); if (el && typeof Trending === "object") { const h = Trending.card(); if (h) el.outerHTML = h; } }).catch(() => {}).finally(() => { this.busy = 0; }); } };
+addEventListener("pagehide", () => Pop.flush()); /* optional: a Google Apps Script web-app URL that receives anonymous daily totals (see docs/PILOT.md) */
 const Stats = {
   last: Date.now(),
   day() { const d = Store.s.days || (Store.s.days = {}), k = dayKey(); return d[k] || (d[k] = { sec: 0, st: 0, qa: 0, qr: 0, sh: 0, op: 0 }); },
@@ -1499,6 +1511,11 @@ const Trending = {
   list() { const now = new Date(), day = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`, out = [], seen = new Set(), mn = now.toLocaleDateString(LOC(), { month: "long" });
     const add = (id, why) => { if (id && NODE[id] && !seen.has(id)) { seen.add(id); out.push([id, why]); } };
     const TR = (typeof TRENDING === "object" && TRENDING) || { m: {}, d: {} };
+    const P = Pop.top(), fresh = P && P.day === day, MIN = 3, fmt = (n) => n >= 1000 ? `${(n / 1000).toFixed(1).replace(/\.0$/, "")}k` : n;
+    if (P) { const rd = (fresh && P.read.length && P.read[0][1] >= MIN ? P.read : P.yread) || [], lv = (fresh && P.loved.length && P.loved[0][1] >= MIN ? P.loved : P.yloved) || [], tdy = rd === P.read;
+      /* alternate most read and most loved so neither list takes over; skip what this reader already finished */
+      const R = rd.filter(([id, n]) => n >= MIN && !Store.s.visited[id]), Lv = lv.filter(([id, n]) => n >= MIN && !Store.s.visited[id]);
+      for (let i = 0; i < 3; i++) { if (R[i]) add(R[i][0], `📖 Most read ${tdy ? "today" : "yesterday"} · ${fmt(R[i][1])} kids`); if (Lv[i]) add(Lv[i][0], `🤯 Most loved ${lv === P.loved ? "today" : "yesterday"} · ${fmt(Lv[i][1])} mind-blown`); } }
     (TR.d[day] || []).forEach(([id, why]) => add(id, why || "Trending today"));
     const news = NODES.filter(n => n.dt && n.dt <= day).sort((a, b) => a.dt < b.dt ? 1 : -1);
     if (news[0]) { add(news[0].id, "Today’s big story"); (news[0].links || []).forEach(l => add(l.to, `Behind “${T(news[0].short)}”`)); }
@@ -1507,7 +1524,7 @@ const Trending = {
     season.sort((a, b) => ((seen.has(a) ? 1 : 0) - (seen.has(b) ? 1 : 0)) || (((a.length * 31 + seed) % 17) - ((b.length * 31 + seed) % 17)));
     season.forEach(id => add(id, `Big this ${mn}`));
     const unread = out.filter(([id]) => !Store.s.visited[id]);
-    const pick = []; const mix = [unread.filter(x => !/Big this/.test(x[1])), unread.filter(x => /Big this/.test(x[1]))];
+    const pick = unread.filter(x => /^(📖|🤯)/.test(x[1])).slice(0, 4), rest = unread.filter(x => !pick.includes(x)); const mix = [rest.filter(x => !/Big this/.test(x[1])), rest.filter(x => /Big this/.test(x[1]))];
     for (let i = 0; pick.length < 6 && (mix[0].length || mix[1].length); i++) { const src = (i % 3 === 2 && mix[1].length) || !mix[0].length ? mix[1] : mix[0]; pick.push(src.shift()); }
     return pick; },
   card() { const L = this.list(); if (L.length < 3) return "";

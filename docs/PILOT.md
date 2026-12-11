@@ -22,3 +22,10 @@ No names, no list of stories, no device details. Ask each family to send it on d
 
 The app sends today's running totals when the kid leaves the app and every 3 minutes while open, and finalises earlier days on the next visit.
 The sheet keeps one row per kid per day. Fields: anonymous id, group, day, day number since first use, seconds, stories, answers, right, shares, opens, region, level, streak.
+
+## Most read / most loved today (Home → Trending today)
+1. In a Google Sheet: **Extensions → Apps Script**, paste `docs/popular-sheet.gs`, **Deploy → Web app** (Execute as: Me, Who has access: Anyone).
+2. Put the `/exec` URL in `POP_URL` in `app/main.js`, rebuild and deploy.
+The app then sends one anonymous count per first read and per Mind-blown tap (story id only, nothing about the child),
+and Home's Trending today leads with the top stories of the day. Lists reset at midnight IST, so they change day to day.
+A story needs at least 3 reads (or loves) to appear; until then yesterday's list, then the news and season picks, fill in.
