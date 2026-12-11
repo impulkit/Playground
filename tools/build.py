@@ -133,13 +133,23 @@ def trending():
     months = {}
     for m, rx in (cfg.get('months') or {}).items():
         r = re.compile(rx, re.I)
-        months[str(m)] = [a['id'] for a in arts if r.search(f"{a.get('title','')} {a.get('short','')}")][:30]
+        months[str(m)] = [a['id'] for a in arts if r.search(str(a.get('short', '')))][:30]   # short names only: questions catch idioms ("a cold")
     ids = {a['id'] for a in arts}
     days = {}
     for f in sorted(_g.glob(os.path.join(C, 'trending', '*.yml')))[-14:]:
         picks = yaml.safe_load(open(f, encoding='utf-8')) or []
         days[os.path.basename(f)[:-4]] = [[p['id'], p.get('why', '')] for p in picks if p.get('id') in ids]
     return {'m': months, 'd': days}
+
+
+def topic_links(nodes, rel):
+    """For each recent news entry, the stories that explain it: its own links, then its closest related stories."""
+    out = {}
+    for n in sorted([n for n in nodes if n.get('dt')], key=lambda n: n['dt'], reverse=True)[:21]:
+        ids = [(l.get('to') if isinstance(l, dict) else l) for l in (n.get('links') or [])] + [(r[0] if isinstance(r, (list, tuple)) else r) for r in (rel.get(n['id']) or [])[:6]]
+        ids = [i for i in dict.fromkeys(ids) if i and i != n['id']]
+        out[n['id']] = ids[:12]
+    return out
 
 
 def challenge(nodes, deep):
@@ -432,7 +442,7 @@ def load_all():
     return {'LANG': {'code': LANG, 'name': LANGS[LANG][0], 'all': live, 'tr': tr}, 'UI': ui,
             'WORLDS': worlds, 'WORLD_ORDER': order, 'NODES': nodes, 'DEEP': deep, 'IMG': img, 'GLOSSARY': gloss,
             'TIMELINE': tr_list(load_yaml('timeline.yml'), 'timeline.yml', ('title', 'text')), 'PLACES': tr_list(load_yaml('places.yml'), 'places.yml', ('name', 'note')),
-            'PHOTO_TITLES': load_yaml('photos.yml') or {}, 'RELATED': related(nodes, deep) if LANG == 'en' else english_related(),
+            'PHOTO_TITLES': load_yaml('photos.yml') or {}, 'RELATED': (REL := (related(nodes, deep) if LANG == 'en' else english_related())), 'TOPIC': topic_links(nodes, REL),
             'CHALLENGE': challenge(nodes, deep), 'THEMES': themes(), 'TRENDING': trending(),
             'BAKED_PHOTOS': (yaml.safe_load(open(os.path.join(C, 'photo_credits.yml'))) if os.path.exists(os.path.join(C, 'photo_credits.yml')) else None) or {}, '_files': files}
 

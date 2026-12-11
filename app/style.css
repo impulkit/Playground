@@ -1656,3 +1656,18 @@ a.hub-band:active { background: var(--fill); }
 .cl { position: relative; }
 .cl .new-tag { position: absolute; top: -4px; right: 4px; z-index: 1; margin: 0; }
 .new-tag, .cl .new-tag, .bsum .new-tag { font-size: 10px !important; line-height: 14px !important; padding: 1px 6px !important; height: auto !important; width: auto !important; }
+/* topical touches */
+.story.topical .story-t small { display: inline-flex; align-items: center; gap: 6px; }
+.story.topical .story-t small svg { width: 14px; height: 14px; }
+.hole-back { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; padding: 12px 14px; border-radius: 16px; background: color-mix(in srgb, var(--tint) 10%, var(--card)); color: var(--label); text-decoration: none; font: 400 15px/1.35 var(--f-t); }
+.hole-back svg { flex: none; width: 20px; height: 20px; color: var(--tint); }
+.meh-btn[aria-pressed="true"] { color: var(--label2); }
+/* Trending / Most loved */
+.tr-seg { margin: 0 0 12px; }
+.tr-seg button[aria-selected="true"] { background: var(--card); box-shadow: 0 3px 8px rgba(0,0,0,.12), 0 1px 1px rgba(0,0,0,.04); }
+.trend .h2row { display: flex; align-items: baseline; justify-content: space-between; text-decoration: none; color: inherit; }
+.trend .h2row .sub { display: inline-flex; align-items: center; gap: 2px; color: var(--label2); font: 500 15px var(--f-t); }
+.trend .h2row .sub svg { width: 14px; height: 14px; color: var(--label2); }
+.tr-more-h { margin-top: 28px; }
+.tr-note { color: var(--label2); font: 400 15px var(--f-t); margin: 0 0 10px; }
+.tr-empty svg { width: 16px; height: 16px; vertical-align: -2px; color: var(--tint); }

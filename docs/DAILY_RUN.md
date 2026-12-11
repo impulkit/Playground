@@ -77,3 +77,10 @@ Up to 3 picks; ids must be existing stories. They show first, with the `why` lin
 After adding the day's story and building once, run `node tools/make_og.js`, then build again before publishing.
 It draws `web/og/news/<id>.jpg` (the WhatsApp preview for that edition) and refreshes the home and subject cards.
 Positioning on every card and page: "Big things, explained simply. For anyone curious, 8 to 80."
+
+## Topical and Trending (how Home stays on the news)
+- Each news entry's `links` plus its closest related stories become its "behind the news" set (built automatically into TOPIC).
+- Home cover = the best unread story behind the latest news; every 6th feed card is topical; Trending only ranks topical stories
+  (plus one evergreen story if it spikes to 3x its usual level). Rules live in `Topical` and `Trending` in app/main.js.
+- Give each new entry 6+ good `links`: they decide what Home shows all week.
+- Big day? Add `content/trending/YYYY-MM-DD.yml` (see above).

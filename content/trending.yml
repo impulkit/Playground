@@ -1,7 +1,7 @@
 # "Trending today" on Home. Season rules: stories whose title or short name match are trending in that month.
 # Daily picks: the daily run may add content/trending/YYYY-MM-DD.yml as a list of {id, why} for things people are talking about that day.
 months:
-  1: '\b(new year|republic day|kite|patang|makar sankranti|pongal|winter|snow|fog|cold\w*|calendars?|resolutions?|australian open)\b'
+  1: '\b(new year|republic day|kite|patang|makar sankranti|pongal|winter|snow|fog|calendars?|resolutions?|australian open)\b'
   2: '\b(valentine|science day|raman|budget|leap year|chocolate|exams?|memory|world cup)\b'
   3: '\b(holi|women\w*|water|spring|equinox|exams?|ipl|sparrows?|forests?)\b'
   4: '\b(earth day|ipl|summer|heat\w*|ambedkar|vaisakhi|baisakhi|easter|eggs?|mangoes?)\b'
@@ -12,4 +12,4 @@ months:
   9: '\b(ganesh|teachers?|onam|hindi|literacy|monsoon|ozone|navratri)\b'
   10: '\b(navratri|durga|dussehra|diwali|gandhi|space week|halloween|bats?|pumpkins?|cricket)\b'
   11: '\b(diwali|children|nehru|chhath|fireworks?|smog|air pollution|stars?|winter|constitution)\b'
-  12: '\b(christmas|new year|winter|snow\w*|cold\w*|navy|chess|santa|reindeer|penguins?|polar|solstice|human rights|constitution)\b'
+  12: '\b(christmas|new year|winter|snow\w*|navy|chess|santa|reindeer|penguins?|polar|solstice|human rights|constitution)\b'
