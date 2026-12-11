@@ -1539,3 +1539,22 @@ a.hub-band:active { background: var(--fill); }
 .bdg.got .bm-disc { fill: rgba(255,255,255,.2); }
 .bdg.got svg.bdg-m > svg { color: #fff; }
 .bdg-t { right: auto !important; left: 50%; transform: translateX(-50%); bottom: -15% !important; height: 30% !important; }
+/* You: badge summary */
+.bsum .h2row { display: flex; align-items: baseline; justify-content: space-between; text-decoration: none; color: inherit; }
+.bsum .h2row .sub { display: inline-flex; align-items: center; gap: 2px; }
+.bsum .h2row svg { width: 14px; height: 14px; }
+.bsum-row { display: flex; gap: 10px; overflow-x: auto; padding: 4px 2px 14px; scrollbar-width: none; }
+.bsum-row::-webkit-scrollbar { display: none; }
+.bsum-row .bdg { flex: none; }
+.bsum-g { gap: 12px; }
+.bsum-g .row-t { display: grid; gap: 6px; }
+.bsum-g .ach-bar { max-width: 100%; }
+.bsum-g .ps-n { margin-left: auto; }
+/* Badges: subject medals grid */
+.sm-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px 8px; padding: 6px 0 4px; }
+.sm { display: grid; justify-items: center; gap: 6px; text-align: center; text-decoration: none; color: var(--label); }
+.sm b { font: 600 13px/1.2 var(--f-t); }
+.sm small { font: 400 11px/1.25 var(--f-t); color: var(--label2); }
+.sm-grid .sm b { font-size: 13px; line-height: 1.2; }
+.sm-grid .sm small { font-size: 11px; line-height: 1.25; max-width: 13ch; }
+.bdg:has(.bdg-t) { margin-bottom: 9px; }
