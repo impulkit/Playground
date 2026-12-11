@@ -29,3 +29,5 @@ The sheet keeps one row per kid per day. Fields: anonymous id, group, day, day n
 The app then sends one anonymous count per first read and per Mind-blown tap (story id only, nothing about the child),
 and Home's Trending today leads with the top stories of the day. Lists reset at midnight IST, so they change day to day.
 A story needs at least 3 reads (or loves) to appear; until then yesterday's list, then the news and season picks, fill in.
+The same script also runs **Top readers**: each device sends its anonymous running weekly total (a random id and a number, nothing else).
+Every Monday the app gets last week's cut-offs (top 5%, 10%, 25%) and awards "Top 5% reader" and so on. It needs at least 20 readers in a week.
