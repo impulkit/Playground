@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="hi">
 <head>
-<meta charset="utf-8"><link rel="preload" href="core.4bb051c06d.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="shell.213435fdce.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="app.4c442b9e76.js" as="script">
+<meta charset="utf-8"><link rel="preload" href="core.ffe0b47279.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="shell.213435fdce.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="app.44e517ed49.js" as="script">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kyun</title><meta name="description" content="Free encyclopedia for curious kids aged 8 to 13: thousands of big questions answered with checked facts, real photos and quizzes. No ads."><link rel="canonical" href="https://impulkit.github.io/Playground/kyun/hi/"><meta property="og:type" content="website"><meta property="og:site_name" content="Kyun"><meta property="og:title" content="Kyun: big questions, real answers">
 <meta property="og:description" content="Free stories for curious kids aged 8 to 13. Space, dinosaurs, history, how things work and more."><meta property="og:image" content="https://impulkit.github.io/Playground/kyun/og/kyun.jpg"><meta name="twitter:card" content="summary_large_image">
@@ -1482,6 +1482,30 @@ a.hub-band:active { background: var(--fill); }
 .yd-c .bdg { margin: 0 0 -1px; filter: none; background: color-mix(in srgb, var(--bc) 60%, var(--card)); }
 .yd-c:active { opacity: .7; }
 
+/* badges v2: one family. Medal gradient from the badge's hue; locked ones are soft and quiet */
+.bdg { background: hsl(var(--h, 24) 30% 86%); color: hsl(var(--h, 24) 45% 42%); filter: none; box-shadow: inset 0 calc(var(--bs) * -.06) 0 hsl(var(--h, 24) 25% 76%); }
+.bdg.got { background: linear-gradient(150deg, hsl(var(--h) 75% 62%), hsl(var(--h) 65% 44%)); color: #fff; box-shadow: inset 0 calc(var(--bs) * -.06) 0 hsl(var(--h) 60% 34%), 0 4px 12px hsl(var(--h) 60% 45% / .28); }
+@media (prefers-color-scheme: dark) { .bdg { background: hsl(var(--h, 24) 18% 24%); color: hsl(var(--h, 24) 45% 66%); box-shadow: inset 0 calc(var(--bs) * -.06) 0 hsl(var(--h, 24) 18% 16%); } }
+.ach-sec .bdg:not(.got), .yd-c .bdg { background: hsl(var(--h, 24) 30% 86%); }
+@media (prefers-color-scheme: dark) { .ach-sec .bdg:not(.got), .yd-c .bdg { background: hsl(var(--h, 24) 18% 24%); } }
+.ach-bar i { background: linear-gradient(90deg, hsl(var(--h, 24) 70% 58%), var(--bc)); }
+.sub.tint { color: var(--tint); font-weight: 600; text-decoration: none; }
+.yd-h span { font-size: 15px; color: var(--label3); } .yd-h span a { font-size: 15px; font-weight: 600; color: var(--tint); text-decoration: none; }
+/* Badges page */
+.aw-month { display: flex; gap: 16px; align-items: center; padding: 18px 16px; border-radius: var(--r); background: var(--card); box-shadow: var(--shadow); }
+/*g2*/@supports (corner-shape: squircle) { .aw-month { corner-shape: squircle; border-radius: calc(2 * var(--r)); } }/*/g2*/
+.aw-month .bdg { border-radius: 50%; }
+/*g2*/@supports (corner-shape: squircle) { .aw-month .bdg { corner-shape: round; } }/*/g2*/
+.awm-t { flex: 1; display: grid; gap: 4px; min-width: 0; }
+.awm-t > small { font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: hsl(38 62% 42%); }
+.awm-t > b { font: 800 20px/1.2 var(--f-d); letter-spacing: -.01em; }
+.awm-n { font-size: 13px; color: var(--label2); }
+.sh-week.mini { margin-top: 6px; padding: 8px 6px; } .sh-week.mini .sd i { width: 24px; height: 24px; } .sh-week.mini .sd i svg { width: 13px; height: 13px; }
+.sh-week.mini .sd.lit i { background: hsl(38 62% 50%); } .sh-week.mini .sd.now:not(.lit) i { box-shadow: inset 0 0 0 2px hsl(38 62% 50%); }
+.coll { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px 8px; padding: 16px 10px; border-radius: var(--r); background: var(--card); box-shadow: var(--shadow); }
+/*g2*/@supports (corner-shape: squircle) { .coll { corner-shape: squircle; border-radius: calc(2 * var(--r)); } }/*/g2*/
+.cl { display: grid; justify-items: center; gap: 5px; text-align: center; } .cl b { font-size: 12.5px; line-height: 1.25; } .cl small { font-size: 11.5px; color: var(--label2); }
+
 </style>
 </head>
 <body><noscript id="seo-links"><p>Kyun needs JavaScript. You can still read every story: <a href="topics/">browse all subjects</a>.</p></noscript>
@@ -1651,7 +1675,7 @@ document.getElementById("view").innerHTML=s.view;document.body.dataset.screen="t
 })();
 </script>
 <script type="application/json" id="d-SPLIT">1</script>
-<script type="application/json" id="d-CORE">"core.4bb051c06d.json"</script>
-<script>(function(){var get=function(){return fetch("shell.213435fdce.json").then(function(r){if(!r.ok)throw 0;return r.json()})},D=get().catch(function(){return new Promise(function(ok){setTimeout(ok,800)}).then(get)}),go=function(){if(go.d)return;go.d=1;D.then(function(j){window.__D=j;var s=document.createElement("script");s.src="app.4c442b9e76.js";document.body.appendChild(s)})};requestAnimationFrame(function(){setTimeout(go,0)});setTimeout(go,150)})()</script>
+<script type="application/json" id="d-CORE">"core.ffe0b47279.json"</script>
+<script>(function(){var get=function(){return fetch("shell.213435fdce.json").then(function(r){if(!r.ok)throw 0;return r.json()})},D=get().catch(function(){return new Promise(function(ok){setTimeout(ok,800)}).then(get)}),go=function(){if(go.d)return;go.d=1;D.then(function(j){window.__D=j;var s=document.createElement("script");s.src="app.44e517ed49.js";document.body.appendChild(s)})};requestAnimationFrame(function(){setTimeout(go,0)});setTimeout(go,150)})()</script>
 </body>
 </html>
