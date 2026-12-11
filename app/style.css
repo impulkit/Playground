@@ -1491,3 +1491,21 @@ a.hub-band:active { background: var(--fill); }
 .coll { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px 8px; padding: 16px 10px; border-radius: var(--r); background: var(--card); box-shadow: var(--shadow); }
 /*g2*/@supports (corner-shape: squircle) { .coll { corner-shape: squircle; border-radius: calc(2 * var(--r)); } }/*/g2*/
 .cl { display: grid; justify-items: center; gap: 5px; text-align: center; } .cl b { font-size: 12.5px; line-height: 1.25; } .cl small { font-size: 11.5px; color: var(--label2); }
+
+/* Apple system colours for game elements (badges, streak, challenges), light and dark */
+:root { --sys-orange: #ff9500; --sys-red: #ff3b30; --sys-green: #34c759; --sys-teal: #30b0c7; --sys-blue: #007aff; --sys-indigo: #5856d6; --sys-purple: #af52de; --sys-pink: #ff2d55; --sys-yellow: #ffcc00; --sys-gray: #8e8e93; --sys-gray5: #e5e5ea; --sys-gray6: #f2f2f7; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --sys-orange: #ff9f0a; --sys-red: #ff453a; --sys-green: #30d158; --sys-teal: #40c8e0; --sys-blue: #0a84ff; --sys-indigo: #5e5ce6; --sys-purple: #bf5af2; --sys-pink: #ff375f; --sys-yellow: #ffd60a; --sys-gray: #8e8e93; --sys-gray5: #2c2c2e; --sys-gray6: #1c1c1e; } }
+:root[data-theme="dark"] { --sys-orange: #ff9f0a; --sys-red: #ff453a; --sys-green: #30d158; --sys-teal: #40c8e0; --sys-blue: #0a84ff; --sys-indigo: #5e5ce6; --sys-purple: #bf5af2; --sys-pink: #ff375f; --sys-yellow: #ffd60a; --sys-gray: #8e8e93; --sys-gray5: #2c2c2e; --sys-gray6: #1c1c1e; }
+/* badges: earned = solid system colour, white glyph; locked = system gray fill, gray glyph. No custom tones, no gradients */
+.bdg, .ach-sec .bdg:not(.got), .yd-c .bdg { background: var(--sys-gray5); color: var(--sys-gray); box-shadow: none; filter: none; }
+.bdg.got { background: var(--bc); color: #fff; box-shadow: none; }
+.ach-bar i { background: var(--bc); box-shadow: none; }
+.flame.on path { fill: var(--sys-orange); } .flame.on .fl-in { fill: var(--sys-yellow); }
+.streak-hero.kept { background: var(--card); }
+.sh-n b, .sh-n small, .yd-c.on > b, .hs-s.on b { color: var(--sys-orange); }
+.streak-hero:not(.kept) .sh-n b { color: var(--label); } .streak-hero:not(.kept) .sh-n small { color: var(--label2); }
+.sd.lit i { background: var(--sys-orange); box-shadow: none; } .sd.now:not(.lit) i { box-shadow: inset 0 0 0 2.5px var(--sys-orange); } .sd.now small { color: var(--sys-orange); }
+.sh-week.mini .sd.lit i { background: var(--sys-indigo); } .sh-week.mini .sd.now:not(.lit) i { box-shadow: inset 0 0 0 2px var(--sys-indigo); }
+.awm-t > small { color: var(--sys-indigo); }
+.yd-ring .ring-fg, .hub-top .ring-fg { stroke: var(--sys-orange); }
+.issue-done .id-badge { background: var(--sys-green); box-shadow: none; }
