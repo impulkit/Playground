@@ -12,6 +12,7 @@ const PLACES = (window.__D && "PLACES" in window.__D) ? window.__D["PLACES"] : J
 const PHOTO_TITLES = (window.__D && "PHOTO_TITLES" in window.__D) ? window.__D["PHOTO_TITLES"] : JSON.parse(document.getElementById("d-PHOTO_TITLES").textContent);
 const RELATED = (window.__D && "RELATED" in window.__D) ? window.__D["RELATED"] : JSON.parse(document.getElementById("d-RELATED").textContent);
 const CHALLENGE = (window.__D && "CHALLENGE" in window.__D) ? window.__D["CHALLENGE"] : JSON.parse(document.getElementById("d-CHALLENGE").textContent);
+const THEMES = (window.__D && "THEMES" in window.__D) ? window.__D["THEMES"] : JSON.parse(document.getElementById("d-THEMES").textContent);
 const BAKED_PHOTOS = (window.__D && "BAKED_PHOTOS" in window.__D) ? window.__D["BAKED_PHOTOS"] : JSON.parse(document.getElementById("d-BAKED_PHOTOS").textContent);
 /* Image URL helpers. Picture metadata lives in each article file (image: ...). */
 function imgURL(f, w = 960) {
@@ -338,8 +339,15 @@ const badgeGlyph = (k) => {
   return GLYPH[{ first: "book", mission: "flag", d3: "list", s3: "flame", s7: "flame", s30: "flame", bq7: "question", r10: "bulb", wow10: "burst", w5: "globe", wall: "map", c50: "books",
     rh5: "spiral", rh10: "dive", day20: "compass", mo: "calendar", pw: "calcheck", wr: "book", rec: "medal" }[k.replace(/-.*$/, "")]] || GLYPH.medal; };
 const badgeIcon = (k) => /^(mo|wk|pw|wr)/.test(k) ? "today" : /^rec/.test(k) ? "spark" : Trophies.icon(k);
-const badgeTile = (k, got, size = 64) => { const base = k.replace(/-.*$/, ""), tier = /^m10-/.test(k) ? "10%" : /^m50-/.test(k) ? "½" : BADGE_TIER[base];
-  return `<span class="bdg${got ? " got" : ""}" style="--bc:${BADGE_C(k)};--bs:${size}px">${badgeGlyph(k)}${tier && size >= 40 ? `<em class="bdg-t">${tier}</em>` : ""}</span>`; };
+/* medal: rounded hexagon with a darker lip below, a soft top highlight, an inner disc and a bold white glyph */
+const HEX = "M32 5.5 54 18v26L32 56.5 10 44V18z";
+const badgeTile = (k, got, size = 64) => { const base = k.replace(/-.*$/, ""), tier = /^m10-/.test(k) ? "10%" : /^m50-/.test(k) ? "½" : BADGE_TIER[base], uid = "b" + (badgeTile.n = (badgeTile.n || 0) + 1);
+  const glyph = badgeGlyph(k).replace("<svg ", '<svg x="19" y="18" width="26" height="26" ').replace('stroke-width="2"', 'stroke-width="2.4"');
+  return `<span class="bdg${got ? " got" : ""}" style="--bc:${BADGE_C(k)};--bs:${size}px"><svg class="bdg-m" viewBox="0 0 64 64" aria-hidden="true">
+    <path d="${HEX}" transform="translate(0 3.5)" class="bm-lip" stroke-width="7" stroke-linejoin="round"/>
+    <path d="${HEX}" class="bm-face" stroke-width="7" stroke-linejoin="round"/>
+    <clipPath id="${uid}"><path d="M0 0h64v27H0z"/></clipPath><path d="${HEX}" class="bm-hi" clip-path="url(#${uid})" stroke-width="7" stroke-linejoin="round"/>
+    <circle cx="32" cy="31" r="15.5" class="bm-disc"/>${glyph}</svg>${tier && size >= 40 ? `<em class="bdg-t">${tier}</em>` : ""}</span>`; };
 /* the streak, big: flame and number, the week as circles that fill on days read */
 function streakHero() { const sv = Streak.view(), st = Streak.get(), today = new Date(), dow = (today.getDay() + 6) % 7, lastN = st.last ? dayNum(st.last) : -1, runFrom = lastN - sv.n + 1;
   const week = []; for (let i = 0; i < 7; i++) { const d = new Date(today); d.setDate(today.getDate() - dow + i); const dn = dayNum(dayKey(d)), lit = sv.n > 0 && dn >= runFrom && dn <= lastN;
@@ -899,7 +907,7 @@ document.addEventListener("click", (ev) => {
   const lg = ev.target.closest("[data-golang]"); if (lg) { ev.preventDefault(); I18N.go(lg.dataset.golang); return; }
   const cv = ev.target.closest("[data-cover]"); if (cv && Zoom.ok()) { ev.preventDefault(); Zoom.open(cv); return; }
   const a = ev.target.closest("[data-open]"); if (a) { ev.preventDefault(); Sound.play("open"); if (a.closest("#feed") && typeof Issue === "object") Issue.explored(); const jump = a.closest(".art"); open(a.dataset.open); if (jump) setTimeout(() => Mission.tick("link"), 500); return; }
-  const g = ev.target.closest("[data-push]"); if (g) { ev.preventDefault(); const [s, arg] = g.dataset.push.split(":"); push(s === "subject" ? { s, w: arg, title: WORLDS[arg].name } : { s, arg, title: TITLES[s] }); return; }
+  const g = ev.target.closest("[data-push]"); if (g) { ev.preventDefault(); const [s, arg] = g.dataset.push.split(":"); push(s === "subject" ? { s, w: arg, title: WORLDS[arg].name } : s === "theme" ? { s, arg, title: (THEME_LIST().find(t => t.id === arg) || {}).n || "Explore" } : { s, arg, title: TITLES[s] }); return; }
   if (ev.target.closest("[data-push], .opt, .btn, .back, .nav-btn")) Sound.play("tap");
   const a2 = ev.target.closest("[data-a2hs]"); if (a2) { ev.preventDefault(); A2HS.go(); return; }
   const wa = ev.target.closest("[data-wa]"); if (wa) { ev.preventDefault(); ShareCard.send(wa.dataset.wa); return; }
@@ -1272,19 +1280,30 @@ let cleanupFeed = null;
 /* ---------------- EXPLORE ---------------- */
 /* Explore groups the subjects under three headers so the grid reads as a library, not a wall of tiles */
 const EX_GROUPS = () => { const hi = typeof LANG === "object" && LANG.code === "hi";
-  const G = [[hi ? "जीव-जंतु और हम" : "Living things", ["wild", "sky", "ocean", "body"]],
-             [hi ? "धरती और अंतरिक्ष" : "Earth & space", ["earth", "space", "lost"]],
-             [hi ? "दुनिया कैसे चलती है" : "How the world works", ["how", "tech", "numbers"]],
-             [hi ? "लोग और इतिहास" : "People & the past", ["history", "people", "places"]],
-             [hi ? "संस्कृति और रोज़मर्रा" : "Culture & everyday life", ["food", "words", "art", "pop"]]];
+  const G = [[hi ? "जीव-जंतु" : "Animals", ["wild", "sky", "ocean"]],
+             [hi ? "हमारी धरती" : "Planet Earth", ["earth", "lost"]],
+             [hi ? "अंतरिक्ष और विज्ञान" : "Space & science", ["space", "how"]],
+             [hi ? "तकनीक और गणित" : "Tech & numbers", ["tech", "numbers"]],
+             [hi ? "आप और रोज़मर्रा" : "You & everyday life", ["body", "food"]],
+             [hi ? "इतिहास और दुनिया" : "History & the world", ["history", "places", "people"]],
+             [hi ? "कला और कहानियाँ" : "Arts & stories", ["art", "words", "pop"]]];
   const seen = new Set(G.flatMap(g => g[1])), rest = WORLD_ORDER.filter(w => !seen.has(w));
-  if (rest.length) G[4][1].push(...rest);
+  if (rest.length) G[G.length - 1][1].push(...rest);
   return G.map(([h, ws]) => [h, ws.filter(w => WORLDS[w])]).filter(g => g[1].length); };
+/* theme shelves (content/themes.yml): stories grouped by what kids are curious about, across subjects */
+const THEME_LIST = () => (typeof THEMES === "object" && THEMES || []).map(t => ({ ...t, ids: t.ids.filter(id => NODE[id]) })).filter(t => t.ids.length >= 8);
+const themeName = (t) => LANG.code === "hi" ? t.hi : t.n;
+const exShelves = (from, to) => THEME_LIST().slice(from, to).map(t => { const unread = t.ids.filter(id => !Store.s.visited[id]), ids = unread.concat(t.ids.filter(id => Store.s.visited[id])).slice(0, 10);
+  return `<section class="shelf ex-shelf"><a href="#" class="h2row" data-push="theme:${t.id}"><h2 class="h2">${themeName(t)}</h2><span>${t.ids.length} ${ICON.chev}</span></a>${LANG.code === "hi" ? "" : `<p class="ex-tag">${t.tag}</p>`}<div class="hscroll">${ids.map(id => tile(id, "s")).join("")}</div></section>`; }).join("");
+SCREENS.theme = (el, cur) => { const t = THEME_LIST().find(x => x.id === cur.arg); if (!t) { el.innerHTML = largeTitle("Explore"); return; }
+  el.innerHTML = `${largeTitle(themeName(t), LANG.code === "hi" ? "" : t.tag)}<div class="theme-grid">${t.ids.map(i => tile(i, "s")).join("")}</div>`; };
 SCREENS.explore = (el) => {
   Coach.show("explore", 700);
   el.innerHTML = `${largeTitle("Explore", "", accs())}
     <button class="searchfield fake" id="ex-s">${ICON.search}<span>Dinosaurs, planets, cricket…</span></button>
-    ${EX_GROUPS().map(([h, ws]) => `<section class="ex-g"><h2 class="h2">${h}</h2><div class="grid2">${ws.map(w => { const W = WORLDS[w]; return `<a href="#" class="subj" data-push="subject:${w}">${ph(W.start, 480)}<span class="subj-scrim"></span><span class="subj-t"><b>${T(W.name)}</b><small>${byWorld(w).length} stories${subjRead(w) ? ` · ${Math.max(1, Math.round(subjRead(w) / byWorld(w).length * 100))}% read` : ""}</small></span></a>`; }).join("")}</div></section>`).join("")}
+    ${exShelves(0, 6)}
+    <section class="ex-g"><h2 class="h2">${LANG.code === "hi" ? "सभी विषय" : "All subjects"}</h2><div class="grid2 subj-all">${WORLD_ORDER.filter(w => WORLDS[w]).map(w => { const W = WORLDS[w]; return `<a href="#" class="subj" data-push="subject:${w}">${ph(W.start, 480)}<span class="subj-scrim"></span><span class="subj-t"><b>${T(W.name)}</b><small>${byWorld(w).length} stories${subjRead(w) ? ` · ${Math.max(1, Math.round(subjRead(w) / byWorld(w).length * 100))}% read` : ""}</small></span></a>`; }).join("")}</div></section>
+    ${exShelves(6)}
     <section><h2 class="h2">Ways to explore</h2><div class="list inset">
       <a href="#" class="row icon-row" data-push="timeline"><span class="ri" style="--c:#ff9f0a">${ICON.time}</span><span class="row-t"><b>Through Time</b><small>From Earth's birth to Chandrayaan-3</small></span>${ICON.chev}</a>
       <a href="#" class="row icon-row" data-push="places"><span class="ri" style="--c:#30b0c7">${ICON.globe}</span><span class="row-t"><b>Around the World</b><small>${PLACES.length} places with a story</small></span>${ICON.chev}</a>
