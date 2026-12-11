@@ -289,10 +289,11 @@ const Daily3 = {
 /* ---------------- GAME LOOK (Duolingo-inspired: bold, bright, chunky, each badge its own colour) ---------------- */
 const FLAME = (on = true) => `<svg class="flame${on ? " on" : ""}" viewBox="0 0 32 40" aria-hidden="true"><path d="M16 1c1.5 6.5 9.5 10 11.8 18.2C30.6 29.3 24 38.5 16 38.5S1.4 31.8 3.6 22.6C5 16.7 9.6 14 10.7 8.6c2.4 2.4 3.1 5.2 3 8.1C17.6 13.4 17.7 7 16 1z"/><path class="fl-in" d="M16 21c.9 3.4 5.6 5.1 5.6 9.4 0 3.7-2.6 6.3-5.6 6.3s-5.6-2.5-5.6-6c0-3 2.2-4.4 2.9-7 1.2 1 1.7 2.4 1.6 3.9 1.5-1.5 1.8-3.9 1.1-6.6z"/></svg>`;
 /* one hue per kind of badge, all at the same strength, so the collection reads as one family */
-const BADGE_H = (k) => /^s\d/.test(k) ? 24 : /^(mo|wk|pw|wr)/.test(k) ? 38 : /^rec/.test(k) ? 48 : /^rh|^day/.test(k) ? 174 : /^bq|^r10/.test(k) ? 258 : /^m\d+-/.test(k) ? 150 : /^w5|^wall|^c50/.test(k) ? 210 : k === "wow10" ? 336 : 16;
-const BADGE_C = (k) => `hsl(${BADGE_H(k)} 62% 50%)`;
+/* Apple system colours only: one per kind of badge (light and dark variants live in style.css) */
+const BADGE_SYS = (k) => /^s\d/.test(k) ? "orange" : /^(mo|wk|pw|wr)/.test(k) ? "indigo" : /^rec/.test(k) ? "yellow" : /^rh|^day/.test(k) ? "teal" : /^bq|^r10/.test(k) ? "purple" : /^m\d+-/.test(k) ? "green" : /^w5|^wall|^c50/.test(k) ? "blue" : k === "wow10" ? "pink" : "red";
+const BADGE_C = (k) => `var(--sys-${BADGE_SYS(k)})`;
 const badgeIcon = (k) => /^(mo|wk|pw|wr)/.test(k) ? "today" : /^rec/.test(k) ? "spark" : Trophies.icon(k);
-const badgeTile = (k, got, size = 64) => `<span class="bdg${got ? " got" : ""}" style="--h:${BADGE_H(k)};--bc:${BADGE_C(k)};--bs:${size}px">${ICON[badgeIcon(k)] || ICON.trophy}</span>`;
+const badgeTile = (k, got, size = 64) => `<span class="bdg${got ? " got" : ""}" style="--bc:${BADGE_C(k)};--bs:${size}px">${ICON[badgeIcon(k)] || ICON.trophy}</span>`;
 /* the streak, big: flame and number, the week as circles that fill on days read */
 function streakHero() { const sv = Streak.view(), st = Streak.get(), today = new Date(), dow = (today.getDay() + 6) % 7, lastN = st.last ? dayNum(st.last) : -1, runFrom = lastN - sv.n + 1;
   const week = []; for (let i = 0; i < 7; i++) { const d = new Date(today); d.setDate(today.getDate() - dow + i); const dn = dayNum(dayKey(d)), lit = sv.n > 0 && dn >= runFrom && dn <= lastN;

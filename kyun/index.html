@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><link rel="preload" href="core.e894b11197.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="shell.a966a072bb.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="app.44e517ed49.js" as="script">
+<meta charset="utf-8"><link rel="preload" href="core.729142eb22.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="shell.a966a072bb.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="app.0b7d9c1f60.js" as="script">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kyun</title><meta name="description" content="Free encyclopedia for curious kids aged 8 to 13: thousands of big questions answered with checked facts, real photos and quizzes. No ads."><link rel="canonical" href="https://impulkit.github.io/Playground/kyun/"><meta property="og:type" content="website"><meta property="og:site_name" content="Kyun"><meta property="og:title" content="Kyun: big questions, real answers">
 <meta property="og:description" content="Free stories for curious kids aged 8 to 13. Space, dinosaurs, history, how things work and more."><meta property="og:image" content="https://impulkit.github.io/Playground/kyun/og/kyun.jpg"><meta name="twitter:card" content="summary_large_image">
@@ -1506,6 +1506,24 @@ a.hub-band:active { background: var(--fill); }
 /*g2*/@supports (corner-shape: squircle) { .coll { corner-shape: squircle; border-radius: calc(2 * var(--r)); } }/*/g2*/
 .cl { display: grid; justify-items: center; gap: 5px; text-align: center; } .cl b { font-size: 12.5px; line-height: 1.25; } .cl small { font-size: 11.5px; color: var(--label2); }
 
+/* Apple system colours for game elements (badges, streak, challenges), light and dark */
+:root { --sys-orange: #ff9500; --sys-red: #ff3b30; --sys-green: #34c759; --sys-teal: #30b0c7; --sys-blue: #007aff; --sys-indigo: #5856d6; --sys-purple: #af52de; --sys-pink: #ff2d55; --sys-yellow: #ffcc00; --sys-gray: #8e8e93; --sys-gray5: #e5e5ea; --sys-gray6: #f2f2f7; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --sys-orange: #ff9f0a; --sys-red: #ff453a; --sys-green: #30d158; --sys-teal: #40c8e0; --sys-blue: #0a84ff; --sys-indigo: #5e5ce6; --sys-purple: #bf5af2; --sys-pink: #ff375f; --sys-yellow: #ffd60a; --sys-gray: #8e8e93; --sys-gray5: #2c2c2e; --sys-gray6: #1c1c1e; } }
+:root[data-theme="dark"] { --sys-orange: #ff9f0a; --sys-red: #ff453a; --sys-green: #30d158; --sys-teal: #40c8e0; --sys-blue: #0a84ff; --sys-indigo: #5e5ce6; --sys-purple: #bf5af2; --sys-pink: #ff375f; --sys-yellow: #ffd60a; --sys-gray: #8e8e93; --sys-gray5: #2c2c2e; --sys-gray6: #1c1c1e; }
+/* badges: earned = solid system colour, white glyph; locked = system gray fill, gray glyph. No custom tones, no gradients */
+.bdg, .ach-sec .bdg:not(.got), .yd-c .bdg { background: var(--sys-gray5); color: var(--sys-gray); box-shadow: none; filter: none; }
+.bdg.got { background: var(--bc); color: #fff; box-shadow: none; }
+.ach-bar i { background: var(--bc); box-shadow: none; }
+.flame.on path { fill: var(--sys-orange); } .flame.on .fl-in { fill: var(--sys-yellow); }
+.streak-hero.kept { background: var(--card); }
+.sh-n b, .sh-n small, .yd-c.on > b, .hs-s.on b { color: var(--sys-orange); }
+.streak-hero:not(.kept) .sh-n b { color: var(--label); } .streak-hero:not(.kept) .sh-n small { color: var(--label2); }
+.sd.lit i { background: var(--sys-orange); box-shadow: none; } .sd.now:not(.lit) i { box-shadow: inset 0 0 0 2.5px var(--sys-orange); } .sd.now small { color: var(--sys-orange); }
+.sh-week.mini .sd.lit i { background: var(--sys-indigo); } .sh-week.mini .sd.now:not(.lit) i { box-shadow: inset 0 0 0 2px var(--sys-indigo); }
+.awm-t > small { color: var(--sys-indigo); }
+.yd-ring .ring-fg, .hub-top .ring-fg { stroke: var(--sys-orange); }
+.issue-done .id-badge { background: var(--sys-green); box-shadow: none; }
+
 </style>
 </head>
 <body><noscript id="seo-links"><p>Kyun needs JavaScript. You can still read every story: <a href="topics/">browse all subjects</a>.</p></noscript>
@@ -1675,7 +1693,7 @@ document.getElementById("view").innerHTML=s.view;document.body.dataset.screen="t
 })();
 </script>
 <script type="application/json" id="d-SPLIT">1</script>
-<script type="application/json" id="d-CORE">"core.e894b11197.json"</script>
-<script>(function(){var get=function(){return fetch("shell.a966a072bb.json").then(function(r){if(!r.ok)throw 0;return r.json()})},D=get().catch(function(){return new Promise(function(ok){setTimeout(ok,800)}).then(get)}),go=function(){if(go.d)return;go.d=1;D.then(function(j){window.__D=j;var s=document.createElement("script");s.src="app.44e517ed49.js";document.body.appendChild(s)})};requestAnimationFrame(function(){setTimeout(go,0)});setTimeout(go,150)})()</script>
+<script type="application/json" id="d-CORE">"core.729142eb22.json"</script>
+<script>(function(){var get=function(){return fetch("shell.a966a072bb.json").then(function(r){if(!r.ok)throw 0;return r.json()})},D=get().catch(function(){return new Promise(function(ok){setTimeout(ok,800)}).then(get)}),go=function(){if(go.d)return;go.d=1;D.then(function(j){window.__D=j;var s=document.createElement("script");s.src="app.0b7d9c1f60.js";document.body.appendChild(s)})};requestAnimationFrame(function(){setTimeout(go,0)});setTimeout(go,150)})()</script>
 </body>
 </html>
