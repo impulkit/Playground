@@ -107,6 +107,24 @@ START_IDS = ['black-holes', 'anglerfish', 'trex-bite', 'volcano', 'octopus-ink',
              'taj-mahal', 'snow-leopard', 'goosebumps', 'popcorn']
 
 
+def themes():
+    """Explore theme shelves from content/themes.yml, matched on English story titles so every edition gets the same shelves."""
+    import glob as _g
+    T = load_yaml('themes.yml') or []
+    arts = []
+    for f in sorted(_g.glob(os.path.join(C, 'articles', '*', '*.md'))):
+        fm = yaml.safe_load(open(f, encoding='utf-8').read().split('---')[1]); arts.append(fm)
+    out = []
+    for t in T:
+        ids = list(t.get('pin', []))
+        if t.get('match'):
+            rx = re.compile(t['match'], re.I)
+            ids += [a['id'] for a in arts if (not t.get('worlds') or a.get('subject') in t['worlds']) and rx.search(f"{a.get('title','')} {a.get('short','')}")]
+        drop = set(t.get('drop', [])); ids = [i for i in dict.fromkeys(ids) if i not in drop]
+        if len(ids) >= 8: out.append({'id': t['id'], 'n': t['name'], 'hi': t.get('hi', t['name']), 'tag': t.get('tag', ''), 'ids': ids})
+    return out
+
+
 def challenge(nodes, deep):
     by = {n['id']: n for n in nodes}
     qs = []
@@ -398,7 +416,7 @@ def load_all():
             'WORLDS': worlds, 'WORLD_ORDER': order, 'NODES': nodes, 'DEEP': deep, 'IMG': img, 'GLOSSARY': gloss,
             'TIMELINE': tr_list(load_yaml('timeline.yml'), 'timeline.yml', ('title', 'text')), 'PLACES': tr_list(load_yaml('places.yml'), 'places.yml', ('name', 'note')),
             'PHOTO_TITLES': load_yaml('photos.yml') or {}, 'RELATED': related(nodes, deep) if LANG == 'en' else english_related(),
-            'CHALLENGE': challenge(nodes, deep),
+            'CHALLENGE': challenge(nodes, deep), 'THEMES': themes(),
             'BAKED_PHOTOS': (yaml.safe_load(open(os.path.join(C, 'photo_credits.yml'))) if os.path.exists(os.path.join(C, 'photo_credits.yml')) else None) or {}, '_files': files}
 
 

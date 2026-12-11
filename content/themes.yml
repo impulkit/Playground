@@ -1,0 +1,330 @@
+- id: dinos
+  name: Dinosaurs & giants
+  hi: डायनासोर और दानव
+  tag: Monsters that really lived
+  match: \b(dinosaurs?|t\.? ?rex|tyrannosaur|sauropods?|mammoths?|pterosaurs?|megalodon|fossils?|giant|blue whale|titanosaur|raptors?)\b
+  worlds:
+  - lost
+  - ocean
+  - wild
+  drop:
+  - sea-ports
+  - wild-giant-panda
+  - croc-ancient
+- id: space-missions
+  name: Missions to space
+  hi: अंतरिक्ष अभियान
+  tag: Rockets, rovers and astronauts
+  match: \b(rockets?|rovers?|astronauts?|cosmonauts?|missions?|satellites?|space station|iss|apollo|moon landing|chandrayaan|mangalyaan|gaganyaan|voyager|hubble|webb|isro|nasa|probe)\b
+  worlds:
+  - space
+  - tech
+  drop:
+  - satellite-tv
+  - starlink
+- id: gross
+  name: Gross & gloriously weird
+  hi: अजीब और घिनौना
+  tag: Snot, burps, poo and stranger things
+  match: \b(poo|poop|dung|snot|mucus|slime|vomit|burp|fart|sweat|germs?|parasites?|worms?|leech\w*|maggots?|mould|mold|rot\w*|stink\w*|smell\w*|weird\w*|strange\w*|bizarre|zombie|blood)\b
+  worlds:
+  - body
+  - wild
+  - food
+  - ocean
+  - sky
+  - how
+  pin:
+  - dino-poop
+  drop:
+  - roti-chapati
+  - immune-system
+  - blood-groups
+  - blood-donation
+  - power-giraffe-neck
+  - taste-smell-link
+  - nose-smell
+  - power-platypus
+  - soap-germs
+  - how-hand-sanitiser
+- id: records
+  name: Biggest, fastest, oldest
+  hi: सबसे बड़े, सबसे तेज़
+  tag: The record breakers
+  match: \b(biggest|largest|tallest|fastest|oldest|deepest|longest|smallest|tiniest|hottest|coldest|loudest|heaviest|highest|record\w*|most powerful)\b
+  worlds:
+  - wild
+  - ocean
+  - sky
+  - earth
+  - space
+  - lost
+  - places
+  - how
+  - tech
+  drop:
+  - varanasi
+  - majuli
+  - sky-sarus-crane
+  - space-golden-record
+  - venus-hot
+  - neptune-winds
+  - ocean-depths-life
+- id: brain
+  name: Your amazing brain
+  hi: आपका कमाल का दिमाग़
+  tag: Memory, sleep, dreams and feelings
+  match: \b(brain|brains|memory|memories|sleep\w*|dreams?|yawn\w*|feel\w*|emotions?|fear|laugh\w*|tickl\w*|optical illusions?|senses?|taste|smell|pain|hiccups?|mind)\b
+  worlds:
+  - body
+- id: animal-superpowers
+  name: Animal superpowers
+  hi: जानवरों की महाशक्तियाँ
+  tag: Glow, camouflage, echoes and more
+  match: \b(camouflage|glow\w*|venom\w*|poison\w*|echolocation|migrat\w*|hibernat\w*|regrow\w*|electric|sonar|mimic\w*|clever|intelligent|superpowers?|navigate|sense)\b
+  worlds:
+  - wild
+  - sky
+  - ocean
+  - lost
+- id: inventors
+  name: Inventors & inventions
+  hi: आविष्कार और आविष्कारक
+  tag: Who made it, and how
+  match: \b(invent\w*|inventor|discover\w*|patent|first (?:ever )?(?:machine|computer|engine)|edison|tesla|wright brothers|bell|marconi|curie|newton|einstein|ramanujan|raman|bose|kalam)\b
+  worlds:
+  - tech
+  - how
+  - history
+  - space
+  - body
+  - numbers
+  drop:
+  - ancient-china
+  - subhas-bose
+  - astronomy-ancient-india
+  - negative-numbers
+- id: weather
+  name: Wild weather
+  hi: बेक़ाबू मौसम
+  tag: Storms, monsoons and lightning
+  match: \b(weather|storms?|cyclones?|hurricanes?|tornado\w*|monsoons?|rain\w*|lightning|thunder|clouds?|snow\w*|hail|floods?|droughts?|heatwaves?|climate|winds?|rainbows?)\b
+  worlds:
+  - earth
+  - sky
+- id: disasters
+  name: Disasters & survival
+  hi: आपदाएँ और बचाव
+  tag: When the ground shook, and who survived
+  match: \b(earthquakes?|volcan\w*|eruptions?|tsunamis?|floods?|asteroid impact|extinction|plague|pandemic|famine|shipwreck\w*|titanic|disasters?|survive\w*|survival|rescue\w*|avalanche\w*|wildfire\w*)\b
+  worlds:
+  - earth
+  - history
+  - lost
+  - ocean
+  - space
+  drop:
+  - hawaii-islands
+  - space-weird-volcano-moon
+  - lost-de-extinction
+  - dino-extinction-theories
+  - deep-sea-vents
+  - ocean-depths-life
+- id: empires
+  name: Empires & kingdoms
+  hi: साम्राज्य और राजवंश
+  tag: Who ruled, and how they fell
+  pin:
+  - mauryan-empire
+  - cholas
+  - vijayanagara
+  - marathas
+  - srivijaya
+  - khmer-empire
+  - ancient-rome
+  - byzantium
+  - mongols
+  - ancient-persia
+  - oddity-hindustani-mail
+  - harappan-trade
+- id: myths
+  name: Myths, legends & epics
+  hi: मिथक, किंवदंतियाँ और महाकाव्य
+  tag: Stories told for thousands of years
+  match: \b(myths?|legends?|legendary|epics?|ramayana|mahabharata|gods?|goddess\w*|dragons?|monsters?|folk\w*|fables?|panchatantra|jataka|odyssey|iliad|gilgamesh)\b
+  worlds:
+  - words
+  - history
+  - art
+  - people
+  - places
+  drop:
+  - uttarakhand
+  - folk-music-india
+  - bronze-casting
+- id: tiny
+  name: The tiny world
+  hi: नन्ही दुनिया
+  tag: Microbes, cells, ants and bees
+  match: \b(atoms?|molecules?|cells?|bacteria|microbes?|viruses?|germs?|dna|genes?|microscop\w*|insects?|ants?|bees?|termites?|fireflies|spiders?|tiny|tardigrades?)\b
+  worlds:
+  - body
+  - how
+  - wild
+  - numbers
+  - lost
+  - ocean
+  drop:
+  - lost-giant-insects
+  - mammals-rise
+  - trex-arms
+  - amber-fossils
+  - optogenetics
+  - honeycomb
+  - power-archerfish
+  - soap-germs
+  - how-hand-sanitiser
+- id: made
+  name: How it's made
+  hi: कैसे बनता है
+  tag: From raw stuff to the things you use
+  pin:
+  - chocolate-making
+  - silk
+  - clothes-cotton
+  - chips-silicon
+  - plane-jet
+  - soap-history
+  - bread-factory
+  - made-matchsticks
+  - crayons-paints
+  - chewing-gum
+  - cheese-paneer
+  - butter-ghee
+  - papad
+  - pickles-achar
+  - candy-history
+  - ice-cream
+  - made-balloons
+  - accident-safety-glass
+  - 3d-printing
+  - noodles-pasta
+- id: festivals
+  name: Festivals & celebrations
+  hi: त्योहार और उत्सव
+  tag: Lights, colours and feasts
+  match: \b(festivals?|diwali|holi|eid|christmas|onam|pongal|navratri|durga puja|ganesh|new year|carnival|celebrat\w*|fireworks?|olympics?|world cup)\b
+  worlds:
+  - pop
+  - places
+  - food
+  - art
+  - people
+  drop:
+  - special-olympics
+  - cricket-world-cups
+  - film-festivals
+  - youth-olympics
+  - neeraj-chopra
+  - pop-world-cup-trophy
+  - pop-olympic-torch
+  - fifa-world-cup
+  - olympics
+  - olympics-india
+  - shooting-sport
+  - wrestling-india
+  - red-fort
+  - independence-days
+- id: cricket
+  name: Cricket crazy
+  hi: क्रिकेट का जुनून
+  tag: Bats, bowling and big records
+  pin:
+  - cricket-history
+  - test-cricket
+  - t20-cricket
+  - ipl
+  - womens-cricket
+  - cricket-rules
+  - cricket-swing
+  - cricket-bat
+  - cricket-records
+  - pop-cricket-commentary
+  - cricket-world-cups
+- id: games
+  name: Board games & brain games
+  hi: बोर्ड गेम और दिमाग़ी खेल
+  tag: Chess, carrom, ludo and more
+  pin:
+  - chess-online
+  - pop-chess-pieces
+  - chess-grandmaster
+  - chess-champions
+  - carrom
+  - snakes-ladders
+  - board-games
+  - board-game-design
+  - sport-indian-games
+  - sport-ancient-games
+  - video-game-history
+- id: olympics
+  name: Olympics & champions
+  hi: ओलंपिक और चैंपियन
+  tag: Medals, records and the people who won them
+  pin:
+  - olympics
+  - olympics-india
+  - neeraj-chopra
+  - pop-olympic-torch
+  - youth-olympics
+  - special-olympics
+  - para-sport-classes
+  - asian-games
+  - commonwealth-games
+  - hockey-india
+  - womens-hockey
+  - wrestling-india
+  - badminton-india
+  - boxing-india
+  - running-marathon
+- id: money
+  name: Money & how it works
+  hi: पैसा कैसे काम करता है
+  tag: Rupees, banks, prices and trade
+  pin:
+  - money-worth
+  - money-counting
+  - money-pocket
+  - rupee-value
+  - money-banks
+  - money-maths
+  - maths-money-compound
+  - money-shopping
+  - stock-exchange
+  - life-money-world
+  - trade-world
+  - trade-deficit
+  - india-economy
+  - budget-government
+  - oil-price
+- id: rights
+  name: Votes, rights & rules
+  hi: वोट, अधिकार और नियम
+  tag: How countries decide things together
+  pin:
+  - constitution
+  - constituent-assembly
+  - parliament-india
+  - laws-made
+  - vote-how
+  - election-commission
+  - elections-india
+  - election-symbols
+  - democracy-athens
+  - womens-vote
+  - womens-rights
+  - rights-kids
+  - human-rights
+  - rights-duties
+  - civil-rights
+  - martin-luther-king
