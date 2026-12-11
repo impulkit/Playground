@@ -125,6 +125,23 @@ def themes():
     return out
 
 
+def trending():
+    """Season matches per month plus any daily picks (content/trending/*.yml), for Home's Trending today."""
+    import glob as _g
+    cfg = load_yaml('trending.yml') or {}
+    arts = [yaml.safe_load(open(f, encoding='utf-8').read().split('---')[1]) for f in sorted(_g.glob(os.path.join(C, 'articles', '*', '*.md')))]
+    months = {}
+    for m, rx in (cfg.get('months') or {}).items():
+        r = re.compile(rx, re.I)
+        months[str(m)] = [a['id'] for a in arts if r.search(f"{a.get('title','')} {a.get('short','')}")][:30]
+    ids = {a['id'] for a in arts}
+    days = {}
+    for f in sorted(_g.glob(os.path.join(C, 'trending', '*.yml')))[-14:]:
+        picks = yaml.safe_load(open(f, encoding='utf-8')) or []
+        days[os.path.basename(f)[:-4]] = [[p['id'], p.get('why', '')] for p in picks if p.get('id') in ids]
+    return {'m': months, 'd': days}
+
+
 def challenge(nodes, deep):
     by = {n['id']: n for n in nodes}
     qs = []
@@ -416,7 +433,7 @@ def load_all():
             'WORLDS': worlds, 'WORLD_ORDER': order, 'NODES': nodes, 'DEEP': deep, 'IMG': img, 'GLOSSARY': gloss,
             'TIMELINE': tr_list(load_yaml('timeline.yml'), 'timeline.yml', ('title', 'text')), 'PLACES': tr_list(load_yaml('places.yml'), 'places.yml', ('name', 'note')),
             'PHOTO_TITLES': load_yaml('photos.yml') or {}, 'RELATED': related(nodes, deep) if LANG == 'en' else english_related(),
-            'CHALLENGE': challenge(nodes, deep), 'THEMES': themes(),
+            'CHALLENGE': challenge(nodes, deep), 'THEMES': themes(), 'TRENDING': trending(),
             'BAKED_PHOTOS': (yaml.safe_load(open(os.path.join(C, 'photo_credits.yml'))) if os.path.exists(os.path.join(C, 'photo_credits.yml')) else None) or {}, '_files': files}
 
 

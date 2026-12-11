@@ -62,3 +62,12 @@ cd ../kyun-src && git add -A content docs tools app && git commit -m "Daily entr
 Send the user a short message: today's title, the news line, why it won (scores of the top 3), and anything softened or unsure.
 
 If no candidate passes the Dad test, publish the best banked item whose event has happened. If nothing qualifies, publish nothing and say why.
+
+## Trending today (optional, each day)
+Home's "Trending today" already mixes today's story, its links, this week's news and seasonal stories (content/trending.yml).
+If something is big today (a match, a launch, a festival), add `content/trending/YYYY-MM-DD.yml`:
+```yaml
+- {id: cricket-records, why: "India play Australia today"}
+- {id: chandrayaan-3, why: "ISRO's launch this morning"}
+```
+Up to 3 picks; ids must be existing stories. They show first, with the `why` line.
