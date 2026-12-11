@@ -431,7 +431,9 @@ HTML = '''<!doctype html>
 <div id="overlay" hidden></div>
 <div id="toast" role="status" hidden></div>
 <script>/* First frame: hide the no-JavaScript note and paint today's saved home screen (app/main.js: Snap), or a placeholder. */
-(function(){var nj=document.getElementById("nojs");if(nj)nj.style.display="none";try{if(location.hash||innerWidth>=768)return;
+(function(){var nj=document.getElementById("nojs");if(nj)nj.style.display="none";
+document.addEventListener("click",function(e){if(window.__booted)return;var a=e.target.closest&&e.target.closest("[data-tab],[data-open],[data-push]");if(!a)return;e.preventDefault();e.stopPropagation();
+window.__tap={tab:a.getAttribute("data-tab"),open:a.getAttribute("data-open"),push:a.getAttribute("data-push")};a.style.opacity=".55";},true);try{if(location.hash||innerWidth>=768)return;
 var s=JSON.parse(localStorage.getItem("kyun.snap."+(document.documentElement.lang||"en"))||"null");
 var pre=document.querySelector('link[rel="preload"][as="script"]'),bld=pre?pre.getAttribute("href"):"";
 if(!s||s.d!==new Date().toDateString()||(s.b||"")!==bld){var k='<span class="skel-line"></span>';document.getElementById("view").innerHTML='<div class="screen" aria-busy="true" style="padding:56px 16px 0;display:grid;gap:16px"><div class="kcover" style="background:var(--fill);min-height:56vh"></div><div class="card">'+k+k+'<span class="skel-line" style="width:60%"></span></div></div>';return;}

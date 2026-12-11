@@ -226,6 +226,22 @@ const Daily3 = {
     const ids = this.ids(); const done = ids.filter(x => Store.s.visited[x] && dayKey(new Date(Store.s.visited[x].last)) === dayKey()).length;
     if (done === 3 && (Store.s.d3done || "") !== dayKey()) { Store.s.d3done = dayKey(); Store.s.d3n = (Store.s.d3n || 0) + 1; Store.save(); setTimeout(() => { Sound.play("level"); toast("✓ You finished your 3 for today!"); Trophies.check(); }, 1500); } }
 };
+/* ---------------- GAME LOOK (Duolingo-inspired: bold, bright, chunky, each badge its own colour) ---------------- */
+const FLAME = (on = true) => `<svg class="flame${on ? " on" : ""}" viewBox="0 0 32 40" aria-hidden="true"><path d="M16 1c1.5 6.5 9.5 10 11.8 18.2C30.6 29.3 24 38.5 16 38.5S1.4 31.8 3.6 22.6C5 16.7 9.6 14 10.7 8.6c2.4 2.4 3.1 5.2 3 8.1C17.6 13.4 17.7 7 16 1z"/><path class="fl-in" d="M16 21c.9 3.4 5.6 5.1 5.6 9.4 0 3.7-2.6 6.3-5.6 6.3s-5.6-2.5-5.6-6c0-3 2.2-4.4 2.9-7 1.2 1 1.7 2.4 1.6 3.9 1.5-1.5 1.8-3.9 1.1-6.6z"/></svg>`;
+const BADGE_C = (k) => /^s\d/.test(k) ? "#ff7a00" : /^bq|^r10/.test(k) ? "#9b5cff" : /^rh|^day/.test(k) ? "#14b8a6" : k === "wow10" ? "#ff4f8b" : k === "c50" ? "#3b82f6" : /^w5|^wall/.test(k) ? "#0ea5e9" :
+  /^m\d+-/.test(k) ? ((WORLDS[k.replace(/^m\d+-/, "")] || {}).color || "#22c55e") : "#22c55e";
+const badgeTile = (k, got, size = 64) => `<span class="bdg${got ? " got" : ""}" style="--bc:${BADGE_C(k)};--bs:${size}px">${ICON[Trophies.icon(k)] || ICON.trophy}</span>`;
+/* the streak, big: flame and number, the week as circles that fill on days read */
+function streakHero() { const sv = Streak.view(), st = Streak.get(), today = new Date(), dow = (today.getDay() + 6) % 7, lastN = st.last ? dayNum(st.last) : -1, runFrom = lastN - sv.n + 1;
+  const week = []; for (let i = 0; i < 7; i++) { const d = new Date(today); d.setDate(today.getDate() - dow + i); const dn = dayNum(dayKey(d)), lit = sv.n > 0 && dn >= runFrom && dn <= lastN;
+    week.push(`<span class="sd${lit ? " lit" : ""}${i === dow ? " now" : ""}${i > dow ? " fut" : ""}"><small>${d.toLocaleDateString(LOC(), { weekday: "narrow" })}</small><i>${lit ? ICON.check : ""}</i></span>`); }
+  const msg = sv.n === 0 ? "Read one story today to start a streak." : sv.done ? (sv.n >= 7 ? "You're on fire! Come back tomorrow." : "Streak kept for today. See you tomorrow!") : `Read 1 story today to keep your ${sv.n}-day streak!`;
+  return `<section class="streak-hero${sv.done ? " kept" : ""}"><div class="sh-top"><span class="sh-n"><b>${sv.n}</b><small>day streak</small></span>${FLAME(sv.n > 0)}</div>
+    <div class="sh-week">${week.join("")}</div><p class="sh-msg">${msg}</p><small class="sh-best">Best: ${st.best || sv.n} days · 1 free pass every week</small></section>`; }
+/* achievements, Duolingo style: closest first with progress bars, then everything */
+function badgeRow(t, got) { const P = BADGE_P[t[0]] ? BADGE_P[t[0]]() : [got ? 1 : 0, 1], a = Math.min(P[0], P[1]), b = P[1];
+  return `<div class="ach${got ? " got" : ""}">${badgeTile(t[0], got)}<span class="ach-t"><b>${t[1]}</b><small>${t[2]}</small>${got ? `<span class="ach-done">${ICON.check} Earned</span>` : `<span class="ach-bar"><i style="width:${Math.max(4, Math.round(a / b * 100))}%;--bc:${BADGE_C(t[0])}"></i><em>${a}/${b}</em></span>`}</span></div>`; }
+
 /* ---------------- RABBIT HOLE: depth is Kyun's signature game ----------------
    A chain grows each time a story is opened from inside another story, and starts over from anywhere else.
    Depth bonuses at 3, 5 and 10; the chain is recapped (and shareable) back on Home. */
@@ -1006,6 +1022,13 @@ const Issue = {
         <span class="rpath" aria-hidden="true">${path.map((r, k) => { const idx = i0 + k, cls = idx < L.i ? "past" : idx === L.i ? "cur" : "next";
           return `${k ? `<i class="rl${idx <= L.i ? " done" : ""}"${idx === L.i + 1 ? ` style="--p:${L.pct}%"` : ""}></i>` : ""}<span class="rk ${cls}"><em></em><small>${T(r)}</small></span>`; }).join("")}</span></a>
     </section>`; },
+  /* Home keeps the game to one quiet line so the magazine leads; the full hub lives on the progress page */
+  strip(age) { const { ps, n, of } = this.progress(age), sv = Streak.view(), nb = Trophies.closest(1)[0];
+    return `<a href="#" class="hub-strip" data-push="brain" aria-label="${sv.n}-day streak. Today's issue ${n} of ${of}.${nb ? ` Next badge ${esc(nb.t[1])}, ${nb.b - nb.a} to go.` : ""}">
+      <span class="hs-s${sv.done ? " on" : ""}">${FLAME(sv.done)}<b>${sv.n}</b></span>
+      <span class="hs-i"><span class="hs-pages">${ps.map(p => `<i${this.done(p) ? ' class="on"' : ""}></i>`).join("")}</span><b>${n >= of ? "Done" : `${n}/${of}`}</b></span>
+      ${nb ? `<span class="hs-b">${badgeTile(nb.t[0], false, 26)}<span><b>${nb.t[1]}</b><small>${nb.b - nb.a} to go</small></span></span>` : ""}
+      ${ICON.chev}</a>`; },
   pageNo(i, of) { return `<small class="ip-no">${i + 1} / ${of}</small>`; },
   /* one page of the issue; each has a small label saying what it is */
   page(p, i, of) {
@@ -1052,7 +1075,7 @@ SCREENS.today = (el, cur) => {
     const atRisk = !sv.done && sv.n >= 2 && hr >= 18 && !complete;
     const quick = atRisk ? ps.find(p => !Issue.done(p) && p.id) : null;
     el.innerHTML = `${largeTitle("Home", date, accs())}
-      ${Issue.bar(age)}
+      ${Issue.strip(age)}
       ${atRisk ? `<a href="#" class="card nudge" data-open="${quick ? quick.id : ps[0].id}">${ICON.flame}<span><b>Keep your ${sv.n}-day streak</b><small>Read one story before midnight. This one takes about 2 minutes.</small></span>${ICON.chev}</a>` : ""}
       ${missed ? `<a href="#" class="card catchup" data-tab="daily">${ICON.news}<span><b>Welcome back</b><small>You missed ${missed} ${missed === 1 ? "day" : "days"} of In the News. Catch up in a minute each.</small></span>${ICON.chev}</a>` : ""}
       ${complete ? Issue.doneCard(age) : ""}
@@ -1290,7 +1313,7 @@ SCREENS.library = (el) => {
     </div></section>
     ${US() ? `<section class="card plus-card"><small class="eyebrow">${ICON.star} Kyun Plus</small><b>${Store.s.plus ? "You have Kyun Plus" : "Unlimited quizzes, subject quizzes and read-aloud"}</b><p>${Store.s.plus ? "Thanks for supporting Kyun. Every story stays free for everyone." : "Every story is free. Plus adds extra ways to learn."}</p>${Store.s.plus ? "" : `<button class="btn tint" id="lib-plus">See Kyun Plus</button>`}</section>` : ""}
     ${(Store.s.wow || []).filter(id => NODE[id]).length ? `<section><div class="h2row"><h2 class="h2">Mind-blowing</h2></div><div class="hscroll">${Store.s.wow.filter(id => NODE[id]).slice(0, 12).map(id => tile(id, "s")).join("")}</div></section>` : ""}
-    <section><div class="h2row"><h2 class="h2">Awards</h2><span class="sub">${Trophies.count()} of ${TROPHIES.length}</span></div>${Trophies.html()}</section>
+    <section class="ach-sec"><div class="h2row"><h2 class="h2">All badges</h2><span class="sub">${Trophies.count()} of ${TROPHIES.length}</span></div>${(() => { masteryBadges(); const g = Store.s.tro || {}; return `<div class="ach-list">${TROPHIES.filter(t => g[t[0]]).concat(TROPHIES.filter(t => !g[t[0]])).map(t => badgeRow(t, !!g[t[0]])).join("")}</div>`; })()}</section>
     <section><h2 class="h2">Settings</h2><div class="list inset">
       <div class="row static"><span class="row-t"><b>Sounds</b><small>Little clicks and chimes</small></span><div class="seg small" role="group"><button data-snd="1" aria-pressed="${!!Store.s.sound}">On</button><button data-snd="0" aria-pressed="${!Store.s.sound}">Off</button></div></div>
       <button class="row" id="lang-row"><span class="row-t"><b>Language</b><small class="no-tr">${LANG.name}</small></span>${ICON.chev}</button>
@@ -1315,12 +1338,14 @@ SCREENS.history = (el) => {
 };
 SCREENS.brain = (el) => {
   const L = Brain.level();
-  el.innerHTML = `${largeTitle("Your curiosity level")}
+  const ageB = Store.s.since ? Math.max(1, dayNum(dayKey()) - dayNum(Store.s.since)) : 1;
+  const near = Trophies.closest(3), got = Store.s.tro || {};
+  el.innerHTML = `${largeTitle("Your progress")}
+    ${streakHero()}
+    ${near.length ? `<section class="ach-sec"><div class="h2row"><h2 class="h2">Closest badges</h2><span class="sub">${Trophies.count()} of ${TROPHIES.length} earned</span></div><div class="ach-list">${near.map(x => badgeRow(x.t, false)).join("")}</div></section>` : ""}
     <section class="card brain-card"><small class="eyebrow">${ICON.spark} Level ${L.n} of ${LEVELS.length}</small><b class="bl-name">${L.name}</b>
       <span class="bc-bar big"><i style="width:${L.pct}%"></i></span><p>${L.next ? `<b>${L.need}</b> more curiosity ${L.need === 1 ? "point" : "points"} to become a <b>${L.next}</b>.` : "You reached the top. You're a Kyun Legend!"}</p>
       <p class="muted">You get 1 curiosity point for every new story you read and every question you get right. You have <b>${L.p}</b>.</p></section>
-    <section class="card streak-card"><div><b>${Streak.view().n}</b><small>Day streak</small></div><div><b>${Streak.get().best}</b><small>Best streak</small></div><div><b>${Trophies.count()}</b><small>Awards</small></div></section>
-    <p class="muted center small-print">Missed a day? You get one free pass every week, so your streak keeps going.</p>
     <section><div class="list inset">${LEVELS.map(([pts, name], i) => `<div class="row static lvl-row${i <= L.i ? " got" : ""}"><span class="lvl-n">${i + 1}</span><span class="row-t"><b>${name}</b><small>${pts} curiosity points</small></span>${i <= L.i ? `<span class="lvl-ok">${ICON.check}</span>` : ""}</div>`).join("")}</div></section>`;
 };
 /* ---------------- PROGRESS: a parent-friendly view of what the child has done (Screen Time / Fitness style) ---------------- */
@@ -1691,3 +1716,9 @@ const deepId = (location.hash.match(/^#s=([a-z0-9-]+)/) || [])[1];
 /* A friend who opens a shared story sees that story first; the challenge comes when they go back to Today. */
 if (deepId && NODE[deepId]) { history.replaceState(null, "", location.pathname + location.search); if (!Store.s.region) { let tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {} Store.s.region = /Calcutta|Kolkata/.test(tz) ? "in" : "us"; Store.s.obLater = 1; Store.s.viaShare = 1; Store.save(); } setTimeout(() => { open(deepId); if (Store.s.obLater) setTimeout(() => toast("A friend sent you this story"), 2600); }, 50); }
 if (!Store.s.region) onboarding();
+/* A tap made on the saved home screen before the app was ready (early script in tools/build.py) runs now,
+   on the real element, so it is never lost. */
+window.__booted = 1;
+{ const t = window.__tap; window.__tap = null;
+  if (t && Store.s.region && !deepId) setTimeout(() => { const sel = t.tab ? `#tabs [data-tab="${t.tab}"]` : t.open ? `[data-open="${t.open}"]` : t.push ? `[data-push="${t.push}"]` : "";
+    const el = sel && document.querySelector(sel); if (el) el.click(); else if (t.tab) switchTab(t.tab); else if (t.open && NODE[t.open]) open(t.open); }, 0); }
