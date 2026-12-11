@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><link rel="preload" href="core.5c12cf4c9f.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="shell.a966a072bb.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="app.5e22cecba7.js" as="script">
+<meta charset="utf-8"><link rel="preload" href="core.81a839480e.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="shell.a966a072bb.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="app.1522b8ce2a.js" as="script">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kyun</title><meta name="description" content="Free encyclopedia for curious kids aged 8 to 13: thousands of big questions answered with checked facts, real photos and quizzes. No ads."><link rel="canonical" href="https://impulkit.github.io/Playground/kyun/"><meta property="og:type" content="website"><meta property="og:site_name" content="Kyun"><meta property="og:title" content="Kyun: big questions, real answers">
 <meta property="og:description" content="Free stories for curious kids aged 8 to 13. Space, dinosaurs, history, how things work and more."><meta property="og:image" content="https://impulkit.github.io/Playground/kyun/og/kyun.jpg"><meta name="twitter:card" content="summary_large_image">
@@ -1336,6 +1336,60 @@ body[data-screen="article"] .coach { bottom: calc(150px + env(safe-area-inset-bo
 .rb .award { width: 40px; height: 40px; } .rb small { font-size: 11px; line-height: 1.25; font-weight: 600; }
 .rb .award, .award.got { background: color-mix(in srgb, var(--tint) 15%, var(--card)); color: var(--tint); }
 
+/* Home hub, Kyun's own language: issue pages, a week of ? turning into !, stamps that fill, a path of ranks */
+.hub { display: grid; margin: -16px 0 -8px; border-radius: var(--r); background: var(--card); box-shadow: var(--shadow); overflow: hidden; }
+/*g2*/@supports (corner-shape: squircle) { .hub { corner-shape: squircle; border-radius: calc(2 * var(--r)); } }/*/g2*/
+.hub-band { display: grid; gap: 10px; padding: 14px 16px 15px; color: var(--label); text-decoration: none; }
+.hub-band + .hub-band { border-top: .5px solid var(--label3); }
+a.hub-band:active { background: var(--fill); }
+.hub-h { display: flex; align-items: baseline; gap: 8px; }
+.hub-h b { font-size: 17px; font-weight: 700; letter-spacing: -.01em; }
+.hub-h small { margin-left: auto; display: inline-flex; align-items: center; gap: 4px; font-size: 13px; color: var(--label2); font-variant-numeric: tabular-nums; }
+.hub-h small svg { width: 14px; height: 14px; }
+.hub-h small.todo { color: var(--tint); font-weight: 600; } .hub-h small.ok { color: var(--ok); font-weight: 600; }
+.hub-more { margin-left: auto; font-size: 14px; font-weight: 600; color: var(--tint); text-decoration: none; }
+.hub-note { font-size: 14px; color: var(--label2); }
+/* issue: six page tabs */
+.pages { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+.pg { height: 34px; border-radius: 9px 9px 4px 4px; display: grid; place-items: center; background: var(--fill); color: var(--label2); font: 700 14px/1 var(--f-d); font-variant-numeric: tabular-nums; transition: background .3s, color .3s; }
+/*g2*/@supports (corner-shape: squircle) { .pg { corner-shape: squircle; border-radius: 18px 18px 8px 8px; } }/*/g2*/
+.pg svg { width: 16px; height: 16px; }
+.pg.on { background: var(--tint); color: #fff; }
+.pg.next { background: transparent; box-shadow: inset 0 0 0 1.5px var(--tint); color: var(--tint); }
+/* streak: a week of ? that turn into ! */
+.qweek { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.qd { display: grid; justify-items: center; gap: 4px; }
+.qd i { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; font: 800 16px/1 var(--f-d); font-style: normal; background: var(--fill); color: var(--label3); }
+/*g2*/@supports (corner-shape: squircle) { .qd i { corner-shape: round; } }/*/g2*/
+.qd.lit i { background: var(--tint); color: #fff; transform: rotate(-6deg); }
+.qd.now i { background: transparent; box-shadow: inset 0 0 0 1.5px var(--tint); color: var(--tint); }
+.qd.fut i { background: transparent; box-shadow: inset 0 0 0 1px var(--fill); }
+.qd small { font-size: 11px; font-weight: 600; color: var(--label3); } .qd.now small { color: var(--label); }
+/* closest badges: stamps with a perforated edge that fill from the bottom */
+.stamps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.stamp { display: grid; justify-items: center; gap: 6px; text-align: center; color: var(--label); text-decoration: none; }
+.st-s { position: relative; width: 58px; height: 58px; display: grid; place-items: center; border-radius: 50%; overflow: hidden; background: var(--fill); color: var(--label2);
+  -webkit-mask: radial-gradient(circle at 50% 50%, #000 60%, transparent 61%) , radial-gradient(circle, #000 2.2px, transparent 2.6px) 0 0 / 9px 9px;
+  mask: radial-gradient(circle at 50% 50%, #000 60%, transparent 61%), radial-gradient(circle, #000 2.2px, transparent 2.6px) 0 0 / 9px 9px; }
+/*g2*/@supports (corner-shape: squircle) { .st-s { corner-shape: round; } }/*/g2*/
+.st-fill { position: absolute; left: 0; right: 0; bottom: 0; height: var(--f); background: color-mix(in srgb, var(--tint) 85%, #fff); transition: height .6s cubic-bezier(.2, .8, .2, 1); }
+.st-s svg { position: relative; width: 24px; height: 24px; }
+.stamp b { font-size: 12.5px; line-height: 1.25; font-weight: 600; }
+.stamp small { font-size: 11.5px; color: var(--label2); font-variant-numeric: tabular-nums; }
+.stamp:active { opacity: .6; }
+/* level: a short path of ranks with you on it */
+.rpath { display: flex; align-items: flex-start; }
+.rk { flex: none; display: grid; justify-items: center; gap: 6px; width: 76px; text-align: center; }
+.rk em { width: 14px; height: 14px; border-radius: 50%; background: var(--fill); box-shadow: 0 0 0 3px var(--card); }
+/*g2*/@supports (corner-shape: squircle) { .rk em { corner-shape: round; } }/*/g2*/
+.rk.past em { background: var(--tint); } .rk.cur em { width: 18px; height: 18px; margin-top: -2px; background: var(--tint); box-shadow: 0 0 0 3px var(--card), 0 0 0 5px color-mix(in srgb, var(--tint) 30%, transparent); }
+.rk small { font-size: 12px; font-weight: 600; color: var(--label2); line-height: 1.2; } .rk.cur small { color: var(--label); font-weight: 700; }
+.rl { flex: 1; height: 3px; margin: 5.5px -31px 0; border-radius: 2px; background: var(--fill); position: relative; z-index: 0; }
+/*g2*/@supports (corner-shape: squircle) { .rl { corner-shape: round; } }/*/g2*/
+.rl.done { background: var(--tint); }
+.rl[style] { background: linear-gradient(90deg, var(--tint) var(--p), var(--fill) var(--p)); }
+.rk { position: relative; z-index: 1; }
+
 </style>
 </head>
 <body><noscript id="seo-links"><p>Kyun needs JavaScript. You can still read every story: <a href="topics/">browse all subjects</a>.</p></noscript>
@@ -1503,7 +1557,7 @@ document.getElementById("view").innerHTML=s.view;document.body.dataset.screen="t
 })();
 </script>
 <script type="application/json" id="d-SPLIT">1</script>
-<script type="application/json" id="d-CORE">"core.5c12cf4c9f.json"</script>
-<script>(function(){var get=function(){return fetch("shell.a966a072bb.json").then(function(r){if(!r.ok)throw 0;return r.json()})},D=get().catch(function(){return new Promise(function(ok){setTimeout(ok,800)}).then(get)}),go=function(){if(go.d)return;go.d=1;D.then(function(j){window.__D=j;var s=document.createElement("script");s.src="app.5e22cecba7.js";document.body.appendChild(s)})};requestAnimationFrame(function(){setTimeout(go,0)});setTimeout(go,150)})()</script>
+<script type="application/json" id="d-CORE">"core.81a839480e.json"</script>
+<script>(function(){var get=function(){return fetch("shell.a966a072bb.json").then(function(r){if(!r.ok)throw 0;return r.json()})},D=get().catch(function(){return new Promise(function(ok){setTimeout(ok,800)}).then(get)}),go=function(){if(go.d)return;go.d=1;D.then(function(j){window.__D=j;var s=document.createElement("script");s.src="app.1522b8ce2a.js";document.body.appendChild(s)})};requestAnimationFrame(function(){setTimeout(go,0)});setTimeout(go,150)})()</script>
 </body>
 </html>

@@ -204,10 +204,14 @@ const Brain = {
 function levelUp(L) { if (quiet()) return; popCard(`Level ${L.n}`, L.name, L.next ? `You levelled up! Next up: ${L.next}.` : "You reached the very top!", "Keep Exploring", "spark"); }
 
 /* ---------------- FIRST MISSION: learn the app by doing ---------------- */
-const MISSION = [["read", "Read your first story", "Tap any big card on Today."], ["guess", "Make a guess", "Answer a “Make a guess” question in a story."],
-  ["link", "Jump to a new story", "Tap a coloured word inside a story."], ["quiz", "Play a quick quiz", "Find the Quick quiz card on Today."], ["save", "Save a story you love", "Tap Save at the top of a story."]];
+const MISSION = [["read", "Read your first story", "Tap any big card on Home."], ["guess", "Make a guess", "Answer a “Make a guess” question in a story."],
+  ["link", "Jump to a new story", "Tap a coloured word inside a story."], ["quiz", "Play a quick quiz", "Find the Quick quiz card on Home."], ["save", "Save a story you love", "Tap Save at the top of a story."]];
 const Mission = {
-  get() { return Store.s.m || (Store.s.m = {}); },
+  /* the getting-started mission is for new readers only: anyone with real history (10+ stories, or first visit
+     5+ days ago) has it quietly marked done, so long-time readers never see "Read your first story (1/5)" */
+  get() { const m = Store.s.m || (Store.s.m = {});
+    if (!m.done && Store.s.since && (Object.keys(Store.s.visited).filter(id => NODE[id]).length >= 10 || dayNum(dayKey()) - dayNum(Store.s.since) >= 5)) { m.done = 1; m.auto = 1; Store.save(); }
+    return m; },
   left() { return MISSION.filter(([k]) => !this.get()[k]).length; },
   tick(k) { const m = this.get(); if (m[k] || m.done) return; m[k] = 1; Store.save();
     const item = MISSION.find(x => x[0] === k);
@@ -322,7 +326,7 @@ const BADGE_P = {
 };
 const TROPHIES = [
   ["first", "First story", "Read your very first story", () => Brain.points() >= 1],
-  ["mission", "Mission complete", "Finish your first mission", () => Mission.get().done],
+  ["mission", "Mission complete", "Finish your first mission", () => Mission.get().done && !Mission.get().auto],
   ["s3", "3-day streak", "Come back 3 days in a row", () => Streak.get().best >= 3],
   ["s7", "7-day streak", "A whole week of learning", () => Streak.get().best >= 7],
   ["s30", "30-day streak", "A month of curiosity!", () => Streak.get().best >= 30],
@@ -350,6 +354,13 @@ const Trophies = {
     return `<div class="awards">${TROPHIES.map(([k, t, how]) => `<div class="award-cell${got[k] ? " got" : ""}"><span class="award">${got[k] ? ICON[ic(k)] : ICON.lock}</span><b>${t}</b><small>${how}</small></div>`).join("")}</div>`; },
   count() { return Object.keys(Store.s.tro || {}).length; },
   icon(k) { return /^s\d/.test(k) ? "flame" : k === "wow10" ? "spark" : k === "bq7" ? "target" : k === "mission" ? "check" : /^rh|^day/.test(k) ? "target" : /^m\d/.test(k) ? "explore" : "trophy"; },
+  closest(k) { masteryBadges(); const got = Store.s.tro || {};
+    const all = TROPHIES.filter(([id]) => !got[id] && BADGE_P[id]).map(t => { const [a, b] = BADGE_P[t[0]](); return { t, a: Math.min(a, b), b, r: b ? Math.min(a, b) / b : 0 }; })
+      .filter(x => x.r < 1).sort((x, y) => y.r - x.r || (x.b - x.a) - (y.b - y.a));
+    const out = [], kinds = new Set(), kind = (id) => id.replace(/\d+.*$|-.*$/, "");   // one streak badge, one subject badge... before doubling up
+    for (const x of all) { if (out.length >= k) break; if (!kinds.has(kind(x.t[0]))) { out.push(x); kinds.add(kind(x.t[0])); } }
+    for (const x of all) { if (out.length >= k) break; if (!out.includes(x)) out.push(x); }
+    return out; },
   /* Home: the closest badge you have not earned yet, with a progress bar, and the last ones you earned */
   card() { masteryBadges(); const got = Store.s.tro || {};
     const near = TROPHIES.filter(([k]) => !got[k] && BADGE_P[k]).map(t => { const [a, b] = BADGE_P[t[0]](); return { t, a: Math.min(a, b), b, r: b ? a / b : 0 }; })
@@ -392,7 +403,7 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || location.
 
 /* ---------------- COACH TIPS: TipKit-style popovers, each shown once, when it is useful ---------------- */
 const COACH = {
-  deep: ["back", "Going back", "Tap ‹ at the top, or swipe from the left edge. Tap Today at the bottom to jump home."],
+  deep: ["back", "Going back", "Tap ‹ at the top, or swipe from the left edge. Tap Home at the bottom to jump back."],
   mini: ["today", "Menu tucked away", "The menu shrinks while you read. Scroll up a little to bring it back."],
   term: ["spark", "Tricky words", "Words with a dotted line show their meaning when you tap them."],
   search: ["search", "Ask anything", "Type a word like volcano, cricket or Moon, or tap a suggestion."],
@@ -701,7 +712,7 @@ const ICON = {
 };
 
 /* ---------------- navigation: one stack per tab ---------------- */
-const TABS = [["today", "Today", ICON.today], ["daily", "In the News", ICON.news], ["explore", "Explore", ICON.explore], ["search", "Search", ICON.search], ["library", "You", ICON.person]];
+const TABS = [["today", "Home", ICON.today], ["daily", "In the News", ICON.news], ["explore", "Explore", ICON.explore], ["search", "Search", ICON.search], ["library", "You", ICON.person]];
 const stacks = { today: [{ s: "today" }], daily: [{ s: "daily" }], explore: [{ s: "explore" }], search: [{ s: "search" }], library: [{ s: "library" }] };
 let tab = "today";
 const view = document.getElementById("view");
@@ -762,7 +773,7 @@ function navbar(cur, depth) {
   const sv = $("#nav-save", bar); if (sv) sv.onclick = () => { const on = Store.toggleSave(cur.id); sv.setAttribute("aria-pressed", on); toast(on ? "Saved to Library" : "Removed from Library"); };
   requestAnimationFrame(onScroll);   /* after the first paint: reading scroll position forces a layout */
 }
-const TITLES = { progress: "Progress", brain: "Curiosity level",  today: "Today", daily: "In the News", explore: "Explore", search: "Search", library: "You", timeline: "Through Time", places: "Around the World", saved: "Saved", history: "History", parents: "For Parents", collection: "Collection" };
+const TITLES = { progress: "Progress", brain: "Curiosity level",  today: "Home", daily: "In the News", explore: "Explore", search: "Search", library: "You", timeline: "Through Time", places: "Around the World", saved: "Saved", history: "History", parents: "For Parents", collection: "Collection" };
 /* Liquid Glass tab bar: a floating glass pill (Today, Explore, Library) with a sliding glass lens behind the
    current tab, plus a separate round Search button, as in iOS 26. It shrinks while you scroll down. */
 const PILL = ["today", "daily", "explore"];
@@ -1032,18 +1043,28 @@ const Issue = {
     if (f.n % 5 === 0) { f.bonus++; Store.s.pts = (Store.s.pts || 0) + 1; Sound.play("right"); setTimeout(() => toast(`+1 bonus point for exploring (${f.n} stories today)`), 700); }
     Store.save(); },
   /* the header: today's progress through the issue, the streak and the level, always visible */
+  /* the hub at the top of Home, in Kyun's own language: issue pages, a week of ? that turn into !, badges as
+     stamps that fill up, and the path of ranks */
   bar(age) { const { ps, n, of } = this.progress(age), sv = Streak.view(), L = Brain.level(), st = Streak.get();
-    /* week strip: Monday to Sunday; a day is lit if it falls inside the current streak run */
+    const nextI = ps.findIndex(p => !this.done(p));
+    const pages = ps.map((p, i) => `<span class="pg${this.done(p) ? " on" : ""}${i === nextI ? " next" : ""}">${this.done(p) ? ICON.check : i + 1}</span>`).join("");
     const today = new Date(), dow = (today.getDay() + 6) % 7, lastN = st.last ? dayNum(st.last) : -1, runFrom = lastN - sv.n + 1;
-    const week = []; for (let i = 0; i < 7; i++) { const d = new Date(today); d.setDate(today.getDate() - dow + i); const k = dayKey(d), dn = dayNum(k);
-      const lit = sv.n > 0 && dn >= runFrom && dn <= lastN, isT = i === dow;
-      week.push(`<span class="wk${lit ? " lit" : ""}${isT ? " now" : ""}${i > dow ? " fut" : ""}"><i>${lit ? ICON.flame : ""}</i><small>${d.toLocaleDateString(LOC(), { weekday: "narrow" })}</small></span>`); }
-    const left = of - n;
-    return `<section class="progress-card" aria-label="Your progress today">
-      <div class="pc-issue">${ring(of ? n / of * 100 : 0, `<b>${n}</b><small>/${of}</small>`, 64, 7)}
-        <span class="pc-it"><b>Today’s issue</b><small>${n >= of ? "Complete. New issue tomorrow" : n === 0 ? `${of} pages, about ${of * 2} minutes` : `${left} more to finish today`}</small></span></div>
-      <a href="#" class="pc-streak${sv.done ? " kept" : ""}" data-push="brain"><span class="pc-sh"><b>${ICON.flame}${sv.n}-day streak</b><small>${sv.n === 0 ? "Read a story to start one" : sv.done ? "Kept today" : "Read 1 story to keep it"}</small></span><span class="pc-week">${week.join("")}</span></a>
-      <a href="#" class="pc-level" data-push="brain"><span class="pc-lh"><b>Level ${L.n} · ${T(L.name)}</b><small>${L.p} curiosity points${L.next ? ` · ${L.need} to ${T(L.next)}` : ""}</small></span><span class="pc-bar"><i style="width:${Math.max(3, L.pct)}%"></i></span></a>
+    const week = []; for (let i = 0; i < 7; i++) { const d = new Date(today); d.setDate(today.getDate() - dow + i); const dn = dayNum(dayKey(d));
+      const lit = sv.n > 0 && dn >= runFrom && dn <= lastN, cls = lit ? "lit" : i === dow ? "now" : i > dow ? "fut" : "miss";
+      week.push(`<span class="qd ${cls}"><i>${lit ? "!" : i > dow ? "" : "?"}</i><small>${d.toLocaleDateString(LOC(), { weekday: "narrow" })}</small></span>`); }
+    const near = Trophies.closest(3);
+    const ranks = LEVELS.map(x => x[1]), i0 = Math.max(0, L.i - 1), path = ranks.slice(i0, i0 + 3);
+    return `<section class="hub" aria-label="Your progress">
+      <div class="hub-band"><span class="hub-h"><b>Today’s issue</b><small>${n >= of ? `${ICON.check} Complete` : `${n} of ${of}`}</small></span>
+        <span class="pages" aria-hidden="true">${pages}</span>
+        <span class="hub-note">${n >= of ? "That’s today’s issue. A new one arrives tomorrow morning." : n === 0 ? `${of} short stories, about ${of * 2} minutes.` : `${of - n} more to finish today.`}</span></div>
+      <a href="#" class="hub-band" data-push="brain"><span class="hub-h"><b>${sv.n}-day streak</b><small class="${sv.done ? "ok" : "todo"}">${sv.n === 0 ? "Read a story to start" : sv.done ? "Kept today" : "Read 1 story to keep it"}</small></span>
+        <span class="qweek" aria-hidden="true">${week.join("")}</span></a>
+      ${near.length ? `<div class="hub-band"><span class="hub-h"><b>Closest badges</b><a href="#" class="hub-more" data-push="brain">${Trophies.count()} of ${TROPHIES.length} ›</a></span>
+        <span class="stamps">${near.map(x => `<a href="#" class="stamp" data-push="brain" style="--f:${Math.round(Math.max(.06, x.r) * 100)}%" aria-label="${esc(x.t[1])}: ${x.b - x.a} to go"><span class="st-s"><span class="st-fill"></span>${ICON[Trophies.icon(x.t[0])] || ICON.trophy}</span><b>${x.t[1]}</b><small>${x.b - x.a} to go</small></a>`).join("")}</span></div>` : ""}
+      <a href="#" class="hub-band" data-push="brain"><span class="hub-h"><b>Level ${L.n}</b><small>${L.next ? `${L.need} ${L.need === 1 ? "point" : "points"} to ${T(L.next)}` : "Top level"}</small></span>
+        <span class="rpath" aria-hidden="true">${path.map((r, k) => { const idx = i0 + k, cls = idx < L.i ? "past" : idx === L.i ? "cur" : "next";
+          return `${k ? `<i class="rl${idx <= L.i ? " done" : ""}"${idx === L.i + 1 ? ` style="--p:${L.pct}%"` : ""}></i>` : ""}<span class="rk ${cls}"><em></em><small>${T(r)}</small></span>`; }).join("")}</span></a>
     </section>`; },
   pageNo(i, of) { return `<small class="ip-no">${i + 1} / ${of}</small>`; },
   /* one page of the issue; each has a small label saying what it is */
@@ -1090,14 +1111,13 @@ SCREENS.today = (el, cur) => {
     const missed = gap >= 2 ? Daily.all().filter(x => Daily.ago(x.dt) >= 1 && Daily.ago(x.dt) < gap).length : 0;
     const atRisk = !sv.done && sv.n >= 2 && hr >= 18 && !complete;
     const quick = atRisk ? ps.find(p => !Issue.done(p) && p.id) : null;
-    el.innerHTML = `${largeTitle("Today", date, accs())}
+    el.innerHTML = `${largeTitle("Home", date, accs())}
       ${Issue.bar(age)}
       ${atRisk ? `<a href="#" class="card nudge" data-open="${quick ? quick.id : ps[0].id}">${ICON.flame}<span><b>Keep your ${sv.n}-day streak</b><small>Read one story before midnight. This one takes about 2 minutes.</small></span>${ICON.chev}</a>` : ""}
       ${missed ? `<a href="#" class="card catchup" data-tab="daily">${ICON.news}<span><b>Welcome back</b><small>You missed ${missed} ${missed === 1 ? "day" : "days"} of In the News. Catch up in a minute each.</small></span>${ICON.chev}</a>` : ""}
       ${complete ? Issue.doneCard(age) : ""}
       ${complete ? "" : ps.map((p, i) => Issue.page(p, i, of)).join("")}
       ${Hole.card()}
-      ${Trophies.card()}
       ${complete ? `<details class="issue-again"><summary>Today’s issue (${of} pages)</summary>${ps.map((p, i) => Issue.page(p, i, of)).join("")}</details>` : ""}
       ${age >= 2 ? A2HS.card() : ""}
       ${age <= 4 ? Mission.card() : ""}
@@ -1109,7 +1129,7 @@ SCREENS.today = (el, cur) => {
     $$("[data-hole-share]", el).forEach(x => x.addEventListener("click", (ev) => { ev.preventDefault(); Hole.share(); }));
     if ($(".hole-recap", el)) setTimeout(() => Hole.seen(), 1500);
   } else {
-  el.innerHTML = `${largeTitle("Today", date, accs())}
+  el.innerHTML = `${largeTitle("Home", date, accs())}
     ${Daily.card()}
     <section class="sum-wrap"><a href="#" class="summary" data-push="brain">${ring(L.pct, `<b>${L.n}</b><small>LEVEL</small>`, 72, 8)}
       <span class="sum-t"><small>${greeting()}</small><b>${T(L.name)}</b><span>${L.next ? `${L.need} curiosity ${L.need === 1 ? "point" : "points"} to ${L.next}` : "Top level reached"}</span></span>
@@ -1257,7 +1277,7 @@ SCREENS.article = (el, cur) => {
   const moments = TIMELINE.filter(e => e.article === n.id).slice(0, 2), places = PLACES.filter(p => p.article === n.id).slice(0, 2);
   if (crossRel[0] && secs.length) secs[0].html += embedStory(crossRel[0][0], "Across Kyun · " + WORLDS[NODE[crossRel[0][0]].w].name, connLabel(crossRel[0]));
   if (newsBack[0] && secs.length) (secs[1] || secs[0]).html += embedStory(newsBack[0].id, `${tr("In the News")} · ${Daily.day(newsBack[0].dt)}`, newsBack[0].nh || newsBack[0].hook);
-  const NW = (D.news || (n.dt ? [{ d: n.dt, h: n.nh || "", t: "", s: [] }] : [])), fresh = NW[0] && Daily.ago(NW[0].d) < 7;
+  const NW = (D.news || (n.dt ? [{ d: n.dt, h: n.nh || "", t: "", s: [] }] : [])), fresh = !!NW[0];   // every In the News edition keeps its box, whatever its age (it carries the date and edition number)
   if (fresh) { const all = Daily.all(), i = all.findIndex(x => x.id === n.id), near = all.filter((x, j) => j !== i).sort((a, b) => Math.abs(all.indexOf(a) - i) - Math.abs(all.indexOf(b) - i)).slice(0, 3);
     if (near.length) secs.push({ h: "More in the news", html: `<div class="list inset d-list">${near.map(x => `<a href="#" class="row" data-open="${x.id}">${ph(x.id, 160)}<span class="row-t"><small class="d-date">${Daily.rel(x.dt)}</small><b>${T(x.q)}</b>${x.nh ? `<small class="d-nh">${T(x.nh)}</small>` : ""}</span>${ICON.chev}</a>`).join("")}</div>` }); }
   const sideEmbeds = moments.map(embedMoment).concat(places.map(embedPlace)).join("");
