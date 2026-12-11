@@ -378,8 +378,7 @@ const Period = {
   perfect(d) { const iss = Store.s.issDays || {}; return this.weekKeys(d).map(k => !!iss[k]); },
   partial(d) { return this.weekKeys(d).map(k => this.reads(k) > 0); },
   got() { return Store.s.ptro || (Store.s.ptro = {}); },
-  award(id, k, name, sub, quiet) { const g = this.got(); if (g[id]) return; g[id] = { k, name, sub, d: dayKey() }; Store.save(); if (quiet) { toast(`New award: ${name}`); return; }
-    setTimeout(() => { Sound.play("level"); popCard("New award", name, sub, "See my badges", badgeIcon(k)); }, 1400); },
+  award(id, k, name, sub) { const g = this.got(); if (g[id]) return; g[id] = { k, name, sub, d: dayKey() }; Store.save(); Unlock.add(id); },
   /* Top readers: each device reports its anonymous running weekly total; after the week ends the counter returns cut-offs */
   rankSend() { if (!POP_URL) return; const now = new Date(), wk = this.wkId(now), n = this.weekReads(now), last = Store.s.rkSent || {};
     if (last.wk === wk && last.n === n) return; if (last.at && Date.now() - last.at < 6e5 && last.wk === wk) return;
@@ -462,7 +461,7 @@ function masteryBadges() { if (TROPHIES.some(t => t[0].startsWith("m10-"))) retu
 const Trophies = {
   check() { masteryBadges(); const got = Store.s.tro || (Store.s.tro = {}); const fresh = TROPHIES.filter(([k, , , ok]) => !got[k] && ok());
     fresh.forEach(([k]) => got[k] = dayKey()); if (!fresh.length) return; Store.save();
-    if (!quiet()) setTimeout(() => { Sound.play("right"); toast(`Award earned: ${fresh[0][1]}`); }, 1800); },
+    fresh.forEach(([k]) => Unlock.add(k)); },
   html() { masteryBadges(); const got = Store.s.tro || {}; const ic = (k) => this.icon(k);
     return `<div class="awards">${TROPHIES.map(([k, t, how]) => `<div class="award-cell${got[k] ? " got" : ""}"><span class="award">${got[k] ? ICON[ic(k)] : ICON.lock}</span><b>${t}</b><small>${how}</small></div>`).join("")}</div>`; },
   count() { return Object.keys(Store.s.tro || {}).length; },
@@ -881,6 +880,7 @@ function render(how) {
   if (Store.s.obLater && tab === "today" && depth === 1 && how !== "init") { delete Store.s.obLater; Store.save(); setTimeout(onboarding, 250); }
   navbar(cur, depth);
   tabbar();
+  if (cur.s !== "article") setTimeout(() => Unlock.maybe(), 900);
   upgradePhotos(); if (Photos.ready) Photos.nudge(); Photos.ready = true;
   window.scrollTo(0, how === "push" ? 0 : cur.y || 0);
   if (SPLIT) setTimeout(() => Body.prefetch([...new Set($$("[data-open]", view).slice(0, 14).map(a => a.dataset.open))]), 300);
@@ -1004,7 +1004,8 @@ function fmtWhen(e) {
 function prepTimeline() { TIMELINE.forEach((e, i) => { e.i = i; e.t = e.ago !== undefined ? e.ago : (new Date().getFullYear() - e.year); });
   TIMELINE.sort((a, b) => b.t - a.t); }
 prepTimeline();
-const Me = { btn() { const L = Brain.level(); return `<button class="me-btn" data-me aria-label="You: saved stories, history and progress"><span class="me-ring" style="--p:${L.pct}">${ICON.person}</span></button>`; } };
+const Me = { btn() { const L = Brain.level(), nw = Store.s.bnew && Object.keys(Store.s.bnew).length; return `<button class="me-btn${nw ? " has-new" : ""}" data-me aria-label="You: saved stories, history and progress${nw ? " (new badge)" : ""}"><span class="me-ring" style="--p:${L.pct}">${ICON.person}</span></button>`; },
+  dot() { const nw = Store.s.bnew && Object.keys(Store.s.bnew).length; $$(".me-btn").forEach(b => b.classList.toggle("has-new", !!nw)); } };
 const accs = () => `<span class="lt-acc">${I18N.pill()}${Me.btn()}</span>`;
 const largeTitle = (t, sub, acc = "") => `<header class="lt${acc ? " has-acc" : ""}">${sub ? `<p class="lt-date">${sub}</p>` : ""}<h1>${t}</h1>${acc}</header>`;
 
@@ -1604,6 +1605,36 @@ const Trending = {
     return `<section class="trend"><div class="h2row"><h2 class="h2">${LANG.code === "hi" ? "आज ट्रेंड में" : "Trending today"}</h2><span class="sub">${ICON.spark}</span></div>
       <div class="list inset">${L.map(([id, why], i) => `<a href="#" class="row tr-row" data-open="${id}"><span class="tr-n">${i + 1}</span>${ph(id, 160)}<span class="row-t"><b>${T(NODE[id].q)}</b><small>${why}</small></span></a>`).join("")}</div></section>`; }
 };
+/* ---------------- BADGE UNLOCK: one full-screen moment per new badge ----------------
+   Earned badges wait in a queue and show when the reader is not inside a story (never mid-read), at most one moment
+   per visit; anything else earned at the same time is listed on that screen as "+N more". New badges keep a dot on
+   the You button and a NEW tag on the Badges page until that page has been opened. */
+const Unlock = { shown: 0,
+  q() { return Store.s.unq || (Store.s.unq = []); },
+  add(id) { const q = this.q(); if (!q.includes(id)) q.push(id); (Store.s.bnew || (Store.s.bnew = {}))[id] = 1; Store.save(); Me.dot(); setTimeout(() => this.maybe(), 1200); },
+  seen() { if (Store.s.bnew && Object.keys(Store.s.bnew).length) { Store.s.bnew = {}; Store.save(); Me.dot(); } },
+  maybe() { const q = this.q(); if (!q.length || this.shown || quiet() || document.hidden) return;
+    const cur = top_(); if (!cur || cur.s === "article" || $(".lvl-pop, .unlock, .bsheet, .sheet.on, .coach")) { if (!this.wait) this.wait = setTimeout(() => { this.wait = 0; this.maybe(); }, 2500); return; }
+    const ids = q.splice(0); Store.save(); const metas = ids.map(id => BadgeSheet.meta(id)).filter(Boolean); if (!metas.length) return;
+    this.shown = 1; this.open(metas[0], metas.slice(1)); },
+  open(b, more) { const el = document.createElement("div"); el.className = "unlock"; el.style.setProperty("--bc", BADGE_C(b.k));
+    el.innerHTML = `<div class="ul-glow"></div><div class="ul-rays"></div>
+      <div class="ul-card" role="alertdialog" aria-label="Badge unlocked: ${b.name}">
+        <button class="ul-x" aria-label="Close">${ICON.close || "✕"}</button>
+        <div class="ul-medal">${badgeTile(b.k, true, 176, "")}<span class="ul-shine"></span></div>
+        <small class="ul-k">Badge unlocked</small><b class="ul-n">${b.name}</b>
+        <p class="ul-how">${b.how.replace(/\.$/, "")}.</p>
+        ${more.length ? `<div class="ul-more">${more.slice(0, 4).map(m => badgeTile(m.k, true, 36, "")).join("")}<span>+${more.length} more: ${more.map(m => m.name).slice(0, 2).join(", ")}${more.length > 2 ? "…" : ""}</span></div>` : ""}
+        <button class="btn tint wide" data-ul="share">${ICON.share || ""} Share</button>
+        <div class="ul-row"><button class="link" data-ul="wa">Send on WhatsApp</button><button class="link" data-ul="all">See my badges</button></div>
+      </div>`;
+    document.body.appendChild(el); Sound.play("level"); Haptic.go("level");
+    requestAnimationFrame(() => requestAnimationFrame(() => el.classList.add("on")));
+    const close = () => { el.classList.remove("on"); el.classList.add("off"); setTimeout(() => el.remove(), 350); };
+    el.onclick = (e) => { const c = e.target.closest("[data-ul]"); if (e.target.closest(".ul-x") || e.target === el) return close(); if (!c) return;
+      if (c.dataset.ul === "share") BadgeSheet.share(b); if (c.dataset.ul === "wa") BadgeSheet.wa(b); if (c.dataset.ul === "all") { close(); push({ s: "badges", title: "Badges" }); } };
+    if (typeof Stats !== "undefined") Stats.ev("badge_unlock"); }
+};
 const BADGE_GROUPS = [["streaks", "Streaks", "s3", t => /^s\d/.test(t[0])], ["reading", "Reading", "first", t => /^first|^mission|^d3|^c50|^wow|^w5|^wall/.test(t[0])],
   ["questions", "Questions", "bq7", t => /^bq|^r10/.test(t[0])], ["holes", "Rabbit holes", "rh5", t => /^rh|^day/.test(t[0])], ["subjects", "Subjects", "m10-wild", t => /^m\d/.test(t[0])]];
 /* subject mastery as one card per subject: the medal shows the next tier to earn */
@@ -1612,11 +1643,11 @@ const subjMedals = (got) => `<div class="sm-grid">${WORLD_ORDER.filter(w => WORL
   return `<a href="#" class="sm" data-badge="${next ? `${next[0]}-${w}` : show}">${badgeTile(show, !!top, 52)}<b>${T(WORLDS[w].name)}</b><small>${top ? `${top[2]}` : ""}${next ? `${top ? " · " : ""}${Math.min(r, next[1])}/${next[1]} to ${next[2]}` : " ✓"}</small></a>`; }).join("")}</div>`;
 const badgeSummary = () => { masteryBadges(); const got = Store.s.tro || {}, pg = Period.got(), n = Trophies.count() + Object.keys(pg).length;
   const recent = Object.entries(got).filter(([k]) => TROPHIES.some(t => t[0] === k)).map(([k, d]) => ({ k, d })).concat(Object.values(pg).map(v => ({ k: v.k, d: v.d }))).sort((a, b) => dayNum(b.d) - dayNum(a.d)).slice(0, 8);
-  return `<section class="ach-sec bsum"><a href="#" class="h2row" data-push="badges"><h2 class="h2">Badges</h2><span class="sub">${n} earned ${ICON.chev}</span></a>
+  return `<section class="ach-sec bsum"><a href="#" class="h2row" data-push="badges"><h2 class="h2">Badges</h2><span class="sub">${Store.s.bnew && Object.keys(Store.s.bnew).length ? `<em class="new-tag">${Object.keys(Store.s.bnew).length} NEW</em>` : ""}${n} earned ${ICON.chev}</span></a>
     ${recent.length ? `<div class="bsum-row">${recent.map(x => badgeTile(x.k, true, 48)).join("")}</div>` : ""}
     <div class="list inset">${BADGE_GROUPS.map(([id, h, k, f]) => { const ts = TROPHIES.filter(f), c = ts.filter(t => got[t[0]]).length;
       return `<a href="#" class="row bsum-g" data-push="badges:${id}">${badgeTile(k, c > 0, 34)}<span class="row-t"><b>${h}</b><span class="ach-bar"><i style="width:${Math.max(3, Math.round(c / ts.length * 100))}%;--bc:${BADGE_C(k)}"></i></span></span><span class="ps-n">${c}<small>/${ts.length}</small></span>${ICON.chev}</a>`; }).join("")}</div></section>`; };
-SCREENS.badges = (el, cur) => {
+SCREENS.badges = (el, cur) => { const NEW = { ...(Store.s.bnew || {}) }; setTimeout(() => Unlock.seen(), 50);
   masteryBadges(); Period.check(true); const now = new Date(), got = Store.s.tro || {}, pg = Period.got(), mn = Period.monthName(now);
   const mR = Period.monthReads(now), mT = Period.target(now), mPct = Math.min(100, Math.round(mR / mT * 100)), moGot = !!pg[`mo-${Period.moId(now)}`];
   const wR = Period.weekReads(now), perf = Period.perfect(now), dow = (now.getDay() + 6) % 7, wkI = Period.wkId(now);
@@ -1633,7 +1664,7 @@ SCREENS.badges = (el, cur) => {
       <div class="ach${pg[`rec-${dayKey()}`] ? " got" : ""}" data-badge="rec-${dayKey()}">${badgeTile("rec", !!pg[`rec-${dayKey()}`], 56, `rec-${dayKey()}`)}<span class="ach-t"><b>Record Day</b><small>${(() => { const k = dayKey(), prev = Math.max(0, ...Object.entries(Period.days()).filter(([d]) => d !== k).map(([, v]) => v.st || 0)); return prev >= 5 ? `Beat your best day: ${prev} stories (today: ${Period.reads(k)})` : "Read 5 stories in a day to set your first record"; })()}</small></span></div>
       ${POP_URL ? (() => { const r = Period.rank(); return `<div class="ach${r && r.tier ? " got" : ""}" data-badge="${r && r.tier ? `top${r.tier}-${r.R.wk}` : "top5"}">${badgeTile(r && r.tier ? `top${r.tier}` : "top5", !!(r && r.tier), 56)}<span class="ach-t"><b>Top readers</b><small>${!r ? "Read more than most Kyun readers in a week. Results come out every Monday." : r.tier ? `Last week: top ${r.tier}% with ${r.mine} stories` : `Last week you read ${r.mine}. Top 25% needed ${r.R.p25}, top 5% needed ${r.R.p5}.`}</small></span></div>`; })() : ""}
     </div></section>
-    ${coll.length ? `<section class="ach-sec"><div class="h2row"><h2 class="h2">Your collection</h2><span class="sub">${coll.length}</span></div><div class="coll">${coll.map(x => `<span class="cl">${badgeTile(x.k, true, 60, x.id || x.k)}<b>${x.name}</b><small>${Daily.day(`${x.d.split("-")[0]}-${x.d.split("-")[1].padStart(2, "0")}-${x.d.split("-")[2].padStart(2, "0")}`, { day: "numeric", month: "short" })}</small></span>`).join("")}</div></section>` : ""}
+    ${coll.length ? `<section class="ach-sec"><div class="h2row"><h2 class="h2">Your collection</h2><span class="sub">${coll.length}</span></div><div class="coll">${coll.map(x => `<span class="cl">${NEW[x.id || x.k] ? `<em class="new-tag">NEW</em>` : ""}${badgeTile(x.k, true, 60, x.id || x.k)}<b>${x.name}</b><small>${Daily.day(`${x.d.split("-")[0]}-${x.d.split("-")[1].padStart(2, "0")}-${x.d.split("-")[2].padStart(2, "0")}`, { day: "numeric", month: "short" })}</small></span>`).join("")}</div></section>` : ""}
     ${BADGE_GROUPS.map(([id, h, , f]) => { const ts = TROPHIES.filter(f); if (!ts.length) return ""; const n = ts.filter(t => got[t[0]]).length;
       return `<section class="ach-sec" id="bg-${id}"><div class="h2row"><h2 class="h2">${h}</h2><span class="sub">${n} of ${ts.length}</span></div>${id === "subjects" ? subjMedals(got) : `<div class="ach-list">${ts.filter(t => got[t[0]]).concat(ts.filter(t => !got[t[0]])).map(t => badgeRow(t, !!got[t[0]])).join("")}</div>`}</section>`; }).join("")}`;
   if (cur && cur.arg) requestAnimationFrame(() => { const g = el.querySelector(`#bg-${cur.arg}`); if (g) g.scrollIntoView({ block: "start" }); });
