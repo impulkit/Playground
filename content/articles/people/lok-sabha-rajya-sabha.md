@@ -69,7 +69,7 @@ Both must pass a bill for it to become law. But the Lok Sabha is more powerful. 
 
 The Lok Sabha has 543 elected members, each representing one constituency. Bigger states have more seats, so Uttar Pradesh has 80 and small states like [Sikkim](sikkim) and Mizoram have one each. Members must be at least 25 years old. The number of seats each state gets is still based on the 1971 census, so that states which slowed their population growth would not lose seats. It is due to be redrawn after the first census taken after 2026.
 
-The Lok Sabha is elected for five years, unless it is dissolved early. Whichever party or alliance has a majority, at least 272 seats, forms the government. It is chaired by the Speaker, who keeps order and decides who may speak. The Speaker is expected to be fair to all sides, even though they are elected as a member of a party.
+The Lok Sabha is elected for five years, unless it is dissolved early. Whichever party or alliance has [a majority](no-majority), at least 272 seats, forms the government. It is chaired by the Speaker, who keeps order and decides who may speak. The Speaker is expected to be fair to all sides, even though they are elected as a member of a party.
 
 {{story:congress-usa}}
 

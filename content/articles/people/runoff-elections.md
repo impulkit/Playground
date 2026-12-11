@@ -31,6 +31,9 @@ links:
 - to: brazil-amazon
   type: surprise
   why: What is the Amazon rainforest?
+- to: no-majority
+  type: deeper
+  why: What happens in a parliament when no party wins more than half the seats?
 sources:
 - Al Jazeera, 'Brazil election results 2026, key takeaways from Lula's historic win', 26 October 2026.
 - NPR via OPB, 'Brazil's left-wing President Lula elected for fourth term', 26 October 2026.

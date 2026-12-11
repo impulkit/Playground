@@ -4,6 +4,11 @@
   meaning: When a shipowner stops paying a crew and leaves them stuck on a ship, often far from home, with little food or money.
   icon: ''
   see: indian-seafarers
+- id: abstain
+  word: abstain
+  meaning: To choose not to vote either for or against something, even though you are allowed to.
+  icon: ''
+  see: no-majority
 - id: abstract
   word: abstract
   meaning: Art that uses shapes, colours and lines instead of showing things as they look.
@@ -506,6 +511,11 @@
   meaning: A stinging cell found in jellyfish, corals and sea anemones. It fires a tiny thread with venom.
   icon: ''
   see: jellyfish-sting
+- id: coalition
+  word: coalition
+  meaning: A group of political parties that agree to work or govern together, usually because none of them is big enough alone.
+  icon: ''
+  see: no-majority
 - id: cochlea
   word: cochlea
   meaning: The snail-shaped, fluid-filled tube in the inner ear that turns sound into nerve signals.

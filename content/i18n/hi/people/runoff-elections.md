@@ -31,6 +31,9 @@ links:
 - to: brazil-amazon
   type: surprise
   why: अमेज़न का वर्षावन क्या है?
+- to: no-majority
+  type: deeper
+  why: संसद में किसी पार्टी को आधी से ज़्यादा सीटें न मिलें, तो क्या होता है?
 sources:
 - Al Jazeera, 'Brazil election results 2026, key takeaways from Lula's historic win', 26 October 2026.
 - NPR via OPB, 'Brazil's left-wing President Lula elected for fourth term', 26 October 2026.

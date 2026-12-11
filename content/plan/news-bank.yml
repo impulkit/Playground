@@ -4,30 +4,12 @@
   bucket: environment and weather
   score: 26
   use_by: 2026-12-16
-- date: 2026-12-02
-  headline: "Oxford University Press named 'slopaganda' (AI-made propaganda) its Word of the Year 2026"
-  angle: "What is AI slop, and why is it everywhere? (library has dictionaries, words-made-up, slang; seen only search results (Deccan Herald, Gizmodo, The Next Web): open them before writing)"
-  bucket: society, culture and sport
-  score: 25
-  use_by: 2026-12-11
-- date: 2026-12-02
-  headline: "India and the US ended three days of trade talks in New Delhi (30 Nov to 2 Dec) without announcing an interim deal"
-  angle: "How does a trade deal get made? (tariffs, negotiating rounds, what India gains and gives; seen only search results and an AI-written digest (Indian Opinion, Bloomberg Law headline): open a Hindu/Express/Reuters report before writing)"
-  bucket: economy and money
-  score: 24
-  use_by: 2026-12-11
 - date: 2026-12-05
   headline: "Iran's forces said five oil tankers caught fire after hitting mines while using 'unauthorised' routes through the Strait of Hormuz (Iranian claims; Hormuz effectively shut for months)"
   angle: "Why does one narrow strait matter so much for oil? (chokepoints, how much oil passes, mines, insurance, India's imports; Iran war is one ongoing topic, last daily 19 Nov; seen only search results (Business Standard 6 Dec, Interesting Engineering, Gulf News): open them before writing)"
   bucket: world and geopolitics
   score: 27
   use_by: 2026-12-12
-- date: 2026-12-04
-  headline: "UNESCO added 'Henna: rituals, aesthetic and social practices' to its intangible cultural heritage list, a joint nomination by India, Egypt and other countries; India's count of such elements rose to 17"
-  angle: "What is intangible heritage, and who decides it? (library has world-heritage-site; seen only search results (News On AIR 4 Dec 2026, Outlook Traveller, DD India): open them before writing)"
-  bucket: society, culture and sport
-  score: 25
-  use_by: 2026-12-11
 - date: 2026-12-09
   headline: "The 30-year India-Bangladesh Ganges (Ganga) water-sharing treaty of 1996 was due to expire on 12 December 2026; Bangladesh proposed a new pact with a guarantee clause"
   angle: "How do two countries share one river? (Farakka barrage, lean-season flows, the 1996 treaty, Teesta; library has no river-sharing entry; NOT yet happened: publish only after 12 Dec with what actually happened (expiry, extension or new deal); seen only TheReader.ai summary of The Hindu, 9 Dec 2026: open The Hindu/Express/Reuters before writing)"
@@ -40,3 +22,21 @@
   bucket: business and technology
   score: 29
   use_by: 2026-12-18
+- date: 2026-12-11
+  headline: "Uzbekistan's Javokhir Sindarov won the World Chess Championship, taking the title from India's D. Gukesh"
+  angle: "How does a world chess title change hands? (match format, Candidates cycle, tiebreaks; library has India's chess champions, Grandmaster, chess-online: keep it on the championship itself; seen only The Hindu Morning Digest via TheReader.ai, 11 Dec 2026, and Daryo/Outlook game reports in search results: open FIDE/The Hindu/ESPN before writing)"
+  bucket: society, culture and sport
+  score: 29
+  use_by: 2026-12-18
+- date: 2026-12-10
+  headline: "The West Bengal Assembly unanimously passed a resolution to rename the state 'Paschim Banga' in all languages"
+  angle: "How does an Indian state change its name? (Article 3 and 4, Parliament's role, Orissa to Odisha 2011, Kerala name change; a resolution, not yet law; seen only The News Insight digest 11 Dec 2026 and search results: open The Hindu/Express before writing)"
+  bucket: government, law and elections
+  score: 27
+  use_by: 2026-12-24
+- date: 2026-12-10
+  headline: "The Union Cabinet ratified the UN High Seas Treaty on protecting marine life beyond national waters"
+  angle: "Who owns the open ocean? (high seas, BBNJ treaty, marine protected areas; seen only The Hindu Morning Digest via TheReader.ai, 11 Dec 2026: open PIB/The Hindu before writing)"
+  bucket: environment and weather
+  score: 26
+  use_by: 2026-12-24
