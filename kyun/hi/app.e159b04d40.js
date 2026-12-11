@@ -1473,7 +1473,7 @@ SCREENS.library = (el) => {
     </div></section>
     ${US() ? `<section class="card plus-card"><small class="eyebrow">${ICON.star} Kyun Plus</small><b>${Store.s.plus ? "You have Kyun Plus" : "Unlimited quizzes, subject quizzes and read-aloud"}</b><p>${Store.s.plus ? "Thanks for supporting Kyun. Every story stays free for everyone." : "Every story is free. Plus adds extra ways to learn."}</p>${Store.s.plus ? "" : `<button class="btn tint" id="lib-plus">See Kyun Plus</button>`}</section>` : ""}
     ${(Store.s.wow || []).filter(id => NODE[id]).length ? `<section><div class="h2row"><h2 class="h2">Mind-blowing</h2></div><div class="hscroll">${Store.s.wow.filter(id => NODE[id]).slice(0, 12).map(id => tile(id, "s")).join("")}</div></section>` : ""}
-    <section class="ach-sec"><div class="h2row"><h2 class="h2">All badges</h2><span class="sub">${Trophies.count()} of ${TROPHIES.length}</span></div>${(() => { masteryBadges(); const g = Store.s.tro || {}; return `<div class="ach-list">${TROPHIES.filter(t => g[t[0]]).concat(TROPHIES.filter(t => !g[t[0]])).map(t => badgeRow(t, !!g[t[0]])).join("")}</div>`; })()}</section>
+    ${badgeSummary()}
     <section><h2 class="h2">Settings</h2><div class="list inset">
       <div class="row static"><span class="row-t"><b>Sounds</b><small>Little clicks and chimes</small></span><div class="seg small" role="group"><button data-snd="1" aria-pressed="${!!Store.s.sound}">On</button><button data-snd="0" aria-pressed="${!Store.s.sound}">Off</button></div></div>
       <button class="row" id="lang-row"><span class="row-t"><b>Language</b><small class="no-tr">${LANG.name}</small></span>${ICON.chev}</button>
@@ -1497,14 +1497,24 @@ SCREENS.history = (el) => {
   const c = $("#h-clr", el); if (c) c.onclick = () => { if (c.dataset.sure) { Store.s.visited = {}; Store.s.trail = []; Store.save(); render("tab"); } else { c.dataset.sure = 1; c.textContent = "Tap again to clear"; } };
 };
 /* ---------------- BADGES: this month, this week, your collection, all badges by kind ---------------- */
-SCREENS.badges = (el) => {
+const BADGE_GROUPS = [["streaks", "Streaks", "s3", t => /^s\d/.test(t[0])], ["reading", "Reading", "first", t => /^first|^mission|^d3|^c50|^wow|^w5|^wall/.test(t[0])],
+  ["questions", "Questions", "bq7", t => /^bq|^r10/.test(t[0])], ["holes", "Rabbit holes", "rh5", t => /^rh|^day/.test(t[0])], ["subjects", "Subjects", "m10-wild", t => /^m\d/.test(t[0])]];
+/* subject mastery as one card per subject: the medal shows the next tier to earn */
+const subjMedals = (got) => `<div class="sm-grid">${WORLD_ORDER.filter(w => WORLDS[w]).map(w => { const e = !!got[`m10-${w}`], m = !!got[`m50-${w}`], tot = byWorld(w).length, r = subjRead(w), goal = Math.ceil(tot * (e ? .5 : .1));
+  return `<a href="#" class="sm" data-push="subject:${w}">${badgeTile(m ? `m50-${w}` : `m10-${w}`, e, 52)}<b>${T(WORLDS[w].name)}</b><small>${m ? "Master" : e ? `Explorer · ${Math.min(r, goal)}/${goal} to Master` : `${Math.min(r, goal)} of ${goal} to Explorer`}</small></a>`; }).join("")}</div>`;
+const badgeSummary = () => { masteryBadges(); const got = Store.s.tro || {}, pg = Period.got(), n = Trophies.count() + Object.keys(pg).length;
+  const recent = Object.entries(got).filter(([k]) => TROPHIES.some(t => t[0] === k)).map(([k, d]) => ({ k, d })).concat(Object.values(pg).map(v => ({ k: v.k, d: v.d }))).sort((a, b) => dayNum(b.d) - dayNum(a.d)).slice(0, 8);
+  return `<section class="ach-sec bsum"><a href="#" class="h2row" data-push="badges"><h2 class="h2">Badges</h2><span class="sub">${n} earned ${ICON.chev}</span></a>
+    ${recent.length ? `<div class="bsum-row">${recent.map(x => badgeTile(x.k, true, 48)).join("")}</div>` : ""}
+    <div class="list inset">${BADGE_GROUPS.map(([id, h, k, f]) => { const ts = TROPHIES.filter(f), c = ts.filter(t => got[t[0]]).length;
+      return `<a href="#" class="row bsum-g" data-push="badges:${id}">${badgeTile(k, c > 0, 34)}<span class="row-t"><b>${h}</b><span class="ach-bar"><i style="width:${Math.max(3, Math.round(c / ts.length * 100))}%;--bc:${BADGE_C(k)}"></i></span></span><span class="ps-n">${c}<small>/${ts.length}</small></span>${ICON.chev}</a>`; }).join("")}</div></section>`; };
+SCREENS.badges = (el, cur) => {
   masteryBadges(); Period.check(true); const now = new Date(), got = Store.s.tro || {}, pg = Period.got(), mn = Period.monthName(now);
   const mR = Period.monthReads(now), mT = Period.target(now), mPct = Math.min(100, Math.round(mR / mT * 100)), moGot = !!pg[`mo-${Period.moId(now)}`];
   const wR = Period.weekReads(now), perf = Period.perfect(now), dow = (now.getDay() + 6) % 7;
   const wk = Period.weekKeys(now).map((k, i) => `<span class="sd${perf[i] ? " lit" : ""}${i === dow ? " now" : ""}${i > dow ? " fut" : ""}"><small>${new Date(Period.monday(now).getTime() + i * 864e5).toLocaleDateString(LOC(), { weekday: "narrow" })}</small><i>${perf[i] ? ICON.check : ""}</i></span>`).join("");
   const coll = Object.entries(got).map(([k, d]) => ({ k, name: (TROPHIES.find(t => t[0] === k) || [])[1], d })).filter(x => x.name)
     .concat(Object.entries(pg).map(([id, v]) => ({ k: v.k, name: v.name, d: v.d, id }))).sort((a, b) => dayNum(b.d) - dayNum(a.d));
-  const groups = [["Streaks", t => /^s\d/.test(t[0])], ["Rabbit holes", t => /^rh|^day/.test(t[0])], ["Questions", t => /^bq|^r10/.test(t[0])], ["Reading", t => /^first|^mission|^d3|^c50|^wow|^w5|^wall/.test(t[0])], ["Subjects", t => /^m\d/.test(t[0])]];
   el.innerHTML = `${largeTitle("Badges", `${Trophies.count() + Object.keys(pg).length} earned`.toUpperCase())}
     <section class="aw-month${moGot ? " got" : ""}">${badgeTile("mo", moGot, 88)}<span class="awm-t"><small>${mn} Challenge</small><b>${moGot ? "Done!" : `Read ${mT} stories in ${mn}`}</b>
       <span class="ach-bar"><i style="width:${Math.max(3, mPct)}%;--bc:${BADGE_C("mo")}"></i><em>${Math.min(mR, mT)}/${mT}</em></span><span class="awm-n">${moGot ? `Medal earned. A new challenge starts on the 1st.` : `${Period.daysLeft(now)} days left · about ${Math.max(1, Math.ceil((mT - mR) / Math.max(1, Period.daysLeft(now) + 1)))} a day`}</span></span></section>
@@ -1514,8 +1524,9 @@ SCREENS.badges = (el) => {
       <div class="ach">${badgeTile("rec", false, 56)}<span class="ach-t"><b>Record Day</b><small>${(() => { const k = dayKey(), prev = Math.max(0, ...Object.entries(Period.days()).filter(([d]) => d !== k).map(([, v]) => v.st || 0)); return prev >= 5 ? `Beat your best day: ${prev} stories (today: ${Period.reads(k)})` : "Read 5 stories in a day to set your first record"; })()}</small></span></div>
     </div></section>
     ${coll.length ? `<section class="ach-sec"><div class="h2row"><h2 class="h2">Your collection</h2><span class="sub">${coll.length}</span></div><div class="coll">${coll.map(x => `<span class="cl">${badgeTile(x.k, true, 60)}<b>${x.name}</b><small>${Daily.day(`${x.d.split("-")[0]}-${x.d.split("-")[1].padStart(2, "0")}-${x.d.split("-")[2].padStart(2, "0")}`, { day: "numeric", month: "short" })}</small></span>`).join("")}</div></section>` : ""}
-    ${groups.map(([h, f]) => { const ts = TROPHIES.filter(f); if (!ts.length) return ""; const n = ts.filter(t => got[t[0]]).length;
-      return `<section class="ach-sec"><div class="h2row"><h2 class="h2">${h}</h2><span class="sub">${n} of ${ts.length}</span></div><div class="ach-list">${ts.filter(t => got[t[0]]).concat(ts.filter(t => !got[t[0]])).map(t => badgeRow(t, !!got[t[0]])).join("")}</div></section>`; }).join("")}`;
+    ${BADGE_GROUPS.map(([id, h, , f]) => { const ts = TROPHIES.filter(f); if (!ts.length) return ""; const n = ts.filter(t => got[t[0]]).length;
+      return `<section class="ach-sec" id="bg-${id}"><div class="h2row"><h2 class="h2">${h}</h2><span class="sub">${n} of ${ts.length}</span></div>${id === "subjects" ? subjMedals(got) : `<div class="ach-list">${ts.filter(t => got[t[0]]).concat(ts.filter(t => !got[t[0]])).map(t => badgeRow(t, !!got[t[0]])).join("")}</div>`}</section>`; }).join("")}`;
+  if (cur && cur.arg) requestAnimationFrame(() => { const g = el.querySelector(`#bg-${cur.arg}`); if (g) g.scrollIntoView({ block: "start" }); });
 };
 SCREENS.brain = (el) => {
   const L = Brain.level();
