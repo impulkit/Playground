@@ -1321,3 +1321,57 @@ body[data-screen="article"] .coach { bottom: calc(150px + env(safe-area-inset-bo
 /*g2*/@supports (corner-shape: squircle) { .rb { corner-shape: squircle; border-radius: 28px; } }/*/g2*/
 .rb .award { width: 40px; height: 40px; } .rb small { font-size: 11px; line-height: 1.25; font-weight: 600; }
 .rb .award, .award.got { background: color-mix(in srgb, var(--tint) 15%, var(--card)); color: var(--tint); }
+
+/* Home hub, Kyun's own language: issue pages, a week of ? turning into !, stamps that fill, a path of ranks */
+.hub { display: grid; margin: -16px 0 -8px; border-radius: var(--r); background: var(--card); box-shadow: var(--shadow); overflow: hidden; }
+/*g2*/@supports (corner-shape: squircle) { .hub { corner-shape: squircle; border-radius: calc(2 * var(--r)); } }/*/g2*/
+.hub-band { display: grid; gap: 10px; padding: 14px 16px 15px; color: var(--label); text-decoration: none; }
+.hub-band + .hub-band { border-top: .5px solid var(--label3); }
+a.hub-band:active { background: var(--fill); }
+.hub-h { display: flex; align-items: baseline; gap: 8px; }
+.hub-h b { font-size: 17px; font-weight: 700; letter-spacing: -.01em; }
+.hub-h small { margin-left: auto; display: inline-flex; align-items: center; gap: 4px; font-size: 13px; color: var(--label2); font-variant-numeric: tabular-nums; }
+.hub-h small svg { width: 14px; height: 14px; }
+.hub-h small.todo { color: var(--tint); font-weight: 600; } .hub-h small.ok { color: var(--ok); font-weight: 600; }
+.hub-more { margin-left: auto; font-size: 14px; font-weight: 600; color: var(--tint); text-decoration: none; }
+.hub-note { font-size: 14px; color: var(--label2); }
+/* issue: six page tabs */
+.pages { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+.pg { height: 34px; border-radius: 9px 9px 4px 4px; display: grid; place-items: center; background: var(--fill); color: var(--label2); font: 700 14px/1 var(--f-d); font-variant-numeric: tabular-nums; transition: background .3s, color .3s; }
+/*g2*/@supports (corner-shape: squircle) { .pg { corner-shape: squircle; border-radius: 18px 18px 8px 8px; } }/*/g2*/
+.pg svg { width: 16px; height: 16px; }
+.pg.on { background: var(--tint); color: #fff; }
+.pg.next { background: transparent; box-shadow: inset 0 0 0 1.5px var(--tint); color: var(--tint); }
+/* streak: a week of ? that turn into ! */
+.qweek { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.qd { display: grid; justify-items: center; gap: 4px; }
+.qd i { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; font: 800 16px/1 var(--f-d); font-style: normal; background: var(--fill); color: var(--label3); }
+/*g2*/@supports (corner-shape: squircle) { .qd i { corner-shape: round; } }/*/g2*/
+.qd.lit i { background: var(--tint); color: #fff; transform: rotate(-6deg); }
+.qd.now i { background: transparent; box-shadow: inset 0 0 0 1.5px var(--tint); color: var(--tint); }
+.qd.fut i { background: transparent; box-shadow: inset 0 0 0 1px var(--fill); }
+.qd small { font-size: 11px; font-weight: 600; color: var(--label3); } .qd.now small { color: var(--label); }
+/* closest badges: stamps with a perforated edge that fill from the bottom */
+.stamps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.stamp { display: grid; justify-items: center; gap: 6px; text-align: center; color: var(--label); text-decoration: none; }
+.st-s { position: relative; width: 58px; height: 58px; display: grid; place-items: center; border-radius: 50%; overflow: hidden; background: var(--fill); color: var(--label2);
+  -webkit-mask: radial-gradient(circle at 50% 50%, #000 60%, transparent 61%) , radial-gradient(circle, #000 2.2px, transparent 2.6px) 0 0 / 9px 9px;
+  mask: radial-gradient(circle at 50% 50%, #000 60%, transparent 61%), radial-gradient(circle, #000 2.2px, transparent 2.6px) 0 0 / 9px 9px; }
+/*g2*/@supports (corner-shape: squircle) { .st-s { corner-shape: round; } }/*/g2*/
+.st-fill { position: absolute; left: 0; right: 0; bottom: 0; height: var(--f); background: color-mix(in srgb, var(--tint) 85%, #fff); transition: height .6s cubic-bezier(.2, .8, .2, 1); }
+.st-s svg { position: relative; width: 24px; height: 24px; }
+.stamp b { font-size: 12.5px; line-height: 1.25; font-weight: 600; }
+.stamp small { font-size: 11.5px; color: var(--label2); font-variant-numeric: tabular-nums; }
+.stamp:active { opacity: .6; }
+/* level: a short path of ranks with you on it */
+.rpath { display: flex; align-items: flex-start; }
+.rk { flex: none; display: grid; justify-items: center; gap: 6px; width: 76px; text-align: center; }
+.rk em { width: 14px; height: 14px; border-radius: 50%; background: var(--fill); box-shadow: 0 0 0 3px var(--card); }
+/*g2*/@supports (corner-shape: squircle) { .rk em { corner-shape: round; } }/*/g2*/
+.rk.past em { background: var(--tint); } .rk.cur em { width: 18px; height: 18px; margin-top: -2px; background: var(--tint); box-shadow: 0 0 0 3px var(--card), 0 0 0 5px color-mix(in srgb, var(--tint) 30%, transparent); }
+.rk small { font-size: 12px; font-weight: 600; color: var(--label2); line-height: 1.2; } .rk.cur small { color: var(--label); font-weight: 700; }
+.rl { flex: 1; height: 3px; margin: 5.5px -31px 0; border-radius: 2px; background: var(--fill); position: relative; z-index: 0; }
+/*g2*/@supports (corner-shape: squircle) { .rl { corner-shape: round; } }/*/g2*/
+.rl.done { background: var(--tint); }
+.rl[style] { background: linear-gradient(90deg, var(--tint) var(--p), var(--fill) var(--p)); }
+.rk { position: relative; z-index: 1; }
