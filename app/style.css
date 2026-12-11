@@ -1509,3 +1509,11 @@ a.hub-band:active { background: var(--fill); }
 .awm-t > small { color: var(--sys-indigo); }
 .yd-ring .ring-fg, .hub-top .ring-fg { stroke: var(--sys-orange); }
 .issue-done .id-badge { background: var(--sys-green); box-shadow: none; }
+/* badge glyph + tier number */
+.bdg { position: relative; }
+.bdg svg { width: 50%; height: 50%; stroke-width: 2; }
+.bdg-t { position: absolute; right: -4%; bottom: -4%; min-width: 38%; height: 34%; padding: 0 5%; border-radius: 999px; display: grid; place-items: center; font: 800 calc(var(--bs) * .17)/1 var(--f-d); font-style: normal; background: var(--card); color: var(--label); box-shadow: 0 0 0 2px var(--card), 0 1px 3px rgba(0,0,0,.18); font-variant-numeric: tabular-nums; }
+/*g2*/@supports (corner-shape: squircle) { .bdg-t { corner-shape: round; } }/*/g2*/
+.bdg.got .bdg-t { color: var(--bc); }
+/* odd-sized Explore groups: lead tile spans the row instead of leaving a gap */
+.ex-g .grid2 > .subj:first-child:nth-last-child(odd) { grid-column: 1 / -1; aspect-ratio: 2.1 / 1; }
