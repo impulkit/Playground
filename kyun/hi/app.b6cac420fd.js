@@ -11,7 +11,6 @@ const TIMELINE = (window.__D && "TIMELINE" in window.__D) ? window.__D["TIMELINE
 const PLACES = (window.__D && "PLACES" in window.__D) ? window.__D["PLACES"] : JSON.parse(document.getElementById("d-PLACES").textContent);
 const PHOTO_TITLES = (window.__D && "PHOTO_TITLES" in window.__D) ? window.__D["PHOTO_TITLES"] : JSON.parse(document.getElementById("d-PHOTO_TITLES").textContent);
 const RELATED = (window.__D && "RELATED" in window.__D) ? window.__D["RELATED"] : JSON.parse(document.getElementById("d-RELATED").textContent);
-const TOPIC = (window.__D && "TOPIC" in window.__D) ? window.__D["TOPIC"] : JSON.parse(document.getElementById("d-TOPIC").textContent);
 const CHALLENGE = (window.__D && "CHALLENGE" in window.__D) ? window.__D["CHALLENGE"] : JSON.parse(document.getElementById("d-CHALLENGE").textContent);
 const THEMES = (window.__D && "THEMES" in window.__D) ? window.__D["THEMES"] : JSON.parse(document.getElementById("d-THEMES").textContent);
 const TRENDING = (window.__D && "TRENDING" in window.__D) ? window.__D["TRENDING"] : JSON.parse(document.getElementById("d-TRENDING").textContent);
@@ -113,7 +112,7 @@ const Store = {
   load() { try { this.s = JSON.parse(localStorage.getItem(this.k)); } catch (er) { this.s = null; }
     this.s = Object.assign({ region: null, visited: {}, trail: [], saved: [], recent: [], plus: false, quiz: { day: "", n: 0, best: 0 }, pts: 0, sound: true }, this.s || {}); },
   save() { try { localStorage.setItem(this.k, JSON.stringify(this.s)); } catch (er) {} },
-  visit(id) { const before = Brain.level().i; if (typeof Stats !== "undefined") Stats.ev("story"); const v = this.s.visited[id] || (this.s.visited[id] = { n: 0 }); v.n++; v.last = Date.now(); const first = v.n === 1; if (first) { Pop.ev("r", id, { src: window.__src || "other", tp: typeof Topical === "object" && Topical.is(id) ? 1 : 0 }); window.__src = ""; } setTimeout(() => { const wasKept = Streak.view().done; Brain.check(before); Streak.active(); Daily3.read(id); if (typeof Issue === "object") Issue.read(id); Trophies.check(); if (typeof Period === "object") Period.check();
+  visit(id) { const before = Brain.level().i; if (typeof Stats !== "undefined") Stats.ev("story"); const v = this.s.visited[id] || (this.s.visited[id] = { n: 0 }); v.n++; v.last = Date.now(); const first = v.n === 1; if (first) Pop.ev("r", id); setTimeout(() => { const wasKept = Streak.view().done; Brain.check(before); Streak.active(); Daily3.read(id); if (typeof Issue === "object") Issue.read(id); Trophies.check(); if (typeof Period === "object") Period.check();
       if (first) { const sv = Streak.view(), pr = (typeof Issue === "object" && Store.s.iss && Store.s.iss.day === dayKey()) ? Issue.progress(Store.s.since ? 9 : 0) : null;
         toast(`+1 curiosity point${pr && pr.of && pr.ps.some(p => (p.ids || [p.id]).includes(id)) ? ` · ${pr.n} of ${pr.of} in today’s issue` : ""}`);
         if (!wasKept && sv.done) setTimeout(() => toast(`🔥 Streak kept · ${sv.n} ${sv.n === 1 ? "day" : "days"}`), 200); } }, 600);
@@ -363,36 +362,6 @@ function badgeRow(t, got) { const P = BADGE_P[t[0]] ? BADGE_P[t[0]]() : [got ? 1
   return `<div class="ach${got ? " got" : ""}" data-badge="${t[0]}">${badgeTile(t[0], got)}<span class="ach-t"><b>${t[1]}</b><small>${t[2]}</small>${got ? `<span class="ach-done">${ICON.check} Earned</span>` : `<span class="pb"><span class="ach-bar"><i style="width:${Math.max(4, Math.round(a / b * 100))}%;--bc:${BADGE_C(t[0])}"></i></span><em class="pb-n">${a}/${b}</em></span>`}</span></div>`; }
 
 /* ---------------- PERIODIC AWARDS: a monthly challenge and weekly awards, kept as dated medals ---------------- */
-/* ---------------- BADGE UNLOCK: one full-screen moment per new badge ----------------
-   Earned badges wait in a queue and show when the reader is not inside a story (never mid-read), at most one moment
-   per visit; anything else earned at the same time is listed on that screen as "+N more". New badges keep a dot on
-   the You button and a NEW tag on the Badges page until that page has been opened. */
-const Unlock = { shown: 0,
-  q() { return Store.s.unq || (Store.s.unq = []); },
-  add(id) { const q = this.q(); if (!q.includes(id)) q.push(id); (Store.s.bnew || (Store.s.bnew = {}))[id] = 1; Store.save(); Me.dot(); setTimeout(() => this.maybe(), 1200); },
-  seen() { if (Store.s.bnew && Object.keys(Store.s.bnew).length) { Store.s.bnew = {}; Store.save(); Me.dot(); } },
-  maybe() { const q = this.q(); if (!q.length || this.shown || quiet() || document.hidden) return;
-    const cur = top_(); if (!cur || cur.s === "article" || $(".lvl-pop, .unlock, .bsheet, .sheet.on, .coach")) { if (!this.wait) this.wait = setTimeout(() => { this.wait = 0; this.maybe(); }, 2500); return; }
-    const ids = q.splice(0); Store.save(); const metas = ids.map(id => BadgeSheet.meta(id)).filter(Boolean); if (!metas.length) return;
-    this.shown = 1; this.open(metas[0], metas.slice(1)); },
-  open(b, more) { const el = document.createElement("div"); el.className = "unlock"; el.style.setProperty("--bc", BADGE_C(b.k));
-    el.innerHTML = `<div class="ul-glow"></div><div class="ul-rays"></div>
-      <div class="ul-card" role="alertdialog" aria-label="Badge unlocked: ${b.name}">
-        <button class="ul-x" aria-label="Close">${ICON.close || "✕"}</button>
-        <div class="ul-medal">${badgeTile(b.k, true, 176, "")}<span class="ul-shine"></span></div>
-        <small class="ul-k">Badge unlocked</small><b class="ul-n">${b.name}</b>
-        <p class="ul-how">${b.how.replace(/\.$/, "")}.</p>
-        ${more.length ? `<div class="ul-more">${more.slice(0, 4).map(m => badgeTile(m.k, true, 36, "")).join("")}<span>+${more.length} more: ${more.map(m => m.name).slice(0, 2).join(", ")}${more.length > 2 ? "…" : ""}</span></div>` : ""}
-        <button class="btn tint wide" data-ul="share">${ICON.share || ""} Share</button>
-        <div class="ul-row"><button class="link" data-ul="wa">Send on WhatsApp</button><button class="link" data-ul="all">See my badges</button></div>
-      </div>`;
-    document.body.appendChild(el); Sound.play("level"); Haptic.go("level");
-    requestAnimationFrame(() => requestAnimationFrame(() => el.classList.add("on")));
-    const close = () => { el.classList.remove("on"); el.classList.add("off"); setTimeout(() => el.remove(), 350); };
-    el.onclick = (e) => { const c = e.target.closest("[data-ul]"); if (e.target.closest(".ul-x") || e.target === el) return close(); if (!c) return;
-      if (c.dataset.ul === "share") BadgeSheet.share(b); if (c.dataset.ul === "wa") BadgeSheet.wa(b); if (c.dataset.ul === "all") { close(); push({ s: "badges", title: "Badges" }); } };
-    if (typeof Stats !== "undefined") Stats.ev("badge_unlock"); }
-};
 const Period = {
   days() { return Store.s.days || {}; },
   reads(k) { return (this.days()[k] || {}).st || 0; },
@@ -613,7 +582,7 @@ const ShareCard = {
   canFiles() { try { return !!(navigator.canShare && navigator.canShare({ files: [new File([new Blob(["x"], { type: "image/png" })], "k.png", { type: "image/png" })] })); } catch (e) { return false; } },
   /* Send on WhatsApp: on phones, the picture card goes out with the link as its caption (pick WhatsApp in the share sheet).
      Elsewhere, or if the card is not ready, WhatsApp opens with the text and link, which shows a rich preview. */
-  async send(id) { Pop.ev("s", id); const c = this.cache[id], b = c && c.b;
+  async send(id) { const c = this.cache[id], b = c && c.b;
     if (b && this.canFiles()) { const file = new File([b], `kyun-${id}.jpg`, { type: "image/jpeg" }); Stats.ev("share"); Sound.play("open");
       try { await navigator.share({ files: [file], text: this.msg(id) }); return; } catch (e) { if (e && e.name === "AbortError") return; } }
     if (!b && this.canFiles()) { this.share(id); return; }
@@ -642,10 +611,7 @@ const PILOT_URL = "";
 /* Most read / most loved today, across all readers: anonymous {k, id} counts sent to docs/popular-sheet.gs. Empty = off. */
 const POP_URL = "";
 const Pop = { q: [], t: 0,
-  ev(k, id, extra) { if (!POP_URL || !NODE[id]) return; this.q.push(Object.assign({ k, id }, extra || {})); clearTimeout(this.t); this.t = setTimeout(() => this.flush(), 4000); },
-  /* "shown" counts once per story per day on this device, so ranking can use taps per time shown */
-  shown(ids) { if (!POP_URL) return; const k = "kyun.shown." + dayKey(); let seen = {}; try { seen = JSON.parse(sessionStorage.getItem(k) || "{}"); } catch (e) {}
-    ids.forEach(id => { if (!seen[id]) { seen[id] = 1; this.ev("i", id); } }); try { sessionStorage.setItem(k, JSON.stringify(seen)); } catch (e) {} },
+  ev(k, id) { if (!POP_URL || !NODE[id]) return; this.q.push({ k, id }); clearTimeout(this.t); this.t = setTimeout(() => this.flush(), 4000); },
   flush() { if (!this.q.length) return; const body = JSON.stringify({ e: this.q.splice(0, 40) });
     try { if (!(navigator.sendBeacon && navigator.sendBeacon(POP_URL, body))) fetch(POP_URL, { method: "POST", body, mode: "no-cors", keepalive: true }).catch(() => {}); } catch (e) {} },
   /* today's lists, cached for 15 minutes; Home re-renders the Trending card when fresh numbers arrive */
@@ -862,7 +828,7 @@ const ICON = {
   plusbox: I("M5 5h14v14H5z M12 9v6 M9 12h6"), shareios: I("M12 4v11 M8 8l4-4 4 4 M6 11v9h12v-9"), chat: I("M4 19l1.4-4A8 8 0 1 1 9 18.6z M9 10h6 M9 13.5h4"), link: I("M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1 M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"), image: I("M4 5h16v14H4z M4 16l5-5 4 4 2-2 5 5 M15 9.5h.01"),
   today: I("M4 5h16v15H4z M4 9h16 M8 3v4 M16 3v4"), person: I("M12 4a4 4 0 1 0 0 8a4 4 0 1 0 0-8z M4.5 20c1.2-3.6 4.2-5.5 7.5-5.5s6.3 1.9 7.5 5.5"), news: I("M5 4h12v16H6a2 2 0 0 1-2-2V5 M17 8h3v10a2 2 0 0 1-2 2 M8 8h6 M8 12h6 M8 16h4"), explore: I("M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18z M15.5 8.5l-2 5-5 2 2-5z"),
   search: I("M10.5 4a6.5 6.5 0 1 0 0 13a6.5 6.5 0 1 0 0-13z M15.5 15.5L20 20"), library: I("M5 4v16 M9 4v16 M13 5l4 15 M3 20h18"),
-  back: I("M15 5l-7 7 7 7", 2.4), down: I("M7 13V4 M7 4H4v9h3 M7 13l3.5 7.5c1.2 0 2-.9 2-2V15h5.3a2 2 0 0 0 2-2.3l-1.1-7A2 2 0 0 0 16.7 4H7"), chev: I("M9 6l6 6-6 6"), close: I("M6 6l12 12 M18 6L6 18", 2.4), bookmark: I("M7 4h10v16l-5-4-5 4z"),
+  back: I("M15 5l-7 7 7 7", 2.4), chev: I("M9 6l6 6-6 6"), close: I("M6 6l12 12 M18 6L6 18", 2.4), bookmark: I("M7 4h10v16l-5-4-5 4z"),
   speak: I("M4 10v4h4l5 4V6L8 10z M16 9a4 4 0 0 1 0 6 M18.5 6.5a7.5 7.5 0 0 1 0 11"), share: I("M12 3v12 M8 7l4-4 4 4 M5 12v8h14v-8"),
   spark: I("M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"), time: I("M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18z M12 7v5l3 2"), globe: I("M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18z M3 12h18 M12 3c3 3 3 15 0 18 M12 3c-3 3-3 15 0 18"),
   quiz: I("M9 9a3 3 0 1 1 4 2.8c-.7.3-1 1-1 1.7V14 M12 17.5v.5"), lock: I("M6 11h12v9H6z M8.5 11V8a3.5 3.5 0 0 1 7 0v3"), check: I("M5 12l5 5 9-10", 2.6),
@@ -932,7 +898,7 @@ function navbar(cur, depth) {
   const sv = $("#nav-save", bar); if (sv) sv.onclick = () => { const on = Store.toggleSave(cur.id); sv.setAttribute("aria-pressed", on); toast(on ? "Saved to Library" : "Removed from Library"); };
   requestAnimationFrame(onScroll);   /* after the first paint: reading scroll position forces a layout */
 }
-const TITLES = { trending: "Trending", progress: "Progress", brain: "Curiosity level", badges: "Badges",  today: "Home", daily: "In the News", explore: "Explore", search: "Search", library: "You", timeline: "Through Time", places: "Around the World", saved: "Saved", history: "History", parents: "For Parents", collection: "Collection" };
+const TITLES = { progress: "Progress", brain: "Curiosity level", badges: "Badges",  today: "Home", daily: "In the News", explore: "Explore", search: "Search", library: "You", timeline: "Through Time", places: "Around the World", saved: "Saved", history: "History", parents: "For Parents", collection: "Collection" };
 /* Liquid Glass tab bar: a floating glass pill (Today, Explore, Library) with a sliding glass lens behind the
    current tab, plus a separate round Search button, as in iOS 26. It shrinks while you scroll down. */
 const PILL = ["today", "daily", "explore"];
@@ -961,14 +927,12 @@ function onScroll() { const bar = document.getElementById("nav"); if (!bar.hidde
 window.addEventListener("scroll", onScroll, { passive: true });
 document.addEventListener("click", (ev) => {
   const nb = ev.target.closest("[data-nb-more]"); if (nb) { ev.preventDefault(); const box = nb.closest(".newsbox"), on = box.classList.toggle("open"); nb.textContent = T(on ? "Show less" : "Read more"); Sound.play("tap"); return; }
-  const trb = ev.target.closest("[data-tr]"); if (trb) { ev.preventDefault(); Trending.tab = trb.dataset.tr; Sound.play("tap"); const w = trb.closest(".tr-seg").dataset.where;
-    if (w === "home") { const sec = trb.closest(".trend"); if (sec) sec.outerHTML = Trending.card(); } else render("tab"); return; }
   const bd = ev.target.closest("[data-badge]"); if (bd && !bd.closest(".bsum-g") && !bd.closest(".bsheet")) { ev.preventDefault(); Haptic.go("tap"); BadgeSheet.open(bd.dataset.badge); return; }
   const me = ev.target.closest("[data-me]"); if (me) { ev.preventDefault(); Haptic.go("tap"); if (top_().s !== "library") push({ s: "library", title: "You" }); return; }
   const lp = ev.target.closest("[data-langpick]"); if (lp) { ev.preventDefault(); Haptic.go("tap"); I18N.sheet(); return; }
   const lg = ev.target.closest("[data-golang]"); if (lg) { ev.preventDefault(); I18N.go(lg.dataset.golang); return; }
   const cv = ev.target.closest("[data-cover]"); if (cv && Zoom.ok()) { ev.preventDefault(); Zoom.open(cv); return; }
-  const a = ev.target.closest("[data-open]"); if (a) { ev.preventDefault(); window.__src = a.closest(".trend") ? "trend" : a.closest("#feed") ? "feed" : a.closest(".ip") ? "issue" : a.closest(".art") ? "story" : a.closest(".shelf, .theme-grid, .subj") ? "explore" : "other"; Sound.play("open"); if (a.closest("#feed") && typeof Issue === "object") Issue.explored(); const jump = a.closest(".art"); open(a.dataset.open); if (jump) setTimeout(() => Mission.tick("link"), 500); return; }
+  const a = ev.target.closest("[data-open]"); if (a) { ev.preventDefault(); Sound.play("open"); if (a.closest("#feed") && typeof Issue === "object") Issue.explored(); const jump = a.closest(".art"); open(a.dataset.open); if (jump) setTimeout(() => Mission.tick("link"), 500); return; }
   const g = ev.target.closest("[data-push]"); if (g) { ev.preventDefault(); const [s, arg] = g.dataset.push.split(":"); push(s === "subject" ? { s, w: arg, title: WORLDS[arg].name } : s === "theme" ? { s, arg, title: (THEME_LIST().find(t => t.id === arg) || {}).n || "Explore" } : { s, arg, title: TITLES[s] }); return; }
   if (ev.target.closest("[data-push], .opt, .btn, .back, .nav-btn")) Sound.play("tap");
   const a2 = ev.target.closest("[data-a2hs]"); if (a2) { ev.preventDefault(); A2HS.go(); return; }
@@ -1094,11 +1058,7 @@ function feedCard(type, k) {
   return "";
 }
 const holeCard = (hole) => `<section class="card hole"><small class="eyebrow">${ICON.spark} Rabbit hole</small><h2 class="h3">From ${T(NODE[hole[0]].short)} to ${T(NODE[hole[3]].short)}</h2><ol class="chain">${hole.map((id, k) => `<li><a href="#" data-open="${id}" aria-label="${T(NODE[id].q)}">${ph(id, 250)}<b>${T(NODE[id].short)}</b></a>${k < 3 ? `<i aria-hidden="true">›</i>` : ""}</li>`).join("")}</ol></section>`;
-/* every 6th card in the endless feed is topical: a story behind this week's news, a daily pick or the season */
-function topicalCard() { const m = Topical.map(), id = Topical.ranked(n => !n.dt && n.hook).find(i => !Feed.used.has(i)); if (!id) return ""; Feed.used.add(id); const n = NODE[id];
-  return `<a href="#" class="story topical" data-open="${id}">${ph(id, 1080)}<span class="story-scrim"></span><span class="story-t"><small>${ICON.news} ${m[id].why}</small><b>${T(n.q)}</b><span>${T(n.hook)}</span></span></a>`; }
-function feedPage(k) { const types = CARD_TYPES.slice((k * 5) % CARD_TYPES.length).concat(CARD_TYPES).slice(0, 10);
-  return types.map((t, j) => feedCard(t, k * 10 + j) + (j % 5 === 4 ? topicalCard() : "")).join(""); }
+function feedPage(k) { const types = CARD_TYPES.slice((k * 5) % CARD_TYPES.length).concat(CARD_TYPES).slice(0, 8); return types.map((t, j) => feedCard(t, k * 8 + j)).join(""); }
 
 /* A one-time map of the bottom bar, pointing at each button. */
 function navTip() {
@@ -1175,7 +1135,7 @@ const Issue = {
   /* the page list is fixed for the day once built, so progress never jumps around */
   pages(age) {
     const k = dayKey(), saved = Store.s.iss;
-    if (saved && saved.v === 3 && saved.day === k && saved.pages && saved.pages.every(p => p.k === "bigq" || (p.ids || [p.id]).every(id => NODE[id]))) return saved.pages;
+    if (saved && saved.v === 2 && saved.day === k && saved.pages && saved.pages.every(p => p.k === "bigq" || (p.ids || [p.id]).every(id => NODE[id]))) return saved.pages;
     const seed = seedOf() * 13 + (US() ? 5 : 0), used = new Set(), out = [];
     const photo = (n) => Photos.get(n.id) || PHOTO_TITLES[n.id];
     const fresh = (n) => !n.dt && !used.has(n.id) && !Store.s.visited[n.id];
@@ -1184,8 +1144,7 @@ const Issue = {
     const lite = !!document.getElementById("d-CORE");   // web build: only stories shipped in the page (n.p), so the issue is the same whenever the rest arrives
     const pool = ownFirst(shuffle(NODES.filter(n => n.hook && (!lite || n.p)), seed), n => n.id);
     const take = (f) => { const n = pool.find(x => fresh(x) && f(x)) || pool.find(x => !used.has(x.id) && !x.dt && f(x)); if (n) used.add(n.id); return n; };
-    const topical = Topical.ranked(n => !n.dt && (!lite || n.p) && photo(n) && n.hook);   // the cover explains what is in the news today
-    const cover = (topical[0] && (used.add(topical[0]), NODE[topical[0]])) || take(n => photo(n) && (!fav || n.w === fav || seed % 3 === 0)) || take(photo);
+    const cover = take(n => photo(n) && (!fav || n.w === fav || seed % 3 === 0)) || take(photo);
     if (cover) out.push({ k: "cover", id: cover.id });
     const news = Daily.all()[0];
     if (news && Daily.ago(news.dt) <= 1) { out.push({ k: "paper", id: news.id }); used.add(news.id); }
@@ -1196,7 +1155,7 @@ const Issue = {
       for (let j = 0; j < 3; j++) { const n = take(x => x.w === w); if (n) ids.push(n.id); }
       if (ids.length) out.push({ k: "subject", w, ids }); }
     const dyk = take(n => n.wow); if (dyk) out.push({ k: "dyk", id: dyk.id });
-    Store.s.iss = { v: 3, day: k, pages: out }; Store.save();
+    Store.s.iss = { v: 2, day: k, pages: out }; Store.save();
     return out;
   },
   done(p) { if (p.k === "bigq") return (Store.s.bq || {}).day === dayKey(); return (p.ids || [p.id]).some(id => this.readToday(id)); },
@@ -1476,14 +1435,13 @@ SCREENS.article = (el, cur) => {
   const conns = rel.filter(r => !n.links.some(l => l.to === r[0])).slice(1, 7);
   el.innerHTML = `<div class="hero">${ph(n.id, 1280, n.short)}</div>
     <article class="art">
-      ${(() => { const h = Hole.get(), tn = Topical.news()[0]; return h.chain.length >= 3 && tn && tn.id !== n.id && !Topical.is(n.id) ? `<a href="#" class="hole-back" data-open="${tn.id}">${ICON.news}<span>Back to today’s news: <b>${T(tn.q)}</b></span></a>` : ""; })()}${Hole.meter(n) || (path.length ? `<nav class="trail" aria-label="Your path"><span>Your path:</span>${path.map(id => `<a href="#" data-open="${id}">${T(NODE[id].short)}</a>`).join(`<i>›</i>`)}<i>›</i><b>${T(n.short)}</b></nav>` : "")}
+      ${Hole.meter(n) || (path.length ? `<nav class="trail" aria-label="Your path"><span>Your path:</span>${path.map(id => `<a href="#" data-open="${id}">${T(NODE[id].short)}</a>`).join(`<i>›</i>`)}<i>›</i><b>${T(n.short)}</b></nav>` : "")}
       <p class="art-kicker" style="--c:${W.color}">${T(W.name)}</p>
       <h1>${T(n.q)}</h1>
       <p class="art-hook">${T(n.hook)}</p>
       ${fresh ? `<aside class="newsbox"><small><span class="nb-tag">${ICON.news}<span>In the News</span></span><span class="no-tr nb-day">${Daily.day(NW[0].d, { weekday: "short", day: "numeric", month: "short", year: "numeric" })} · ${Daily.noLabel(NW[0].d)}</span></small><b>${T(NW[0].h)}</b>${NW[0].t ? `<p class="nb-t">${richText(NW[0].t)}</p>${plain(NW[0].t).length > 220 ? `<button class="nb-more" data-nb-more>${T("Read more")}</button>` : ""}` : ""}</aside>` : ""}
       <div class="art-actions">
         <button class="act wow-btn" id="a-wow" aria-pressed="${Wow.has(n.id)}">${ICON.spark}<span>${Wow.has(n.id) ? "Mind-blowing" : "Mind-blowing?"}</span></button>
-        <button class="act meh-btn" id="a-meh" aria-pressed="${(Store.s.meh || []).includes(n.id)}" aria-label="Not for me">${ICON.down}<span>${(Store.s.meh || []).includes(n.id) ? "Noted" : "Not for me"}</span></button>
         <button class="act" id="a-save" aria-pressed="${Store.isSaved(n.id)}">${ICON.bookmark}<span>${Store.isSaved(n.id) ? "Saved" : "Save"}</span></button>
         ${"speechSynthesis" in window ? `<button class="act" id="a-read">${ICON.speak}<span>Listen</span>${hasPlus() ? "" : `<i class="plus-tag">PLUS</i>`}</button>` : ""}
         <span class="cert" data-k="${cert[1]}">${cert[0]}</span>
@@ -1514,9 +1472,6 @@ SCREENS.article = (el, cur) => {
     setTimeout(() => popCard("First story done!", `${p} curiosity ${p === 1 ? "point" : "points"}`, "Every story you read and every answer you get right makes you smarter. What's next is just below.", "Keep exploring", "spark"), 400); }, { threshold: .2 }); io.observe(wn); } }
   if (firstTime) { const x = $(".lead .xref, section .xref", el); if (x) x.classList.add("pulse"); }
   $("#a-save", el).onclick = (ev) => { const on = Store.toggleSave(n.id), b = ev.currentTarget; b.setAttribute("aria-pressed", on); $("span", b).textContent = on ? "Saved" : "Save"; const ns = $("#nav-save"); if (ns) ns.setAttribute("aria-pressed", on); toast(on ? "Saved to Library" : "Removed from Library"); };
-  $("#a-meh", el).onclick = (ev) => { const a = Store.s.meh || (Store.s.meh = []), k = a.indexOf(n.id), b = ev.currentTarget; k >= 0 ? a.splice(k, 1) : a.unshift(n.id); Store.save();
-    b.setAttribute("aria-pressed", k < 0); $("span", b).textContent = k < 0 ? "Noted" : "Not for me"; if (k < 0) { Pop.ev("d", n.id); toast("Thanks. We’ll show you fewer like this."); } Sound.play("tap"); };
-  if ("IntersectionObserver" in window) { const end = $(".whatnext", el); if (end) { const io = new IntersectionObserver((es) => { if (es.some(e => e.isIntersecting)) { io.disconnect(); Pop.ev("f", n.id); } }, { threshold: .1 }); io.observe(end); } }
   $("#a-wow", el).onclick = (ev) => { const on = Wow.toggle(n.id), b = ev.currentTarget; b.setAttribute("aria-pressed", on); $("span", b).textContent = on ? "Mind-blowing" : "Mind-blowing?"; Sound.play(on ? "right" : "tap"); if (on) { b.classList.remove("pop"); void b.offsetWidth; b.classList.add("pop"); toast("Added to Mind-blowing in Library"); } };
   const rd = $("#a-read", el);
   if (rd) rd.onclick = () => { if (!hasPlus()) return paywall("Listen to any story read aloud"); if (speaking) { stopSpeaking(); $("span", rd).textContent = "Listen"; return; }
@@ -1625,67 +1580,61 @@ const BadgeSheet = {
       const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = file.name; a.click(); toast("Picture saved. Send it to a friend!");
     } catch (e) { if (e && e.name !== "AbortError") this.wa(b); } }
 };
-/* ---------------- TOPICAL: what is happening now ----------------
-   Every story gets a topical weight for today: today's news and the stories that explain it 1.0, the rest of this
-   week's news 0.7 (both fading with a 3-day half-life), daily picks 1.0, season 0.4, everything else 0.1.
-   Trending, the Home cover and the feed all draw on this, so popularity can rank stories but never pull Home away from the news. */
-const Topical = {
-  map() { const day = dayKeyISO(); if (this._d === day && this._m) return this._m; const m = {}, mn = new Date().toLocaleDateString(LOC(), { month: "long" });
-    const add = (id, w, why, kind, src) => { if (!id || !NODE[id]) return; if (!m[id] || m[id].w < w) m[id] = { w, why, kind, src }; };
-    const TR = (typeof TRENDING === "object" && TRENDING) || { m: {}, d: {} }, TP = (typeof TOPIC === "object" && TOPIC) || {};
-    this.news().forEach(n => { const age = Math.max(0, Daily.ago(n.dt)), w = (age === 0 ? 1 : .7) * Math.pow(.5, age / 3);
-      add(n.id, w, age === 0 ? "Today’s big story" : age === 1 ? "Yesterday’s big story" : "In the news this week", "news", n.id);
-      (TP[n.id] || []).forEach((id, j) => add(id, w * (j < 6 ? .9 : .75), `Behind “${T(n.short)}”`, "news", n.id)); });
-    (TR.d[day] || []).forEach(([id, why]) => add(id, 1, why || "Big today", "occasion"));
-    (TR.m[String(new Date().getMonth() + 1)] || []).forEach(id => add(id, .4, `Big this ${mn}`, "season"));
-    this._d = day; return (this._m = m); },
-  news() { const day = dayKeyISO(); return NODES.filter(n => n.dt && n.dt <= day && Daily.ago(n.dt) < 7).sort((a, b) => a.dt < b.dt ? 1 : -1); },
-  w(id) { const e = this.map()[id]; return e ? e.w : .1; },
-  is(id) { return this.w(id) >= .3; },
-  /* unread topical stories, best first; used by the Home cover and the feed */
-  ranked(f) { const m = this.map(); return Object.keys(m).filter(id => !Store.s.visited[id] && (!f || f(NODE[id]))).sort((a, b) => m[b].w - m[a].w || a.localeCompare(b)); }
-};
-
-/* ---------------- TRENDING TODAY ----------------
-   Only topical stories can enter (plus an evergreen story that is genuinely spiking: 3x its usual level).
-   Score = how fast it is rising today (from the counter, if on) x its topical weight.
-   Six slots: 2 tied to the news, 1 occasion or season, 3 by score (one kept for a fresh story still finding readers),
-   at most 1 evergreen and 2 per subject. If topical taps from Home fall under 40%, news slots grow to 3. */
+/* Trending today: what's in the news, what people are talking about today (daily picks), and what fits the season */
 const Trending = {
-  list() { const day = dayKeyISO(), m = Topical.map(), P = Pop.top(), live = P && P.day === day;
-    const hot = {}, spike = {}; ((live && P.hot) || []).forEach(([id, sc, sp]) => { hot[id] = sc; if (sp) spike[id] = 1; });
-    const shown = (live && P.shown) || {}, H = live && P.health, boost = H && H.home >= 50 && H.homeTp / H.home < .4;
-    const seed = dayNum(dayKey()), jitter = (id) => ((id.length * 131 + seed * 7 + id.charCodeAt(0) * 17) % 97) / 9700;   // ties break differently each day
-    const cand = Object.keys(m).concat(Object.keys(spike).filter(id => !m[id])).filter(id => NODE[id] && !Store.s.visited[id]);
-    const info = (id) => m[id] || { w: .1, why: "Rising fast today", kind: "spike" };
-    const score = (id) => (1 + (hot[id] || 0)) * info(id).w + jitter(id);
-    cand.sort((a, b) => score(b) - score(a));
-    const pick = [], subj = {}, from = {}, take = (id) => { const sr = info(id).src; if (!id || pick.includes(id) || (subj[NODE[id].w] || 0) >= 2 || (sr && (from[sr] || 0) >= 2)) return false; if (sr) from[sr] = (from[sr] || 0) + 1; if (["spike", "season"].includes(info(id).kind) && pick.some(x => info(x).kind === info(id).kind)) return false; /* at most one evergreen spike and one seasonal story */ pick.push(id); subj[NODE[id].w] = (subj[NODE[id].w] || 0) + 1; return true; };
-    const nNews = boost ? 3 : 2; let k = 0;
-    const srcs = new Set(); for (const id of cand) { if (k >= nNews) break; const sr = info(id).src; if (info(id).kind === "news" && !srcs.has(sr) && take(id)) { srcs.add(sr); k++; } }   // news slots go to different news stories
-    for (const id of cand) { if (["occasion", "season"].includes(info(id).kind) && take(id)) break; }
-    if (POP_URL && live) { const fresh = cand.find(id => info(id).kind !== "spike" && (shown[id] || 0) < 20 && !pick.includes(id)); if (fresh) take(fresh); }   // a fair chance for stories nobody has seen yet
-    for (const id of cand) { if (pick.length >= 6) break; take(id); }
-    const fmt = (n) => n >= 1000 ? `${(n / 1000).toFixed(1).replace(/\.0$/, "")}k` : n, cnt = {}; ((live && P.read) || []).forEach(([id, n]) => cnt[id] = n);
-    return pick.sort((a, b) => score(b) - score(a)).map(id => [id, info(id).why + (cnt[id] >= 3 ? ` · ${fmt(cnt[id])} readers today` : "")]); },
-  /* Loved: this week's best-liked stories across readers (Wilson score on loves vs reads, so 3 of 3 can't beat 450 of 500) */
-  loved() { const P = Pop.top(); return ((P && P.loved7) || []).filter(([id]) => NODE[id]).map(([id, pct, n]) => [id, `🤯 ${n} mind-blown · ${pct}% loved it`]); },
-  tab: "t",
-  rows(L) { return `<div class="list inset">${L.map(([id, why], i) => `<a href="#" class="row tr-row" data-open="${id}"><span class="tr-n">${i + 1}</span>${ph(id, 160)}<span class="row-t"><b>${T(NODE[id].q)}</b><small>${why}</small></span></a>`).join("")}</div>`; },
-  seg(on, where) { const hi = LANG.code === "hi"; return `<div class="seg tr-seg" role="tablist" data-where="${where}"><button role="tab" data-tr="t" aria-selected="${on === "t"}">${hi ? "ट्रेंडिंग" : "Trending"}</button><button role="tab" data-tr="l" aria-selected="${on === "l"}">${hi ? "सबसे पसंदीदा" : "Most loved"}</button></div>`; },
-  card() { const L = this.list(), V = this.loved().slice(0, 6), hasL = V.length >= 3; if (L.length < 3) return "";
-    const on = hasL ? this.tab : "t", cur = on === "l" ? V : L; if (on === "t") Pop.shown(L.map(x => x[0]));
-    return `<section class="trend"><a href="#" class="h2row" data-push="trending"><h2 class="h2">${LANG.code === "hi" ? "आज ट्रेंड में" : on === "l" ? "Most loved this week" : "Trending today"}</h2><span class="sub">${LANG.code === "hi" ? "सब" : "See all"} ${ICON.chev}</span></a>
-      ${hasL ? this.seg(on, "home") : ""}${this.rows(cur)}</section>`; }
+  list() { const now = new Date(), day = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`, out = [], seen = new Set(), mn = now.toLocaleDateString(LOC(), { month: "long" });
+    const add = (id, why) => { if (id && NODE[id] && !seen.has(id)) { seen.add(id); out.push([id, why]); } };
+    const TR = (typeof TRENDING === "object" && TRENDING) || { m: {}, d: {} };
+    const P = Pop.top(), fresh = P && P.day === day, MIN = 3, fmt = (n) => n >= 1000 ? `${(n / 1000).toFixed(1).replace(/\.0$/, "")}k` : n;
+    if (P) { const rd = (fresh && P.read.length && P.read[0][1] >= MIN ? P.read : P.yread) || [], lv = (fresh && P.loved.length && P.loved[0][1] >= MIN ? P.loved : P.yloved) || [], tdy = rd === P.read;
+      /* alternate most read and most loved so neither list takes over; skip what this reader already finished */
+      const R = rd.filter(([id, n]) => n >= MIN && !Store.s.visited[id]), Lv = lv.filter(([id, n]) => n >= MIN && !Store.s.visited[id]);
+      for (let i = 0; i < 3; i++) { if (R[i]) add(R[i][0], `📖 Most read ${tdy ? "today" : "yesterday"} · ${fmt(R[i][1])} readers`); if (Lv[i]) add(Lv[i][0], `🤯 Most loved ${lv === P.loved ? "today" : "yesterday"} · ${fmt(Lv[i][1])} mind-blown`); } }
+    (TR.d[day] || []).forEach(([id, why]) => add(id, why || "Trending today"));
+    const news = NODES.filter(n => n.dt && n.dt <= day).sort((a, b) => a.dt < b.dt ? 1 : -1);
+    if (news[0]) { add(news[0].id, "Today’s big story"); (news[0].links || []).forEach(l => add(l.to, `Behind “${T(news[0].short)}”`)); }
+    news.slice(1, 4).forEach(n => add(n.id, "In the news this week"));
+    const season = (TR.m[String(now.getMonth() + 1)] || []).slice(), seed = dayNum(dayKey());
+    season.sort((a, b) => ((seen.has(a) ? 1 : 0) - (seen.has(b) ? 1 : 0)) || (((a.length * 31 + seed) % 17) - ((b.length * 31 + seed) % 17)));
+    season.forEach(id => add(id, `Big this ${mn}`));
+    const unread = out.filter(([id]) => !Store.s.visited[id]);
+    const pick = unread.filter(x => /^(📖|🤯)/.test(x[1])).slice(0, 4), rest = unread.filter(x => !pick.includes(x)); const mix = [rest.filter(x => !/Big this/.test(x[1])), rest.filter(x => /Big this/.test(x[1]))];
+    for (let i = 0; pick.length < 6 && (mix[0].length || mix[1].length); i++) { const src = (i % 3 === 2 && mix[1].length) || !mix[0].length ? mix[1] : mix[0]; pick.push(src.shift()); }
+    return pick; },
+  card() { const L = this.list(); if (L.length < 3) return "";
+    return `<section class="trend"><div class="h2row"><h2 class="h2">${LANG.code === "hi" ? "आज ट्रेंड में" : "Trending today"}</h2><span class="sub">${ICON.spark}</span></div>
+      <div class="list inset">${L.map(([id, why], i) => `<a href="#" class="row tr-row" data-open="${id}"><span class="tr-n">${i + 1}</span>${ph(id, 160)}<span class="row-t"><b>${T(NODE[id].q)}</b><small>${why}</small></span></a>`).join("")}</div></section>`; }
 };
-/* See all: the full Trending list, then everything else behind this week's news that didn't make the top six, and Most loved */
-SCREENS.trending = (el, cur) => { const on = cur.arg === "l" ? "l" : Trending.tab, L = Trending.list(), V = Trending.loved(), inTop = new Set(L.map(x => x[0])), m = Topical.map(), TP = (typeof TOPIC === "object" && TOPIC) || {};
-  const more = Topical.news().map(n => { const ids = [n.id].concat(TP[n.id] || []).filter(id => NODE[id] && !inTop.has(id)); return ids.length ? `<section class="ach-sec"><div class="h2row"><h2 class="h3">${T(n.short)}</h2><span class="sub">${Daily.rel(n.dt)}</span></div><div class="list inset">${ids.slice(0, 8).map(id => `<a href="#" class="row tr-row" data-open="${id}">${ph(id, 160)}<span class="row-t"><b>${T(NODE[id].q)}</b><small>${id === n.id ? "The story itself" : T(WORLDS[NODE[id].w].name)}${Store.s.visited[id] ? " · Read ✓" : ""}</small></span></a>`).join("")}</div></section>` : ""; }).join("");
-  const season = Object.keys(m).filter(id => m[id].kind !== "news" && !inTop.has(id)).slice(0, 8);
-  el.innerHTML = `${largeTitle(on === "l" ? "Most loved" : "Trending")}${Trending.seg(on, "page")}
-    ${on === "t" ? `<section class="trend">${Trending.rows(L)}</section>${more ? `<h2 class="h2 tr-more-h">More behind this week’s news</h2>${more}` : ""}${season.length ? `<section class="ach-sec"><div class="h2row"><h2 class="h3">${m[season[0]].why}</h2></div>${Trending.rows(season.map(id => [id, T(WORLDS[NODE[id].w].name)]))}</section>` : ""}`
-    : V.length ? `<p class="tr-note">This week’s favourites across all Kyun readers.</p><section class="trend">${Trending.rows(V)}</section>`
-    : `<section class="card prose tr-empty"><b>Most loved starts soon</b><p>Tap ${ICON.spark} Mind-blowing on a story you love. Once enough readers have voted, this week’s favourites show up here.</p></section>${(Store.s.wow || []).filter(id => NODE[id]).length ? `<h2 class="h2">Your mind-blowing stories</h2>${Trending.rows((Store.s.wow || []).filter(id => NODE[id]).slice(0, 20).map(id => [id, T(WORLDS[NODE[id].w].name)]))}` : ""}`}`; };
+/* ---------------- BADGE UNLOCK: one full-screen moment per new badge ----------------
+   Earned badges wait in a queue and show when the reader is not inside a story (never mid-read), at most one moment
+   per visit; anything else earned at the same time is listed on that screen as "+N more". New badges keep a dot on
+   the You button and a NEW tag on the Badges page until that page has been opened. */
+const Unlock = { shown: 0,
+  q() { return Store.s.unq || (Store.s.unq = []); },
+  add(id) { const q = this.q(); if (!q.includes(id)) q.push(id); (Store.s.bnew || (Store.s.bnew = {}))[id] = 1; Store.save(); Me.dot(); setTimeout(() => this.maybe(), 1200); },
+  seen() { if (Store.s.bnew && Object.keys(Store.s.bnew).length) { Store.s.bnew = {}; Store.save(); Me.dot(); } },
+  maybe() { const q = this.q(); if (!q.length || this.shown || quiet() || document.hidden) return;
+    const cur = top_(); if (!cur || cur.s === "article" || $(".lvl-pop, .unlock, .bsheet, .sheet.on, .coach")) { if (!this.wait) this.wait = setTimeout(() => { this.wait = 0; this.maybe(); }, 2500); return; }
+    const ids = q.splice(0); Store.save(); const metas = ids.map(id => BadgeSheet.meta(id)).filter(Boolean); if (!metas.length) return;
+    this.shown = 1; this.open(metas[0], metas.slice(1)); },
+  open(b, more) { const el = document.createElement("div"); el.className = "unlock"; el.style.setProperty("--bc", BADGE_C(b.k));
+    el.innerHTML = `<div class="ul-glow"></div><div class="ul-rays"></div>
+      <div class="ul-card" role="alertdialog" aria-label="Badge unlocked: ${b.name}">
+        <button class="ul-x" aria-label="Close">${ICON.close || "✕"}</button>
+        <div class="ul-medal">${badgeTile(b.k, true, 176, "")}<span class="ul-shine"></span></div>
+        <small class="ul-k">Badge unlocked</small><b class="ul-n">${b.name}</b>
+        <p class="ul-how">${b.how.replace(/\.$/, "")}.</p>
+        ${more.length ? `<div class="ul-more">${more.slice(0, 4).map(m => badgeTile(m.k, true, 36, "")).join("")}<span>+${more.length} more: ${more.map(m => m.name).slice(0, 2).join(", ")}${more.length > 2 ? "…" : ""}</span></div>` : ""}
+        <button class="btn tint wide" data-ul="share">${ICON.share || ""} Share</button>
+        <div class="ul-row"><button class="link" data-ul="wa">Send on WhatsApp</button><button class="link" data-ul="all">See my badges</button></div>
+      </div>`;
+    document.body.appendChild(el); Sound.play("level"); Haptic.go("level");
+    requestAnimationFrame(() => requestAnimationFrame(() => el.classList.add("on")));
+    const close = () => { el.classList.remove("on"); el.classList.add("off"); setTimeout(() => el.remove(), 350); };
+    el.onclick = (e) => { const c = e.target.closest("[data-ul]"); if (e.target.closest(".ul-x") || e.target === el) return close(); if (!c) return;
+      if (c.dataset.ul === "share") BadgeSheet.share(b); if (c.dataset.ul === "wa") BadgeSheet.wa(b); if (c.dataset.ul === "all") { close(); push({ s: "badges", title: "Badges" }); } };
+    if (typeof Stats !== "undefined") Stats.ev("badge_unlock"); }
+};
 const BADGE_GROUPS = [["streaks", "Streaks", "s3", t => /^s\d/.test(t[0])], ["reading", "Reading", "first", t => /^first|^mission|^d3|^c50|^wow|^w5|^wall/.test(t[0])],
   ["questions", "Questions", "bq7", t => /^bq|^r10/.test(t[0])], ["holes", "Rabbit holes", "rh5", t => /^rh|^day/.test(t[0])], ["subjects", "Subjects", "m10-wild", t => /^m\d/.test(t[0])]];
 /* subject mastery as one card per subject: the medal shows the next tier to earn */

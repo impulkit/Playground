@@ -3,6 +3,15 @@
  "site": "https://impulkit.github.io/Playground/kyun/",
  "items": [
   {
+   "id": "no-majority",
+   "date": "2026-12-12",
+   "title": "What happens when no party wins a majority?",
+   "headline": "Israel's parliament voted in a minority government led by Gadi Eisenkot, ending Netanyahu's long rule",
+   "news": "On Thursday 10 December 2026, Israel's 120-seat parliament, the Knesset, approved a new government led by Gadi Eisenkot, a 66-year-old former military chief and leader of the Yashar party, ending Benjamin Netanyahu's time as prime minister after a total of 19 years in the job, longer than anyone else in Israel. The election on 27 October had left no group of parties with the 61 seats needed for a majority, and the Knesset vote was 58 for and 50 against. Al Jazeera reported that the Arab-led party Ra'am backed the government and Joint List members abstained, which let it take office without an absolute majority; The Jerusalem Post said Yashar had made a last-minute coalition deal with the party United Torah Judaism the day before. Eisenkot was sworn in as Israel's 15th prime minister, at the head of a minority government, and Netanyahu criticised the new government and vowed to return to power. This entry explains how a government can be formed when nobody wins a majority.",
+   "hook": "In April 1999, India's government fell by a single vote. If just one member of the Lok Sabha had voted the other way, it would have survived.",
+   "url": "https://impulkit.github.io/Playground/kyun/#s=no-majority"
+  },
+  {
    "id": "women-seats",
    "date": "2026-12-11",
    "title": "Why reserve seats for women?",
@@ -118,15 +127,6 @@
    "news": "On Sunday 29 November 2026, the ANI news agency reported on the Monthly Economic Review for November from the Finance Ministry's Department of Economic Affairs. The review said inflation for \"information and communication equipment\", such as smartphones, laptops, tablets and TVs, rose to 7.75% in October, from 4.94% in September. In April, prices in this group had been falling, by 0.66%. The review linked the rise to a worldwide shortage of DRAM memory chips, as supply was diverted to the fast-growing AI data centres. It said DRAM spot prices were about 112% higher than a year before as of 16 November. It also cited industry estimates that memory prices would stay high, because big makers are putting the more profitable AI data-centre chips first. India's overall retail inflation was 6.09% in October. This entry explains how memory chips, and the factories that make them, shape what gadgets cost.",
    "hook": "Most of the memory inside the world's phones comes from just three companies. When giant computer centres start buying more of it, your next phone can cost more.",
    "url": "https://impulkit.github.io/Playground/kyun/#s=gadget-prices"
-  },
-  {
-   "id": "judges-chosen",
-   "date": "2026-11-29",
-   "title": "How are India's judges chosen?",
-   "headline": "Former Chief Justice Gavai wrote to the President alleging bias in how judges are picked",
-   "news": "On 27 November 2026, former Chief Justice of India B.R. Gavai, who led the court from May to November 2025, wrote to President Droupadi Murmu, with copies to Prime Minister Narendra Modi and Law Minister Arjun Ram Meghwal. He wrote that collegium picks showed a \"disturbing disregard\" for merit, diversity and inclusivity, and were driven by an attempt to \"appease and reward a single community\", which he did not name. He said a group making up under 5% of the population had held over 40% of Supreme Court places in the recent past. He cited government figures given in the Rajya Sabha in March 2025: of 715 High Court judges appointed since 2018, 22 were from Scheduled Castes, 16 from Scheduled Tribes, 89 from Other Backward Classes and 37 from minorities. He questioned some transfers of High Court chief justices, said he had been part of some decisions he was questioning, and invoked Article 124(2), writing that collegium recommendations do not free the President from responsibility. By 28 November, no public reply from the government or the Supreme Court had been reported; this entry explains how India's top judges are chosen and why the system is argued over.",
-   "hook": "India's Constitution says the President appoints the country's top judges. In practice, a group of five senior judges decides which names reach the President's desk.",
-   "url": "https://impulkit.github.io/Playground/kyun/#s=judges-chosen"
   }
  ]
 }
