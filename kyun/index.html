@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><link rel="preload" href="core.81a839480e.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="shell.a966a072bb.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="app.1522b8ce2a.js" as="script">
+<meta charset="utf-8"><link rel="preload" href="core.7c7f7d8369.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="shell.a966a072bb.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="app.f2092bfb24.js" as="script">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kyun</title><meta name="description" content="Free encyclopedia for curious kids aged 8 to 13: thousands of big questions answered with checked facts, real photos and quizzes. No ads."><link rel="canonical" href="https://impulkit.github.io/Playground/kyun/"><meta property="og:type" content="website"><meta property="og:site_name" content="Kyun"><meta property="og:title" content="Kyun: big questions, real answers">
 <meta property="og:description" content="Free stories for curious kids aged 8 to 13. Space, dinosaurs, history, how things work and more."><meta property="og:image" content="https://impulkit.github.io/Playground/kyun/og/kyun.jpg"><meta name="twitter:card" content="summary_large_image">
@@ -1390,6 +1390,81 @@ a.hub-band:active { background: var(--fill); }
 .rl[style] { background: linear-gradient(90deg, var(--tint) var(--p), var(--fill) var(--p)); }
 .rk { position: relative; z-index: 1; }
 
+/* Home: the game in one quiet line under the title; the magazine leads */
+.hub-strip { display: flex; align-items: center; gap: 12px; margin: -18px 0 -10px; padding: 9px 10px 9px 12px; border-radius: 14px; background: var(--card); box-shadow: var(--shadow); color: var(--label); text-decoration: none; font-variant-numeric: tabular-nums; }
+/*g2*/@supports (corner-shape: squircle) { .hub-strip { corner-shape: squircle; border-radius: 28px; } }/*/g2*/
+.hub-strip > span { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.hub-strip > span + span { padding-left: 12px; border-left: .5px solid var(--label3); }
+.hub-strip b { font-size: 13.5px; font-weight: 700; white-space: nowrap; }
+.hub-strip small { font-size: 12px; color: var(--label2); white-space: nowrap; }
+.hs-pages { display: grid; grid-auto-flow: column; gap: 2px; }
+.hs-pages i { width: 6px; height: 14px; border-radius: 3px 3px 1.5px 1.5px; background: var(--fill); }
+/*g2*/@supports (corner-shape: squircle) { .hs-pages i { corner-shape: round; } }/*/g2*/
+.hs-pages i.on { background: var(--tint); }
+.hs-s em { width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; font: 800 12px/1 var(--f-d); font-style: normal; color: var(--tint); box-shadow: inset 0 0 0 1.5px var(--tint); }
+/*g2*/@supports (corner-shape: squircle) { .hs-s em { corner-shape: round; } }/*/g2*/
+.hs-s.on em { background: var(--tint); color: #fff; box-shadow: none; transform: rotate(-6deg); }
+.hs-b { flex: 1; overflow: hidden; } .hs-b b { overflow: hidden; text-overflow: ellipsis; }
+.hs-st { position: relative; flex: none; width: 18px; height: 18px; border-radius: 50%; overflow: hidden; background: var(--fill); }
+/*g2*/@supports (corner-shape: squircle) { .hs-st { corner-shape: round; } }/*/g2*/
+.hs-st .st-fill { position: absolute; left: 0; right: 0; bottom: 0; height: var(--f); background: var(--tint); }
+.hub-strip > svg { flex: none; width: 14px; height: 14px; margin-left: auto; color: var(--label3); }
+.hub-strip:active { opacity: .7; }
+.screen .hub { margin: 0; }
+@media (max-width: 360px) { .hs-b small { display: none; } }
+
+/* ===== game look, Duolingo-inspired: bold, bright, chunky ===== */
+.flame { width: 22px; height: 28px; flex: none; }
+.flame path { fill: var(--label3); } .flame .fl-in { fill: var(--card); opacity: .55; }
+.flame.on path { fill: #ff8a00; } .flame.on .fl-in { fill: #ffd23f; opacity: 1; }
+/* Home strip: three chunky chips in one line */
+.hub-strip { gap: 10px; padding: 8px 10px; border-radius: 16px; }
+/*g2*/@supports (corner-shape: squircle) { .hub-strip { corner-shape: squircle; border-radius: 32px; } }/*/g2*/
+.hub-strip > span + span { padding-left: 10px; }
+.hs-s { gap: 3px !important; } .hs-s .flame { width: 18px; height: 23px; } .hs-s b { font: 800 18px/1 var(--f-d); color: var(--label3); } .hs-s.on b { color: #ff8a00; }
+.hs-b { gap: 8px !important; } .hs-b > span:last-child { display: grid; min-width: 0; line-height: 1.15; }
+.hs-b b { font-size: 13px; overflow: hidden; text-overflow: ellipsis; }
+/* badge tile: own colour, raised bottom edge */
+.bdg { flex: none; width: var(--bs); height: var(--bs); border-radius: 30%; display: grid; place-items: center; color: #fff;
+  background: color-mix(in srgb, var(--bc) 30%, #c8c8cc); box-shadow: inset 0 calc(var(--bs) * -.07) 0 rgba(0,0,0,.14); filter: saturate(.35); }
+/*g2*/@supports (corner-shape: squircle) { .bdg { corner-shape: round; } }/*/g2*/
+.bdg svg { width: 46%; height: 46%; stroke-width: 2.4; }
+.bdg.got { background: var(--bc); filter: none; box-shadow: inset 0 calc(var(--bs) * -.07) 0 rgba(0,0,0,.18), 0 4px 12px color-mix(in srgb, var(--bc) 35%, transparent); }
+.ach-sec .bdg:not(.got) { filter: none; background: color-mix(in srgb, var(--bc) 55%, var(--card)); }
+/* streak hero */
+.streak-hero { display: grid; gap: 14px; padding: 18px 18px 16px; border-radius: var(--r); background: var(--card); box-shadow: var(--shadow); }
+/*g2*/@supports (corner-shape: squircle) { .streak-hero { corner-shape: squircle; border-radius: calc(2 * var(--r)); } }/*/g2*/
+.streak-hero.kept { background: linear-gradient(160deg, #fff3e0, var(--card) 60%); }
+@media (prefers-color-scheme: dark) { .streak-hero.kept { background: linear-gradient(160deg, #3a2410, var(--card) 60%); } }
+.sh-top { display: flex; align-items: center; justify-content: space-between; }
+.sh-n { display: grid; } .sh-n b { font: 900 56px/1 var(--f-d); letter-spacing: -.03em; color: #ff8a00; } .streak-hero:not(.kept) .sh-n b { color: var(--label); }
+.sh-n small { font-size: 17px; font-weight: 800; color: #ff8a00; } .streak-hero:not(.kept) .sh-n small { color: var(--label2); }
+.sh-top .flame { width: 64px; height: 80px; }
+.sh-week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; padding: 12px 8px; border-radius: 16px; background: var(--fill); }
+/*g2*/@supports (corner-shape: squircle) { .sh-week { corner-shape: squircle; border-radius: 32px; } }/*/g2*/
+.sd { display: grid; justify-items: center; gap: 6px; } .sd small { font-size: 12px; font-weight: 700; color: var(--label2); } .sd.now small { color: #ff8a00; }
+.sd i { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--card); box-shadow: inset 0 -2px 0 rgba(0,0,0,.06); }
+/*g2*/@supports (corner-shape: squircle) { .sd i { corner-shape: round; } }/*/g2*/
+.sd i svg { width: 16px; height: 16px; color: #fff; stroke-width: 3; }
+.sd.lit i { background: #ff8a00; box-shadow: inset 0 -3px 0 rgba(0,0,0,.15); }
+.sd.now:not(.lit) i { box-shadow: inset 0 0 0 2.5px #ff8a00; }
+.sh-msg { margin: 0; font-size: 16px; font-weight: 700; line-height: 1.35; }
+.sh-best { font-size: 13px; color: var(--label2); }
+/* achievements list */
+.ach-sec { display: grid; gap: 10px; } .ach-sec .h2 { margin: 0; }
+.ach-list { display: grid; border-radius: var(--r); background: var(--card); box-shadow: var(--shadow); overflow: hidden; }
+/*g2*/@supports (corner-shape: squircle) { .ach-list { corner-shape: squircle; border-radius: calc(2 * var(--r)); } }/*/g2*/
+.ach { display: flex; align-items: center; gap: 14px; padding: 14px 16px; }
+.ach + .ach { border-top: .5px solid var(--label3); }
+.ach-t { flex: 1; display: grid; gap: 3px; min-width: 0; }
+.ach-t b { font-size: 16px; font-weight: 800; letter-spacing: -.01em; } .ach-t small { font-size: 13.5px; color: var(--label2); line-height: 1.3; }
+.ach-bar { position: relative; display: block; height: 16px; margin-top: 5px; border-radius: 8px; background: var(--fill); overflow: hidden; }
+/*g2*/@supports (corner-shape: squircle) { .ach-bar { corner-shape: squircle; border-radius: 16px; } }/*/g2*/
+.ach-bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 8px; background: var(--bc); box-shadow: inset 0 -3px 0 rgba(0,0,0,.12); }
+/*g2*/@supports (corner-shape: squircle) { .ach-bar i { corner-shape: squircle; border-radius: 16px; } }/*/g2*/
+.ach-bar em { position: absolute; inset: 0; display: grid; place-items: center; font-size: 11px; font-weight: 800; font-style: normal; color: var(--label); font-variant-numeric: tabular-nums; }
+.ach-done { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; font-weight: 800; color: var(--ok); } .ach-done svg { width: 14px; height: 14px; }
+
 </style>
 </head>
 <body><noscript id="seo-links"><p>Kyun needs JavaScript. You can still read every story: <a href="topics/">browse all subjects</a>.</p></noscript>
@@ -1405,7 +1480,9 @@ a.hub-band:active { background: var(--fill); }
 <div id="overlay" hidden></div>
 <div id="toast" role="status" hidden></div>
 <script>/* First frame: hide the no-JavaScript note and paint today's saved home screen (app/main.js: Snap), or a placeholder. */
-(function(){var nj=document.getElementById("nojs");if(nj)nj.style.display="none";try{if(location.hash||innerWidth>=768)return;
+(function(){var nj=document.getElementById("nojs");if(nj)nj.style.display="none";
+document.addEventListener("click",function(e){if(window.__booted)return;var a=e.target.closest&&e.target.closest("[data-tab],[data-open],[data-push]");if(!a)return;e.preventDefault();e.stopPropagation();
+window.__tap={tab:a.getAttribute("data-tab"),open:a.getAttribute("data-open"),push:a.getAttribute("data-push")};a.style.opacity=".55";},true);try{if(location.hash||innerWidth>=768)return;
 var s=JSON.parse(localStorage.getItem("kyun.snap."+(document.documentElement.lang||"en"))||"null");
 var pre=document.querySelector('link[rel="preload"][as="script"]'),bld=pre?pre.getAttribute("href"):"";
 if(!s||s.d!==new Date().toDateString()||(s.b||"")!==bld){var k='<span class="skel-line"></span>';document.getElementById("view").innerHTML='<div class="screen" aria-busy="true" style="padding:56px 16px 0;display:grid;gap:16px"><div class="kcover" style="background:var(--fill);min-height:56vh"></div><div class="card">'+k+k+'<span class="skel-line" style="width:60%"></span></div></div>';return;}
@@ -1557,7 +1634,7 @@ document.getElementById("view").innerHTML=s.view;document.body.dataset.screen="t
 })();
 </script>
 <script type="application/json" id="d-SPLIT">1</script>
-<script type="application/json" id="d-CORE">"core.81a839480e.json"</script>
-<script>(function(){var get=function(){return fetch("shell.a966a072bb.json").then(function(r){if(!r.ok)throw 0;return r.json()})},D=get().catch(function(){return new Promise(function(ok){setTimeout(ok,800)}).then(get)}),go=function(){if(go.d)return;go.d=1;D.then(function(j){window.__D=j;var s=document.createElement("script");s.src="app.1522b8ce2a.js";document.body.appendChild(s)})};requestAnimationFrame(function(){setTimeout(go,0)});setTimeout(go,150)})()</script>
+<script type="application/json" id="d-CORE">"core.7c7f7d8369.json"</script>
+<script>(function(){var get=function(){return fetch("shell.a966a072bb.json").then(function(r){if(!r.ok)throw 0;return r.json()})},D=get().catch(function(){return new Promise(function(ok){setTimeout(ok,800)}).then(get)}),go=function(){if(go.d)return;go.d=1;D.then(function(j){window.__D=j;var s=document.createElement("script");s.src="app.f2092bfb24.js";document.body.appendChild(s)})};requestAnimationFrame(function(){setTimeout(go,0)});setTimeout(go,150)})()</script>
 </body>
 </html>
