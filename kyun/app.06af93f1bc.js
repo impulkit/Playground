@@ -13,6 +13,7 @@ const PHOTO_TITLES = (window.__D && "PHOTO_TITLES" in window.__D) ? window.__D["
 const RELATED = (window.__D && "RELATED" in window.__D) ? window.__D["RELATED"] : JSON.parse(document.getElementById("d-RELATED").textContent);
 const CHALLENGE = (window.__D && "CHALLENGE" in window.__D) ? window.__D["CHALLENGE"] : JSON.parse(document.getElementById("d-CHALLENGE").textContent);
 const THEMES = (window.__D && "THEMES" in window.__D) ? window.__D["THEMES"] : JSON.parse(document.getElementById("d-THEMES").textContent);
+const TRENDING = (window.__D && "TRENDING" in window.__D) ? window.__D["TRENDING"] : JSON.parse(document.getElementById("d-TRENDING").textContent);
 const BAKED_PHOTOS = (window.__D && "BAKED_PHOTOS" in window.__D) ? window.__D["BAKED_PHOTOS"] : JSON.parse(document.getElementById("d-BAKED_PHOTOS").textContent);
 /* Image URL helpers. Picture metadata lives in each article file (image: ...). */
 function imgURL(f, w = 960) {
@@ -341,9 +342,9 @@ const badgeGlyph = (k) => {
 const badgeIcon = (k) => /^(mo|wk|pw|wr)/.test(k) ? "today" : /^rec/.test(k) ? "spark" : Trophies.icon(k);
 /* medal: rounded hexagon with a darker lip below, a soft top highlight, an inner disc and a bold white glyph */
 const HEX = "M32 5.5 54 18v26L32 56.5 10 44V18z";
-const badgeTile = (k, got, size = 64) => { const base = k.replace(/-.*$/, ""), tier = /^m10-/.test(k) ? "10%" : /^m50-/.test(k) ? "½" : BADGE_TIER[base], uid = "b" + (badgeTile.n = (badgeTile.n || 0) + 1);
+const badgeTile = (k, got, size = 64, id = k) => { const base = k.replace(/-.*$/, ""), tier = /^m10-/.test(k) ? "10%" : /^m50-/.test(k) ? "½" : BADGE_TIER[base], uid = "b" + (badgeTile.n = (badgeTile.n || 0) + 1);
   const glyph = badgeGlyph(k).replace("<svg ", '<svg x="19" y="18" width="26" height="26" ').replace('stroke-width="2"', 'stroke-width="2.4"');
-  return `<span class="bdg${got ? " got" : ""}" style="--bc:${BADGE_C(k)};--bs:${size}px"><svg class="bdg-m" viewBox="0 0 64 64" aria-hidden="true">
+  return `<span class="bdg${got ? " got" : ""}" data-badge="${id}" role="button" aria-label="Badge details" style="--bc:${BADGE_C(k)};--bs:${size}px"><svg class="bdg-m" viewBox="0 0 64 64" aria-hidden="true">
     <path d="${HEX}" transform="translate(0 3.5)" class="bm-lip" stroke-width="7" stroke-linejoin="round"/>
     <path d="${HEX}" class="bm-face" stroke-width="7" stroke-linejoin="round"/>
     <clipPath id="${uid}"><path d="M0 0h64v27H0z"/></clipPath><path d="${HEX}" class="bm-hi" clip-path="url(#${uid})" stroke-width="7" stroke-linejoin="round"/>
@@ -357,7 +358,7 @@ function streakHero() { const sv = Streak.view(), st = Streak.get(), today = new
     <div class="sh-week">${week.join("")}</div><p class="sh-msg">${msg}</p><small class="sh-best">Best: ${st.best || sv.n} days · 1 free pass every week</small></section>`; }
 /* achievements, Duolingo style: closest first with progress bars, then everything */
 function badgeRow(t, got) { const P = BADGE_P[t[0]] ? BADGE_P[t[0]]() : [got ? 1 : 0, 1], a = Math.min(P[0], P[1]), b = P[1];
-  return `<div class="ach${got ? " got" : ""}">${badgeTile(t[0], got)}<span class="ach-t"><b>${t[1]}</b><small>${t[2]}</small>${got ? `<span class="ach-done">${ICON.check} Earned</span>` : `<span class="ach-bar"><i style="width:${Math.max(4, Math.round(a / b * 100))}%;--bc:${BADGE_C(t[0])}"></i><em>${a}/${b}</em></span>`}</span></div>`; }
+  return `<div class="ach${got ? " got" : ""}" data-badge="${t[0]}">${badgeTile(t[0], got)}<span class="ach-t"><b>${t[1]}</b><small>${t[2]}</small>${got ? `<span class="ach-done">${ICON.check} Earned</span>` : `<span class="pb"><span class="ach-bar"><i style="width:${Math.max(4, Math.round(a / b * 100))}%;--bc:${BADGE_C(t[0])}"></i></span><em class="pb-n">${a}/${b}</em></span>`}</span></div>`; }
 
 /* ---------------- PERIODIC AWARDS: a monthly challenge and weekly awards, kept as dated medals ---------------- */
 const Period = {
@@ -374,6 +375,7 @@ const Period = {
   daysLeft(d = new Date()) { return new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate() - d.getDate(); },
   weekReads(d) { return this.weekKeys(d).reduce((a, k) => a + this.reads(k), 0); },
   perfect(d) { const iss = Store.s.issDays || {}; return this.weekKeys(d).map(k => !!iss[k]); },
+  partial(d) { return this.weekKeys(d).map(k => this.reads(k) > 0); },
   got() { return Store.s.ptro || (Store.s.ptro = {}); },
   award(id, k, name, sub, quiet) { const g = this.got(); if (g[id]) return; g[id] = { k, name, sub, d: dayKey() }; Store.save(); if (quiet) { toast(`New award: ${name}`); return; }
     setTimeout(() => { Sound.play("level"); popCard("New award", name, sub, "See my badges", badgeIcon(k)); }, 1400); },
@@ -902,6 +904,7 @@ function onScroll() { const bar = document.getElementById("nav"); if (!bar.hidde
 window.addEventListener("scroll", onScroll, { passive: true });
 document.addEventListener("click", (ev) => {
   const nb = ev.target.closest("[data-nb-more]"); if (nb) { ev.preventDefault(); const box = nb.closest(".newsbox"), on = box.classList.toggle("open"); nb.textContent = T(on ? "Show less" : "Read more"); Sound.play("tap"); return; }
+  const bd = ev.target.closest("[data-badge]"); if (bd && !bd.closest(".bsum-g") && !bd.closest(".bsheet")) { ev.preventDefault(); Haptic.go("tap"); BadgeSheet.open(bd.dataset.badge); return; }
   const me = ev.target.closest("[data-me]"); if (me) { ev.preventDefault(); Haptic.go("tap"); if (top_().s !== "library") push({ s: "library", title: "You" }); return; }
   const lp = ev.target.closest("[data-langpick]"); if (lp) { ev.preventDefault(); Haptic.go("tap"); I18N.sheet(); return; }
   const lg = ev.target.closest("[data-golang]"); if (lg) { ev.preventDefault(); I18N.go(lg.dataset.golang); return; }
@@ -1227,6 +1230,7 @@ SCREENS.today = (el, cur) => {
       ${missed ? `<a href="#" class="card catchup" data-tab="daily">${ICON.news}<span><b>Welcome back</b><small>You missed ${missed} ${missed === 1 ? "day" : "days"} of In the News. Catch up in a minute each.</small></span>${ICON.chev}</a>` : ""}
       ${complete ? Issue.doneCard(age) : ""}
       ${complete ? Issue.strip(age) : ps.map((p, i) => Issue.page(p, i, of) + (i === 0 ? Issue.strip(age) : "")).join("")}
+      ${Trending.card()}
       ${Hole.card()}
       ${complete ? `<details class="issue-again"><summary>Today’s issue (${of} pages)</summary>${ps.map((p, i) => Issue.page(p, i, of)).join("")}</details>` : ""}
       ${age >= 2 ? A2HS.card() : ""}
@@ -1497,11 +1501,86 @@ SCREENS.history = (el) => {
   const c = $("#h-clr", el); if (c) c.onclick = () => { if (c.dataset.sure) { Store.s.visited = {}; Store.s.trail = []; Store.save(); render("tab"); } else { c.dataset.sure = 1; c.textContent = "Tap again to clear"; } };
 };
 /* ---------------- BADGES: this month, this week, your collection, all badges by kind ---------------- */
+/* Tap a badge: why it was earned (and when), or how far along it is; earned badges can be shared as a picture */
+const BadgeSheet = {
+  meta(id) { masteryBadges(); const got = Store.s.tro || {}, pg = Period.got(), now = new Date(), t = TROPHIES.find(x => x[0] === id);
+    if (t) { const P = BADGE_P[id] ? BADGE_P[id]() : [got[id] ? 1 : 0, 1]; return { k: id, name: t[1], how: t[2], d: got[id], P, w: (id.match(/^m\d+-(.+)$/) || [])[1] }; }
+    if (pg[id]) { const v = pg[id]; return { k: v.k, name: v.name, how: v.sub || this.howP(v.k, now), d: v.d, P: null }; }
+    const k = id.replace(/-.*$/, ""), mn = Period.monthName(now);
+    if (k === "mo") return { k, name: `${mn} Challenge`, how: `Read ${Period.target(now)} stories in ${mn}`, P: [Period.monthReads(now), Period.target(now)], left: `${Period.daysLeft(now)} days left` };
+    if (k === "wr") return { k, name: "Weekly Reader", how: "Read 15 stories in one week (Monday to Sunday)", P: [Period.weekReads(now), 15] };
+    if (k === "pw") return { k, name: "Perfect Week", how: "Finish today's issue every day, Monday to Sunday", P: [Period.perfect(now).filter(Boolean).length, 7] };
+    if (k === "rec") { const kk = dayKey(), prev = Math.max(0, ...Object.entries(Period.days()).filter(([d]) => d !== kk).map(([, v]) => v.st || 0));
+      return { k, name: "Record Day", how: prev >= 5 ? `Read more stories in a day than your best so far (${prev})` : "Read 5 stories in a day to set your first record", P: prev >= 5 ? [Period.reads(kk), prev + 1] : [Period.reads(kk), 5] }; }
+    return null; },
+  howP(k) { return { mo: "Finished the monthly reading challenge", wr: "Read 15 stories in one week", pw: "Finished today's issue every day for a week", rec: "Read more stories in a day than ever before" }[k] || ""; },
+  when(d) { if (!d) return ""; const [y, m, dd] = d.split("-"); return new Date(+y, m - 1, +dd).toLocaleDateString(LOC(), { day: "numeric", month: "long", year: "numeric" }); },
+  open(id) { const b = this.meta(id); if (!b) return; $$(".bsheet").forEach(x => x.remove());
+    const got = !!b.d, a = b.P ? Math.min(b.P[0], b.P[1]) : 0, n = b.P ? b.P[1] : 0, left = n - a;
+    const el = document.createElement("div"); el.className = "bsheet";
+    el.innerHTML = `<div class="bs-card" role="dialog" aria-label="${b.name}"><span class="bs-grab"></span>
+      ${badgeTile(b.k, got, 120, "")}<small class="bs-k">${got ? "Badge earned" : "Not earned yet"}</small><b class="bs-n">${b.name}</b>
+      <p class="bs-how">${got ? `You earned it: ${b.how.charAt(0).toLowerCase() + b.how.slice(1)}.` : `${b.how}.`}</p>
+      ${got ? `<p class="bs-d">${ICON.check} ${this.when(b.d)}</p>` : b.P ? `<span class="pb bs-bar"><span class="ach-bar"><i style="width:${Math.max(4, Math.round(a / n * 100))}%;--bc:${BADGE_C(b.k)}"></i></span><em class="pb-n">${a}/${n}</em></span><p class="bs-left">${left > 0 ? `<b>${left}</b> to go` : "Almost there"}${b.left ? ` · ${b.left}` : ""}</p>` : ""}
+      ${got ? `<button class="btn tint wide" data-bs="share">${ICON.share || ""} Share</button><button class="btn wide bs-wa" data-bs="wa">Send on WhatsApp</button>` : b.w ? `<button class="btn tint wide" data-bs="go">Read ${T(WORLDS[b.w].name)}</button>` : ""}
+      <button class="link bs-x" data-bs="x">Close</button></div>`;
+    document.body.appendChild(el); requestAnimationFrame(() => el.classList.add("on"));
+    const close = () => { el.classList.remove("on"); setTimeout(() => el.remove(), 280); };
+    el.onclick = (e) => { const c = e.target.closest("[data-bs]"); if (e.target === el || (c && c.dataset.bs === "x")) return close();
+      if (!c) return; if (c.dataset.bs === "share") this.share(b); if (c.dataset.bs === "wa") this.wa(b); if (c.dataset.bs === "go") { close(); push({ s: "subject", w: b.w, title: WORLDS[b.w].name }); } };
+    if (typeof Stats !== "undefined") Stats.ev("badge_open"); },
+  text(b) { return `I earned the "${b.name}" badge on Kyun! 🏅 ${b.how}. Come explore with me:`; },
+  wa(b) { window.open(`https://wa.me/?text=${encodeURIComponent(this.text(b) + " " + appURL())}`, "_blank"); if (typeof Stats !== "undefined") Stats.ev("badge_wa"); },
+  /* a 1080×1350 picture of the medal, drawn on a canvas so it can be sent as an image */
+  async card(b) { const cs = getComputedStyle(document.documentElement), col = cs.getPropertyValue(`--sys-${BADGE_SYS(b.k)}`).trim() || "#ff9500";
+    const dark = (h, f) => { const n = parseInt(h.replace("#", ""), 16); return `rgb(${[16, 8, 0].map(s => Math.round(((n >> s) & 255) * f)).join(",")})`; };
+    const glyph = badgeGlyph(b.k).replace("<svg ", '<svg x="19" y="18" width="26" height="26" style="color:#fff" ').replace('stroke-width="2"', 'stroke-width="2.4"');
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="560" height="560"><path d="${HEX}" transform="translate(0 3.5)" fill="${dark(col, .72)}" stroke="${dark(col, .72)}" stroke-width="7" stroke-linejoin="round"/><path d="${HEX}" fill="${col}" stroke="${col}" stroke-width="7" stroke-linejoin="round"/><clipPath id="c"><path d="M0 0h64v27H0z"/></clipPath><path d="${HEX}" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round" opacity=".2" clip-path="url(#c)"/><circle cx="32" cy="31" r="15.5" fill="rgba(255,255,255,.2)"/>${glyph}</svg>`;
+    const img = new Image(); img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg); await img.decode();
+    const c = document.createElement("canvas"); c.width = 1080; c.height = 1350; const x = c.getContext("2d"), F = '-apple-system, "SF Pro Display", "Segoe UI", Roboto, sans-serif';
+    x.fillStyle = "#f2f2f7"; x.fillRect(0, 0, 1080, 1350);
+    const g = x.createLinearGradient(0, 0, 0, 760); g.addColorStop(0, col); g.addColorStop(1, dark(col, .82)); x.fillStyle = g; x.fillRect(0, 0, 1080, 760);
+    x.globalAlpha = .12; x.fillStyle = "#fff"; for (let i = 0; i < 9; i++) { x.beginPath(); x.arc(540, 380, 300 + i * 90, 0, Math.PI * 2); x.lineWidth = 2; x.strokeStyle = "#fff"; x.stroke(); } x.globalAlpha = 1;
+    x.fillStyle = "rgba(255,255,255,.92)"; x.font = `700 40px ${F}`; x.textAlign = "center"; x.fillText("BADGE EARNED", 540, 110);
+    x.shadowColor = "rgba(0,0,0,.25)"; x.shadowBlur = 40; x.shadowOffsetY = 18; x.drawImage(img, 260, 150, 560, 560); x.shadowColor = "transparent";
+    x.fillStyle = "#000"; x.font = `800 84px ${F}`; x.fillText(b.name, 540, 880, 980);
+    x.fillStyle = "#3c3c43"; x.font = `400 42px ${F}`; const words = b.how.split(" "); let line = "", y = 960; for (const w of words) { if (x.measureText(line + w).width > 880) { x.fillText(line.trim(), 540, y); line = ""; y += 56; } line += w + " "; } x.fillText(line.trim(), 540, y);
+    x.fillStyle = "#8e8e93"; x.font = `500 36px ${F}`; x.fillText(this.when(b.d), 540, y + 80);
+    x.fillStyle = cs.getPropertyValue("--tint").trim() || "#ff5f1f"; x.font = `800 56px ${F}`; x.fillText("Kyun", 540, 1235);
+    x.fillStyle = "#8e8e93"; x.font = `400 32px ${F}`; x.fillText("Start anywhere. Go anywhere.", 540, 1285);
+    return new Promise(r => c.toBlob(r, "image/png")); },
+  async share(b) { if (typeof Stats !== "undefined") Stats.ev("badge_share");
+    try { const blob = await this.card(b), file = new File([blob], `kyun-${b.k}.png`, { type: "image/png" });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], text: this.text(b) + " " + appURL() }); return; }
+      if (navigator.share) { await navigator.share({ text: this.text(b), url: appURL() }); return; }
+      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = file.name; a.click(); toast("Picture saved. Send it to a friend!");
+    } catch (e) { if (e && e.name !== "AbortError") this.wa(b); } }
+};
+/* Trending today: what's in the news, what people are talking about today (daily picks), and what fits the season */
+const Trending = {
+  list() { const now = new Date(), day = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`, out = [], seen = new Set(), mn = now.toLocaleDateString(LOC(), { month: "long" });
+    const add = (id, why) => { if (id && NODE[id] && !seen.has(id)) { seen.add(id); out.push([id, why]); } };
+    const TR = (typeof TRENDING === "object" && TRENDING) || { m: {}, d: {} };
+    (TR.d[day] || []).forEach(([id, why]) => add(id, why || "Trending today"));
+    const news = NODES.filter(n => n.dt && n.dt <= day).sort((a, b) => a.dt < b.dt ? 1 : -1);
+    if (news[0]) { add(news[0].id, "Today’s big story"); (news[0].links || []).forEach(l => add(l.to, `Behind “${T(news[0].short)}”`)); }
+    news.slice(1, 4).forEach(n => add(n.id, "In the news this week"));
+    const season = (TR.m[String(now.getMonth() + 1)] || []).slice(), seed = dayNum(dayKey());
+    season.sort((a, b) => ((seen.has(a) ? 1 : 0) - (seen.has(b) ? 1 : 0)) || (((a.length * 31 + seed) % 17) - ((b.length * 31 + seed) % 17)));
+    season.forEach(id => add(id, `Big this ${mn}`));
+    const unread = out.filter(([id]) => !Store.s.visited[id]);
+    const pick = []; const mix = [unread.filter(x => !/Big this/.test(x[1])), unread.filter(x => /Big this/.test(x[1]))];
+    for (let i = 0; pick.length < 6 && (mix[0].length || mix[1].length); i++) { const src = (i % 3 === 2 && mix[1].length) || !mix[0].length ? mix[1] : mix[0]; pick.push(src.shift()); }
+    return pick; },
+  card() { const L = this.list(); if (L.length < 3) return "";
+    return `<section class="trend"><div class="h2row"><h2 class="h2">${LANG.code === "hi" ? "आज ट्रेंड में" : "Trending today"}</h2><span class="sub">${ICON.spark}</span></div>
+      <div class="list inset">${L.map(([id, why], i) => `<a href="#" class="row tr-row" data-open="${id}"><span class="tr-n">${i + 1}</span>${ph(id, 160)}<span class="row-t"><b>${T(NODE[id].q)}</b><small>${why}</small></span></a>`).join("")}</div></section>`; }
+};
 const BADGE_GROUPS = [["streaks", "Streaks", "s3", t => /^s\d/.test(t[0])], ["reading", "Reading", "first", t => /^first|^mission|^d3|^c50|^wow|^w5|^wall/.test(t[0])],
   ["questions", "Questions", "bq7", t => /^bq|^r10/.test(t[0])], ["holes", "Rabbit holes", "rh5", t => /^rh|^day/.test(t[0])], ["subjects", "Subjects", "m10-wild", t => /^m\d/.test(t[0])]];
 /* subject mastery as one card per subject: the medal shows the next tier to earn */
 const subjMedals = (got) => `<div class="sm-grid">${WORLD_ORDER.filter(w => WORLDS[w]).map(w => { const e = !!got[`m10-${w}`], m = !!got[`m50-${w}`], tot = byWorld(w).length, r = subjRead(w), goal = Math.ceil(tot * (e ? .5 : .1));
-  return `<a href="#" class="sm" data-push="subject:${w}">${badgeTile(m ? `m50-${w}` : `m10-${w}`, e, 52)}<b>${T(WORLDS[w].name)}</b><small>${m ? "Master" : e ? `Explorer · ${Math.min(r, goal)}/${goal} to Master` : `${Math.min(r, goal)} of ${goal} to Explorer`}</small></a>`; }).join("")}</div>`;
+  return `<a href="#" class="sm" data-badge="${m || e ? `m50-${w}` : `m10-${w}`}">${badgeTile(m ? `m50-${w}` : `m10-${w}`, e, 52)}<b>${T(WORLDS[w].name)}</b><small>${m ? "Master" : e ? `Explorer · ${Math.min(r, goal)}/${goal} to Master` : `${Math.min(r, goal)} of ${goal} to Explorer`}</small></a>`; }).join("")}</div>`;
 const badgeSummary = () => { masteryBadges(); const got = Store.s.tro || {}, pg = Period.got(), n = Trophies.count() + Object.keys(pg).length;
   const recent = Object.entries(got).filter(([k]) => TROPHIES.some(t => t[0] === k)).map(([k, d]) => ({ k, d })).concat(Object.values(pg).map(v => ({ k: v.k, d: v.d }))).sort((a, b) => dayNum(b.d) - dayNum(a.d)).slice(0, 8);
   return `<section class="ach-sec bsum"><a href="#" class="h2row" data-push="badges"><h2 class="h2">Badges</h2><span class="sub">${n} earned ${ICON.chev}</span></a>
@@ -1512,18 +1591,19 @@ SCREENS.badges = (el, cur) => {
   masteryBadges(); Period.check(true); const now = new Date(), got = Store.s.tro || {}, pg = Period.got(), mn = Period.monthName(now);
   const mR = Period.monthReads(now), mT = Period.target(now), mPct = Math.min(100, Math.round(mR / mT * 100)), moGot = !!pg[`mo-${Period.moId(now)}`];
   const wR = Period.weekReads(now), perf = Period.perfect(now), dow = (now.getDay() + 6) % 7;
-  const wk = Period.weekKeys(now).map((k, i) => `<span class="sd${perf[i] ? " lit" : ""}${i === dow ? " now" : ""}${i > dow ? " fut" : ""}"><small>${new Date(Period.monday(now).getTime() + i * 864e5).toLocaleDateString(LOC(), { weekday: "narrow" })}</small><i>${perf[i] ? ICON.check : ""}</i></span>`).join("");
+  const part = Period.partial(now), pDone = perf.filter(Boolean).length;
+  const wk = Period.weekKeys(now).map((k, i) => `<span class="sd${perf[i] ? " lit" : part[i] && i <= dow ? " half" : ""}${i === dow ? " now" : ""}${i > dow ? " fut" : ""}"><small>${new Date(Period.monday(now).getTime() + i * 864e5).toLocaleDateString(LOC(), { weekday: "narrow" })}</small><i>${perf[i] ? ICON.check : part[i] && i <= dow ? "<b></b>" : i < dow ? "<s></s>" : ""}</i></span>`).join("");
   const coll = Object.entries(got).map(([k, d]) => ({ k, name: (TROPHIES.find(t => t[0] === k) || [])[1], d })).filter(x => x.name)
     .concat(Object.entries(pg).map(([id, v]) => ({ k: v.k, name: v.name, d: v.d, id }))).sort((a, b) => dayNum(b.d) - dayNum(a.d));
   el.innerHTML = `${largeTitle("Badges", `${Trophies.count() + Object.keys(pg).length} earned`.toUpperCase())}
     <section class="aw-month${moGot ? " got" : ""}">${badgeTile("mo", moGot, 88)}<span class="awm-t"><small>${mn} Challenge</small><b>${moGot ? "Done!" : `Read ${mT} stories in ${mn}`}</b>
-      <span class="ach-bar"><i style="width:${Math.max(3, mPct)}%;--bc:${BADGE_C("mo")}"></i><em>${Math.min(mR, mT)}/${mT}</em></span><span class="awm-n">${moGot ? `Medal earned. A new challenge starts on the 1st.` : `${Period.daysLeft(now)} days left · about ${Math.max(1, Math.ceil((mT - mR) / Math.max(1, Period.daysLeft(now) + 1)))} a day`}</span></span></section>
+      <span class="pb"><span class="ach-bar"><i style="width:${Math.max(3, mPct)}%;--bc:${BADGE_C("mo")}"></i></span><em class="pb-n">${Math.min(mR, mT)}/${mT}</em></span><span class="awm-n">${moGot ? `Medal earned. A new challenge starts on the 1st.` : `${Period.daysLeft(now)} days left · about ${Math.max(1, Math.ceil((mT - mR) / Math.max(1, Period.daysLeft(now) + 1)))} a day`}</span></span></section>
     <section class="ach-sec"><div class="h2row"><h2 class="h2">This week</h2></div><div class="ach-list">
-      <div class="ach">${badgeTile("pw", perf.every(Boolean), 56)}<span class="ach-t"><b>Perfect Week</b><small>Finish today's issue every day, Monday to Sunday</small><span class="sh-week mini">${wk}</span></span></div>
-      <div class="ach">${badgeTile("wr", wR >= 15, 56)}<span class="ach-t"><b>Weekly Reader</b><small>Read 15 stories this week</small><span class="ach-bar"><i style="width:${Math.max(3, Math.min(100, Math.round(wR / 15 * 100)))}%;--bc:${BADGE_C("wr")}"></i><em>${Math.min(wR, 15)}/15</em></span></span></div>
+      <div class="ach">${badgeTile("pw", perf.every(Boolean), 56)}<span class="ach-t"><b>Perfect Week</b><small>Finish today's issue every day, Monday to Sunday</small><span class="sh-week mini">${wk}</span><span class="pw-key"><b>${pDone} of 7</b> days done · <i class="k lit"></i>issue finished <i class="k half"></i>read, not finished</span></span></div>
+      <div class="ach">${badgeTile("wr", wR >= 15, 56)}<span class="ach-t"><b>Weekly Reader</b><small>Read 15 stories this week</small><span class="pb"><span class="ach-bar"><i style="width:${Math.max(3, Math.min(100, Math.round(wR / 15 * 100)))}%;--bc:${BADGE_C("wr")}"></i></span><em class="pb-n">${Math.min(wR, 15)}/15</em></span></span></div>
       <div class="ach">${badgeTile("rec", false, 56)}<span class="ach-t"><b>Record Day</b><small>${(() => { const k = dayKey(), prev = Math.max(0, ...Object.entries(Period.days()).filter(([d]) => d !== k).map(([, v]) => v.st || 0)); return prev >= 5 ? `Beat your best day: ${prev} stories (today: ${Period.reads(k)})` : "Read 5 stories in a day to set your first record"; })()}</small></span></div>
     </div></section>
-    ${coll.length ? `<section class="ach-sec"><div class="h2row"><h2 class="h2">Your collection</h2><span class="sub">${coll.length}</span></div><div class="coll">${coll.map(x => `<span class="cl">${badgeTile(x.k, true, 60)}<b>${x.name}</b><small>${Daily.day(`${x.d.split("-")[0]}-${x.d.split("-")[1].padStart(2, "0")}-${x.d.split("-")[2].padStart(2, "0")}`, { day: "numeric", month: "short" })}</small></span>`).join("")}</div></section>` : ""}
+    ${coll.length ? `<section class="ach-sec"><div class="h2row"><h2 class="h2">Your collection</h2><span class="sub">${coll.length}</span></div><div class="coll">${coll.map(x => `<span class="cl">${badgeTile(x.k, true, 60, x.id || x.k)}<b>${x.name}</b><small>${Daily.day(`${x.d.split("-")[0]}-${x.d.split("-")[1].padStart(2, "0")}-${x.d.split("-")[2].padStart(2, "0")}`, { day: "numeric", month: "short" })}</small></span>`).join("")}</div></section>` : ""}
     ${BADGE_GROUPS.map(([id, h, , f]) => { const ts = TROPHIES.filter(f); if (!ts.length) return ""; const n = ts.filter(t => got[t[0]]).length;
       return `<section class="ach-sec" id="bg-${id}"><div class="h2row"><h2 class="h2">${h}</h2><span class="sub">${n} of ${ts.length}</span></div>${id === "subjects" ? subjMedals(got) : `<div class="ach-list">${ts.filter(t => got[t[0]]).concat(ts.filter(t => !got[t[0]])).map(t => badgeRow(t, !!got[t[0]])).join("")}</div>`}</section>`; }).join("")}`;
   if (cur && cur.arg) requestAnimationFrame(() => { const g = el.querySelector(`#bg-${cur.arg}`); if (g) g.scrollIntoView({ block: "start" }); });

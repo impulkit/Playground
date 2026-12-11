@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><link rel="preload" href="core.b76dfc204c.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="shell.ece34d6760.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="app.e159b04d40.js" as="script">
+<meta charset="utf-8"><link rel="preload" href="core.c19d9fd62c.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="shell.b19bee2be4.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="app.06af93f1bc.js" as="script">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kyun</title><meta name="description" content="Free encyclopedia for curious kids aged 8 to 13: thousands of big questions answered with checked facts, real photos and quizzes. No ads."><link rel="canonical" href="https://impulkit.github.io/Playground/kyun/"><meta property="og:type" content="website"><meta property="og:site_name" content="Kyun"><meta property="og:title" content="Kyun: big questions, real answers">
 <meta property="og:description" content="Free stories for curious kids aged 8 to 13. Space, dinosaurs, history, how things work and more."><meta property="og:image" content="https://impulkit.github.io/Playground/kyun/og/kyun.jpg"><meta name="twitter:card" content="summary_large_image">
@@ -1541,6 +1541,7 @@ a.hub-band:active { background: var(--fill); }
 .theme-grid .tile { width: auto; }
 /* medal badges */
 .bdg, .bdg.got { background: none !important; box-shadow: none !important; border-radius: 0 !important; corner-shape: round !important; clip-path: none !important; width: var(--bs); height: var(--bs); display: inline-grid; place-items: center; }
+/*g2*/@supports (corner-shape: squircle) { .bdg, .bdg.got { corner-shape: round; } }/*/g2*/
 .bdg > svg.bdg-m { width: 100%; height: 100%; overflow: visible; }
 .bdg .bm-lip { fill: color-mix(in srgb, var(--sys-gray) 55%, var(--sys-gray5)); stroke: color-mix(in srgb, var(--sys-gray) 55%, var(--sys-gray5)); }
 .bdg .bm-face { fill: var(--sys-gray5); stroke: var(--sys-gray5); }
@@ -1572,6 +1573,61 @@ a.hub-band:active { background: var(--fill); }
 .sm-grid .sm b { font-size: 13px; line-height: 1.2; }
 .sm-grid .sm small { font-size: 11px; line-height: 1.25; max-width: 13ch; }
 .bdg:has(.bdg-t) { margin-bottom: 9px; }
+/* badge detail sheet */
+[data-badge] { cursor: pointer; }
+.bsheet { position: fixed; inset: 0; z-index: 95; display: flex; align-items: flex-end; justify-content: center; background: rgba(0,0,0,.32); opacity: 0; transition: opacity .25s; }
+.bsheet.on { opacity: 1; }
+.bs-card { width: 100%; max-width: 520px; background: var(--card); border-radius: 28px 28px 0 0; padding: 10px 24px calc(20px + env(safe-area-inset-bottom)); display: grid; justify-items: center; text-align: center; gap: 6px; transform: translateY(40px); transition: transform .3s cubic-bezier(.2,.9,.3,1.2); box-shadow: 0 -8px 30px rgba(0,0,0,.15); }
+/*g2*/@supports (corner-shape: squircle) { .bs-card { corner-shape: squircle; border-radius: 56px 56px 0 0; } }/*/g2*/
+.bsheet.on .bs-card { transform: none; }
+.bs-grab { width: 36px; height: 5px; border-radius: 3px; background: var(--sys-gray5); margin-bottom: 14px; }
+/*g2*/@supports (corner-shape: squircle) { .bs-grab { corner-shape: round; } }/*/g2*/
+.bs-k { margin-top: 12px; font: 700 13px var(--f-t); letter-spacing: .04em; text-transform: uppercase; color: var(--label2); }
+.bs-n { font: 800 26px/1.15 var(--f-d); color: var(--label); }
+.bs-how { margin: 2px 0 6px; font: 400 16px/1.35 var(--f-t); color: var(--label2); max-width: 32ch; }
+.bs-d { display: inline-flex; align-items: center; gap: 6px; margin: 0 0 10px; font: 600 15px var(--f-t); color: var(--sys-green); }
+.bs-d svg { width: 16px; height: 16px; }
+.bs-bar { width: 100%; max-width: 320px; margin-top: 6px; }
+.bs-left { margin: 4px 0 12px; font: 400 15px var(--f-t); color: var(--label2); }
+.bs-left b { color: var(--label); }
+.bs-card .btn.wide { width: 100%; max-width: 360px; display: inline-flex; justify-content: center; align-items: center; gap: 8px; }
+.bs-card .btn svg { width: 18px; height: 18px; }
+.bs-wa { background: color-mix(in srgb, var(--sys-green) 14%, transparent); color: var(--sys-green); }
+.bs-x { margin-top: 4px; }
+/* progress: thicker bar, number beside it in plain text */
+.pb { display: flex; align-items: center; gap: 10px; margin-top: 8px; }
+.pb .ach-bar { flex: 1; height: 10px; margin: 0; border-radius: 5px; }
+/*g2*/@supports (corner-shape: squircle) { .pb .ach-bar { corner-shape: round; } }/*/g2*/
+.pb .ach-bar i { border-radius: 5px; min-width: 10px; }
+/*g2*/@supports (corner-shape: squircle) { .pb .ach-bar i { corner-shape: round; } }/*/g2*/
+.pb-n { flex: none; min-width: 3.2em; text-align: right; font: 700 15px var(--f-t); font-style: normal; color: var(--label); font-variant-numeric: tabular-nums; }
+.pb.bs-bar { width: 100%; max-width: 340px; }
+.pb.bs-bar .ach-bar { height: 12px; }
+.pb.bs-bar .pb-n { font-size: 17px; }
+/* Perfect Week day states */
+.sd.half i { background: color-mix(in srgb, var(--sys-indigo) 18%, var(--card)); }
+.sd.half i b { width: 8px; height: 8px; border-radius: 50%; background: var(--sys-indigo); }
+/*g2*/@supports (corner-shape: squircle) { .sd.half i b { corner-shape: round; } }/*/g2*/
+.sd i s { width: 10px; height: 2px; border-radius: 1px; background: var(--sys-gray); opacity: .5; }
+/*g2*/@supports (corner-shape: squircle) { .sd i s { corner-shape: round; } }/*/g2*/
+.sd.fut i { opacity: .45; }
+.pw-key { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin-top: 8px; font: 400 12px var(--f-t); color: var(--label2); }
+.pw-key b { color: var(--label); font-weight: 700; }
+.pw-key .k { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-left: 4px; }
+/*g2*/@supports (corner-shape: squircle) { .pw-key .k { corner-shape: round; } }/*/g2*/
+.pw-key .k.lit { background: var(--sys-indigo); }
+.pw-key .k.half { background: color-mix(in srgb, var(--sys-indigo) 18%, var(--card)); box-shadow: inset 0 0 0 3px color-mix(in srgb, var(--sys-indigo) 18%, var(--card)); position: relative; }
+.pw-key .k.half::after { content: ""; position: absolute; inset: 3px; border-radius: 50%; background: var(--sys-indigo); }
+/*g2*/@supports (corner-shape: squircle) { .pw-key .k.half::after { corner-shape: round; } }/*/g2*/
+/* Home: Trending today */
+.trend .h2row .sub svg { width: 18px; height: 18px; color: var(--tint); }
+.tr-row { gap: 12px; align-items: center; }
+.tr-n { flex: none; width: 22px; text-align: center; font: 800 20px var(--f-d); color: var(--tint); font-variant-numeric: tabular-nums; }
+.tr-row .ph, .tr-row > img, .tr-row > picture, .tr-row > span.photo { flex: none; width: 56px; height: 56px; border-radius: 12px; overflow: hidden; object-fit: cover; }
+/*g2*/@supports (corner-shape: squircle) { .tr-row .ph, .tr-row > img, .tr-row > picture, .tr-row > span.photo { corner-shape: squircle; border-radius: 24px; } }/*/g2*/
+.tr-row .row-t b { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.pw-key, .ach .pw-key { font-size: 12px; line-height: 1.3; }
+.ach .pw-key b { font-size: 12px; }
 
 </style>
 </head>
@@ -1742,7 +1798,7 @@ document.getElementById("view").innerHTML=s.view;document.body.dataset.screen="t
 })();
 </script>
 <script type="application/json" id="d-SPLIT">1</script>
-<script type="application/json" id="d-CORE">"core.b76dfc204c.json"</script>
-<script>(function(){var get=function(){return fetch("shell.ece34d6760.json").then(function(r){if(!r.ok)throw 0;return r.json()})},D=get().catch(function(){return new Promise(function(ok){setTimeout(ok,800)}).then(get)}),go=function(){if(go.d)return;go.d=1;D.then(function(j){window.__D=j;var s=document.createElement("script");s.src="app.e159b04d40.js";document.body.appendChild(s)})};requestAnimationFrame(function(){setTimeout(go,0)});setTimeout(go,150)})()</script>
+<script type="application/json" id="d-CORE">"core.c19d9fd62c.json"</script>
+<script>(function(){var get=function(){return fetch("shell.b19bee2be4.json").then(function(r){if(!r.ok)throw 0;return r.json()})},D=get().catch(function(){return new Promise(function(ok){setTimeout(ok,800)}).then(get)}),go=function(){if(go.d)return;go.d=1;D.then(function(j){window.__D=j;var s=document.createElement("script");s.src="app.06af93f1bc.js";document.body.appendChild(s)})};requestAnimationFrame(function(){setTimeout(go,0)});setTimeout(go,150)})()</script>
 </body>
 </html>
