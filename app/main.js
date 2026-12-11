@@ -50,7 +50,7 @@ const Store = {
   load() { try { this.s = JSON.parse(localStorage.getItem(this.k)); } catch (er) { this.s = null; }
     this.s = Object.assign({ region: null, visited: {}, trail: [], saved: [], recent: [], plus: false, quiz: { day: "", n: 0, best: 0 }, pts: 0, sound: true }, this.s || {}); },
   save() { try { localStorage.setItem(this.k, JSON.stringify(this.s)); } catch (er) {} },
-  visit(id) { const before = Brain.level().i; if (typeof Stats !== "undefined") Stats.ev("story"); const v = this.s.visited[id] || (this.s.visited[id] = { n: 0 }); v.n++; v.last = Date.now(); const first = v.n === 1; setTimeout(() => { const wasKept = Streak.view().done; Brain.check(before); Streak.active(); Daily3.read(id); if (typeof Issue === "object") Issue.read(id); Trophies.check();
+  visit(id) { const before = Brain.level().i; if (typeof Stats !== "undefined") Stats.ev("story"); const v = this.s.visited[id] || (this.s.visited[id] = { n: 0 }); v.n++; v.last = Date.now(); const first = v.n === 1; setTimeout(() => { const wasKept = Streak.view().done; Brain.check(before); Streak.active(); Daily3.read(id); if (typeof Issue === "object") Issue.read(id); Trophies.check(); if (typeof Period === "object") Period.check();
       if (first) { const sv = Streak.view(), pr = (typeof Issue === "object" && Store.s.iss && Store.s.iss.day === dayKey()) ? Issue.progress(Store.s.since ? 9 : 0) : null;
         toast(`+1 curiosity point${pr && pr.of && pr.ps.some(p => (p.ids || [p.id]).includes(id)) ? ` · ${pr.n} of ${pr.of} in today’s issue` : ""}`);
         if (!wasKept && sv.done) setTimeout(() => toast(`🔥 Streak kept · ${sv.n} ${sv.n === 1 ? "day" : "days"}`), 200); } }, 600);
@@ -228,9 +228,11 @@ const Daily3 = {
 };
 /* ---------------- GAME LOOK (Duolingo-inspired: bold, bright, chunky, each badge its own colour) ---------------- */
 const FLAME = (on = true) => `<svg class="flame${on ? " on" : ""}" viewBox="0 0 32 40" aria-hidden="true"><path d="M16 1c1.5 6.5 9.5 10 11.8 18.2C30.6 29.3 24 38.5 16 38.5S1.4 31.8 3.6 22.6C5 16.7 9.6 14 10.7 8.6c2.4 2.4 3.1 5.2 3 8.1C17.6 13.4 17.7 7 16 1z"/><path class="fl-in" d="M16 21c.9 3.4 5.6 5.1 5.6 9.4 0 3.7-2.6 6.3-5.6 6.3s-5.6-2.5-5.6-6c0-3 2.2-4.4 2.9-7 1.2 1 1.7 2.4 1.6 3.9 1.5-1.5 1.8-3.9 1.1-6.6z"/></svg>`;
-const BADGE_C = (k) => /^s\d/.test(k) ? "#ff7a00" : /^bq|^r10/.test(k) ? "#9b5cff" : /^rh|^day/.test(k) ? "#14b8a6" : k === "wow10" ? "#ff4f8b" : k === "c50" ? "#3b82f6" : /^w5|^wall/.test(k) ? "#0ea5e9" :
-  /^m\d+-/.test(k) ? ((WORLDS[k.replace(/^m\d+-/, "")] || {}).color || "#22c55e") : "#22c55e";
-const badgeTile = (k, got, size = 64) => `<span class="bdg${got ? " got" : ""}" style="--bc:${BADGE_C(k)};--bs:${size}px">${ICON[Trophies.icon(k)] || ICON.trophy}</span>`;
+/* one hue per kind of badge, all at the same strength, so the collection reads as one family */
+const BADGE_H = (k) => /^s\d/.test(k) ? 24 : /^(mo|wk|pw|wr)/.test(k) ? 38 : /^rec/.test(k) ? 48 : /^rh|^day/.test(k) ? 174 : /^bq|^r10/.test(k) ? 258 : /^m\d+-/.test(k) ? 150 : /^w5|^wall|^c50/.test(k) ? 210 : k === "wow10" ? 336 : 16;
+const BADGE_C = (k) => `hsl(${BADGE_H(k)} 62% 50%)`;
+const badgeIcon = (k) => /^(mo|wk|pw|wr)/.test(k) ? "today" : /^rec/.test(k) ? "spark" : Trophies.icon(k);
+const badgeTile = (k, got, size = 64) => `<span class="bdg${got ? " got" : ""}" style="--h:${BADGE_H(k)};--bc:${BADGE_C(k)};--bs:${size}px">${ICON[badgeIcon(k)] || ICON.trophy}</span>`;
 /* the streak, big: flame and number, the week as circles that fill on days read */
 function streakHero() { const sv = Streak.view(), st = Streak.get(), today = new Date(), dow = (today.getDay() + 6) % 7, lastN = st.last ? dayNum(st.last) : -1, runFrom = lastN - sv.n + 1;
   const week = []; for (let i = 0; i < 7; i++) { const d = new Date(today); d.setDate(today.getDate() - dow + i); const dn = dayNum(dayKey(d)), lit = sv.n > 0 && dn >= runFrom && dn <= lastN;
@@ -241,6 +243,33 @@ function streakHero() { const sv = Streak.view(), st = Streak.get(), today = new
 /* achievements, Duolingo style: closest first with progress bars, then everything */
 function badgeRow(t, got) { const P = BADGE_P[t[0]] ? BADGE_P[t[0]]() : [got ? 1 : 0, 1], a = Math.min(P[0], P[1]), b = P[1];
   return `<div class="ach${got ? " got" : ""}">${badgeTile(t[0], got)}<span class="ach-t"><b>${t[1]}</b><small>${t[2]}</small>${got ? `<span class="ach-done">${ICON.check} Earned</span>` : `<span class="ach-bar"><i style="width:${Math.max(4, Math.round(a / b * 100))}%;--bc:${BADGE_C(t[0])}"></i><em>${a}/${b}</em></span>`}</span></div>`; }
+
+/* ---------------- PERIODIC AWARDS: a monthly challenge and weekly awards, kept as dated medals ---------------- */
+const Period = {
+  days() { return Store.s.days || {}; },
+  reads(k) { return (this.days()[k] || {}).st || 0; },
+  monday(d = new Date()) { const m = new Date(d); m.setHours(12, 0, 0, 0); m.setDate(m.getDate() - ((m.getDay() + 6) % 7)); return m; },
+  weekKeys(d) { const m = this.monday(d), out = []; for (let i = 0; i < 7; i++) { const x = new Date(m); x.setDate(m.getDate() + i); out.push(dayKey(x)); } return out; },
+  wkId(d) { const m = this.monday(d); return `${m.getFullYear()}-${String(m.getMonth() + 1).padStart(2, "0")}-${String(m.getDate()).padStart(2, "0")}`; },
+  moId(d = new Date()) { return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`; },
+  monthName(d = new Date()) { return d.toLocaleDateString(LOC(), { month: "long" }); },
+  monthReads(d = new Date()) { const y = d.getFullYear(), m = d.getMonth(); let n = 0; for (const [k, v] of Object.entries(this.days())) { const p = k.split("-").map(Number); if (p[0] === y && p[1] - 1 === m) n += v.st || 0; } return n; },
+  /* this month's goal: a little above last month, never below 20 or above 60 */
+  target(d = new Date()) { const prev = new Date(d.getFullYear(), d.getMonth() - 1, 15), last = this.monthReads(prev); return last ? Math.max(20, Math.min(60, Math.round(last * 1.1 / 5) * 5)) : 30; },
+  daysLeft(d = new Date()) { return new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate() - d.getDate(); },
+  weekReads(d) { return this.weekKeys(d).reduce((a, k) => a + this.reads(k), 0); },
+  perfect(d) { const iss = Store.s.issDays || {}; return this.weekKeys(d).map(k => !!iss[k]); },
+  got() { return Store.s.ptro || (Store.s.ptro = {}); },
+  award(id, k, name, sub, quiet) { const g = this.got(); if (g[id]) return; g[id] = { k, name, sub, d: dayKey() }; Store.save(); if (quiet) { toast(`New award: ${name}`); return; }
+    setTimeout(() => { Sound.play("level"); popCard("New award", name, sub, "See my badges", badgeIcon(k)); }, 1400); },
+  check(quiet) { const now = new Date(), mo = this.moId(now), wk = this.wkId(now), mn = this.monthName(now);
+    if (this.monthReads(now) >= this.target(now)) this.award(`mo-${mo}`, "mo", `${mn} ${now.getFullYear()} Challenge`, `You read ${this.target(now)} stories in ${mn}.`, quiet);
+    if (this.weekReads(now) >= 15) this.award(`wr-${wk}`, "wr", "Weekly Reader", `15 stories in the week of ${this.monday(now).toLocaleDateString(LOC(), { day: "numeric", month: "short" })}.`, quiet);
+    if (this.perfect(now).every(Boolean)) this.award(`pw-${wk}`, "pw", "Perfect Week", "You finished today's issue every day, Monday to Sunday.", quiet);
+    const k = dayKey(), today = this.reads(k), prev = Math.max(0, ...Object.entries(this.days()).filter(([d]) => d !== k).map(([, v]) => v.st || 0));   // best of earlier days only
+    Store.s.bestDay = Math.max(prev, today);
+    if (prev >= 5 && today > prev) this.award(`rec-${k}`, "rec", "Record Day", `${today} stories in one day, beating your best of ${prev}.`, quiet); }
+};
 
 /* ---------------- RABBIT HOLE: depth is Kyun's signature game ----------------
    A chain grows each time a story is opened from inside another story, and starts over from anywhere else.
@@ -729,7 +758,7 @@ function navbar(cur, depth) {
   const sv = $("#nav-save", bar); if (sv) sv.onclick = () => { const on = Store.toggleSave(cur.id); sv.setAttribute("aria-pressed", on); toast(on ? "Saved to Library" : "Removed from Library"); };
   requestAnimationFrame(onScroll);   /* after the first paint: reading scroll position forces a layout */
 }
-const TITLES = { progress: "Progress", brain: "Curiosity level",  today: "Home", daily: "In the News", explore: "Explore", search: "Search", library: "You", timeline: "Through Time", places: "Around the World", saved: "Saved", history: "History", parents: "For Parents", collection: "Collection" };
+const TITLES = { progress: "Progress", brain: "Curiosity level", badges: "Badges",  today: "Home", daily: "In the News", explore: "Explore", search: "Search", library: "You", timeline: "Through Time", places: "Around the World", saved: "Saved", history: "History", parents: "For Parents", collection: "Collection" };
 /* Liquid Glass tab bar: a floating glass pill (Today, Explore, Library) with a sliding glass lens behind the
    current tab, plus a separate round Search button, as in iOS 26. It shrinks while you scroll down. */
 const PILL = ["today", "daily", "explore"];
@@ -993,7 +1022,7 @@ const Issue = {
     if ((Store.s.bq || {}).day === k && Store.s.bq.right) n++; return n + (((Store.s.fx || {}).day === k && Store.s.fx.bonus) || 0) + (Store.s.iss && Store.s.iss.day === k && Store.s.iss.done ? 3 : 0); },
   read(id) { const s = Store.s.iss; if (!s || s.day !== dayKey()) return; if (s.pages.some(p => (p.ids || [p.id]).includes(id))) this.check(); },
   check() { const s = Store.s.iss; if (!s || s.day !== dayKey() || s.done) return; const n = s.pages.filter(p => this.done(p)).length;
-    if (n >= s.pages.length) { s.done = 1; Store.s.issN = (Store.s.issN || 0) + 1; Store.s.pts = (Store.s.pts || 0) + 3; Store.save(); const sv = Streak.view();
+    if (n >= s.pages.length) { s.done = 1; Store.s.issN = (Store.s.issN || 0) + 1; Store.s.pts = (Store.s.pts || 0) + 3; (Store.s.issDays || (Store.s.issDays = {}))[dayKey()] = 1; Store.save(); Period.check(); const sv = Streak.view();
       setTimeout(() => { Sound.play("level"); popCard("Today's issue", "Issue complete", `${sv.n > 1 ? `${sv.n}-day streak kept. ` : ""}+3 bonus points for finishing. ${this.points()} curiosity points today.`, "Keep exploring", "check"); }, 900); } },
   explored() { const k = dayKey(), f = Store.s.fx && Store.s.fx.day === k ? Store.s.fx : (Store.s.fx = { day: k, n: 0, bonus: 0 }); f.n++;
     if (f.n % 5 === 0) { f.bonus++; Store.s.pts = (Store.s.pts || 0) + 1; Sound.play("right"); setTimeout(() => toast(`+1 bonus point for exploring (${f.n} stories today)`), 700); }
@@ -1026,11 +1055,11 @@ const Issue = {
   /* "Your day": three plain, labelled numbers (streak, today's issue, next badge); tap for the full progress page */
   strip(age) { const { n, of } = this.progress(age), sv = Streak.view(), nb = Trophies.closest(1)[0];
     return `<section class="yd" aria-label="Your day">
-      <div class="yd-h"><b>Your day</b><a href="#" data-push="brain">See progress ›</a></div>
+      <div class="yd-h"><b>Your day</b><span><a href="#" data-push="badges">Badges</a> · <a href="#" data-push="brain">Progress ›</a></span></div>
       <div class="yd-cols">
         <a href="#" class="yd-c${sv.done ? " on" : ""}" data-push="brain">${FLAME(sv.n > 0)}<b>${sv.n} ${sv.n === 1 ? "day" : "days"}</b><small>Streak · ${sv.n === 0 ? "start today" : sv.done ? "kept today" : "read 1 to keep"}</small></a>
         <a href="#" class="yd-c" data-push="brain"><span class="yd-ring">${ring(of ? n / of * 100 : 0, "", 34, 5)}</span><b>${n} of ${of}</b><small>Today’s issue${n >= of ? " · done" : ""}</small></a>
-        ${nb ? `<a href="#" class="yd-c" data-push="brain">${badgeTile(nb.t[0], false, 34)}<b>${nb.b - nb.a} to go</b><small>${nb.t[1]}</small></a>` : ""}
+        ${nb ? `<a href="#" class="yd-c" data-push="badges">${badgeTile(nb.t[0], false, 34)}<b>${nb.b - nb.a} to go</b><small>${nb.t[1]}</small></a>` : ""}
       </div></section>`; },
   pageNo(i, of) { return `<small class="ip-no">${i + 1} / ${of}</small>`; },
   /* one page of the issue; each has a small label saying what it is */
@@ -1072,6 +1101,7 @@ SCREENS.today = (el, cur) => {
   const date = d.toLocaleDateString(LOC(), { weekday: "long", day: "numeric", month: "long" }).toUpperCase();
   const sv = Streak.view(), L = Brain.level();
   if (age >= 1) {
+    Period.check(true);
     const { ps, n: nDone, of } = Issue.progress(age), complete = nDone >= of, hr = d.getHours();
     const st = Streak.get(), gap = st.last ? dayNum(dayKey()) - dayNum(st.last) : 0;
     const missed = gap >= 2 ? Daily.all().filter(x => Daily.ago(x.dt) >= 1 && Daily.ago(x.dt) < gap).length : 0;
@@ -1338,13 +1368,34 @@ SCREENS.history = (el) => {
   el.innerHTML = `${largeTitle("History")}${h.length ? `<div class="list inset">${h.map(([id]) => row(id, WORLDS[NODE[id].w].name)).join("")}</div><button class="btn plain wide" id="h-clr">Clear History</button>` : `<div class="empty"><b>No history yet</b><p>Stories you read will show up here.</p></div>`}`;
   const c = $("#h-clr", el); if (c) c.onclick = () => { if (c.dataset.sure) { Store.s.visited = {}; Store.s.trail = []; Store.save(); render("tab"); } else { c.dataset.sure = 1; c.textContent = "Tap again to clear"; } };
 };
+/* ---------------- BADGES: this month, this week, your collection, all badges by kind ---------------- */
+SCREENS.badges = (el) => {
+  masteryBadges(); Period.check(true); const now = new Date(), got = Store.s.tro || {}, pg = Period.got(), mn = Period.monthName(now);
+  const mR = Period.monthReads(now), mT = Period.target(now), mPct = Math.min(100, Math.round(mR / mT * 100)), moGot = !!pg[`mo-${Period.moId(now)}`];
+  const wR = Period.weekReads(now), perf = Period.perfect(now), dow = (now.getDay() + 6) % 7;
+  const wk = Period.weekKeys(now).map((k, i) => `<span class="sd${perf[i] ? " lit" : ""}${i === dow ? " now" : ""}${i > dow ? " fut" : ""}"><small>${new Date(Period.monday(now).getTime() + i * 864e5).toLocaleDateString(LOC(), { weekday: "narrow" })}</small><i>${perf[i] ? ICON.check : ""}</i></span>`).join("");
+  const coll = Object.entries(got).map(([k, d]) => ({ k, name: (TROPHIES.find(t => t[0] === k) || [])[1], d })).filter(x => x.name)
+    .concat(Object.entries(pg).map(([id, v]) => ({ k: v.k, name: v.name, d: v.d, id }))).sort((a, b) => dayNum(b.d) - dayNum(a.d));
+  const groups = [["Streaks", t => /^s\d/.test(t[0])], ["Rabbit holes", t => /^rh|^day/.test(t[0])], ["Questions", t => /^bq|^r10/.test(t[0])], ["Reading", t => /^first|^mission|^d3|^c50|^wow|^w5|^wall/.test(t[0])], ["Subjects", t => /^m\d/.test(t[0])]];
+  el.innerHTML = `${largeTitle("Badges", `${Trophies.count() + Object.keys(pg).length} earned`.toUpperCase())}
+    <section class="aw-month${moGot ? " got" : ""}">${badgeTile("mo", moGot, 88)}<span class="awm-t"><small>${mn} Challenge</small><b>${moGot ? "Done!" : `Read ${mT} stories in ${mn}`}</b>
+      <span class="ach-bar"><i style="width:${Math.max(3, mPct)}%;--bc:${BADGE_C("mo")}"></i><em>${Math.min(mR, mT)}/${mT}</em></span><span class="awm-n">${moGot ? `Medal earned. A new challenge starts on the 1st.` : `${Period.daysLeft(now)} days left · about ${Math.max(1, Math.ceil((mT - mR) / Math.max(1, Period.daysLeft(now) + 1)))} a day`}</span></span></section>
+    <section class="ach-sec"><div class="h2row"><h2 class="h2">This week</h2></div><div class="ach-list">
+      <div class="ach">${badgeTile("pw", perf.every(Boolean), 56)}<span class="ach-t"><b>Perfect Week</b><small>Finish today's issue every day, Monday to Sunday</small><span class="sh-week mini">${wk}</span></span></div>
+      <div class="ach">${badgeTile("wr", wR >= 15, 56)}<span class="ach-t"><b>Weekly Reader</b><small>Read 15 stories this week</small><span class="ach-bar"><i style="width:${Math.max(3, Math.min(100, Math.round(wR / 15 * 100)))}%;--bc:${BADGE_C("wr")}"></i><em>${Math.min(wR, 15)}/15</em></span></span></div>
+      <div class="ach">${badgeTile("rec", false, 56)}<span class="ach-t"><b>Record Day</b><small>${(() => { const k = dayKey(), prev = Math.max(0, ...Object.entries(Period.days()).filter(([d]) => d !== k).map(([, v]) => v.st || 0)); return prev >= 5 ? `Beat your best day: ${prev} stories (today: ${Period.reads(k)})` : "Read 5 stories in a day to set your first record"; })()}</small></span></div>
+    </div></section>
+    ${coll.length ? `<section class="ach-sec"><div class="h2row"><h2 class="h2">Your collection</h2><span class="sub">${coll.length}</span></div><div class="coll">${coll.map(x => `<span class="cl">${badgeTile(x.k, true, 60)}<b>${x.name}</b><small>${Daily.day(`${x.d.split("-")[0]}-${x.d.split("-")[1].padStart(2, "0")}-${x.d.split("-")[2].padStart(2, "0")}`, { day: "numeric", month: "short" })}</small></span>`).join("")}</div></section>` : ""}
+    ${groups.map(([h, f]) => { const ts = TROPHIES.filter(f); if (!ts.length) return ""; const n = ts.filter(t => got[t[0]]).length;
+      return `<section class="ach-sec"><div class="h2row"><h2 class="h2">${h}</h2><span class="sub">${n} of ${ts.length}</span></div><div class="ach-list">${ts.filter(t => got[t[0]]).concat(ts.filter(t => !got[t[0]])).map(t => badgeRow(t, !!got[t[0]])).join("")}</div></section>`; }).join("")}`;
+};
 SCREENS.brain = (el) => {
   const L = Brain.level();
   const ageB = Store.s.since ? Math.max(1, dayNum(dayKey()) - dayNum(Store.s.since)) : 1;
   const near = Trophies.closest(3), got = Store.s.tro || {};
   el.innerHTML = `${largeTitle("Your progress")}
     ${streakHero()}
-    ${near.length ? `<section class="ach-sec"><div class="h2row"><h2 class="h2">Closest badges</h2><span class="sub">${Trophies.count()} of ${TROPHIES.length} earned</span></div><div class="ach-list">${near.map(x => badgeRow(x.t, false)).join("")}</div></section>` : ""}
+    ${near.length ? `<section class="ach-sec"><div class="h2row"><h2 class="h2">Closest badges</h2><a href="#" class="sub tint" data-push="badges">All badges ›</a></div><div class="ach-list">${near.map(x => badgeRow(x.t, false)).join("")}</div></section>` : ""}
     <section class="card brain-card"><small class="eyebrow">${ICON.spark} Level ${L.n} of ${LEVELS.length}</small><b class="bl-name">${L.name}</b>
       <span class="bc-bar big"><i style="width:${L.pct}%"></i></span><p>${L.next ? `<b>${L.need}</b> more curiosity ${L.need === 1 ? "point" : "points"} to become a <b>${L.next}</b>.` : "You reached the top. You're a Kyun Legend!"}</p>
       <p class="muted">You get 1 curiosity point for every new story you read and every question you get right. You have <b>${L.p}</b>.</p></section>
