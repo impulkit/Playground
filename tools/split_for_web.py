@@ -167,7 +167,7 @@ out = out.replace('<meta charset="utf-8">', '<meta charset="utf-8"><link rel="pr
 out = out.replace('<meta charset="utf-8">', '<meta charset="utf-8"><link rel="preload" href="%sphotos.json" as="fetch" crossorigin="anonymous">' % ('../' if SUB else ''), 1)
 # web fonts must never hold up the first paint (system font until Inter arrives)
 out = re.sub(r'<link rel="stylesheet" href="(https://fonts.googleapis.com/[^"]+)">',
-             r'<link rel="stylesheet" href="\1" media="print" onload="this.media=\'all\'">', out)
+             lambda m: '<link rel="stylesheet" href="%s" media="print" onload="this.media=&#39;all&#39;">' % m.group(1), out)
 # Mark the page as split so the app fetches bodies on demand.
 # (the d-SPLIT marker, which tells the app to fetch bodies on demand, is added next to d-CORE above)
 
@@ -190,10 +190,21 @@ import shutil, html as H
 web = os.path.join(ROOT, 'web')
 if os.path.isdir(web):
     shutil.copytree(web, d, dirs_exist_ok=True, ignore=(shutil.ignore_patterns('og') if LANG != 'en' else None))
+    if LANG != 'en':  # the language's own manifest: lang, and shortcut names from its ui.yml
+        mf = os.path.join(d, 'manifest.webmanifest'); m = json.load(open(mf, encoding='utf-8'))
+        try:
+            import yaml
+            ui = yaml.safe_load(open(os.path.join(ROOT, 'content', 'i18n', LANG, 'ui.yml'), encoding='utf-8')) or {}
+        except Exception:
+            ui = {}
+        m['lang'] = LANG
+        for sc in m.get('shortcuts', []):
+            sc['name'] = ui.get(sc['name'], sc['name'])
+        json.dump(m, open(mf, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 # One tiny page per story at s/<id>.html. WhatsApp and other apps read its preview tags (question, surprising fact,
 # subject picture), and a person who taps it lands on that story in the app.
-ROOT_BASE = os.environ.get('KYUN_BASE', 'https://impulkit.github.io/Playground/kyun/')
+from site_base import BASE as ROOT_BASE  # noqa: E402  (KYUN_BASE, one default)
 BASE = ROOT_BASE + SUB
 sd = os.path.join(d, 's')
 shutil.rmtree(sd, ignore_errors=True); os.makedirs(sd)
@@ -215,6 +226,8 @@ for n in NODES:
 
 # preview tags for the app itself
 idx = os.path.join(d, 'index.html'); t = open(idx, encoding='utf-8').read()
+if 'name="kyun-base"' not in t:
+    t = t.replace('<meta charset="utf-8">', '<meta charset="utf-8"><meta name="kyun-base" content="%s">' % H.escape(BASE), 1)
 if 'og:title' not in t:
     t = t.replace('</title>', '''</title><meta name="description" content="Big things, explained simply, for anyone curious from 8 to 80: thousands of big questions answered with checked facts, real photos and quizzes. No ads."><link rel="canonical" href="''' + BASE + '''"><meta property="og:type" content="website"><meta property="og:site_name" content="Kyun"><meta property="og:title" content="Kyun: big things, explained simply">
 <meta property="og:description" content="Today’s news and the world’s big ideas, for anyone curious from 8 to 80. Free, no ads."><meta property="og:image" content="''' + ROOT_BASE + '''og/kyun.jpg"><meta name="twitter:card" content="summary_large_image">''', 1)

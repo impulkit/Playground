@@ -19,8 +19,11 @@ const Data = {
     if (this.ok) return Promise.resolve(); if (this.p) return this.p;
     const url = JSON.parse(document.getElementById("d-CORE").textContent);
     return this.p = fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(j => this.merge(j))
-      .catch(() => { this.p = null; setTimeout(() => this.load(), 1500); });
+      .catch(() => { this.p = null; const d = [1500, 3000, 6000][this.tries++];   // back off, then stop and say so
+        if (d) setTimeout(() => this.load(), d); else { this.failed = true; $$(".load-msg[data-core]").forEach(m => { m.hidden = false; }); } });
   },
+  tries: 0, failed: false,
+  retry() { this.tries = 0; this.failed = false; $$(".load-msg[data-core]").forEach(m => { m.hidden = true; }); this.load(); },
   merge(j) {
     for (const id in j.N) { const n = NODE[id]; if (!n) continue; const [h, w, l] = j.N[id];
       if (h != null) n.hook = h; if (w != null) n.wow = w; if (j.N[id][3] != null) n.cert = j.N[id][3];
@@ -35,6 +38,13 @@ const Data = {
   then(f) { if (this.ok) f(); else this.wait.push(f); }
 };
 Data.load();
+/* Error reports: off unless ERR_URL is set (no third-party analytics). Sends message, place, app file, standalone. */
+const ERR_URL = "";
+if (ERR_URL) { let sent = 0; const report = (msg, at) => { try { if (sent++ > 5) return;
+    const app = (document.querySelector('link[rel="preload"][as="script"]') || {}).href || "";
+    navigator.sendBeacon(ERR_URL, JSON.stringify({ msg: String(msg).slice(0, 300), at: String(at || "").slice(0, 200), app, standalone: matchMedia("(display-mode: standalone)").matches, url: location.pathname })); } catch (e) {} };
+  window.addEventListener("error", (e) => report(e.message, (e.filename || "") + ":" + (e.lineno || "")));
+  window.addEventListener("unhandledrejection", (e) => report(e.reason && (e.reason.stack || e.reason.message) || e.reason, "promise")); }
 const byWorld = (w) => NODES.filter(n => n.w === w);
 /* subjects with no articles yet are hidden; a missing start article falls back to the first one */
 WORLD_ORDER.splice(0, WORLD_ORDER.length, ...WORLD_ORDER.filter(w => NODES.some(n => n.w === w)));
@@ -507,7 +517,7 @@ const Coach = {
 };
 
 /* ---------------- SHARE CARDS: a "Did you know?" picture for WhatsApp ---------------- */
-const appURL = () => location.protocol.startsWith("http") ? location.origin + location.pathname.replace(/index\.html$/, "") : "https://impulkit.github.io/Playground/kyun/";
+const appURL = () => location.protocol.startsWith("http") ? location.origin + location.pathname.replace(/index\.html$/, "") : ((document.querySelector('meta[name="kyun-base"]') || {}).content || "https://kyun-rosy.vercel.app/");
 const storyURL = (id) => appURL() + (document.getElementById("d-SPLIT") ? "s/" + id + ".html" : "#s=" + id);
 const ShareCard = {
   lines(ctx, text, maxW, maxLines) { const words = String(text).split(/\s+/); let line = "", lines = [];
@@ -838,8 +848,12 @@ const Zoom = {
 function switchTab(t) { if (t === tab) { if (stacks[t].length > 1) { stacks[t] = [stacks[t][0]]; render("pop"); } else window.scrollTo({ top: 0, behavior: "smooth" }); return; } top_().y = window.scrollY; tab = t; render("tab"); }
 const open = (id) => push({ s: "article", id });
 const SCREENS = {};
+/* The open story stays in the address bar (#s=<id>) so reload, bookmarks and "share this page" keep it.
+   replaceState keeps history.state, so the Back handling above is unchanged. */
+function syncURL() { if (!window.__booted) return; try { const c = top_(), h = c && c.s === "article" && c.id ? "#s=" + c.id : "";
+  if (location.hash !== h) history.replaceState(history.state, "", location.pathname + location.search + h); } catch (e) {} }
 function render(how) {
-  setTimeout(BackBtn.arm, 0); $$(".coach").forEach(c => c.remove());
+  syncURL(); setTimeout(BackBtn.arm, 0); $$(".coach").forEach(c => c.remove());
   setTimeout(() => { const cur = top_(); if (stacks[tab].length >= 3) Coach.show("deep", 1200);
     if (tab === "search" && stacks.search.length === 1) Coach.show("search", 700);
     if (tab === "library" && stacks.library.length === 1) Coach.show("library", 700);
@@ -850,7 +864,8 @@ function render(how) {
   view.innerHTML = ""; const scr = document.createElement("div");
   scr.className = "screen " + (how === "push" ? "in-push" : how === "pop" ? "in-pop" : how === "swipe" || how === "zoom" ? "" : "in-tab"); view.appendChild(scr);
   if (!Data.ok && !Data.LITE.includes(cur.s)) {   // core data still arriving (well under a second): hold this screen
-    scr.innerHTML = `<div class="loading-body" aria-busy="true"><span></span><span></span><span></span></div>`;
+    scr.innerHTML = `<div class="loading-body" aria-busy="true"><span></span><span></span><span></span></div><p class="load-msg" data-core${Data.failed ? "" : " hidden"}>Couldn't load. <button class="link" data-retry-core>Try again</button></p>`;
+    $("[data-retry-core]", scr).onclick = () => Data.retry();
     Data.then(() => { if (top_() === cur && scr.isConnected) render("tab"); });
   } else SCREENS[cur.s](scr, cur);
   if (cur.s === "article" && Data.ok) artRail(scr);
@@ -1729,7 +1744,7 @@ SCREENS.parents = (el) => {
       <p class="sec-sub small-print">Testing Kyun with us? Send this anonymous summary (no names, no stories) to the person who shared Kyun with you.</p>
       <button class="btn tint wide" id="pilot-send">Send pilot report</button>
       ${PILOT_URL ? `<div class="row static"><span class="row-t"><b>Share anonymous pilot numbers</b><small>${Store.s.pilotOn ? `On${Store.s.cohort ? ` for group “${esc(Store.s.cohort)}”` : ""}. ` : ""}Minutes, stories and answers per day. No names, nothing typed.</small></span><div class="seg small" role="group"><button data-pil="1" aria-pressed="${!!Store.s.pilotOn}">On</button><button data-pil="0" aria-pressed="${!Store.s.pilotOn}">Off</button></div></div>` : ""}</section>
-    <section class="card prose"><h2 class="h3">Privacy</h2><p>Kyun has no ads, no accounts, no chat and no tracking. Reading history, saved stories and usage numbers stay on this device unless you choose to send a report below. Photos load from Wikimedia Commons, which receives standard web requests.</p></section>
+    <section class="card prose"><h2 class="h3">Privacy</h2><p>Kyun has no ads, no accounts, no chat and no tracking. Reading history, saved stories and usage numbers stay on this device unless you choose to send a report below. Photos load from Wikimedia Commons, which receives standard web requests. <a href="privacy/" target="_blank" rel="noopener">Read the privacy page</a></p></section>
     <section class="card prose"><h2 class="h3">How stories are written</h2><p>Every story lists its sources and says whether scientists are sure, mostly agree, or still debate. These early stories were drafted with AI help from published references and are waiting for expert review.</p></section>
     ${US() ? `<section class="card prose"><h2 class="h3">Purchases</h2><p>Kyun Plus can only be bought behind a parent check. Every story stays free.</p></section>` : ""}
     <section><h2 class="h2">Photo credits</h2><div class="list inset">${credits.length ? credits.map(([n, p]) => `<div class="row static"><span class="row-t"><b>${T(n.short)}</b><small>${esc(p.by)} · ${esc(p.lic)} · ${esc((p.file || "").replace(/_/g, " "))}</small></span></div>`).join("") : `<div class="row static"><span class="row-t"><small>Photos haven't loaded on this device yet.</small></span></div>`}</div></section>`;
@@ -2043,8 +2058,10 @@ Photos.fetchAll().catch(() => {});
 Stats.ev("open"); setTimeout(() => Stats.send(true), 4000);
 /* Shared links (#s=story-id) open that story, after the first-time intro if needed. */
 const deepId = (location.hash.match(/^#s=([a-z0-9-]+)/) || [])[1];
+/* App shortcuts (manifest.webmanifest) open a tab: #tab=daily, #tab=explore */
+{ const t = (location.hash.match(/^#tab=([a-z]+)/) || [])[1]; if (t && stacks[t] && !deepId) setTimeout(() => switchTab(t), 0); }
 /* A friend who opens a shared story sees that story first; the challenge comes when they go back to Today. */
-if (deepId && NODE[deepId]) { history.replaceState(null, "", location.pathname + location.search); if (!Store.s.region) { let tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {} Store.s.region = /Calcutta|Kolkata/.test(tz) ? "in" : "us"; Store.s.obLater = 1; Store.s.viaShare = 1; Store.save(); } setTimeout(() => { open(deepId); if (Store.s.obLater) setTimeout(() => toast("A friend sent you this story"), 2600); }, 50); }
+if (deepId && NODE[deepId]) { if (!Store.s.region) { let tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {} Store.s.region = /Calcutta|Kolkata/.test(tz) ? "in" : "us"; Store.s.obLater = 1; Store.s.viaShare = 1; Store.save(); } setTimeout(() => { open(deepId); if (Store.s.obLater) setTimeout(() => toast("A friend sent you this story"), 2600); }, 50); }
 if (!Store.s.region) onboarding();
 /* A tap made on the saved home screen before the app was ready (early script in tools/build.py) runs now,
    on the real element, so it is never lost. */

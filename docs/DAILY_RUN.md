@@ -38,24 +38,36 @@ Verify every claim with WebSearch, fix or soften, remove any source it cannot op
 
 Write `content/i18n/hi/<subject>/<id>.md` per docs/TRANSLATION_BRIEF.md (news date and sources exact), mirror any link changes in the Hindi files of edited stories, then a strict editor reread. `python3 tools/check_i18n.py hi` must show 0 errors.
 
-## 5. Build and publish
+## 5. Build
 
 ```
+export KYUN_BASE=https://kyun-rosy.vercel.app/   # public host for canonicals, sitemap, robots, og:image; default lives in tools/site_base.py
 sh tools/build_all.sh
-cd ../playground && git pull -q
+```
+
+## 6. Save the source first, then publish the built files
+
+Source goes to `kyun-source` **before** built files go to `main`. If the run dies after this step, the entry is safe in source and the next run rebuilds it; the other order silently un-publishes it the next day.
+
+```
+cd ../kyun-src && git add -A content docs tools app web && git commit -m "Daily entry <date>: <id>"
+git pull --rebase -q origin kyun-source && git push origin HEAD:kyun-source \
+  || (git pull --rebase -q origin kyun-source && git push origin HEAD:kyun-source)
+```
+
+Stop here if that push failed twice: do not publish built files that source does not have.
+
+```
+cd ../playground && git pull --rebase -q origin main
 cp kyun/photos.json /tmp/photos.json.keep
 rm -rf kyun/* && cp -r ../kyun-src/dist-web/* kyun/ && cp /tmp/photos.json.keep kyun/photos.json
 python3 -c "import glob,os,re;[os.remove(f) for f in glob.glob('kyun/**/*.*',recursive=True) if re.search(r'/(core|shell|app)\.[0-9a-f]+\.(json|js)$',f) and os.path.basename(f) not in open(os.path.join(os.path.dirname(f),'index.html'),encoding='utf-8').read()]"   # drop data files the page no longer uses
-git add -A kyun && git commit -m "Kyun: <date> In the News (<title>)" && git push origin HEAD:main
+git add -A kyun && git commit -m "Kyun: <date> In the News (<title>)"
+git pull --rebase -q origin main && git push origin HEAD:main \
+  || (git pull --rebase -q origin main && git push origin HEAD:main)
 ```
 
-Never overwrite kyun/photos.json with an older copy; the photo bake workflow updates it after each push.
-
-## 6. Save the source
-
-```
-cd ../kyun-src && git add -A content docs tools app && git commit -m "Daily entry <date>: <id>" && git push origin HEAD:kyun-source
-```
+Never overwrite kyun/photos.json with an older copy; the photo bake workflow updates it after each push (that is why the publish push rebases first).
 
 ## 7. Report
 
