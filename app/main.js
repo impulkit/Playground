@@ -781,8 +781,8 @@ function strip(h) { const d = document.createElement("div"); d.innerHTML = Strin
 let PH_EAGER = 2;
 function phErr(im) {
   if (im.dataset.r) { im.remove(); return; } im.dataset.r = "1"; const s = im.currentSrc || im.src;
-  const m = s.match(/^(https:\/\/upload\.wikimedia\.org\/wikipedia\/[^/]+)\/thumb\/(.+)\/(\d+)px-[^/]+$/);
-  const next = m ? (m[3] === "960" ? m[1] + "/" + m[2] : s.replace(/\/\d+px-([^/]+)$/, "/960px-$1")) : s;
+  const m = s.match(/^https:\/\/(?:upload|thumb)\.wikimedia\.org\/(wikipedia\/[^/]+)\/thumb\/(.+)\/(\d+)px-[^/]+$/);
+  const next = m ? (m[3] === "960" ? "https://upload.wikimedia.org/" + m[1] + "/" + m[2] : s.replace(/\/\d+px-([^/]+)$/, "/960px-$1")) : s;
   setTimeout(() => { if (im.isConnected) im.src = next; }, 1200 + Math.random() * 1800);
 }
 function ph(id, w, label) {

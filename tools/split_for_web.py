@@ -118,6 +118,23 @@ out = put(out, 'TIMELINE', [])
 out = put(out, 'PLACES', [])
 out = put(out, 'GLOSSARY', {})
 out = put(out, 'PHOTO_TITLES', {k: v for k, v in PT.items() if k in pool})
+# Photos for the first screen ride in the page too, so Home and In the News don't wait for photos.json (1 MB).
+# photos.json is baked on GitHub after each publish; read the published copy (KYUN_PHOTOS, or the playground
+# checkout next to this one) and keep only the pool's entries.
+_pj = os.environ.get('KYUN_PHOTOS') or os.path.join(ROOT, '..', 'playground', 'kyun', 'photos.json')
+try:
+    _allp = json.load(open(_pj, encoding='utf-8'))
+except (OSError, ValueError):
+    _allp = {}
+    print('split_for_web: no photos.json at %s, first-screen photos not baked' % _pj)
+_m_bp, _bp = block('BAKED_PHOTOS')
+_bp = dict(_bp or {})
+for _i in pool:
+    _e = _allp.get(_i)
+    if _i not in _bp and isinstance(_e, dict) and _e.get('thumb'):
+        _bp[_i] = {k: _e[k] for k in ('thumb', 'author', 'license', 'file') if _e.get(k)}
+out = put(out, 'BAKED_PHOTOS', _bp)
+print('split_for_web: %d first-screen photos baked into the page' % len(_bp))
 out = put(out, 'DEEP', {})
 out = out.replace('<script type="application/json" id="d-DEEP">', '<script type="application/json" id="d-SPLIT">1</script>\n<script type="application/json" id="d-CORE">"%s"</script>\n<script type="application/json" id="d-DEEP">' % core_name, 1)
 # The app code becomes its own hashed file (the browser caches its compiled form) and runs only after the first
