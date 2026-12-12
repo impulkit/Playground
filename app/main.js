@@ -697,7 +697,10 @@ const Photos = {
   },
   wrap(p) {  // p.thumb is the API's 960px thumb, or the original file if that is smaller than 960px
     const has = /\/960px-/.test(p.thumb);
-    return { ...p, u: (w) => has ? p.thumb.replace(/\/960px-/, `/${stdW(w) > 960 ? 960 : stdW(w)}px-`) : p.thumb };
+    // an original under 960px still gets a standard-width thumb for small boxes (a 56px row needn't load 1 MB)
+    const o = !has && String(p.thumb || "").match(/^(https:\/\/upload\.wikimedia\.org\/wikipedia\/[^/]+)\/(\w\/\w\w)\/([^/?]+\.(?:jpe?g|png|gif|webp))(?:\?.*)?$/i);
+    return { ...p, u: (w) => has ? p.thumb.replace(/\/960px-/, `/${stdW(w) > 960 ? 960 : stdW(w)}px-`)
+      : o && stdW(w) <= 500 ? `${o[1]}/thumb/${o[2]}/${o[3]}/${stdW(w)}px-${o[3]}` : p.thumb };
   },
   save() { try { const m = {}; Object.entries(this.map).forEach(([id, p]) => { if (p.thumb) m[id] = { thumb: p.thumb, by: p.by, lic: p.lic, file: p.file, cap: p.cap }; }); localStorage.setItem(this.key, JSON.stringify({ t: Date.now(), m })); } catch (er) {} },
   get(id) { return this.map[id] || null; },
@@ -781,6 +784,8 @@ function strip(h) { const d = document.createElement("div"); d.innerHTML = Strin
 let PH_EAGER = 2;
 function phErr(im) {
   if (im.dataset.r) { im.remove(); return; } im.dataset.r = "1"; const s = im.currentSrc || im.src;
+  const box = im.closest(".ph"), p = box && Photos.get(box.dataset.ph);
+  if (p && p.thumb && !/\/960px-/.test(p.thumb) && s !== p.thumb) { setTimeout(() => { if (im.isConnected) im.src = p.thumb; }, 800); return; }   // small original: the file itself
   const m = s.match(/^https:\/\/(?:upload|thumb)\.wikimedia\.org\/(wikipedia\/[^/]+)\/thumb\/(.+)\/(\d+)px-[^/]+$/);
   const next = m ? (m[3] === "960" ? "https://upload.wikimedia.org/" + m[1] + "/" + m[2] : s.replace(/\/\d+px-([^/]+)$/, "/960px-$1")) : s;
   setTimeout(() => { if (im.isConnected) im.src = next; }, 1200 + Math.random() * 1800);
