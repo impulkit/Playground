@@ -19,8 +19,11 @@ const Data = {
     if (this.ok) return Promise.resolve(); if (this.p) return this.p;
     const url = JSON.parse(document.getElementById("d-CORE").textContent);
     return this.p = fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(j => this.merge(j))
-      .catch(() => { this.p = null; setTimeout(() => this.load(), 1500); });
+      .catch(() => { this.p = null; const d = [1500, 3000, 6000][this.tries++];   // back off, then stop and say so
+        if (d) setTimeout(() => this.load(), d); else { this.failed = true; $$(".load-msg[data-core]").forEach(m => { m.hidden = false; }); } });
   },
+  tries: 0, failed: false,
+  retry() { this.tries = 0; this.failed = false; $$(".load-msg[data-core]").forEach(m => { m.hidden = true; }); this.load(); },
   merge(j) {
     for (const id in j.N) { const n = NODE[id]; if (!n) continue; const [h, w, l] = j.N[id];
       if (h != null) n.hook = h; if (w != null) n.wow = w; if (j.N[id][3] != null) n.cert = j.N[id][3];
@@ -35,6 +38,13 @@ const Data = {
   then(f) { if (this.ok) f(); else this.wait.push(f); }
 };
 Data.load();
+/* Error reports: off unless ERR_URL is set (no third-party analytics). Sends message, place, app file, standalone. */
+const ERR_URL = "";
+if (ERR_URL) { let sent = 0; const report = (msg, at) => { try { if (sent++ > 5) return;
+    const app = (document.querySelector('link[rel="preload"][as="script"]') || {}).href || "";
+    navigator.sendBeacon(ERR_URL, JSON.stringify({ msg: String(msg).slice(0, 300), at: String(at || "").slice(0, 200), app, standalone: matchMedia("(display-mode: standalone)").matches, url: location.pathname })); } catch (e) {} };
+  window.addEventListener("error", (e) => report(e.message, (e.filename || "") + ":" + (e.lineno || "")));
+  window.addEventListener("unhandledrejection", (e) => report(e.reason && (e.reason.stack || e.reason.message) || e.reason, "promise")); }
 const byWorld = (w) => NODES.filter(n => n.w === w);
 /* subjects with no articles yet are hidden; a missing start article falls back to the first one */
 WORLD_ORDER.splice(0, WORLD_ORDER.length, ...WORLD_ORDER.filter(w => NODES.some(n => n.w === w)));
@@ -845,7 +855,8 @@ function render(how) {
   scr.className = "screen " + (how === "push" ? "in-push" : how === "pop" ? "in-pop" : how === "swipe" || how === "zoom" ? "" : "in-tab"); view.appendChild(scr);
   PH_USED = new Set();
   if (!Data.ok && !Data.LITE.includes(cur.s)) {   // core data still arriving (well under a second): hold this screen
-    scr.innerHTML = `<div class="loading-body" aria-busy="true"><span></span><span></span><span></span></div>`;
+    scr.innerHTML = `<div class="loading-body" aria-busy="true"><span></span><span></span><span></span></div><p class="load-msg" data-core${Data.failed ? "" : " hidden"}>Couldn't load. <button class="link" data-retry-core>Try again</button></p>`;
+    $("[data-retry-core]", scr).onclick = () => Data.retry();
     Data.then(() => { if (top_() === cur && scr.isConnected) render("tab"); });
   } else SCREENS[cur.s](scr, cur);
   if (cur.s === "article" && Data.ok) artRail(scr);
