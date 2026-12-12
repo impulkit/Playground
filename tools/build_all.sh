@@ -12,3 +12,5 @@ python3 tools/daily_feed.py
 for l in hi; do python3 tools/daily_feed.py --lang $l; done
 # hidden languages: old links go to the English home
 for l in mr bn ta te; do rm -rf dist-web/$l dist/$l; mkdir -p dist-web/$l; printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=../"><link rel="canonical" href="../"><script>location.replace("../"+location.hash)</script>\n' > dist-web/$l/index.html; done
+# Vercel serves the kyun/ folder on main, which the publish step refills from dist-web/: ship the cache headers with it
+cp kyun/vercel.json dist-web/vercel.json
