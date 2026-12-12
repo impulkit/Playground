@@ -118,7 +118,7 @@ def page(path_up, title, desc, canon, body, ld, og_img, app_link, head=''):
 <link rel="icon" href="{path_up}icon-192.png"><link rel="apple-touch-icon" href="{path_up}apple-touch-icon.png"><meta name="theme-color" content="#ff7a1a">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script><style>{CSS}</style></head><body>
 <header><a class="brand" href="{path_up}topics/"><span class="logo">?</span>{NAME}</a><a class="cta" href="{app_link}">Open the app</a></header>
-<main>{body}</main><footer>{NAME}: big things, explained simply. For anyone curious, 8 to 80. Checked facts, real photos, no ads.</footer><script>{G2_JS}</script></body></html>'''
+<main>{body}</main><footer>{NAME}: big things, explained simply. For anyone curious, 8 to 80. Checked facts, real photos, no ads. <a href="{path_up}privacy/" style="color:inherit">Privacy</a></footer><script>{G2_JS}</script></body></html>'''
 
 
 def org():
@@ -175,6 +175,33 @@ def story(n):
     return page('../../', title, desc, canon, ''.join(body), ld, og(w, i), f'../../#s={i}', head)
 
 
+PRIVACY_BODY = """<h1>Privacy</h1><p class="hook">Kyun is a reading app. It does not need to know who you are.</p>
+<div class="card"><h2>What Kyun keeps</h2><ul>
+<li><b>No accounts.</b> There is no sign-up and no login.</li>
+<li><b>Your reading stays on your device.</b> Reading progress, saved stories, streaks and badges are stored only on this device, in the browser's local storage. They are not sent to us. Clearing the site's data in your browser removes them.</li>
+<li><b>No ads.</b> Kyun shows no advertising.</li>
+<li><b>No tracking cookies.</b> Kyun sets no cookies and uses no third-party analytics or tracking.</li>
+</ul></div>
+<div class="card"><h2>Other services the app talks to</h2><ul>
+<li><b>Photos</b> come from <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>. Your device loads them from Wikimedia, which receives a standard web request (such as your IP address and browser type) like any website does. Each photo's author and licence are listed under For Parents in the app.</li>
+<li><b>Fonts</b> load from Google Fonts in the same way.</li>
+</ul></div>
+<div class="card"><h2>How stories are written</h2><p>Stories were drafted with AI help from published references; every story lists its sources and says how sure scientists are.</p></div>
+<div class="card"><h2>Questions</h2><p>If anything here changes, this page will say so first.</p></div>
+<a class="app" href="../">Open the app</a>"""
+
+
+def privacy(urls):
+    """privacy/index.html: the plain privacy page app stores ask for (linked from For Parents and every footer)."""
+    canon = BASE + 'privacy/'
+    os.makedirs(os.path.join(OUT, 'privacy'), exist_ok=True)
+    ld = [{'@context': 'https://schema.org', '@type': 'WebPage', 'name': f'Privacy | {NAME}', 'url': canon, 'publisher': org()}]
+    open(os.path.join(OUT, 'privacy', 'index.html'), 'w', encoding='utf-8').write(
+        page('../', f'Privacy | {NAME}', 'No accounts, no ads, no tracking cookies. Reading progress and badges stay on your device.',
+             canon, PRIVACY_BODY, ld, ROOT_BASE + 'og/kyun.jpg', '../'))
+    urls.append(canon)
+
+
 def main():
     for sub in ('q', 'topics'):
         shutil.rmtree(os.path.join(OUT, sub), ignore_errors=True)
@@ -205,6 +232,7 @@ def main():
     ld = [{'@context': 'https://schema.org', '@type': 'WebSite', 'name': NAME, 'url': BASE, 'publisher': org()}]
     os.makedirs(os.path.join(OUT, 'topics'), exist_ok=True)
     open(os.path.join(OUT, 'topics', 'index.html'), 'w', encoding='utf-8').write(page('../', f'{NAME}: big things, explained simply', f'For anyone curious, 8 to 80: space, animals, history, the human body, how things work and more. {len(NODES):,} questions answered.', BASE + 'topics/', body, ld, og('kyun'), '../'))
+    privacy(urls)
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>\n'
     open(os.path.join(OUT, 'sitemap.xml'), 'w', encoding='utf-8').write(sm)
     open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n')
