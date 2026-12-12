@@ -2049,6 +2049,8 @@ Photos.fetchAll().catch(() => {});
 Stats.ev("open"); setTimeout(() => Stats.send(true), 4000);
 /* Shared links (#s=story-id) open that story, after the first-time intro if needed. */
 const deepId = (location.hash.match(/^#s=([a-z0-9-]+)/) || [])[1];
+/* App shortcuts (manifest.webmanifest) open a tab: #tab=daily, #tab=explore */
+{ const t = (location.hash.match(/^#tab=([a-z]+)/) || [])[1]; if (t && stacks[t] && !deepId) setTimeout(() => switchTab(t), 0); }
 /* A friend who opens a shared story sees that story first; the challenge comes when they go back to Today. */
 if (deepId && NODE[deepId]) { if (!Store.s.region) { let tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {} Store.s.region = /Calcutta|Kolkata/.test(tz) ? "in" : "us"; Store.s.obLater = 1; Store.s.viaShare = 1; Store.save(); } setTimeout(() => { open(deepId); if (Store.s.obLater) setTimeout(() => toast("A friend sent you this story"), 2600); }, 50); }
 if (!Store.s.region) onboarding();

@@ -171,6 +171,17 @@ import shutil, html as H
 web = os.path.join(ROOT, 'web')
 if os.path.isdir(web):
     shutil.copytree(web, d, dirs_exist_ok=True, ignore=(shutil.ignore_patterns('og') if LANG != 'en' else None))
+    if LANG != 'en':  # the language's own manifest: lang, and shortcut names from its ui.yml
+        mf = os.path.join(d, 'manifest.webmanifest'); m = json.load(open(mf, encoding='utf-8'))
+        try:
+            import yaml
+            ui = yaml.safe_load(open(os.path.join(ROOT, 'content', 'i18n', LANG, 'ui.yml'), encoding='utf-8')) or {}
+        except Exception:
+            ui = {}
+        m['lang'] = LANG
+        for sc in m.get('shortcuts', []):
+            sc['name'] = ui.get(sc['name'], sc['name'])
+        json.dump(m, open(mf, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 # One tiny page per story at s/<id>.html. WhatsApp and other apps read its preview tags (question, surprising fact,
 # subject picture), and a person who taps it lands on that story in the app.
