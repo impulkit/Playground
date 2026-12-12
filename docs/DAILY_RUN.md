@@ -42,6 +42,7 @@ Write `content/i18n/hi/<subject>/<id>.md` per docs/TRANSLATION_BRIEF.md (news da
 
 ```
 export KYUN_BASE=https://kyun-rosy.vercel.app/   # public host for canonicals, sitemap, robots, og:image; default lives in tools/site_base.py
+export KYUN_PHOTOS=../playground/kyun/photos.json   # the published photos.json (main); first-screen photos are baked from it. Without it the build bakes none
 sh tools/build_all.sh
 ```
 
