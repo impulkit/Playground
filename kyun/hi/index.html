@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="hi">
 <head>
-<meta charset="utf-8"><meta name="kyun-base" content="https://kyun-rosy.vercel.app/hi/"><link rel="preload" href="../photos.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="core.c383c072f3.json" as="fetch" crossorigin="anonymous" fetchpriority="low"><link rel="preload" href="shell.f59cef53a0.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="app.66a67f7f13.js" as="script">
+<meta charset="utf-8"><meta name="kyun-base" content="https://kyun-rosy.vercel.app/hi/"><link rel="preload" href="../photos.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="core.a27360b04f.json" as="fetch" crossorigin="anonymous" fetchpriority="low"><link rel="preload" href="shell.f516dcf8c3.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="app.53f03a0edc.js" as="script">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kyun</title><meta name="description" content="Big things, explained simply, for anyone curious from 8 to 80: thousands of big questions answered with checked facts, real photos and quizzes. No ads."><link rel="canonical" href="https://kyun-rosy.vercel.app/hi/"><meta property="og:type" content="website"><meta property="og:site_name" content="Kyun"><meta property="og:title" content="Kyun: big things, explained simply">
 <meta property="og:description" content="Today’s news and the world’s big ideas, for anyone curious from 8 to 80. Free, no ads."><meta property="og:image" content="https://kyun-rosy.vercel.app/og/kyun.jpg"><meta name="twitter:card" content="summary_large_image">
@@ -1032,8 +1032,16 @@ body:has(#sheet:not([hidden])) #toast { bottom: auto; top: calc(10px + env(safe-
 .ob-story-t { position: absolute; left: 18px; right: 18px; bottom: 16px; }
 .ob-story-t b { font-size: 22px; font-weight: 800; line-height: 1.15; letter-spacing: -.015em; }
 .ob-skip { color: var(--label2); font-size: 15px; padding: 6px; }
-.ob-step:has(.ob-hero) { grid-template-rows: auto 1fr; align-items: stretch; }
+.ob-step:has(.ob-hero) { grid-template-rows: 1fr auto; align-items: stretch; }
 .ob-hero-t .ob-dots { display: none; }
+/* First screen: photos take the spare height; the panel below is compact, one left edge, one type scale */
+.ob-hero-t .ob-kicker { font-size: 13px; letter-spacing: .08em; }
+.ob-hero-t h1 { font-size: clamp(34px, 10vw, 48px); line-height: 1.05; }
+.ob-hero + .ob-t { display: flex; flex-direction: column; align-items: stretch; gap: 16px; padding-top: 20px; }
+.ob-hero + .ob-t .ob-langs { justify-self: auto; align-self: flex-start; justify-content: flex-start; }
+.ob-hero + .ob-t .ob-lang { min-height: 36px; padding: 0 16px; }
+.ob-hero + .ob-t .ob-lead { font-size: 17px !important; font-weight: 400; color: var(--label2); margin: 0; }
+.ob-hero + .ob-t .btn { min-height: 50px; flex: none; }
 
 /* ---------- Bigger touch targets and text for kids: tab bar, nav bar, toasts ---------- */
 .pill { height: 70px; width: min(350px, calc(100vw - 112px)); }
@@ -1856,7 +1864,7 @@ document.getElementById("view").innerHTML=s.view;document.body.dataset.screen="t
 })();
 </script>
 <script type="application/json" id="d-SPLIT">1</script>
-<script type="application/json" id="d-CORE">"core.c383c072f3.json"</script>
-<script>(function(){var get=function(){return fetch("shell.f59cef53a0.json").then(function(r){if(!r.ok)throw 0;return r.json()})},D=get().catch(function(){return new Promise(function(ok){setTimeout(ok,800)}).then(get)}),go=function(){if(go.d)return;go.d=1;D.then(function(j){window.__D=j;var s=document.createElement("script");s.src="app.66a67f7f13.js";document.body.appendChild(s)})};requestAnimationFrame(function(){setTimeout(go,0)});setTimeout(go,150)})()</script>
+<script type="application/json" id="d-CORE">"core.a27360b04f.json"</script>
+<script>(function(){var get=function(){return fetch("shell.f516dcf8c3.json").then(function(r){if(!r.ok)throw 0;return r.json()})},D=get().catch(function(){return new Promise(function(ok){setTimeout(ok,800)}).then(get)}),go=function(){if(go.d)return;go.d=1;D.then(function(j){window.__D=j;var s=document.createElement("script");s.src="app.53f03a0edc.js";document.body.appendChild(s)})};requestAnimationFrame(function(){setTimeout(go,0)});setTimeout(go,150)})()</script>
 </body>
 </html>
