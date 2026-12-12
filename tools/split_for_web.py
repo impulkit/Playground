@@ -148,7 +148,7 @@ out = out.replace('<meta charset="utf-8">', '<meta charset="utf-8"><link rel="pr
 out = out.replace('<meta charset="utf-8">', '<meta charset="utf-8"><link rel="preload" href="%s" as="fetch" crossorigin="anonymous">' % core_name, 1)
 # web fonts must never hold up the first paint (system font until Inter arrives)
 out = re.sub(r'<link rel="stylesheet" href="(https://fonts.googleapis.com/[^"]+)">',
-             r'<link rel="stylesheet" href="\1" media="print" onload="this.media=\'all\'">', out)
+             lambda m: '<link rel="stylesheet" href="%s" media="print" onload="this.media=&#39;all&#39;">' % m.group(1), out)
 # Mark the page as split so the app fetches bodies on demand.
 # (the d-SPLIT marker, which tells the app to fetch bodies on demand, is added next to d-CORE above)
 
