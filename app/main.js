@@ -166,9 +166,11 @@ const Mission = {
 };
 function popCard(kicker, title, text, btn, icon = "trophy") {
   $$(".lvl-pop").forEach(x => x.remove());
-  const d = document.createElement("div"); d.className = "lvl-pop"; d.innerHTML = `<div class="lvl-card" role="alertdialog"><span class="award big">${ICON[icon] || ICON.trophy}</span><small>${kicker}</small><b>${title}</b><p>${text}</p><button class="btn tint wide">${btn}</button></div>`;
-  document.body.appendChild(d); requestAnimationFrame(() => d.classList.add("on"));
-  const close = () => { d.classList.remove("on"); setTimeout(() => d.remove(), 300); };
+  const back = document.activeElement, d = document.createElement("div"); d.className = "lvl-pop"; d.innerHTML = `<div class="lvl-card" role="dialog" aria-modal="true" aria-labelledby="lvl-t" aria-describedby="lvl-p"><span class="award big" aria-hidden="true">${ICON[icon] || ICON.trophy}</span><small>${kicker}</small><b id="lvl-t">${title}</b><p id="lvl-p">${text}</p><button class="btn tint wide">${btn}</button></div>`;
+  document.body.appendChild(d); requestAnimationFrame(() => { d.classList.add("on"); $("button", d).focus({ preventScroll: true }); });
+  const key = (e) => { if (e.key === "Escape") { e.stopPropagation(); close(); } else if (e.key === "Tab") { e.preventDefault(); $("button", d).focus(); } };
+  const close = () => { document.removeEventListener("keydown", key, true); d.classList.remove("on"); setTimeout(() => d.remove(), 300); if (back && back.isConnected && back.focus) back.focus({ preventScroll: true }); };
+  document.addEventListener("keydown", key, true);
   $("button", d).onclick = close; d.onclick = (e) => { if (e.target === d) close(); };
 }
 /* One-time guidance bubbles: each key shows once (or a few times), then never again. */
@@ -283,7 +285,8 @@ const badgeIcon = (k) => /^(mo|wk|pw|wr)/.test(k) ? "today" : /^rec/.test(k) ? "
 const HEX = "M32 5.5 54 18v26L32 56.5 10 44V18z";
 const badgeTile = (k, got, size = 64, id = k) => { const base = k.replace(/-.*$/, ""), tier = (k.match(/^m(\d+)-/) || [])[1] || (k.match(/^top(\d+)/) || [])[1] && `${k.match(/^top(\d+)/)[1]}%` || BADGE_TIER[base], uid = "b" + (badgeTile.n = (badgeTile.n || 0) + 1);
   const glyph = badgeGlyph(k).replace("<svg ", '<svg x="19" y="18" width="26" height="26" ').replace('stroke-width="2"', 'stroke-width="2.4"');
-  return `<span class="bdg${got ? " got" : ""}" data-badge="${id}" role="button" aria-label="Badge details" style="--bc:${BADGE_C(k)};--bs:${size}px"><svg class="bdg-m" viewBox="0 0 64 64" aria-hidden="true">
+  const bt = (typeof TROPHIES === "object" && TROPHIES.find(x => x[0] === id)), bname = bt ? bt[1] : "Badge";
+  return `<span class="bdg${got ? " got" : ""}" data-badge="${id}" role="button" tabindex="0" aria-label="${esc(tr(bname))}, ${tr(got ? "earned" : "not earned yet")}" style="--bc:${BADGE_C(k)};--bs:${size}px"><svg class="bdg-m" viewBox="0 0 64 64" aria-hidden="true">
     <path d="${HEX}" transform="translate(0 3.5)" class="bm-lip" stroke-width="7" stroke-linejoin="round"/>
     <path d="${HEX}" class="bm-face" stroke-width="7" stroke-linejoin="round"/>
     <clipPath id="${uid}"><path d="M0 0h64v27H0z"/></clipPath><path d="${HEX}" class="bm-hi" clip-path="url(#${uid})" stroke-width="7" stroke-linejoin="round"/>
@@ -297,7 +300,7 @@ function streakHero() { const sv = Streak.view(), st = Streak.get(), today = new
     <div class="sh-week">${week.join("")}</div><p class="sh-msg">${msg}</p><small class="sh-best">${(st.best || sv.n) === 1 ? "Best: 1 day" : `Best: ${st.best || sv.n} days`} · 1 free pass every week</small></section>`; }
 /* achievements, Duolingo style: closest first with progress bars, then everything */
 function badgeRow(t, got) { const P = BADGE_P[t[0]] ? BADGE_P[t[0]]() : [got ? 1 : 0, 1], a = Math.min(P[0], P[1]), b = P[1];
-  return `<div class="ach${got ? " got" : ""}" data-badge="${t[0]}">${badgeTile(t[0], got)}<span class="ach-t"><b>${t[1]}</b><small>${t[2]}</small>${got ? `<span class="ach-done">${ICON.check} Earned</span>` : `<span class="pb"><span class="ach-bar"><i style="width:${Math.max(4, Math.round(a / b * 100))}%;--bc:${BADGE_C(t[0])}"></i></span><em class="pb-n">${a}/${b}</em></span>`}</span></div>`; }
+  return `<div class="ach${got ? " got" : ""}" data-badge="${t[0]}" role="button" tabindex="0" aria-label="${esc(tr(t[1]))}, ${got ? tr("earned") : esc(tr(`${a} of ${b}`))}">${badgeTile(t[0], got).replace(/ role="button" tabindex="0" aria-label="[^"]*"/, ' aria-hidden="true"')}<span class="ach-t"><b>${t[1]}</b><small>${t[2]}</small>${got ? `<span class="ach-done">${ICON.check} Earned</span>` : `<span class="pb"><span class="ach-bar"><i style="width:${Math.max(4, Math.round(a / b * 100))}%;--bc:${BADGE_C(t[0])}"></i></span><em class="pb-n">${a}/${b}</em></span>`}</span></div>`; }
 
 /* ---------------- PERIODIC AWARDS: a monthly challenge and weekly awards, kept as dated medals ---------------- */
 /* ---------------- BADGE UNLOCK: one full-screen moment per new badge ----------------
@@ -1776,7 +1779,7 @@ function sheet(html, cls = "") {
   SheetDrag.wire($(".sheet-card", sh)); requestAnimationFrame(() => sh.classList.add("open")); sh.onclick = (ev) => { if (ev.target === sh) closeSheet(); }; return sh;
 }
 function closeSheet(now) { const sh = document.getElementById("sheet"); if (!sh || sh.hidden) return; sh.classList.remove("open"); const done = () => { sh.hidden = true; sh.innerHTML = ""; }; now ? done() : setTimeout(done, 250); }
-document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") { closeSheet(); if (!document.getElementById("overlay").hidden && document.getElementById("overlay").className === "quiz") closeQuiz(); } });
+document.addEventListener("keydown", (ev) => { if ((ev.key === "Enter" || ev.key === " ") && ev.target.matches && ev.target.matches('[data-badge][role="button"]')) { ev.preventDefault(); ev.target.click(); return; } if (ev.key === "Escape") { closeSheet(); if (!document.getElementById("overlay").hidden && document.getElementById("overlay").className === "quiz") closeQuiz(); } });
 function termSheet(id, opener) {
   const g = GLOSSARY[id], go = g.go && NODE[g.go] && !(top_().s === "article" && top_().id === g.go) ? NODE[g.go] : null;
   const others = [...(usesOf(id) || [])].filter(x => x !== (go && go.id) && !(top_().s === "article" && top_().id === x)), uses = shuffle(others, Date.now() % 1e6).slice(0, 3), total = Math.max(others.length, (g.n || 0) - 1);
