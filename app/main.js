@@ -185,7 +185,7 @@ const Streak = {
     const gap = st.last ? dayNum(k) - dayNum(st.last) : 99, wk = Math.floor(dayNum(k) / 7);
     let saved = false;
     if (gap === 1) st.n++;
-    else if (gap === 2 && st.pass !== String(wk)) { st.n++; st.pass = String(wk); saved = true; }
+    else if (gap === 2 && st.pass !== String(wk)) { st.n++; st.pass = String(wk); st.passDay = dayNum(k) - 1; saved = true; }
     else st.n = 1;
     st.last = k; st.best = Math.max(st.best, st.n); Store.save();
     setTimeout(() => { if (saved) toast(`Your free pass kept your ${st.n}-day streak going.`);
@@ -290,11 +290,11 @@ const badgeTile = (k, got, size = 64, id = k) => { const base = k.replace(/-.*$/
     <circle cx="32" cy="31" r="15.5" class="bm-disc"/>${glyph}</svg>${tier && size >= 40 ? `<em class="bdg-t">${tier}</em>` : ""}</span>`; };
 /* the streak, big: flame and number, the week as circles that fill on days read */
 function streakHero() { const sv = Streak.view(), st = Streak.get(), today = new Date(), dow = (today.getDay() + 6) % 7, lastN = st.last ? dayNum(st.last) : -1, runFrom = lastN - sv.n + 1;
-  const week = []; for (let i = 0; i < 7; i++) { const d = new Date(today); d.setDate(today.getDate() - dow + i); const dn = dayNum(dayKey(d)), lit = sv.n > 0 && dn >= runFrom && dn <= lastN;
+  const week = []; for (let i = 0; i < 7; i++) { const d = new Date(today); d.setDate(today.getDate() - dow + i); const dn = dayNum(dayKey(d)), lit = sv.n > 0 && dn >= runFrom && dn <= lastN && dn !== st.passDay;
     week.push(`<span class="sd${lit ? " lit" : ""}${i === dow ? " now" : ""}${i > dow ? " fut" : ""}"><small>${d.toLocaleDateString(LOC(), { weekday: "narrow" })}</small><i>${lit ? ICON.check : ""}</i></span>`); }
   const msg = sv.n === 0 ? "Read one story today to start a streak." : sv.done ? (sv.n >= 7 ? `${sv.n} days and counting. See you tomorrow.` : "Streak kept for today. See you tomorrow.") : `Read one story today to keep your ${sv.n}-day streak.`;
   return `<section class="streak-hero${sv.done ? " kept" : ""}"><div class="sh-top"><span class="sh-n"><b>${sv.n}</b><small>day streak</small></span>${FLAME(sv.n > 0)}</div>
-    <div class="sh-week">${week.join("")}</div><p class="sh-msg">${msg}</p><small class="sh-best">Best: ${st.best || sv.n} days · 1 free pass every week</small></section>`; }
+    <div class="sh-week">${week.join("")}</div><p class="sh-msg">${msg}</p><small class="sh-best">${(st.best || sv.n) === 1 ? "Best: 1 day" : `Best: ${st.best || sv.n} days`} · 1 free pass every week</small></section>`; }
 /* achievements, Duolingo style: closest first with progress bars, then everything */
 function badgeRow(t, got) { const P = BADGE_P[t[0]] ? BADGE_P[t[0]]() : [got ? 1 : 0, 1], a = Math.min(P[0], P[1]), b = P[1];
   return `<div class="ach${got ? " got" : ""}" data-badge="${t[0]}">${badgeTile(t[0], got)}<span class="ach-t"><b>${t[1]}</b><small>${t[2]}</small>${got ? `<span class="ach-done">${ICON.check} Earned</span>` : `<span class="pb"><span class="ach-bar"><i style="width:${Math.max(4, Math.round(a / b * 100))}%;--bc:${BADGE_C(t[0])}"></i></span><em class="pb-n">${a}/${b}</em></span>`}</span></div>`; }
@@ -947,7 +947,7 @@ const paras = (t) => String(t).split(/\n\s*\n/).map(p => { const m = p.trim().ma
 function embedStory(id, eyebrow, why) { const n = NODE[id]; return `<a href="#" class="embed" data-open="${id}">${ph(id, 720)}<span class="embed-t"><small class="eyebrow">${T(eyebrow || WORLDS[n.w].name)}</small><b>${T(n.q)}</b><span>${T(why || n.hook)}</span></span></a>`; }
 function embedMoment(e) { return `<a href="#" class="embed-moment" data-push="timeline"><span class="em-when">${fmtWhen(e)}</span><span><b>${T(e.title)}</b><small>${T(e.text)}</small></span><em>${ICON.time}</em></a>`; }
 function embedPlace(p) { return `<a href="#" class="embed-moment" data-push="places"><span class="em-when">${ICON.globe}</span><span><b>${T(p.name)}</b><small>${T(p.note)}</small></span><em>Places</em></a>`; }
-const connLabel = (r) => (typeof LANG === "object" && LANG.code !== "en") ? (r[2][0] === "via" ? "" : "") : r[2][0] === "via" ? `Connected through ${L(r[2][1])}` : `Shares: ${r[2].slice(1).map(L).join(" · ")}`;
+const connLabel = (r) => r[2][0] === "via" ? `Connected through ${L(r[2][1])}` : `Shares: ${r[2].slice(1).map(L).join(" · ")}`;
 /* in a language edition, stories already written in that language are suggested first */
 const isOwn = (id) => !(typeof LANG === "object" && LANG.code !== "en" && NODE[id] && NODE[id].en);
 const ownFirst = (arr, key = (x) => x) => (typeof LANG === "object" && LANG.code !== "en") ? [...arr.filter(x => isOwn(key(x))), ...arr.filter(x => !isOwn(key(x)))] : arr;

@@ -1421,7 +1421,7 @@ a.hub-band:active { background: var(--fill); }
 .streak-hero { display: grid; gap: 14px; padding: 18px 18px 16px; border-radius: var(--r); background: var(--card); box-shadow: var(--shadow); }
 /*g2*/@supports (corner-shape: squircle) { .streak-hero { corner-shape: squircle; border-radius: calc(2 * var(--r)); } }/*/g2*/
 .streak-hero.kept { background: linear-gradient(160deg, #fff3e0, var(--card) 60%); }
-@media (prefers-color-scheme: dark) { .streak-hero.kept { background: linear-gradient(160deg, #3a2410, var(--card) 60%); } }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .streak-hero.kept { background: linear-gradient(160deg, #3a2410, var(--card) 60%); } }
 .sh-top { display: flex; align-items: center; justify-content: space-between; }
 .sh-n { display: grid; } .sh-n b { font: 900 56px/1 var(--f-d); letter-spacing: -.03em; color: #ff8a00; } .streak-hero:not(.kept) .sh-n b { color: var(--label); }
 .sh-n small { font-size: 17px; font-weight: 800; color: #ff8a00; } .streak-hero:not(.kept) .sh-n small { color: var(--label2); }
@@ -1471,9 +1471,9 @@ a.hub-band:active { background: var(--fill); }
 /* badges v2: one family. Medal gradient from the badge's hue; locked ones are soft and quiet */
 .bdg { background: hsl(var(--h, 24) 30% 86%); color: hsl(var(--h, 24) 45% 42%); filter: none; box-shadow: inset 0 calc(var(--bs) * -.06) 0 hsl(var(--h, 24) 25% 76%); }
 .bdg.got { background: linear-gradient(150deg, hsl(var(--h) 75% 62%), hsl(var(--h) 65% 44%)); color: #fff; box-shadow: inset 0 calc(var(--bs) * -.06) 0 hsl(var(--h) 60% 34%), 0 4px 12px hsl(var(--h) 60% 45% / .28); }
-@media (prefers-color-scheme: dark) { .bdg { background: hsl(var(--h, 24) 18% 24%); color: hsl(var(--h, 24) 45% 66%); box-shadow: inset 0 calc(var(--bs) * -.06) 0 hsl(var(--h, 24) 18% 16%); } }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .bdg { background: hsl(var(--h, 24) 18% 24%); color: hsl(var(--h, 24) 45% 66%); box-shadow: inset 0 calc(var(--bs) * -.06) 0 hsl(var(--h, 24) 18% 16%); } }
 .ach-sec .bdg:not(.got), .yd-c .bdg { background: hsl(var(--h, 24) 30% 86%); }
-@media (prefers-color-scheme: dark) { .ach-sec .bdg:not(.got), .yd-c .bdg { background: hsl(var(--h, 24) 18% 24%); } }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .ach-sec .bdg:not(.got), :root:not([data-theme="light"]) .yd-c .bdg { background: hsl(var(--h, 24) 18% 24%); } }
 .ach-bar i { background: linear-gradient(90deg, hsl(var(--h, 24) 70% 58%), var(--bc)); }
 .sub.tint { color: var(--tint); font-weight: 600; text-decoration: none; }
 .yd-h span { font-size: 15px; color: var(--label3); } .yd-h span a { font-size: 15px; font-weight: 600; color: var(--tint); text-decoration: none; }
