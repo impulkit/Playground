@@ -828,8 +828,12 @@ const Zoom = {
 function switchTab(t) { if (t === tab) { if (stacks[t].length > 1) { stacks[t] = [stacks[t][0]]; render("pop"); } else window.scrollTo({ top: 0, behavior: "smooth" }); return; } top_().y = window.scrollY; tab = t; render("tab"); }
 const open = (id) => push({ s: "article", id });
 const SCREENS = {};
+/* The open story stays in the address bar (#s=<id>) so reload, bookmarks and "share this page" keep it.
+   replaceState keeps history.state, so the Back handling above is unchanged. */
+function syncURL() { if (!window.__booted) return; try { const c = top_(), h = c && c.s === "article" && c.id ? "#s=" + c.id : "";
+  if (location.hash !== h) history.replaceState(history.state, "", location.pathname + location.search + h); } catch (e) {} }
 function render(how) {
-  setTimeout(BackBtn.arm, 0); $$(".coach").forEach(c => c.remove());
+  syncURL(); setTimeout(BackBtn.arm, 0); $$(".coach").forEach(c => c.remove());
   setTimeout(() => { const cur = top_(); if (stacks[tab].length >= 3) Coach.show("deep", 1200);
     if (tab === "search" && stacks.search.length === 1) Coach.show("search", 700);
     if (tab === "library" && stacks.library.length === 1) Coach.show("library", 700);
@@ -2035,7 +2039,7 @@ Stats.ev("open"); setTimeout(() => Stats.send(true), 4000);
 /* Shared links (#s=story-id) open that story, after the first-time intro if needed. */
 const deepId = (location.hash.match(/^#s=([a-z0-9-]+)/) || [])[1];
 /* A friend who opens a shared story sees that story first; the challenge comes when they go back to Today. */
-if (deepId && NODE[deepId]) { history.replaceState(null, "", location.pathname + location.search); if (!Store.s.region) { let tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {} Store.s.region = /Calcutta|Kolkata/.test(tz) ? "in" : "us"; Store.s.obLater = 1; Store.s.viaShare = 1; Store.save(); } setTimeout(() => { open(deepId); if (Store.s.obLater) setTimeout(() => toast("A friend sent you this story"), 2600); }, 50); }
+if (deepId && NODE[deepId]) { if (!Store.s.region) { let tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {} Store.s.region = /Calcutta|Kolkata/.test(tz) ? "in" : "us"; Store.s.obLater = 1; Store.s.viaShare = 1; Store.save(); } setTimeout(() => { open(deepId); if (Store.s.obLater) setTimeout(() => toast("A friend sent you this story"), 2600); }, 50); }
 if (!Store.s.region) onboarding();
 /* A tap made on the saved home screen before the app was ready (early script in tools/build.py) runs now,
    on the real element, so it is never lost. */
