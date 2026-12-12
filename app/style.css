@@ -1018,8 +1018,16 @@ body:has(#sheet:not([hidden])) #toast { bottom: auto; top: calc(10px + env(safe-
 .ob-story-t { position: absolute; left: 18px; right: 18px; bottom: 16px; }
 .ob-story-t b { font-size: 22px; font-weight: 800; line-height: 1.15; letter-spacing: -.015em; }
 .ob-skip { color: var(--label2); font-size: 15px; padding: 6px; }
-.ob-step:has(.ob-hero) { grid-template-rows: auto 1fr; align-items: stretch; }
+.ob-step:has(.ob-hero) { grid-template-rows: 1fr auto; align-items: stretch; }
 .ob-hero-t .ob-dots { display: none; }
+/* First screen: photos take the spare height; the panel below is compact, one left edge, one type scale */
+.ob-hero-t .ob-kicker { font-size: 13px; letter-spacing: .08em; }
+.ob-hero-t h1 { font-size: clamp(34px, 10vw, 48px); line-height: 1.05; }
+.ob-hero + .ob-t { display: flex; flex-direction: column; align-items: stretch; gap: 16px; padding-top: 20px; }
+.ob-hero + .ob-t .ob-langs { justify-self: auto; align-self: flex-start; justify-content: flex-start; }
+.ob-hero + .ob-t .ob-lang { min-height: 36px; padding: 0 16px; }
+.ob-hero + .ob-t .ob-lead { font-size: 17px !important; font-weight: 400; color: var(--label2); margin: 0; }
+.ob-hero + .ob-t .btn { min-height: 50px; flex: none; }
 
 /* ---------- Bigger touch targets and text for kids: tab bar, nav bar, toasts ---------- */
 .pill { height: 70px; width: min(350px, calc(100vw - 112px)); }
