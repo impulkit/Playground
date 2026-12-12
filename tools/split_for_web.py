@@ -144,8 +144,10 @@ loader = ('<script>(function(){var get=function(){return fetch("%s").then(functi
           'requestAnimationFrame(function(){setTimeout(go,0)});setTimeout(go,150)})()</script>\n</body>') % (shell_name, app_name)
 out = out.replace('</body>', loader, 1) if out.count('</body>') == 1 else out[:out.rfind('</body>')] + loader + out[out.rfind('</body>') + 7:]
 out = out.replace('<meta charset="utf-8">', '<meta charset="utf-8"><link rel="preload" href="%s" as="fetch" crossorigin="anonymous"><link rel="preload" href="%s" as="script">' % (shell_name, app_name), 1)
-# start the core download in parallel with parsing the page
-out = out.replace('<meta charset="utf-8">', '<meta charset="utf-8"><link rel="preload" href="%s" as="fetch" crossorigin="anonymous">' % core_name, 1)
+# photos.json (every story's photo link) is needed by the first screen; core (2.8 MB) is not needed by Home or
+# In the News, so it downloads at low priority after the shell, the app and the photos
+out = out.replace('<meta charset="utf-8">', '<meta charset="utf-8"><link rel="preload" href="%s" as="fetch" crossorigin="anonymous" fetchpriority="low">' % core_name, 1)
+out = out.replace('<meta charset="utf-8">', '<meta charset="utf-8"><link rel="preload" href="%sphotos.json" as="fetch" crossorigin="anonymous">' % ('../' if SUB else ''), 1)
 # web fonts must never hold up the first paint (system font until Inter arrives)
 out = re.sub(r'<link rel="stylesheet" href="(https://fonts.googleapis.com/[^"]+)">',
              r'<link rel="stylesheet" href="\1" media="print" onload="this.media=\'all\'">', out)

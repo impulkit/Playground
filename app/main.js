@@ -689,7 +689,7 @@ const Photos = {
     // Photos resolved at build time (tools/resolve_photos.py) win: no API call needed on the device.
     Object.entries(typeof BAKED_PHOTOS === "object" ? BAKED_PHOTOS : {}).forEach(([id, b]) => { if (NODE[id]) this.map[id] = this.wrap({ thumb: b.thumb, by: b.author, lic: b.license, file: b.file }); });
     // photos.json is baked on GitHub (which can reach Wikipedia): one small file, direct image links, no API calls per photo
-    this.bakedP = (typeof fetch === "function" && location.protocol.startsWith("http")) ? fetch(new URL((typeof LANG === "object" && LANG.code !== "en" ? "../" : "") + "photos.json", location.href), { cache: "no-cache" })
+    this.bakedP = (typeof fetch === "function" && location.protocol.startsWith("http")) ? fetch(new URL((typeof LANG === "object" && LANG.code !== "en" ? "../" : "") + "photos.json", location.href))
       .then(r => r.ok ? r.json() : {}).then(m => { let n = 0; Object.entries(m || {}).forEach(([id, b]) => { if (NODE[id] && b && b.thumb) { this.map[id] = this.wrap({ thumb: b.thumb, by: b.author, lic: b.license, file: b.file }); n++; } }); if (n) upgradePhotos(); })
       .catch(() => {}) : Promise.resolve();
     // Until the API answers, front-matter photos load straight away at a safe standard width.
