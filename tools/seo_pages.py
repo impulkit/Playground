@@ -22,6 +22,12 @@ OUT = os.path.join(ROOT, 'dist-web', SUB)
 from site_base import BASE as ROOT_BASE  # noqa: E402  (KYUN_BASE, one default)
 BASE = ROOT_BASE + SUB
 NAME = os.environ.get('KYUN_NAME', 'Kyun')
+HI = LANG == 'hi'
+
+
+def tr(en, hi):
+    """Page chrome: the English text, or the Hindi edition's own wording (newspaper register, docs/HINDI_STYLE.md)."""
+    return hi if HI else en
 src = open(os.path.join(ROOT, 'dist', SUB, 'index.html'), encoding='utf-8').read()
 # which stories exist in which language (for hreflang links between versions)
 TRANSLATED = {}
@@ -117,8 +123,8 @@ def page(path_up, title, desc, canon, body, ld, og_img, app_link, head=''):
 <meta property="og:image" content="{og_img}"><meta property="og:url" content="{canon}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{path_up}icon-192.png"><link rel="apple-touch-icon" href="{path_up}apple-touch-icon.png"><meta name="theme-color" content="#ff7a1a">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script><style>{CSS}</style></head><body>
-<header><a class="brand" href="{path_up}topics/"><span class="logo">?</span>{NAME}</a><a class="cta" href="{app_link}">Open the app</a></header>
-<main>{body}</main><footer>{NAME}: big things, explained simply. For anyone curious, 8 to 80. Checked facts, real photos, no ads. <a href="{path_up}privacy/" style="color:inherit">Privacy</a></footer><script>{G2_JS}</script></body></html>'''
+<header><a class="brand" href="{path_up}topics/"><span class="logo">?</span>{NAME}</a><a class="cta" href="{app_link}">{tr("Open the app", "ऐप खोलें")}</a></header>
+<main>{body}</main><footer>{tr(NAME + ': big things, explained simply. For anyone curious, 8 to 80. Checked facts, real photos, no ads.', NAME + ': बड़े सवाल, सरल जवाब। हर जिज्ञासु पाठक के लिए। जांचे हुए तथ्य, असली तस्वीरें, कोई विज्ञापन नहीं।')} <a href="{path_up}privacy/" style="color:inherit">{tr('Privacy', 'निजता')}</a></footer><script>{G2_JS}</script></body></html>'''
 
 
 def org():
@@ -140,29 +146,29 @@ def story(n):
     q, lead = plain(n['q']), plain(' '.join(n.get('text', [])))
     desc = lead if len(lead) <= 158 else lead[:155].rsplit(' ', 1)[0] + '…'
     canon = f'{BASE}q/{i}/'
-    body = [f'<nav class="crumbs"><a href="../../topics/">Subjects</a> › <a href="../../topics/{w}/">{E(W["name"])}</a></nav>',
-            f'<h1>{E(q)}</h1>', f'<p class="hook">{rich(n.get("hook", ""))}</p>', '<h2>The short answer</h2>']
+    body = [f'<nav class="crumbs"><a href="../../topics/">{tr("Subjects", "विषय")}</a> › <a href="../../topics/{w}/">{E(W["name"])}</a></nav>',
+            f'<h1>{E(q)}</h1>', f'<p class="hook">{rich(n.get("hook", ""))}</p>', f'<h2>{tr("The short answer", "छोटा जवाब")}</h2>']
     body += [paras(t) for t in n.get('text', [])]
     if n.get('wow'):
-        body.append(f'<div class="card wow"><h2>Surprising but true</h2><p>{rich(n["wow"])}</p></div>')
+        body.append(f'<div class="card wow"><h2>{tr("Surprising but true", "अनोखा, पर सच")}</h2><p>{rich(n["wow"])}</p></div>')
     for s in d.get('sec', []):
         if s.get('h'):
             body.append(f'<h2>{E(plain(s["h"]))}</h2>')
         body += [paras(p) for p in re.split(r'\n\s*\n', s.get('t', '')) if p.strip()]
     if d.get('facts'):
-        body.append('<div class="card"><h2>Quick facts</h2><dl class="facts">' + ''.join(f'<dt>{E(plain(f[0]))}</dt><dd>{rich(f[1])}</dd>' for f in d['facts'] if len(f) > 1) + '</dl></div>')
+        body.append('<div class="card"><h2>' + tr('Quick facts', 'जरूरी तथ्य') + '</h2><dl class="facts">' + ''.join(f'<dt>{E(plain(f[0]))}</dt><dd>{rich(f[1])}</dd>' for f in d['facts'] if len(f) > 1) + '</dl></div>')
     if d.get('myth') and len(d['myth']) > 1:
-        body.append(f'<div class="card"><h2>Myth or fact?</h2><p><b>Myth:</b> {rich(d["myth"][0])}</p><p><b>Truth:</b> {rich(d["myth"][1])}</p></div>')
+        body.append(f'<div class="card"><h2>{tr("Myth or fact?", "भ्रम या तथ्य?")}</h2><p><b>{tr("Myth:", "भ्रम:")}</b> {rich(d["myth"][0])}</p><p><b>{tr("Truth:", "सच्चाई:")}</b> {rich(d["myth"][1])}</p></div>')
     if d.get('try'):
-        body.append(f'<div class="card"><h2>Try this</h2><p>{rich(d["try"])}</p></div>')
+        body.append(f'<div class="card"><h2>{tr("Try this", "आजमाकर देखें")}</h2><p>{rich(d["try"])}</p></div>')
     rel = [l for l in n.get('links', []) if l.get('to') in BY][:8]
     if rel:
-        body.append('<div class="card"><h2>Keep exploring</h2><div class="list">' + ''.join(
+        body.append('<div class="card"><h2>' + tr('Keep exploring', 'आगे पढ़ें') + '</h2><div class="list">' + ''.join(
             f'<a href="{qhref(l["to"], "../../")}">{E(plain(BY[l["to"]]["q"]))}<small>{E(plain(l.get("why", "")))}</small></a>' for l in rel) + '</div></div>')
     if n.get('src'):
-        body.append('<p class="src"><b>Sources:</b> ' + E('; '.join(plain(x) for x in n['src'])) + '</p>')
-    body.append(f'<a class="app" href="../../#s={i}">Read this in the {NAME} app, with quizzes and more</a>')
-    ld = [{'@context': 'https://schema.org', '@type': 'Article', 'headline': q[:110], 'description': desc, 'inLanguage': 'en', 'url': canon,
+        body.append('<p class="src"><b>' + tr('Sources:', 'स्रोत:') + '</b> ' + E('; '.join(plain(x) for x in n['src'])) + '</p>')
+    body.append(f'<a class="app" href="../../#s={i}">{tr(f'Read this in the {NAME} app, with quizzes and more', f'यह कहानी {NAME} ऐप में पढ़ें, क्विज और बहुत कुछ के साथ')}</a>')
+    ld = [{'@context': 'https://schema.org', '@type': 'Article', 'headline': q[:110], 'description': desc, 'inLanguage': LANG, 'url': canon,
            'mainEntityOfPage': canon, 'isAccessibleForFree': True, 'educationalLevel': 'All ages, 8 and up', 'learningResourceType': 'Explainer',
            'about': W['name'], 'image': og(w),
            'author': org(), 'publisher': org()},
@@ -175,7 +181,7 @@ def story(n):
     return page('../../', title, desc, canon, ''.join(body), ld, og(w, i), f'../../#s={i}', head)
 
 
-PRIVACY_BODY = """<h1>Privacy</h1><p class="hook">Kyun is a reading app. It does not need to know who you are.</p>
+PRIVACY_BODY_EN = """<h1>Privacy</h1><p class="hook">Kyun is a reading app. It does not need to know who you are.</p>
 <div class="card"><h2>What Kyun keeps</h2><ul>
 <li><b>No accounts.</b> There is no sign-up and no login.</li>
 <li><b>Your reading stays on your device.</b> Reading progress, saved stories, streaks and badges are stored only on this device, in the browser's local storage. They are not sent to us. Clearing the site's data in your browser removes them.</li>
@@ -190,14 +196,30 @@ PRIVACY_BODY = """<h1>Privacy</h1><p class="hook">Kyun is a reading app. It does
 <div class="card"><h2>Questions</h2><p>If anything here changes, this page will say so first.</p></div>
 <a class="app" href="../">Open the app</a>"""
 
+PRIVACY_BODY_HI = """<h1>निजता</h1><p class="hook">Kyun पढ़ने का ऐप है। इसे यह जानने की जरूरत नहीं कि आप कौन हैं।</p>
+<div class="card"><h2>Kyun क्या सहेजता है</h2><ul>
+<li><b>कोई अकाउंट नहीं।</b> न साइन-अप है, न लॉगिन।</li>
+<li><b>आपका पढ़ना आपके डिवाइस पर रहता है।</b> पढ़ने की प्रगति, सहेजी गई कहानियां, सिलसिला और बैज केवल इसी डिवाइस पर, ब्राउजर के लोकल स्टोरेज (localStorage) में रखे जाते हैं। ये हमें नहीं भेजे जाते। ब्राउजर में साइट का डेटा मिटाने पर ये हट जाते हैं।</li>
+<li><b>कोई विज्ञापन नहीं।</b> Kyun पर कोई विज्ञापन नहीं दिखाया जाता।</li>
+<li><b>कोई ट्रैकिंग कुकी नहीं।</b> Kyun कोई कुकी नहीं लगाता और किसी तीसरे पक्ष के एनालिटिक्स या ट्रैकिंग का इस्तेमाल नहीं करता।</li>
+</ul></div>
+<div class="card"><h2>ऐप जिन दूसरी सेवाओं से जुड़ता है</h2><ul>
+<li><b>तस्वीरें</b> <a href="https://commons.wikimedia.org/">Wikimedia Commons</a> से आती हैं। आपका डिवाइस उन्हें सीधे Wikimedia से लोड करता है, जिसे किसी भी वेबसाइट की तरह एक सामान्य वेब अनुरोध (जैसे आपका आईपी पता और ब्राउजर का प्रकार) मिलता है। हर तस्वीर के रचनाकार और लाइसेंस की जानकारी ऐप में ‘अभिभावकों के लिए’ में दी गई है।</li>
+<li><b>फॉन्ट</b> इसी तरह Google Fonts से लोड होते हैं।</li>
+</ul></div>
+<div class="card"><h2>कहानियां कैसे लिखी जाती हैं</h2><p>कहानियों का मसौदा प्रकाशित संदर्भों के आधार पर एआई की मदद से तैयार किया गया है। हर कहानी में उसके स्रोत दिए गए हैं और यह भी बताया गया है कि वैज्ञानिक किस हद तक निश्चित हैं।</p></div>
+<div class="card"><h2>सवाल</h2><p>यहां कुछ भी बदला, तो यह पन्ना पहले उसकी जानकारी देगा।</p></div>
+<a class="app" href="../">ऐप खोलें</a>"""
+PRIVACY_BODY = PRIVACY_BODY_HI if HI else PRIVACY_BODY_EN
+
 
 def privacy(urls):
     """privacy/index.html: the plain privacy page app stores ask for (linked from For Parents and every footer)."""
     canon = BASE + 'privacy/'
     os.makedirs(os.path.join(OUT, 'privacy'), exist_ok=True)
-    ld = [{'@context': 'https://schema.org', '@type': 'WebPage', 'name': f'Privacy | {NAME}', 'url': canon, 'publisher': org()}]
+    ld = [{'@context': 'https://schema.org', '@type': 'WebPage', 'name': tr(f'Privacy | {NAME}', f'निजता | {NAME}'), 'url': canon, 'publisher': org()}]
     open(os.path.join(OUT, 'privacy', 'index.html'), 'w', encoding='utf-8').write(
-        page('../', f'Privacy | {NAME}', 'No accounts, no ads, no tracking cookies. Reading progress and badges stay on your device.',
+        page('../', tr(f'Privacy | {NAME}', f'निजता | {NAME}'), tr('No accounts, no ads, no tracking cookies. Reading progress and badges stay on your device.', 'कोई अकाउंट नहीं, कोई विज्ञापन नहीं, कोई ट्रैकिंग कुकी नहीं। पढ़ने की प्रगति और बैज आपके डिवाइस पर ही रहते हैं।'),
              canon, PRIVACY_BODY, ld, ROOT_BASE + 'og/kyun.jpg', '../'))
     urls.append(canon)
 
@@ -219,19 +241,19 @@ def main():
     for w in ws:
         W, items = WORLDS[w], sorted(by_w[w], key=lambda n: plain(n['q']))
         canon = f'{BASE}topics/{w}/'
-        body = (f'<nav class="crumbs"><a href="../">Subjects</a></nav><h1>{E(W["name"])}</h1><p class="hook">{E(W.get("tag", ""))}. {len(items)} big things, explained simply.</p>'
+        body = (f'<nav class="crumbs"><a href="../">{tr("Subjects", "विषय")}</a></nav><h1>{E(W["name"])}</h1><p class="hook">{E(W.get("tag", ""))}. {tr(f"{len(items)} big things, explained simply.", f"{len(items)} बड़े सवाल, सरल जवाब।")}</p>'
                 '<div class="card list">' + ''.join(f'<a href="{qhref(n["id"], "../../")}">{E(plain(n["q"]))}<small>{E(plain(n.get("hook", "")))}</small></a>' for n in items) + '</div>')
         ld = [{'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': W['name'], 'url': canon, 'about': W['name'], 'publisher': org()},
               dict({'@context': 'https://schema.org'}, **crumbs([('Subjects', BASE + 'topics/'), (W['name'], canon)]))]
         dd = os.path.join(OUT, 'topics', w); os.makedirs(dd)
-        open(os.path.join(dd, 'index.html'), 'w', encoding='utf-8').write(page('../../', f'{W["name"]}, simply explained: {len(items)} questions answered | {NAME}', f'{W.get("tag", "")}. Real answers to {len(items)} big questions, written for kids aged 8 to 13.', canon, body, ld, og(w), '../../'))
+        open(os.path.join(dd, 'index.html'), 'w', encoding='utf-8').write(page('../../', tr(f'{W["name"]}, simply explained: {len(items)} questions answered | {NAME}', f'{W["name"]}: {len(items)} सवालों के जवाब | {NAME}'), tr(f'{W.get("tag", "")}. Real answers to {len(items)} big questions, written for kids aged 8 to 13.', f'{W.get("tag", "")}. {len(items)} बड़े सवालों के जांचे हुए जवाब।'), canon, body, ld, og(w), '../../'))
         urls.append(canon)
-    body = (f'<h1>Big things, explained simply</h1><p class="hook">{len(NODES):,} big questions, answered simply with checked facts and real photos. Free, no ads.</p>'
-            '<div class="grid">' + ''.join(f'<a href="{w}/">{E(WORLDS[w]["name"])}<small>{len(by_w[w])} questions</small></a>' for w in ws) + '</div>'
-            '<a class="app" href="../">Open the app</a>')
+    body = (f'<h1>{tr('Big things, explained simply', 'बड़े सवाल, सरल जवाब')}</h1><p class="hook">{tr(f'{len(NODES):,} big questions, answered simply with checked facts and real photos. Free, no ads.', f'{len(NODES):,} बड़े सवालों के सरल जवाब, जांचे हुए तथ्यों और असली तस्वीरों के साथ। मुफ्त, कोई विज्ञापन नहीं।')}</p>'
+            '<div class="grid">' + ''.join(f'<a href="{w}/">{E(WORLDS[w]["name"])}<small>{len(by_w[w])} {tr('questions', 'सवाल')}</small></a>' for w in ws) + '</div>'
+            '<a class="app" href="../">' + tr('Open the app', 'ऐप खोलें') + '</a>')
     ld = [{'@context': 'https://schema.org', '@type': 'WebSite', 'name': NAME, 'url': BASE, 'publisher': org()}]
     os.makedirs(os.path.join(OUT, 'topics'), exist_ok=True)
-    open(os.path.join(OUT, 'topics', 'index.html'), 'w', encoding='utf-8').write(page('../', f'{NAME}: big things, explained simply', f'For anyone curious, 8 to 80: space, animals, history, the human body, how things work and more. {len(NODES):,} questions answered.', BASE + 'topics/', body, ld, og('kyun'), '../'))
+    open(os.path.join(OUT, 'topics', 'index.html'), 'w', encoding='utf-8').write(page('../', tr(f'{NAME}: big things, explained simply', f'{NAME}: बड़े सवाल, सरल जवाब'), tr(f'For anyone curious, 8 to 80: space, animals, history, the human body, how things work and more. {len(NODES):,} questions answered.', f'हर जिज्ञासु पाठक के लिए: अंतरिक्ष, जीव-जंतु, इतिहास, शरीर, चीजें कैसे काम करती हैं और बहुत कुछ। {len(NODES):,} सवालों के जवाब।'), BASE + 'topics/', body, ld, og('kyun'), '../'))
     privacy(urls)
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>\n'
     open(os.path.join(OUT, 'sitemap.xml'), 'w', encoding='utf-8').write(sm)

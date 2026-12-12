@@ -1316,9 +1316,9 @@ const EX_GROUPS = () => { const hi = typeof LANG === "object" && LANG.code === "
              [hi ? "हमारी धरती" : "Planet Earth", ["earth", "lost"]],
              [hi ? "अंतरिक्ष और विज्ञान" : "Space & science", ["space", "how"]],
              [hi ? "तकनीक और गणित" : "Tech & numbers", ["tech", "numbers"]],
-             [hi ? "आप और रोज़मर्रा" : "You & everyday life", ["body", "food"]],
+             [hi ? "शरीर और रोजमर्रा" : "You & everyday life", ["body", "food"]],
              [hi ? "इतिहास और दुनिया" : "History & the world", ["history", "places", "people"]],
-             [hi ? "कला और कहानियाँ" : "Arts & stories", ["art", "words", "pop"]]];
+             [hi ? "कला और कहानियां" : "Arts & stories", ["art", "words", "pop"]]];
   const seen = new Set(G.flatMap(g => g[1])), rest = WORLD_ORDER.filter(w => !seen.has(w));
   if (rest.length) G[G.length - 1][1].push(...rest);
   return G.map(([h, ws]) => [h, ws.filter(w => WORLDS[w])]).filter(g => g[1].length); };
@@ -1639,7 +1639,7 @@ const Trending = {
   seg(on, where) { const hi = LANG.code === "hi"; return `<div class="seg tr-seg" role="tablist" data-where="${where}"><button role="tab" data-tr="t" aria-selected="${on === "t"}">${hi ? "ट्रेंडिंग" : "Trending"}</button><button role="tab" data-tr="l" aria-selected="${on === "l"}">${hi ? "सबसे पसंदीदा" : "Most loved"}</button></div>`; },
   card() { const L = this.list(), V = this.loved().slice(0, 6), hasL = V.length >= 3; if (L.length < 3) return "";
     const on = hasL ? this.tab : "t", cur = on === "l" ? V : L; if (on === "t") Pop.shown(L.map(x => x[0]));
-    return `<section class="trend"><a href="#" class="h2row" data-push="trending"><h2 class="h2">${LANG.code === "hi" ? "आज ट्रेंड में" : on === "l" ? "Most loved this week" : "Trending today"}</h2><span class="sub">${LANG.code === "hi" ? "सब" : "See all"} ${ICON.chev}</span></a>
+    return `<section class="trend"><a href="#" class="h2row" data-push="trending"><h2 class="h2">${LANG.code === "hi" ? "आज ट्रेंड में" : on === "l" ? "Most loved this week" : "Trending today"}</h2><span class="sub">${LANG.code === "hi" ? "सभी देखें" : "See all"} ${ICON.chev}</span></a>
       ${hasL ? this.seg(on, "home") : ""}${this.rows(cur)}</section>`; }
 };
 /* See all: the full Trending list, then everything else behind this week's news that didn't make the top six, and Most loved */
