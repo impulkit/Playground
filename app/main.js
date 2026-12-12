@@ -1843,7 +1843,7 @@ function onboarding() {
   const pick = () => { const miss = Q.find((x, i) => ans[i] === false); return (miss || Q[Q.length - 1]).id; };
   const MSG = [["0 out of 3?", "Good. Now the interesting part: why."], ["1 out of 3", "Each answer has a why underneath. Start there."], ["2 out of 3", "Close. The one you missed has the best why."], ["3 out of 3", "You know what happened. Now see why it did."]];
   const screens = [
-    () => `<div class="ob-hero"><div class="ob-mosaic">${[...new Set([...Q.map(x => x.id), ...Daily.all().map(n => n.id), ...starts])].slice(0, 6).map(id => ph(id, 330)).join("")}</div><div class="ob-hero-t">${dots()}<p class="ob-kicker">This week in 3 questions</p><h1>You read the news. <span>Do you understand it?</span></h1></div></div>
+    () => `<div class="ob-hero"><div class="ob-mosaic">${[...new Set([...Q.map(x => x.id), ...Daily.all().map(n => n.id), ...starts])].slice(0, 6).map(id => ph(id, 330)).join("")}</div><div class="ob-hero-t">${dots()}<p class="ob-kicker">This week in 3 questions</p><h1>You read the news. <span>But did you understand it?</span></h1></div></div>
       <div class="ob-t">${I18N.many() ? `<div class="ob-langs no-tr" role="group" aria-label="Language">${Object.entries(LANG.all).map(([k, v]) => `<button class="ob-lang" lang="${k}" data-golang="${k}" aria-pressed="${k === LANG.code}">${v}</button>`).join("")}</div>` : ""}<p class="ob-lead">3 questions from this week's news. About 30 seconds.</p>
       <button class="btn tint wide big" data-next>Check now</button></div>`,
     ...Q.map((x, qi) => () => `<div class="ob-t ob-mid">${dots()}<p class="ob-kicker">Question ${qi + 1} of ${Q.length}</p><h2 class="ob-h">${T(plain(x.q))}</h2>
