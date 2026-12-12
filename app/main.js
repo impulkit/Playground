@@ -775,18 +775,23 @@ const chunk = (a, n) => { const out = []; for (let i = 0; i < a.length; i += n) 
 async function pool(tasks, n) { let i = 0; const run = async () => { while (i < tasks.length) { const t = tasks[i++]; try { await t(); } catch (er) {} } }; await Promise.all(Array.from({ length: Math.min(n, tasks.length) }, run)); }
 function strip(h) { const d = document.createElement("div"); d.innerHTML = String(h || ""); return (d.textContent || "").replace(/\s+/g, " ").trim(); }
 /* A photo box: renders the photo if known, else a colour field with the title set in type, upgraded in place when photos arrive. */
-/* one photo appears at most once per screen; a repeat shows the subject's colour panel instead */
-let PH_USED = new Set();
-const phKey = (p) => p && p.u(64);
+/* Every box shows its photo, even when the same photo or story repeats on a screen.
+   A failed photo retries once (960px standard width, or the original file if the thumb failed), then the
+   colour panel with the title stays. The first boxes of the first screen load eagerly at high priority. */
+let PH_EAGER = 2;
+function phErr(im) {
+  if (im.dataset.r) { im.remove(); return; } im.dataset.r = "1"; const s = im.currentSrc || im.src;
+  const m = s.match(/^(https:\/\/upload\.wikimedia\.org\/wikipedia\/[^/]+)\/thumb\/(.+)\/(\d+)px-[^/]+$/);
+  const next = m ? (m[3] === "960" ? m[1] + "/" + m[2] : s.replace(/\/\d+px-([^/]+)$/, "/960px-$1")) : s;
+  setTimeout(() => { if (im.isConnected) im.src = next; }, 1200 + Math.random() * 1800);
+}
 function ph(id, w, label) {
-  const n = NODE[id], c = WORLDS[n.w].color, p0 = Photos.get(id), k = phKey(p0), dup = !!k && PH_USED.has(k), p = dup ? null : p0;
-  if (k && !dup) PH_USED.add(k);
-  return `<span class="ph" data-ph="${id}" data-w="${w}"${dup ? ' data-dup="1"' : ""} style="--c:${c}">${label ? `<span class="ph-type">${T(label)}</span>` : ""}${p ? `<img src="${esc(p.u(w))}" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ""}</span>`;
+  const n = NODE[id], c = WORLDS[n.w].color, p = Photos.get(id), eager = p && PH_EAGER > 0 && PH_EAGER--;
+  return `<span class="ph" data-ph="${id}" data-w="${w}" style="--c:${c}">${label ? `<span class="ph-type">${T(label)}</span>` : ""}${p ? `<img src="${esc(p.u(w))}" alt="" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" onerror="phErr(this)">` : ""}</span>`;
 }
 function upgradePhotos() {
-  $$(".ph[data-ph]").forEach(el => { if (el.querySelector("img") || el.dataset.dup) return; const p = Photos.get(el.dataset.ph); if (!p) return;
-    const k = phKey(p); if (PH_USED.has(k) && !el.dataset.own) { el.dataset.dup = "1"; return; } PH_USED.add(k); el.dataset.own = "1";
-    const im = new Image(); im.alt = ""; im.decoding = "async"; im.onerror = () => im.remove(); im.onload = () => im.classList.add("in"); im.src = p.u(+el.dataset.w || 480); el.appendChild(im); });
+  $$(".ph[data-ph]").forEach(el => { if (el.querySelector("img")) return; const p = Photos.get(el.dataset.ph); if (!p) return;
+    const im = new Image(); im.alt = ""; im.decoding = "async"; im.loading = "lazy"; im.onerror = () => phErr(im); im.onload = () => im.classList.add("in"); el.appendChild(im); im.src = p.u(+el.dataset.w || 480); });
   $$("[data-credit]").forEach(el => { const p = Photos.get(el.dataset.credit); if (p && !el.textContent) el.textContent = credit(p); });
 }
 const credit = (p) => `Photo: ${p.by} · ${p.lic} · Wikimedia Commons`;
@@ -839,7 +844,6 @@ function render(how) {
   const cur = top_(), depth = stacks[tab].length;
   view.innerHTML = ""; const scr = document.createElement("div");
   scr.className = "screen " + (how === "push" ? "in-push" : how === "pop" ? "in-pop" : how === "swipe" || how === "zoom" ? "" : "in-tab"); view.appendChild(scr);
-  PH_USED = new Set();
   if (!Data.ok && !Data.LITE.includes(cur.s)) {   // core data still arriving (well under a second): hold this screen
     scr.innerHTML = `<div class="loading-body" aria-busy="true"><span></span><span></span><span></span></div>`;
     Data.then(() => { if (top_() === cur && scr.isConnected) render("tab"); });
