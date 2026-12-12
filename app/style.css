@@ -1063,7 +1063,7 @@ body:has(#sheet:not([hidden])) #toast { bottom: auto; top: calc(10px + env(safe-
 .lang-pill svg { width: 18px; height: 18px; }
 #nav.root .nav-lang { justify-self: end; opacity: 0; pointer-events: none; transition: opacity .2s; }
 #nav.root.solid .nav-lang, #nav.root.show .nav-lang { opacity: 1; pointer-events: auto; }
-.ob-langs { justify-self: center; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 420px; }
+.ob-langs { justify-self: center; align-self: center; align-items: center; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 420px; }
 .ob-langs .ob-lang { justify-self: auto; padding: 8px 14px; font-size: 16px; cursor: pointer; transition: transform .25s cubic-bezier(.3, 1.4, .5, 1), background .2s, color .2s; }
 .ob-langs .ob-lang:active { transform: scale(.94); }
 .ob-langs .ob-lang[aria-pressed="true"] { background: var(--tint); color: #fff; }
