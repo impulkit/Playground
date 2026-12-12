@@ -19,7 +19,7 @@ ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
 LANG = sys.argv[sys.argv.index('--lang') + 1] if '--lang' in sys.argv else 'en'
 SUB = '' if LANG == 'en' else LANG + '/'
 OUT = os.path.join(ROOT, 'dist-web', SUB)
-ROOT_BASE = os.environ.get('KYUN_BASE', 'https://impulkit.github.io/Playground/kyun/')
+from site_base import BASE as ROOT_BASE  # noqa: E402  (KYUN_BASE, one default)
 BASE = ROOT_BASE + SUB
 NAME = os.environ.get('KYUN_NAME', 'Kyun')
 src = open(os.path.join(ROOT, 'dist', SUB, 'index.html'), encoding='utf-8').read()

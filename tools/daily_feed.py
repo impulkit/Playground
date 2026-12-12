@@ -6,7 +6,7 @@ import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build import load_all, ROOT, LANG  # noqa: E402
 
-SITE = 'https://impulkit.github.io/Playground/kyun/'
+from site_base import BASE as SITE  # noqa: E402  (KYUN_BASE, one default)
 data = load_all()
 deep = data['DEEP']
 plain = lambda s: re.sub(r'<[^>]+>', '', str(s or '')).strip()

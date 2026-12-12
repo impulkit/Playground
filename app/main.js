@@ -507,7 +507,7 @@ const Coach = {
 };
 
 /* ---------------- SHARE CARDS: a "Did you know?" picture for WhatsApp ---------------- */
-const appURL = () => location.protocol.startsWith("http") ? location.origin + location.pathname.replace(/index\.html$/, "") : "https://impulkit.github.io/Playground/kyun/";
+const appURL = () => location.protocol.startsWith("http") ? location.origin + location.pathname.replace(/index\.html$/, "") : ((document.querySelector('meta[name="kyun-base"]') || {}).content || "https://kyun-rosy.vercel.app/");
 const storyURL = (id) => appURL() + (document.getElementById("d-SPLIT") ? "s/" + id + ".html" : "#s=" + id);
 const ShareCard = {
   lines(ctx, text, maxW, maxLines) { const words = String(text).split(/\s+/); let line = "", lines = [];
