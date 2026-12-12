@@ -1,6 +1,6 @@
 /* =====================================================================
    KYUN: big things, explained simply, for anyone curious (8 to 80). India + United States.
-   Tabs: Today · Explore · Search · Library. Photos only (no drawn art):
+   Tabs: Home · In the News · Explore, plus Search; You opens from the avatar. Photos only (no drawn art):
    article front-matter photos first, otherwise the free-licence lead photo
    of a mapped Wikipedia page, with credits read live from Commons.
    ===================================================================== */
@@ -151,7 +151,7 @@ const Brain = {
   check(before) { const L = this.level(); const shown = Store.s.lvl || 0; if (L.i > before && L.i > shown) { Store.s.lvl = L.i; Store.save(); Sound.play("level"); levelUp(L); } },
   chip() { const L = this.level(); return `<div class="list inset"><a href="#" class="row brain-row" data-push="brain">${ring(L.pct, `<b>${L.n}</b>`, 44, 5)}<span class="row-t"><b>${L.name}</b><small>${L.next ? `${L.need} curiosity ${L.need === 1 ? "point" : "points"} to ${L.next}` : "Top level reached"}</small></span>${ICON.chev}</a></div>`; }
 };
-function levelUp(L) { if (quiet()) return; popCard(`Level ${L.n}`, L.name, L.next ? `You levelled up! Next up: ${L.next}.` : "You reached the very top!", "Keep Exploring", "spark"); }
+function levelUp(L) { if (quiet()) return; popCard(`Level ${L.n}`, L.name, L.next ? `Next: ${L.next}.` : "This is the highest level.", "Continue", "spark"); }
 
 /* ---------------- FIRST MISSION: learn the app by doing ---------------- */
 const MISSION = [["read", "Read your first story", "Tap any big card on Home."], ["guess", "Make a guess", "Answer a “Make a guess” question in a story."],
@@ -166,8 +166,8 @@ const Mission = {
   tick(k) { const m = this.get(); if (m[k] || m.done) return; m[k] = 1; Store.save();
     const item = MISSION.find(x => x[0] === k);
     if (!this.left()) { m.done = 1; const before = Brain.level().i; Store.s.pts = (Store.s.pts || 0) + 5; Store.save(); Sound.play("level");
-      setTimeout(() => { popCard("Getting Started", "All done!", "You know your way around Kyun now, and earned 5 bonus curiosity points.", "Continue", "check"); Brain.check(before); }, 700); }
-    else if (!quiet()) { Sound.play("right"); toast(`✓ Mission: ${item[1]}  (${MISSION.length - this.left()}/${MISSION.length})`); } },
+      setTimeout(() => { popCard("Getting Started", "All done", "You know your way around Kyun now. 5 bonus curiosity points added.", "Continue", "check"); Brain.check(before); }, 700); }
+    else if (!quiet()) { Sound.play("right"); toast(`✓ ${item[1]} · ${MISSION.length - this.left()} of ${MISSION.length}`); } },
   card() { const m = this.get(); if (m.done || m.hide) return "";
     const n = MISSION.length - this.left();
     return `<section class="mission"><div class="h2row"><h2 class="h2">Getting Started</h2><span class="sub">${n} of ${MISSION.length} · <button class="link" data-mx>Hide</button></span></div>
@@ -176,9 +176,11 @@ const Mission = {
 };
 function popCard(kicker, title, text, btn, icon = "trophy") {
   $$(".lvl-pop").forEach(x => x.remove());
-  const d = document.createElement("div"); d.className = "lvl-pop"; d.innerHTML = `<div class="lvl-card" role="alertdialog"><span class="award big">${ICON[icon] || ICON.trophy}</span><small>${kicker}</small><b>${title}</b><p>${text}</p><button class="btn tint wide">${btn}</button></div>`;
-  document.body.appendChild(d); requestAnimationFrame(() => d.classList.add("on"));
-  const close = () => { d.classList.remove("on"); setTimeout(() => d.remove(), 300); };
+  const back = document.activeElement, d = document.createElement("div"); d.className = "lvl-pop"; d.innerHTML = `<div class="lvl-card" role="dialog" aria-modal="true" aria-labelledby="lvl-t" aria-describedby="lvl-p"><span class="award big" aria-hidden="true">${ICON[icon] || ICON.trophy}</span><small>${kicker}</small><b id="lvl-t">${title}</b><p id="lvl-p">${text}</p><button class="btn tint wide">${btn}</button></div>`;
+  document.body.appendChild(d); requestAnimationFrame(() => { d.classList.add("on"); $("button", d).focus({ preventScroll: true }); });
+  const key = (e) => { if (e.key === "Escape") { e.stopPropagation(); close(); } else if (e.key === "Tab") { e.preventDefault(); $("button", d).focus(); } };
+  const close = () => { document.removeEventListener("keydown", key, true); d.classList.remove("on"); setTimeout(() => d.remove(), 300); if (back && back.isConnected && back.focus) back.focus({ preventScroll: true }); };
+  document.addEventListener("keydown", key, true);
   $("button", d).onclick = close; d.onclick = (e) => { if (e.target === d) close(); };
 }
 /* One-time guidance bubbles: each key shows once (or a few times), then never again. */
@@ -195,11 +197,11 @@ const Streak = {
     const gap = st.last ? dayNum(k) - dayNum(st.last) : 99, wk = Math.floor(dayNum(k) / 7);
     let saved = false;
     if (gap === 1) st.n++;
-    else if (gap === 2 && st.pass !== String(wk)) { st.n++; st.pass = String(wk); saved = true; }
+    else if (gap === 2 && st.pass !== String(wk)) { st.n++; st.pass = String(wk); st.passDay = dayNum(k) - 1; saved = true; }
     else st.n = 1;
     st.last = k; st.best = Math.max(st.best, st.n); Store.save();
-    setTimeout(() => { if (saved) toast(`Your free pass kept your ${st.n}-day streak going!`);
-      if ([3, 7, 14, 30, 50, 100].includes(st.n)) { Sound.play("level"); popCard("Streak", `${st.n} days in a row`, st.n >= 30 ? "That's amazing. You're a real curiosity champion." : "You came back and learned something every day. Keep it going!", "Continue", "flame"); }
+    setTimeout(() => { if (saved) toast(`Your free pass kept your ${st.n}-day streak going.`);
+      if ([3, 7, 14, 30, 50, 100].includes(st.n)) { Sound.play("level"); popCard("Streak", `${st.n} days in a row`, `You have read something every day for ${st.n} days.`, "Continue", "flame"); }
       Trophies.check(); }, 900); },
   view() { const st = this.get(), k = dayKey(); const gap = st.last ? dayNum(k) - dayNum(st.last) : 99;
     const n = gap <= 1 ? st.n : (gap === 2 && st.pass !== String(Math.floor(dayNum(k) / 7)) ? st.n : 0); return { n, done: st.last === k }; }
@@ -208,7 +210,7 @@ const BigQ = {
   pick() { const all = NODES.filter(hasQ), mine = all.filter(n => isOwn(n.id)), pool = mine.length > 20 ? mine : all; return pool[(seedOf() * 7919 + (US() ? 13 : 0)) % pool.length]; },
   card() { const n = this.pick(), st = n.quiz || n.st, done = (Store.s.bq || {}).day === dayKey();
     return `<section class="card bigq"><small class="eyebrow">${ICON.target} Today's Big Question</small><b id="bq-q">${st ? T(st.prompt) : `<span class="skel-line"></span>`}</b>
-      ${done ? `<p class="bq-done">${ICON.check} You answered today's question. Come back tomorrow for a new one!</p><a href="#" class="link" data-open="${n.id}">Read the story →</a>`
+      ${done ? `<p class="bq-done">${ICON.check} You answered today's question. A new one arrives tomorrow.</p><a href="#" class="link" data-open="${n.id}">Read the story →</a>`
         : `<div id="bq-host"></div>`}</section>`; },
   wire(el) { const n = this.pick();
     if (!Body.has(n.id)) { Body.load([n.id]).then(() => { if (el.isConnected) { const q = $("#bq-q", el), st = n.quiz || n.st; if (q && st) q.innerHTML = T(st.prompt); this.wire(el); } }).catch(() => {}); return; }
@@ -217,7 +219,7 @@ const BigQ = {
     $$(".opt", host).forEach(b => b.onclick = () => { const right = o[+b.dataset.k].ok; Sound.play(right ? "right" : "wrong"); Stats.ev("ans", right);
       $$(".opt", host).forEach((x, i) => { x.disabled = true; x.classList.toggle("right", !!o[i].ok); x.classList.toggle("wrong", x === b && !right); });
       Store.s.bq = { day: dayKey(), right: !!right, n: ((Store.s.bq || {}).n || 0) + 1 }; Store.save(); if (right) Brain.right(); Streak.active(); if (typeof Issue === "object") Issue.check();
-      const r = $(".bq-r", host); r.hidden = false; r.innerHTML = `<b>${right ? "Correct! +1 curiosity point." : "Good try!"}</b> ${T(st.reveal || "")} <a href="#" class="link" data-open="${n.id}">Read the whole story →</a>`; }); }
+      const r = $(".bq-r", host); r.hidden = false; r.innerHTML = `<b>${right ? "Correct. +1 curiosity point." : "Not quite."}</b> ${T(st.reveal || "")} <a href="#" class="link" data-open="${n.id}">Read the whole story →</a>`; }); }
 };
 const Daily3 = {
   ids() { const seed = seedOf() * 31 + (US() ? 7 : 0), favs = {}; Object.keys(Store.s.visited).forEach(id => { if (NODE[id]) favs[NODE[id].w] = (favs[NODE[id].w] || 0) + 1; });
@@ -234,7 +236,7 @@ const Daily3 = {
       <div class="list inset">${ids.map(id => { const read = Store.s.visited[id] && dayKey(new Date(Store.s.visited[id].last)) === dayKey(); return `<a href="#" class="row d3${read ? " read" : ""}" data-open="${id}">${ph(id, 160)}<span class="row-t"><small class="row-k">${T(WORLDS[NODE[id].w].name)}</small><b>${T(NODE[id].q)}</b></span><span class="mk">${read ? ICON.check : ""}</span></a>`; }).join("")}</div></section>`; },
   read(id) { if (!this.ids().includes(id)) return; const m = Store.s.d3 || (Store.s.d3 = {}); m[id] = dayKey(); Store.save();
     const ids = this.ids(); const done = ids.filter(x => Store.s.visited[x] && dayKey(new Date(Store.s.visited[x].last)) === dayKey()).length;
-    if (done === 3 && (Store.s.d3done || "") !== dayKey()) { Store.s.d3done = dayKey(); Store.s.d3n = (Store.s.d3n || 0) + 1; Store.save(); setTimeout(() => { Sound.play("level"); toast("✓ You finished your 3 for today!"); Trophies.check(); }, 1500); } }
+    if (done === 3 && (Store.s.d3done || "") !== dayKey()) { Store.s.d3done = dayKey(); Store.s.d3n = (Store.s.d3n || 0) + 1; Store.save(); setTimeout(() => { Sound.play("level"); toast("✓ Your 3 for today are done."); Trophies.check(); }, 1500); } }
 };
 /* ---------------- GAME LOOK (Duolingo-inspired: bold, bright, chunky, each badge its own colour) ---------------- */
 const FLAME = (on = true) => `<svg class="flame${on ? " on" : ""}" viewBox="0 0 32 40" aria-hidden="true"><path d="M16 1c1.5 6.5 9.5 10 11.8 18.2C30.6 29.3 24 38.5 16 38.5S1.4 31.8 3.6 22.6C5 16.7 9.6 14 10.7 8.6c2.4 2.4 3.1 5.2 3 8.1C17.6 13.4 17.7 7 16 1z"/><path class="fl-in" d="M16 21c.9 3.4 5.6 5.1 5.6 9.4 0 3.7-2.6 6.3-5.6 6.3s-5.6-2.5-5.6-6c0-3 2.2-4.4 2.9-7 1.2 1 1.7 2.4 1.6 3.9 1.5-1.5 1.8-3.9 1.1-6.6z"/></svg>`;
@@ -293,21 +295,22 @@ const badgeIcon = (k) => /^(mo|wk|pw|wr)/.test(k) ? "today" : /^rec/.test(k) ? "
 const HEX = "M32 5.5 54 18v26L32 56.5 10 44V18z";
 const badgeTile = (k, got, size = 64, id = k) => { const base = k.replace(/-.*$/, ""), tier = (k.match(/^m(\d+)-/) || [])[1] || (k.match(/^top(\d+)/) || [])[1] && `${k.match(/^top(\d+)/)[1]}%` || BADGE_TIER[base], uid = "b" + (badgeTile.n = (badgeTile.n || 0) + 1);
   const glyph = badgeGlyph(k).replace("<svg ", '<svg x="19" y="18" width="26" height="26" ').replace('stroke-width="2"', 'stroke-width="2.4"');
-  return `<span class="bdg${got ? " got" : ""}" data-badge="${id}" role="button" aria-label="Badge details" style="--bc:${BADGE_C(k)};--bs:${size}px"><svg class="bdg-m" viewBox="0 0 64 64" aria-hidden="true">
+  const bt = (typeof TROPHIES === "object" && TROPHIES.find(x => x[0] === id)), bname = bt ? bt[1] : "Badge";
+  return `<span class="bdg${got ? " got" : ""}" data-badge="${id}" role="button" tabindex="0" aria-label="${esc(tr(bname))}, ${tr(got ? "earned" : "not earned yet")}" style="--bc:${BADGE_C(k)};--bs:${size}px"><svg class="bdg-m" viewBox="0 0 64 64" aria-hidden="true">
     <path d="${HEX}" transform="translate(0 3.5)" class="bm-lip" stroke-width="7" stroke-linejoin="round"/>
     <path d="${HEX}" class="bm-face" stroke-width="7" stroke-linejoin="round"/>
     <clipPath id="${uid}"><path d="M0 0h64v27H0z"/></clipPath><path d="${HEX}" class="bm-hi" clip-path="url(#${uid})" stroke-width="7" stroke-linejoin="round"/>
-    <circle cx="32" cy="31" r="15.5" class="bm-disc"/>${glyph}</svg>${tier && size >= 40 ? `<em class="bdg-t">${tier}</em>` : ""}</span>`; };
+    <circle cx="32" cy="31" r="15.5" class="bm-disc"/>${glyph}</svg>${tier && size >= 56 ? `<em class="bdg-t">${tier}</em>` : ""}</span>`; };
 /* the streak, big: flame and number, the week as circles that fill on days read */
 function streakHero() { const sv = Streak.view(), st = Streak.get(), today = new Date(), dow = (today.getDay() + 6) % 7, lastN = st.last ? dayNum(st.last) : -1, runFrom = lastN - sv.n + 1;
-  const week = []; for (let i = 0; i < 7; i++) { const d = new Date(today); d.setDate(today.getDate() - dow + i); const dn = dayNum(dayKey(d)), lit = sv.n > 0 && dn >= runFrom && dn <= lastN;
+  const week = []; for (let i = 0; i < 7; i++) { const d = new Date(today); d.setDate(today.getDate() - dow + i); const dn = dayNum(dayKey(d)), lit = sv.n > 0 && dn >= runFrom && dn <= lastN && dn !== st.passDay;
     week.push(`<span class="sd${lit ? " lit" : ""}${i === dow ? " now" : ""}${i > dow ? " fut" : ""}"><small>${d.toLocaleDateString(LOC(), { weekday: "narrow" })}</small><i>${lit ? ICON.check : ""}</i></span>`); }
-  const msg = sv.n === 0 ? "Read one story today to start a streak." : sv.done ? (sv.n >= 7 ? "You're on fire! Come back tomorrow." : "Streak kept for today. See you tomorrow!") : `Read 1 story today to keep your ${sv.n}-day streak!`;
+  const msg = sv.n === 0 ? "Read one story today to start a streak." : sv.done ? (sv.n >= 7 ? `${sv.n} days and counting. See you tomorrow.` : "Streak kept for today. See you tomorrow.") : `Read one story today to keep your ${sv.n}-day streak.`;
   return `<section class="streak-hero${sv.done ? " kept" : ""}"><div class="sh-top"><span class="sh-n"><b>${sv.n}</b><small>day streak</small></span>${FLAME(sv.n > 0)}</div>
-    <div class="sh-week">${week.join("")}</div><p class="sh-msg">${msg}</p><small class="sh-best">Best: ${st.best || sv.n} days · 1 free pass every week</small></section>`; }
+    <div class="sh-week">${week.join("")}</div><p class="sh-msg">${msg}</p><small class="sh-best">${(st.best || sv.n) === 1 ? "Best: 1 day" : `Best: ${st.best || sv.n} days`} · 1 free pass every week</small></section>`; }
 /* achievements, Duolingo style: closest first with progress bars, then everything */
 function badgeRow(t, got) { const P = BADGE_P[t[0]] ? BADGE_P[t[0]]() : [got ? 1 : 0, 1], a = Math.min(P[0], P[1]), b = P[1];
-  return `<div class="ach${got ? " got" : ""}" data-badge="${t[0]}">${badgeTile(t[0], got)}<span class="ach-t"><b>${t[1]}</b><small>${t[2]}</small>${got ? `<span class="ach-done">${ICON.check} Earned</span>` : `<span class="pb"><span class="ach-bar"><i style="width:${Math.max(4, Math.round(a / b * 100))}%;--bc:${BADGE_C(t[0])}"></i></span><em class="pb-n">${a}/${b}</em></span>`}</span></div>`; }
+  return `<div class="ach${got ? " got" : ""}" data-badge="${t[0]}" role="button" tabindex="0" aria-label="${esc(tr(t[1]))}, ${got ? tr("earned") : esc(tr(`${a} of ${b}`))}">${badgeTile(t[0], got).replace(/ role="button" tabindex="0" aria-label="[^"]*"/, ' aria-hidden="true"')}<span class="ach-t"><b>${t[1]}</b><small>${t[2]}</small>${got ? `<span class="ach-done">${ICON.check} Earned</span>` : `<span class="pb"><span class="ach-bar"><i style="width:${Math.max(4, Math.round(a / b * 100))}%;--bc:${BADGE_C(t[0])}"></i></span><em class="pb-n">${a}/${b}</em></span>`}</span></div>`; }
 
 /* ---------------- PERIODIC AWARDS: a monthly challenge and weekly awards, kept as dated medals ---------------- */
 /* ---------------- BADGE UNLOCK: one full-screen moment per new badge ----------------
@@ -420,7 +423,7 @@ const TROPHIES = [
   ["mission", "Mission complete", "Finish your first mission", () => Mission.get().done && !Mission.get().auto],
   ["s3", "3-day streak", "Come back 3 days in a row", () => Streak.get().best >= 3],
   ["s7", "7-day streak", "A whole week of learning", () => Streak.get().best >= 7],
-  ["s30", "30-day streak", "A month of curiosity!", () => Streak.get().best >= 30],
+  ["s30", "30-day streak", "A month of reading every day.", () => Streak.get().best >= 30],
   ["d3", "Daily 3", "Finish your 3 for today", () => (Store.s.d3n || 0) >= 1],
   ["bq7", "Question hunter", "Answer 7 Big Questions", () => ((Store.s.bq || {}).n || 0) >= 7],
   ["r10", "Sharp mind", "Get 10 answers right", () => (Store.s.pts || 0) >= 10],
@@ -477,7 +480,7 @@ const A2HS = {
     return `<section class="a2hs"><button class="a2hs-x" data-a2x aria-label="Not now">${ICON.close}</button><span class="a2hs-i">?</span><span><b>Put Kyun on your home screen</b><small>Open it in one tap, like an app. Your streak is easier to keep!</small></span><button class="btn tint wide" data-a2hs>Add to Home Screen</button></section>`; },
   row() { if (!this.can()) return ""; return `<a href="#" class="row icon-row" data-a2hs><span class="ri" style="--c:#ff9500">${ICON.plusbox}</span><span class="row-t"><b>Add to Home Screen</b><small>Open Kyun in one tap, like an app</small></span>${ICON.chev}</a>`; },
   async go() {
-    if (this.evt) { this.evt.prompt(); const r = await this.evt.userChoice.catch(() => ({})); this.evt = null; if (r && r.outcome === "accepted") { Store.s.a2hs = "x"; Store.save(); toast("Kyun is on your home screen!"); render("tab"); } return; }
+    if (this.evt) { this.evt.prompt(); const r = await this.evt.userChoice.catch(() => ({})); this.evt = null; if (r && r.outcome === "accepted") { Store.s.a2hs = "x"; Store.save(); toast("Kyun is on your Home Screen."); render("tab"); } return; }
     const ios = this.ios();
     sheet(`<h2 class="sheet-title">Add Kyun to your Home Screen</h2>
       <ol class="a2hs-steps">${ios ? `<li><span>Tap the <b>Share</b> button ${ICON.shareios} at the bottom of Safari</span></li><li><span>Scroll down and tap <b>Add to Home Screen</b> ${ICON.plusbox}</span></li><li><span>Tap <b>Add</b> in the top corner</span></li>`
@@ -648,7 +651,7 @@ const Dinner = {
     location.href = "https://wa.me/?text=" + encodeURIComponent(text); }
 };
 
-/* ---------------- SOUND: tiny synthesized cues, no files; muted from Library ---------------- */
+/* ---------------- SOUND: tiny synthesized cues, no files; muted from You ---------------- */
 const Sound = {
   ctx: null,
   play(kind) {
@@ -845,7 +848,7 @@ const Zoom = {
     this.run(() => card, () => { top_().y = window.scrollY; stacks[tab].push({ s: "article", id, cover: 1 }); render("zoom"); }, () => $(".hero")); },
   back(id) { this.run(() => $(".hero"), () => { stacks[tab].pop(); render("zoom"); }, () => $(`[data-cover][data-open="${id}"]`)); }
 };
-function switchTab(t) { if (t === tab) { if (stacks[t].length > 1) { stacks[t] = [stacks[t][0]]; render("pop"); } else window.scrollTo({ top: 0, behavior: "smooth" }); return; } top_().y = window.scrollY; tab = t; render("tab"); }
+function switchTab(t) { $$(".navtip").forEach(x => x.remove()); const tbs = document.getElementById("tabs"); if (tbs) tbs.classList.remove("glow"); if (t === tab) { if (stacks[t].length > 1) { stacks[t] = [stacks[t][0]]; render("pop"); } else window.scrollTo({ top: 0, behavior: "smooth" }); return; } top_().y = window.scrollY; tab = t; render("tab"); }
 const open = (id) => push({ s: "article", id });
 const SCREENS = {};
 /* The open story stays in the address bar (#s=<id>) so reload, bookmarks and "share this page" keep it.
@@ -890,11 +893,11 @@ function navbar(cur, depth) {
     ${cur.s === "article" ? `<span class="nav-group">${I18N.many() ? `<button class="nav-btn" data-langpick aria-label="Language">${ICON.globe}</button>` : ""}<button class="nav-btn" id="nav-share" aria-label="Share">${ICON.shareios}</button><button class="nav-btn" id="nav-save" aria-label="Save" aria-pressed="${Store.isSaved(cur.id)}">${ICON.bookmark}</button></span>` : "<span></span>"}`;
   $(".nav-back", bar).onclick = pop;
   const sh = $("#nav-share", bar); if (sh) sh.onclick = () => ShareCard.share(cur.id);
-  const sv = $("#nav-save", bar); if (sv) sv.onclick = () => { const on = Store.toggleSave(cur.id); sv.setAttribute("aria-pressed", on); toast(on ? "Saved to Library" : "Removed from Library"); };
+  const sv = $("#nav-save", bar); if (sv) sv.onclick = () => { const on = Store.toggleSave(cur.id); sv.setAttribute("aria-pressed", on); toast(on ? "Saved" : "Removed from Saved"); };
   requestAnimationFrame(onScroll);   /* after the first paint: reading scroll position forces a layout */
 }
 const TITLES = { trending: "Trending", progress: "Progress", brain: "Curiosity level", badges: "Badges",  today: "Home", daily: "In the News", explore: "Explore", search: "Search", library: "You", timeline: "Through Time", places: "Around the World", saved: "Saved", history: "History", parents: "For Parents", collection: "Collection" };
-/* Liquid Glass tab bar: a floating glass pill (Today, Explore, Library) with a sliding glass lens behind the
+/* Liquid Glass tab bar: a floating glass pill (Home, In the News, Explore) with a sliding glass lens behind the
    current tab, plus a separate round Search button, as in iOS 26. It shrinks while you scroll down. */
 const PILL = ["today", "daily", "explore"];
 function tabbar() {
@@ -971,7 +974,7 @@ const paras = (t) => String(t).split(/\n\s*\n/).map(p => { const m = p.trim().ma
 function embedStory(id, eyebrow, why) { const n = NODE[id]; return `<a href="#" class="embed" data-open="${id}">${ph(id, 720)}<span class="embed-t"><small class="eyebrow">${T(eyebrow || WORLDS[n.w].name)}</small><b>${T(n.q)}</b><span>${T(why || n.hook)}</span></span></a>`; }
 function embedMoment(e) { return `<a href="#" class="embed-moment" data-push="timeline"><span class="em-when">${fmtWhen(e)}</span><span><b>${T(e.title)}</b><small>${T(e.text)}</small></span><em>${ICON.time}</em></a>`; }
 function embedPlace(p) { return `<a href="#" class="embed-moment" data-push="places"><span class="em-when">${ICON.globe}</span><span><b>${T(p.name)}</b><small>${T(p.note)}</small></span><em>Places</em></a>`; }
-const connLabel = (r) => (typeof LANG === "object" && LANG.code !== "en") ? (r[2][0] === "via" ? "" : "") : r[2][0] === "via" ? `Connected through ${L(r[2][1])}` : `Shares: ${r[2].slice(1).map(L).join(" · ")}`;
+const connLabel = (r) => r[2][0] === "via" ? `Connected through ${L(r[2][1])}` : `Shares: ${r[2].slice(1).map(L).join(" · ")}`;
 /* in a language edition, stories already written in that language are suggested first */
 const isOwn = (id) => !(typeof LANG === "object" && LANG.code !== "en" && NODE[id] && NODE[id].en);
 const ownFirst = (arr, key = (x) => x) => (typeof LANG === "object" && LANG.code !== "en") ? [...arr.filter(x => isOwn(key(x))), ...arr.filter(x => !isOwn(key(x)))] : arr;
@@ -1063,15 +1066,15 @@ function feedPage(k) { const types = CARD_TYPES.slice((k * 5) % CARD_TYPES.lengt
 
 /* A one-time map of the bottom bar, pointing at each button. */
 function navTip() {
-  if (WIDE.matches || quiet() || Store.s.since) return;
+  if (WIDE.matches || quiet() || Store.s.since || navTip.gate) return;
   if (Tips.seen("tabs") || $(".lvl-pop") || !$("#tabs .pill") || !document.getElementById("overlay").hidden || tab !== "today" || stacks.today.length > 1) return;
   Tips.mark("tabs");
   const d = document.createElement("div"); d.className = "navtip";
   d.innerHTML = `<div class="navtip-card"><b>Find your way around</b><ul>
-    <li><span class="nt-i">${ICON.today}</span><span><b>Today</b> New stories every day. Scroll forever!</span></li>
-    <li><span class="nt-i">${ICON.explore}</span><span><b>Explore</b> Pick a subject: space, dinosaurs, cricket…</span></li>
-    <li><span class="nt-i">${ICON.library}</span><span><b>Library</b> Your saved stories and curiosity level</span></li>
-    <li><span class="nt-i">${ICON.search}</span><span><b>Search</b> Ask about anything</span></li></ul>
+    <li><span class="nt-i">${ICON.today}</span><span><b>${T(TITLES.today)}</b> New stories every day.</span></li>
+    <li><span class="nt-i">${ICON.news}</span><span><b>${T(TITLES.daily)}</b> The why behind today’s news.</span></li>
+    <li><span class="nt-i">${ICON.explore}</span><span><b>${T(TITLES.explore)}</b> Browse by subject.</span></li>
+    <li><span class="nt-i">${ICON.search}</span><span><b>${T(TITLES.search)}</b> Ask about anything.</span></li></ul>
     <p class="nt-back">${ICON.back} Inside a story, tap the arrow at the top left to go back.</p><button class="btn tint wide">Got it</button></div><span class="navtip-arrow"></span>`;
   document.body.appendChild(d); Sound.play("flip"); requestAnimationFrame(() => d.classList.add("on"));
   $("#tabs").classList.add("glow");
@@ -1273,7 +1276,7 @@ SCREENS.today = (el, cur) => {
     <section class="sum-wrap"><a href="#" class="summary" data-push="brain">${ring(L.pct, `<b>${L.n}</b><small>LEVEL</small>`, 72, 8)}
       <span class="sum-t"><small>${greeting()}</small><b>${T(L.name)}</b><span>${L.next ? `${L.need} curiosity ${L.need === 1 ? "point" : "points"} to ${L.next}` : "Top level reached"}</span></span>
       <span class="streak${sv.done ? " lit" : ""}"${age === 0 ? " hidden" : ""}>${ICON.flame}<b>${sv.n}</b><small>${sv.n === 1 ? "day" : "days"}</small></span></a>
-      <p class="sum-tip"${age === 0 ? " hidden" : ""}>${sv.done ? `Streak safe for today. ${Daily3.ids().every(id => Store.s.visited[id] && dayKey(new Date(Store.s.visited[id].last)) === dayKey()) ? "Amazing day!" : "Try your 3 for today!"}` : sv.n ? `Read 1 story or answer today's Big Question to keep your ${sv.n}-day streak.` : "Read 1 story today to start a streak!"}</p></section>
+      <p class="sum-tip"${age === 0 ? " hidden" : ""}>${sv.done ? `Streak safe for today. ${Daily3.ids().every(id => Store.s.visited[id] && dayKey(new Date(Store.s.visited[id].last)) === dayKey()) ? "All 3 read today." : "Your 3 for today are waiting."}` : sv.n ? `Read 1 story or answer today's Big Question to keep your ${sv.n}-day streak.` : "Read one story today to start a streak."}</p></section>
         ${age >= 2 ? A2HS.card() : ""}
     ${age >= 1 ? BigQ.card() : ""}
     ${age >= 1 ? Dinner.card() : ""}
@@ -1329,7 +1332,7 @@ SCREENS.theme = (el, cur) => { const t = THEME_LIST().find(x => x.id === cur.arg
 SCREENS.explore = (el) => {
   Coach.show("explore", 700);
   el.innerHTML = `${largeTitle("Explore", "", accs())}
-    <button class="searchfield fake" id="ex-s">${ICON.search}<span>Dinosaurs, planets, cricket…</span></button>
+    <button class="searchfield fake" id="ex-s">${ICON.search}<span>Search ${NODES.length.toLocaleString("en")} stories</span></button>
     ${exShelves(0, 6)}
     <section class="ex-g"><h2 class="h2">${LANG.code === "hi" ? "सभी विषय" : "All subjects"}</h2><div class="grid2 subj-all">${WORLD_ORDER.filter(w => WORLDS[w]).map(w => { const W = WORLDS[w]; return `<a href="#" class="subj" data-push="subject:${w}">${ph(W.start, 480)}<span class="subj-scrim"></span><span class="subj-t"><b>${T(W.name)}</b><small>${byWorld(w).length} stories${subjRead(w) ? ` · ${Math.max(1, Math.round(subjRead(w) / byWorld(w).length * 100))}% read` : ""}</small></span></a>`; }).join("")}</div></section>
     ${exShelves(6)}
@@ -1367,7 +1370,7 @@ const SYN = { color: "colour", gray: "grey", poop: "poo", math: "maths", meter: 
 SCREENS.search = (el, cur) => {
   if (SPLIT && !Body.search) Body.loadSearch().then(() => { if (top_() === cur && el.isConnected && $("#q", el) && $("#q", el).value.trim()) $("#q", el).dispatchEvent(new Event("input")); });
   const pop = ["Dinosaurs", "Black holes", "Volcano", "Cricket", "Zero", "Tiger", "Moon", "Ocean"].map(x => tr(x)).filter(x => Object.values(hay()).some(h => h.includes(x.toLowerCase().replace(/s$/, ""))));
-  el.innerHTML = `${largeTitle("Search")}<div class="searchfield">${ICON.search}<label class="sr" for="q">Search Kyun</label><input id="q" type="search" placeholder="Dinosaurs, planets, cricket…" autocomplete="off" spellcheck="false" enterkeyhint="search" value="${esc(cur.q || "")}"></div><div id="res"></div>`;
+  el.innerHTML = `${largeTitle("Search")}<div class="searchfield">${ICON.search}<label class="sr" for="q">Search Kyun</label><input id="q" type="search" placeholder="Search ${NODES.length.toLocaleString("en")} stories" autocomplete="off" spellcheck="false" enterkeyhint="search" value="${esc(cur.q || "")}"></div><div id="res"></div>`;
   const inp = $("#q", el), out = $("#res", el);
   const run = () => {
     const raw = inp.value.trim(); cur.q = inp.value; const toks = raw.toLowerCase().split(/\s+/).filter(t => t.length > 1).map(t => SYN[t] || t);
@@ -1472,13 +1475,13 @@ SCREENS.article = (el, cur) => {
   if (n.en && LANG.code !== "en") { const a = $(".art", el); if (a) a.insertAdjacentHTML("afterbegin", `<p class="en-note">${ICON.globe} ${tr("This story is in English for now")}</p>`); }
   if (quiet() && "IntersectionObserver" in window) { const wn = $(".whatnext", el); if (wn) { const io = new IntersectionObserver((es) => { if (!es.some(e => e.isIntersecting)) return; io.disconnect();
     Store.s.quiet = 0; Store.s.lvl = Brain.level().i; Store.save(); const p = Brain.points();
-    setTimeout(() => popCard("First story done!", `${p} curiosity ${p === 1 ? "point" : "points"}`, "Every story you read and every answer you get right makes you smarter. What's next is just below.", "Keep exploring", "spark"), 400); }, { threshold: .2 }); io.observe(wn); } }
+    setTimeout(() => popCard("First story read", `${p} curiosity ${p === 1 ? "point" : "points"}`, "Every story you read and every answer you get right makes you smarter. What's next is just below.", "Keep exploring", "spark"), 400); }, { threshold: .2 }); io.observe(wn); } }
   if (firstTime) { const x = $(".lead .xref, section .xref", el); if (x) x.classList.add("pulse"); }
-  $("#a-save", el).onclick = (ev) => { const on = Store.toggleSave(n.id), b = ev.currentTarget; b.setAttribute("aria-pressed", on); $("span", b).textContent = on ? "Saved" : "Save"; const ns = $("#nav-save"); if (ns) ns.setAttribute("aria-pressed", on); toast(on ? "Saved to Library" : "Removed from Library"); };
+  $("#a-save", el).onclick = (ev) => { const on = Store.toggleSave(n.id), b = ev.currentTarget; b.setAttribute("aria-pressed", on); $("span", b).textContent = on ? "Saved" : "Save"; const ns = $("#nav-save"); if (ns) ns.setAttribute("aria-pressed", on); toast(on ? "Saved" : "Removed from Saved"); };
   $("#a-meh", el).onclick = (ev) => { const a = Store.s.meh || (Store.s.meh = []), k = a.indexOf(n.id), b = ev.currentTarget; k >= 0 ? a.splice(k, 1) : a.unshift(n.id); Store.save();
     b.setAttribute("aria-pressed", k < 0); $("span", b).textContent = k < 0 ? "Noted" : "Not for me"; if (k < 0) { Pop.ev("d", n.id); toast("Thanks. We’ll show you fewer like this."); } Sound.play("tap"); };
   if ("IntersectionObserver" in window) { const end = $(".whatnext", el); if (end) { const io = new IntersectionObserver((es) => { if (es.some(e => e.isIntersecting)) { io.disconnect(); Pop.ev("f", n.id); } }, { threshold: .1 }); io.observe(end); } }
-  $("#a-wow", el).onclick = (ev) => { const on = Wow.toggle(n.id), b = ev.currentTarget; b.setAttribute("aria-pressed", on); $("span", b).textContent = on ? "Mind-blowing" : "Mind-blowing?"; Sound.play(on ? "right" : "tap"); if (on) { b.classList.remove("pop"); void b.offsetWidth; b.classList.add("pop"); toast("Added to Mind-blowing in Library"); } };
+  $("#a-wow", el).onclick = (ev) => { const on = Wow.toggle(n.id), b = ev.currentTarget; b.setAttribute("aria-pressed", on); $("span", b).textContent = on ? "Mind-blowing" : "Mind-blowing?"; Sound.play(on ? "right" : "tap"); if (on) { b.classList.remove("pop"); void b.offsetWidth; b.classList.add("pop"); toast("Added to Mind-blowing"); } };
   const rd = $("#a-read", el);
   if (rd) rd.onclick = () => { if (!hasPlus()) return paywall("Listen to any story read aloud"); if (speaking) { stopSpeaking(); $("span", rd).textContent = "Listen"; return; }
     speak([n.q, n.hook, ...n.text, ...(D.sec || []).map(s => s.h + ". " + s.t), "Surprising but true. " + n.wow].map(plain).join(". "), rd); };
@@ -1583,7 +1586,7 @@ const BadgeSheet = {
     try { const blob = await this.card(b), file = new File([blob], `kyun-${b.k}.png`, { type: "image/png" });
       if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], text: this.text(b) + " " + appURL() }); return; }
       if (navigator.share) { await navigator.share({ text: this.text(b), url: appURL() }); return; }
-      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = file.name; a.click(); toast("Picture saved. Send it to a friend!");
+      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = file.name; a.click(); toast("Picture saved. Ready to send.");
     } catch (e) { if (e && e.name !== "AbortError") this.wa(b); } }
 };
 /* ---------------- TOPICAL: what is happening now ----------------
@@ -1668,7 +1671,7 @@ SCREENS.badges = (el, cur) => { const NEW = { ...(Store.s.bnew || {}) }; setTime
   const coll = Object.entries(got).map(([k, d]) => ({ k, name: (TROPHIES.find(t => t[0] === k) || [])[1], d })).filter(x => x.name)
     .concat(Object.entries(pg).map(([id, v]) => ({ k: v.k, name: v.name, d: v.d, id }))).sort((a, b) => dayNum(b.d) - dayNum(a.d));
   el.innerHTML = `${largeTitle("Badges", `${Trophies.count() + Object.keys(pg).length} earned`.toUpperCase())}
-    <section class="aw-month${moGot ? " got" : ""}" data-badge="mo-${Period.moId(now)}">${badgeTile("mo", moGot, 88, `mo-${Period.moId(now)}`)}<span class="awm-t"><small>${mn} Challenge</small><b>${moGot ? "Done!" : `Read ${mT} stories in ${mn}`}</b>
+    <section class="aw-month${moGot ? " got" : ""}" data-badge="mo-${Period.moId(now)}">${badgeTile("mo", moGot, 88, `mo-${Period.moId(now)}`)}<span class="awm-t"><small>${mn} Challenge</small><b>${moGot ? "Done" : `Read ${mT} stories in ${mn}`}</b>
       <span class="pb"><span class="ach-bar"><i style="width:${Math.max(3, mPct)}%;--bc:${BADGE_C("mo")}"></i></span><em class="pb-n">${Math.min(mR, mT)}/${mT}</em></span><span class="awm-n">${moGot ? `Medal earned. A new challenge starts on the 1st.` : `${Period.daysLeft(now)} days left · about ${Math.max(1, Math.ceil((mT - mR) / Math.max(1, Period.daysLeft(now) + 1)))} a day`}</span></span></section>
     <section class="ach-sec"><div class="h2row"><h2 class="h2">This week</h2></div><div class="ach-list">
       <div class="ach${pg[`pw-${wkI}`] ? " got" : ""}" data-badge="pw-${wkI}">${badgeTile("pw", !!pg[`pw-${wkI}`], 56, `pw-${wkI}`)}<span class="ach-t"><b>Perfect Week</b><small>Finish today's issue every day, Monday to Sunday</small><span class="sh-week mini">${wk}</span><span class="pw-key"><b>${pDone} of 7</b> days done · <i class="k lit"></i>issue finished <i class="k half"></i>read, not finished</span></span></div>
@@ -1689,7 +1692,7 @@ SCREENS.brain = (el) => {
     ${streakHero()}
     ${near.length ? `<section class="ach-sec"><div class="h2row"><h2 class="h2">Closest badges</h2><a href="#" class="sub tint" data-push="badges">All badges ›</a></div><div class="ach-list">${near.map(x => badgeRow(x.t, false)).join("")}</div></section>` : ""}
     <section class="card brain-card"><small class="eyebrow">${ICON.spark} Level ${L.n} of ${LEVELS.length}</small><b class="bl-name">${L.name}</b>
-      <span class="bc-bar big"><i style="width:${L.pct}%"></i></span><p>${L.next ? `<b>${L.need}</b> more curiosity ${L.need === 1 ? "point" : "points"} to become a <b>${L.next}</b>.` : "You reached the top. You're a Kyun Legend!"}</p>
+      <span class="bc-bar big"><i style="width:${L.pct}%"></i></span><p>${L.next ? `<b>${L.need}</b> more curiosity ${L.need === 1 ? "point" : "points"} to become a <b>${L.next}</b>.` : "You have reached the top level: Kyun Legend."}</p>
       <p class="muted">You get 1 curiosity point for every new story you read and every question you get right. You have <b>${L.p}</b>.</p></section>
     <section><div class="list inset">${LEVELS.map(([pts, name], i) => `<div class="row static lvl-row${i <= L.i ? " got" : ""}"><span class="lvl-n">${i + 1}</span><span class="row-t"><b>${name}</b><small>${pts} curiosity points</small></span>${i <= L.i ? `<span class="lvl-ok">${ICON.check}</span>` : ""}</div>`).join("")}</div></section>`;
 };
@@ -1773,7 +1776,7 @@ function startQuiz(w) {
   const draw = () => {
     if (i >= qs.length) {
       Store.s.quiz.best = Math.max(Store.s.quiz.best, score); Store.save(); if (score >= 4) Sound.play("level"); setTimeout(() => Mission.tick("quiz"), 600);
-      ov.innerHTML = `<div class="qz"><button class="qz-x" aria-label="Close">${ICON.close}</button><div class="qz-done"><span class="qz-score">${score}<small>/${qs.length}</small></span><h2>${["Every answer is a new story.", "Good start.", "Nice work.", "Great going.", "So close!", "Perfect score!"][score]}</h2><p>Each question came from a story. Read them to learn more.</p>
+      ov.innerHTML = `<div class="qz"><button class="qz-x" aria-label="Close">${ICON.close}</button><div class="qz-done"><span class="qz-score">${score}<small>/${qs.length}</small></span><h2>${["Every answer is a new story.", "Good start.", "Nice work.", "Great going.", "So close.", "Perfect score."][score]}</h2><p>Each question came from a story. Read them to learn more.</p>
         <div class="list inset">${[...new Set(qs.map(q => q.art))].filter(id => NODE[id]).slice(0, 4).map(id => row(id, "From this quiz")).join("")}</div><button class="btn tint wide" id="qz-again">Play again</button></div></div>`;
       $(".qz-x", ov).onclick = closeQuiz; $("#qz-again", ov).onclick = () => { closeQuiz(); startQuiz(w); };
       $$("[data-open]", ov).forEach(a => a.addEventListener("click", closeQuiz, { capture: true })); upgradePhotos(); return;
@@ -1785,7 +1788,7 @@ function startQuiz(w) {
     $$(".opt", ov).forEach(b => b.onclick = () => {
       const k = +b.dataset.k, right = k === q.ok; if (right) score++; Sound.play(right ? "right" : "wrong"); Stats.ev("ans", right); if (right) Brain.right();
       $$(".opt", ov).forEach((x, j) => { x.disabled = true; x.classList.toggle("right", j === q.ok); x.classList.toggle("wrong", j === k && !right); });
-      const rv = $(".reveal", ov); rv.hidden = false; rv.innerHTML = `<b>${right ? "Correct!" : "Not quite."}</b><p>${T(q.why)}</p><button class="btn tint wide" id="qz-next">${i === qs.length - 1 ? "See score" : "Next"}</button>`;
+      const rv = $(".reveal", ov); rv.hidden = false; rv.innerHTML = `<b>${right ? "Correct." : "Not quite."}</b><p>${T(q.why)}</p><button class="btn tint wide" id="qz-next">${i === qs.length - 1 ? "See score" : "Next"}</button>`;
       $("#qz-next", ov).onclick = () => { i++; draw(); }; $("#qz-next", ov).focus();
     });
   };
@@ -1800,7 +1803,7 @@ function sheet(html, cls = "") {
   SheetDrag.wire($(".sheet-card", sh)); requestAnimationFrame(() => sh.classList.add("open")); sh.onclick = (ev) => { if (ev.target === sh) closeSheet(); }; return sh;
 }
 function closeSheet(now) { const sh = document.getElementById("sheet"); if (!sh || sh.hidden) return; sh.classList.remove("open"); const done = () => { sh.hidden = true; sh.innerHTML = ""; }; now ? done() : setTimeout(done, 250); }
-document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") { closeSheet(); if (!document.getElementById("overlay").hidden && document.getElementById("overlay").className === "quiz") closeQuiz(); } });
+document.addEventListener("keydown", (ev) => { if ((ev.key === "Enter" || ev.key === " ") && ev.target.matches && ev.target.matches('[data-badge][role="button"]')) { ev.preventDefault(); ev.target.click(); return; } if (ev.key === "Escape") { closeSheet(); if (!document.getElementById("overlay").hidden && document.getElementById("overlay").className === "quiz") closeQuiz(); } });
 function termSheet(id, opener) {
   const g = GLOSSARY[id], go = g.go && NODE[g.go] && !(top_().s === "article" && top_().id === g.go) ? NODE[g.go] : null;
   const others = [...(usesOf(id) || [])].filter(x => x !== (go && go.id) && !(top_().s === "article" && top_().id === x)), uses = shuffle(others, Date.now() % 1e6).slice(0, 3), total = Math.max(others.length, (g.n || 0) - 1);
@@ -1838,7 +1841,7 @@ function onboarding() {
   let k = 0, score = 0; const N = Q.length + 2, ans = [];
   const dots = () => `<div class="ob-dots" aria-hidden="true">${Array.from({ length: N }, (_, i) => `<i${i === k ? ' class="on"' : ""}></i>`).join("")}</div>`;
   const pick = () => { const miss = Q.find((x, i) => ans[i] === false); return (miss || Q[Q.length - 1]).id; };
-  const MSG = [["0 out of 3?", "Most people miss these too. Every answer is a story."], ["1 out of 3!", "Most people get 0 or 1. Not bad at all."], ["2 out of 3!", "Sharper than most people."], ["3 out of 3!", "Perfect. You really know your week."]];
+  const MSG = [["0 out of 3?", "Most people miss these too. Every answer is a story."], ["1 out of 3", "Most people get 0 or 1. Not bad at all."], ["2 out of 3", "Sharper than most people."], ["3 out of 3", "Perfect. You really know your week."]];
   const screens = [
     () => `<div class="ob-hero"><div class="ob-mosaic">${[...new Set([...Q.map(x => x.id), ...Daily.all().map(n => n.id), ...starts])].slice(0, 6).map(id => ph(id, 330)).join("")}</div><div class="ob-hero-t">${dots()}<p class="ob-kicker">This week in 3 questions</p><h1>Followed the news? <span>Prove it.</span></h1></div></div>
       <div class="ob-t">${I18N.many() ? `<div class="ob-langs no-tr" role="group" aria-label="Language">${Object.entries(LANG.all).map(([k, v]) => `<button class="ob-lang" lang="${k}" data-golang="${k}" aria-pressed="${k === LANG.code}">${v}</button>`).join("")}</div>` : ""}<p class="ob-lead">3 questions from this week's news. Most people get them wrong.</p>
@@ -1852,7 +1855,7 @@ function onboarding() {
       <button class="btn tint wide big" data-go="${go.id}">Find out why</button><button class="link ob-skip" data-go="">Look around first</button></div>`; }];
   BackBtn.ob = () => { if (k > 0) { k--; show(); return true; } return false; };
   const finish = (id) => { let tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
-    Sound.play("level"); BackBtn.ob = null; Store.s.region = Store.s.region || (/Calcutta|Kolkata/.test(tz) ? "in" : "us"); Store.s.newbie = 1; Store.s.since = Store.s.since || dayKey();
+    Sound.play("level"); BackBtn.ob = null; Store.s.region = Store.s.region || (/Calcutta|Kolkata/.test(tz) ? "in" : "us"); Store.s.newbie = 1; Store.s.since = Store.s.since || dayKey(); navTip.gate = 1;
     const po = Store.s.pendingOpen; delete Store.s.pendingOpen; Store.save(); ov.hidden = true; ov.innerHTML = ""; ov.className = ""; document.body.classList.remove("locked");
     setTimeout(() => Stats.send(true), 1500); render("tab"); if (id) { Store.s.quiet = 1; Store.save(); } if (id || po) setTimeout(() => open(id || po), 60); };
   const show = () => {
@@ -1864,7 +1867,7 @@ function onboarding() {
       const x = Q[k - 1], right = +b.dataset.g === x.ok; if (right && ans[k - 1] === undefined) Store.s.pts = (Store.s.pts || 0) + 1; if (ans[k - 1] === undefined) ans[k - 1] = right; score = ans.filter(Boolean).length;
       Sound.play(right ? "right" : "wrong"); Stats.ev("ans", right);
       $$("[data-g]", ov).forEach(y => { y.disabled = true; y.classList.toggle("right", +y.dataset.g === x.ok); y.classList.toggle("wrong", y === b && !right); });
-      const a = $(".ob-ans", ov); a.hidden = false; a.innerHTML = `<b>${right ? "Correct! +1 curiosity point." : "Not quite!"}</b> ${T(plain(x.why).split(/(?<=[.!?])\s/).slice(0, 2).join(" "))}`;
+      const a = $(".ob-ans", ov); a.hidden = false; a.innerHTML = `<b>${right ? "Correct. +1 curiosity point." : "Not quite."}</b> ${T(plain(x.why).split(/(?<=[.!?])\s/).slice(0, 2).join(" "))}`;
       $("[data-next]", ov).hidden = false;
     });
   };
@@ -1918,7 +1921,7 @@ const Haptic = {
 };
 { const play = Sound.play.bind(Sound); Sound.play = (k) => { Haptic.go(k); play(k); }; }
 
-/* Text size: follows the iPhone's own text-size setting (Dynamic Type) unless the child picks one in Library. */
+/* Text size: follows the iPhone's own text-size setting (Dynamic Type) unless the child picks one in You. */
 const TextSize = {
   OPTS: [[.9, "Small"], [1, "Default"], [1.15, "Large"], [1.3, "Larger"]],
   sys() { try { const p = document.createElement("span"); p.style.font = "-apple-system-body"; p.style.position = "absolute"; p.style.visibility = "hidden"; document.body.appendChild(p);
@@ -1971,12 +1974,12 @@ const Peek = {
     const W = WORLDS[n.w], saved = Store.isSaved(id), lead = Body.has(id) && n.text ? plain(n.text[0]) : "";
     const d = document.createElement("div"); d.className = "peek"; d.innerHTML = `<div class="peek-box" role="dialog" aria-label="${esc(n.short)}">
       <a href="#" class="peek-card" data-peek="open">${ph(id, 960)}<span class="peek-t"><small style="--c:${W.color}">${T(W.name)}</small><b>${T(n.q)}</b><span>${T(lead || n.hook)}</span></span></a>
-      <div class="peek-menu"><button data-peek="open"><span>Read story</span>${ICON.chev}</button><button data-peek="save"><span>${saved ? "Remove from Library" : "Save for later"}</span>${ICON.bookmark}</button><button data-peek="share"><span>Send to a friend</span>${ICON.shareios}</button><button data-peek="more"><span>Surprise me with a related one</span>${ICON.spark}</button></div></div>`;
+      <div class="peek-menu"><button data-peek="open"><span>Read story</span>${ICON.chev}</button><button data-peek="save"><span>${saved ? "Remove from Saved" : "Save for later"}</span>${ICON.bookmark}</button><button data-peek="share"><span>Send to a friend</span>${ICON.shareios}</button><button data-peek="more"><span>Surprise me with a related one</span>${ICON.spark}</button></div></div>`;
     document.body.appendChild(d); upgradePhotos(); Photos.nudge(); if (SPLIT) Body.load([id]).catch(() => {}); requestAnimationFrame(() => d.classList.add("on")); setTimeout(BackBtn.arm, 0);
     const close = () => { d.classList.remove("on"); setTimeout(() => d.remove(), 220); };
     d.addEventListener("click", (ev) => { ev.preventDefault(); ev.stopPropagation(); const b = ev.target.closest("[data-peek]"); if (!b) { if (ev.target === d) close(); return; }
       const k = b.dataset.peek; close(); Sound.play("tap");
-      if (k === "open") open(id); else if (k === "save") { const on = Store.toggleSave(id); toast(on ? "Saved to Library" : "Removed from Library"); }
+      if (k === "open") open(id); else if (k === "save") { const on = Store.toggleSave(id); toast(on ? "Saved" : "Removed from Saved"); }
       else if (k === "share") ShareCard.share(id); else if (k === "more") { const r = rel0(id).filter(x => NODE[x] && x !== id); open(r.length ? r[Math.random() * Math.min(5, r.length) | 0] : id); } }, true); }
 };
 document.addEventListener("click", (e) => { if (Peek.block || Date.now() < (Peek.until || 0)) { Peek.block = false; Peek.until = 0; e.preventDefault(); e.stopPropagation(); } }, true);
