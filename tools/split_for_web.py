@@ -193,6 +193,9 @@ if os.path.isdir(web):
     shutil.copytree(web, d, dirs_exist_ok=True, ignore=(shutil.ignore_patterns('og') if LANG != 'en' else None))
     if LANG != 'en':  # the language's own manifest: lang, and shortcut names from its ui.yml
         mf = os.path.join(d, 'manifest.webmanifest'); m = json.load(open(mf, encoding='utf-8'))
+        if LANG == 'hi':
+            m['name'] = 'Kyun — हर चीज के नीचे एक क्यों'
+            m['description'] = 'हर चीज के नीचे एक क्यों। बड़े सवालों के सीधे जवाब, जांचे गए तथ्यों और असली तस्वीरों के साथ। कोई विज्ञापन नहीं।'
         try:
             import yaml
             ui = yaml.safe_load(open(os.path.join(ROOT, 'content', 'i18n', LANG, 'ui.yml'), encoding='utf-8')) or {}
