@@ -36,7 +36,7 @@ Verify every claim with WebSearch, fix or soften, remove any source it cannot op
 
 ## 4. Hindi (Opus)
 
-Write `content/i18n/hi/<subject>/<id>.md` per docs/TRANSLATION_BRIEF.md (news date and sources exact), mirror any link changes in the Hindi files of edited stories, then a strict editor reread. `python3 tools/check_i18n.py hi` must show 0 errors.
+Write `content/i18n/hi/<subject>/<id>.md` per docs/HINDI_STYLE.md (it overrides docs/TRANSLATION_BRIEF.md for Hindi; news date and sources exact), mirror any link changes in the Hindi files of edited stories, then a strict editor reread. `python3 tools/check_i18n.py hi` must show 0 errors.
 
 ## 5. Build
 

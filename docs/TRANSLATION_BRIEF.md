@@ -1,3 +1,5 @@
+> **Hindi:** docs/HINDI_STYLE.md overrides this brief (2026-12-12).
+
 # Kyun language brief: write it as a native writer would
 
 Kyun is a free encyclopedia for curious kids aged 8 to 13 (and their families). You are bringing its stories into **one Indian language**. This is not word-for-word translation. Write each story the way a gifted children's-magazine writer in your language would write it if they had researched the same facts: natural sentences, native rhythm, local examples, real idioms. A child should never feel they are reading something "converted from English".
@@ -38,7 +40,7 @@ Read this brief, then read two English stories you are given and the model trans
 
 ## Language notes
 
-- **Hindi (hi):** everyday Hindustani of Hindi newspapers and children's magazines (Champak, Chandamama style), Devanagari, तुम for the reader. Prefer ग्रह, सूरज, धरती/पृथ्वी, हवा over rare Sanskrit coinages; ऑक्सीजन, कंप्यूटर, रोबोट are fine.
+- **Hindi (hi):** follow **docs/HINDI_STYLE.md**, which overrides everything in this brief for Hindi (owner 2026-12-12): Dainik Jagran / Dainik Bhaskar newspaper register for curious adults, impersonal address (आप only where needed), never तुम, no kid framing, nukta dropped, प्रतिशत. Hindi is its own article from the same facts, not a translation.
 - **Marathi (mr):** standard Marathi of Loksatta and Kishore magazine, Devanagari, warm तू/तुम्ही as children's magazines do. Local examples: Mumbai local, Pune, Sahyadri, Konkan.
 - **Bengali (bn):** standard Bengali (চলিত ভাষা) of Anandamela and Kishore Bharati, Bengali script, তুমি for the reader. Local examples: Kolkata, Howrah Bridge, the Sundarbans, Ganga/Hooghly.
 - **Tamil (ta):** clear contemporary written Tamil of children's magazines like Chutti Vikatan, Tamil script, friendly address. Use Tamil words where common (கோள், சூரியன்) and transliterate where children say the English. Local examples: Chennai, Marina Beach, Madurai, the Kaveri.
