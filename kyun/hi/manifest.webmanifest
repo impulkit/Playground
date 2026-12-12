@@ -1,12 +1,55 @@
 {
- "name": "Kyun: big questions for curious kids",
+ "id": "./",
+ "name": "Kyun — where why has a bottom",
  "short_name": "Kyun",
+ "description": "Kyun — where why has a bottom. Big questions answered simply, with checked facts and real photos, for curious adults. No ads.",
+ "lang": "hi",
+ "dir": "ltr",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
+ "orientation": "portrait",
+ "categories": [
+  "education",
+  "news"
+ ],
  "background_color": "#f2f2f7",
- "theme_color": "#ff5f1f",
- "description": "True stories that answer big why questions, for curious kids.",
+ "theme_color": "#f2f2f7",
+ "shortcuts": [
+  {
+   "name": "होम",
+   "url": "./",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "ख़बर में",
+   "url": "./#tab=daily",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "खोजो",
+   "url": "./#tab=explore",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
+ ],
  "icons": [
   {
    "src": "icon-192.png",
