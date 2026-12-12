@@ -133,6 +133,7 @@ for _i in pool:
     _e = _allp.get(_i)
     if _i not in _bp and isinstance(_e, dict) and _e.get('thumb'):
         _bp[_i] = {k: _e[k] for k in ('thumb', 'author', 'license', 'file') if _e.get(k)}
+        _bp[_i]['thumb'] = _bp[_i]['thumb'].split('?utm_source=')[0]   # tracking query only
 out = put(out, 'BAKED_PHOTOS', _bp)
 print('split_for_web: %d first-screen photos baked into the page' % len(_bp))
 out = put(out, 'DEEP', {})
