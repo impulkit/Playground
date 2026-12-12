@@ -290,7 +290,7 @@ const badgeTile = (k, got, size = 64, id = k) => { const base = k.replace(/-.*$/
     <path d="${HEX}" transform="translate(0 3.5)" class="bm-lip" stroke-width="7" stroke-linejoin="round"/>
     <path d="${HEX}" class="bm-face" stroke-width="7" stroke-linejoin="round"/>
     <clipPath id="${uid}"><path d="M0 0h64v27H0z"/></clipPath><path d="${HEX}" class="bm-hi" clip-path="url(#${uid})" stroke-width="7" stroke-linejoin="round"/>
-    <circle cx="32" cy="31" r="15.5" class="bm-disc"/>${glyph}</svg>${tier && size >= 40 ? `<em class="bdg-t">${tier}</em>` : ""}</span>`; };
+    <circle cx="32" cy="31" r="15.5" class="bm-disc"/>${glyph}</svg>${tier && size >= 56 ? `<em class="bdg-t">${tier}</em>` : ""}</span>`; };
 /* the streak, big: flame and number, the week as circles that fill on days read */
 function streakHero() { const sv = Streak.view(), st = Streak.get(), today = new Date(), dow = (today.getDay() + 6) % 7, lastN = st.last ? dayNum(st.last) : -1, runFrom = lastN - sv.n + 1;
   const week = []; for (let i = 0; i < 7; i++) { const d = new Date(today); d.setDate(today.getDate() - dow + i); const dn = dayNum(dayKey(d)), lit = sv.n > 0 && dn >= runFrom && dn <= lastN && dn !== st.passDay;
