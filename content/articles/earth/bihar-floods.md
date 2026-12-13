@@ -115,7 +115,7 @@ Life in north Bihar has adapted. In Mithila, farmers grow makhana, the fox nut, 
 
 **A big dam in Nepal?** For decades, India and Nepal have discussed a high dam on the Kosi at Barahakshetra in Nepal to hold back floodwater. Supporters say it would also make electricity. Others worry about cost, earthquakes in the young Himalayas, and the [silt that would fill a dam](dams-power).
 
-**The Farakka question.** Bihar's government has argued that the Farakka Barrage, built in 1975 in West Bengal, slows the Ganga and makes silt pile up upstream. Others say the barrage is only a small part of the problem.
+**The Farakka question.** Bihar's government has argued that the [Farakka Barrage](river-sharing), in use since 1975 in West Bengal, slows the Ganga and makes silt pile up upstream. Others say the barrage is only a small part of the problem.
 
 ## Myths and mix-ups
 

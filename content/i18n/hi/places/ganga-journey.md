@@ -34,6 +34,9 @@ links:
 - to: water-cycle
   type: evidence
   why: गंगा का पानी आया कहाँ से?
+- to: river-sharing
+  type: deeper
+  why: सूखे महीनों में भारत और बांग्लादेश गंगा का पानी कैसे बांटते हैं?
 sources:
 - Britannica, Ganges River.
 - National Mission for Clean Ganga, Ministry of Jal Shakti, Government of India.

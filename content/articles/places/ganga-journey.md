@@ -34,6 +34,9 @@ links:
 - to: water-cycle
   type: evidence
   why: Where did the water in the Ganga come from?
+- to: river-sharing
+  type: deeper
+  why: How do India and Bangladesh share the Ganga's water in the dry months?
 sources:
 - Britannica, Ganges River.
 - National Mission for Clean Ganga, Ministry of Jal Shakti, Government of India.

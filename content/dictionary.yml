@@ -251,6 +251,11 @@
   word: barometer
   meaning: An instrument that measures air pressure, used to forecast weather.
   icon: ''
+- id: barrage
+  word: barrage
+  meaning: A low wall built across a river that raises the water a little and steers some of it into a canal or another channel. Unlike a big dam, it does not store a huge lake.
+  icon: ''
+  see: river-sharing
 - id: basalt
   word: basalt
   meaning: A dark, hard rock that forms when lava cools.
@@ -663,6 +668,11 @@
   word: current
   meaning: A flow of water, air or electricity in one direction.
   icon: ''
+- id: cusec
+  word: cusec
+  meaning: "A way of measuring how much water a river carries: one cubic foot of water flowing past a point every second, about 28 litres."
+  icon: ''
+  see: river-sharing
 - id: customs
   word: customs
   meaning: The officials at a border who check what goods people bring into a country, and collect any tax on them.
@@ -2203,6 +2213,11 @@
   word: rover
   meaning: A robot vehicle that drives around on another planet or moon.
   icon: ''
+- id: salinity
+  word: salinity
+  meaning: How salty water or soil is. When sea water pushes up a river, the salinity rises and can harm crops and drinking water.
+  icon: ''
+  see: river-sharing
 - id: saliva
   word: saliva
   meaning: The watery liquid in your mouth that helps you swallow and digest food.
@@ -2552,6 +2567,11 @@
   meaning: A kind of light from the Sun that our eyes cannot see. Too much of it causes sunburn.
   icon: ''
   see: ozone-layer
+- id: upstream
+  word: upstream
+  meaning: Towards the place where a river starts. A country upstream gets a river's water before the countries downstream.
+  icon: ''
+  see: river-sharing
 - id: uranium
   word: uranium
   meaning: A heavy metal dug from the ground. Its atoms can be split to make electricity in a power plant, or, if it is made very pure, a nuclear bomb.
