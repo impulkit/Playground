@@ -36,6 +36,9 @@ links:
 - to: tariffs
   type: deeper
   why: टैरिफ क्या होता है?
+- to: trade-deal-making
+  type: deeper
+  why: व्यापार समझौता पहली बातचीत से लागू होने के दिन तक कदम-दर-कदम कैसे बनता है?
 sources:
 - ThePrint (PTI), 'India-New Zealand trade pact kicks in', 20 October 2026.
 - The Pioneer, 'India-New Zealand FTA comes into force, offers duty-free access to Indian exports', 20 October 2026.

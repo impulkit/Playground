@@ -4,12 +4,6 @@
   bucket: environment and weather
   score: 26
   use_by: 2026-12-16
-- date: 2026-12-05
-  headline: "Iran's forces said five oil tankers caught fire after hitting mines while using 'unauthorised' routes through the Strait of Hormuz (Iranian claims; Hormuz effectively shut for months)"
-  angle: "Why does one narrow strait matter so much for oil? (chokepoints, how much oil passes, mines, insurance, India's imports; Iran war is one ongoing topic, last daily 19 Nov; seen only search results (Business Standard 6 Dec, Interesting Engineering, Gulf News): open them before writing)"
-  bucket: world and geopolitics
-  score: 27
-  use_by: 2026-12-12
 - date: 2026-12-10
   headline: "The Department of Telecommunications dropped the mandatory 1 January 2027 deadline for SIM binding, under which WhatsApp, Telegram and similar apps would stop working once the registered SIM was removed; apps must now bind 'to the extent feasible' and may take graded steps, and existing users can keep using them"
   angle: "Why tie WhatsApp to your SIM card? (SIM binding, OTP sign-ups, mule accounts and cyber fraud vs convenience and privacy; library has morse-to-whatsapp, fake-news, no SIM entry; opened IANS 10 Dec 2026; seen Business Standard and The Week 10 Dec 2026 in search results: open before writing)"

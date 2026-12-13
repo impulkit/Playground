@@ -36,6 +36,9 @@ links:
 - to: tariffs
   type: deeper
   why: "What is a tariff?"
+- to: trade-deal-making
+  type: deeper
+  why: How is a trade deal built, step by step, from first talks to the day it starts?
 sources:
 - ThePrint (PTI), 'India-New Zealand trade pact kicks in', 20 October 2026.
 - The Pioneer, 'India-New Zealand FTA comes into force, offers duty-free access to Indian exports', 20 October 2026.

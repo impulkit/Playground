@@ -2115,6 +2115,11 @@
   meaning: A thick forest in a hot, wet place with rain almost every day.
   icon: ''
   see: rainforests
+- id: ratify
+  word: ratify
+  meaning: To give a signed agreement final approval, following a country's own rules, so that it can come into force.
+  icon: ''
+  see: trade-deal-making
 - id: receptor
   word: receptor
   meaning: A part of a cell that catches a particular chemical or signal, like a lock that fits only certain keys.
@@ -2213,6 +2218,11 @@
   word: rover
   meaning: A robot vehicle that drives around on another planet or moon.
   icon: ''
+- id: rules-of-origin
+  word: rules of origin
+  meaning: The rules in a trade deal that decide which goods count as really made in a partner country, so goods from elsewhere cannot sneak in at the lower tax.
+  icon: ''
+  see: trade-deal-making
 - id: salinity
   word: salinity
   meaning: How salty water or soil is. When sea water pushes up a river, the salinity rises and can harm crops and drinking water.
@@ -2449,6 +2459,16 @@
   meaning: A tax that a country charges on goods brought in from other countries.
   icon: ''
   see: trade-world
+- id: tariff-line
+  word: tariff line
+  meaning: One entry in a country's list of border taxes, covering one type of product, such as fresh apples or cotton shirts.
+  icon: ''
+  see: trade-deal-making
+- id: tariff-rate-quota
+  word: tariff-rate quota
+  meaning: A rule that lets a fixed amount of a product into a country each year at a low or zero tax. Anything above that amount pays the normal tax.
+  icon: ''
+  see: trade-deal-making
 - id: technology
   word: technology
   meaning: Tools and machines people invent to solve problems.
@@ -2479,6 +2499,11 @@
   word: tentacle
   meaning: A long, bendy arm on animals like the octopus and jellyfish.
   icon: ''
+- id: terms-of-reference
+  word: terms of reference
+  meaning: A written plan, agreed before talks begin, that sets out what the talks will cover and how they will be run.
+  icon: ''
+  see: trade-deal-making
 - id: territory
   word: territory
   meaning: An area that an animal or a country claims as its own.
