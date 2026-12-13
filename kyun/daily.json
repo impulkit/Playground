@@ -3,6 +3,15 @@
  "site": "https://kyun-rosy.vercel.app/",
  "items": [
   {
+   "id": "river-sharing",
+   "date": "2026-12-13",
+   "title": "How do two countries share a river?",
+   "headline": "India and Bangladesh's 30-year Ganga water-sharing treaty ran out without a new deal",
+   "news": "The Ganga water-sharing treaty between India and Bangladesh, signed on 12 December 1996 for 30 years, ran out on 12 December 2026 without being renewed or replaced. The treaty had shared the river's flow at the Farakka Barrage in West Bengal during the dry months, 1 January to 31 May, and it could only be extended if both countries agreed. Bangladesh had written to India four times since June and proposed a new pact with a guarantee clause, a promised minimum share like the one in a 1977 deal. Its Water Resources Minister, Shahiduddin Chowdhury Anee, said there had been no new development and Dhaka was waiting for India's response. India's Jal Shakti Minister, C R Patil, had replied on 4 December by pointing to the two countries' Joint Rivers Commission, and Indian reports said India wanted any new deal to allow for the growing water needs of its own states, such as Bihar and West Bengal, and of the Kolkata port. This entry explains how countries share rivers that cross borders.",
+   "hook": "A river does not stop at a border. So when the Ganga runs low in April, who decides how much flows on to Bangladesh, and how much India keeps?",
+   "url": "https://kyun-rosy.vercel.app/#s=river-sharing"
+  },
+  {
    "id": "no-majority",
    "date": "2026-12-12",
    "title": "What happens when no party wins a majority?",
@@ -118,15 +127,6 @@
    "news": "On Monday 30 November 2026, India's National Statistics Office released figures showing the economy grew 7.9% in July to September 2026, compared with the same months a year earlier. Growth had been 7.8% in April to June. Manufacturing grew 9.3% and services 8.8%, while farming grew only 2.1%. Before taking out price rises, the economy's size for the quarter was ₹89.84 lakh crore, 12.5% more than a year earlier. Prime Minister Narendra Modi called the growth \"momentous\", while Congress leader Jairam Ramesh said headline GDP numbers \"always conceal more than they reveal\", pointing to prices, jobs and inequality. This entry explains how a growth number like this is worked out.",
    "hook": "Every three months, India adds up everything made and sold across the country, from rice to haircuts, and turns it into a single number.",
    "url": "https://kyun-rosy.vercel.app/#s=gdp-growth"
-  },
-  {
-   "id": "gadget-prices",
-   "date": "2026-11-30",
-   "title": "Why do phones and laptops get costlier?",
-   "headline": "Shortage of memory chips pushed up the prices of phones and laptops in India, said the Finance Ministry",
-   "news": "On Sunday 29 November 2026, the ANI news agency reported on the Monthly Economic Review for November from the Finance Ministry's Department of Economic Affairs. The review said inflation for \"information and communication equipment\", such as smartphones, laptops, tablets and TVs, rose to 7.75% in October, from 4.94% in September. In April, prices in this group had been falling, by 0.66%. The review linked the rise to a worldwide shortage of DRAM memory chips, as supply was diverted to the fast-growing AI data centres. It said DRAM spot prices were about 112% higher than a year before as of 16 November. It also cited industry estimates that memory prices would stay high, because big makers are putting the more profitable AI data-centre chips first. India's overall retail inflation was 6.09% in October. This entry explains how memory chips, and the factories that make them, shape what gadgets cost.",
-   "hook": "Most of the memory inside the world's phones comes from just three companies. When giant computer centres start buying more of it, your next phone can cost more.",
-   "url": "https://kyun-rosy.vercel.app/#s=gadget-prices"
   }
  ]
 }
