@@ -1,8 +1,8 @@
 {
  "id": "./",
- "name": "Kyun — where why has a bottom",
+ "name": "Kyun — हर चीज के नीचे एक क्यों",
  "short_name": "Kyun",
- "description": "Kyun — where why has a bottom. Big questions answered simply, with checked facts and real photos, for curious adults. No ads.",
+ "description": "हर चीज के नीचे एक क्यों। बड़े सवालों के सीधे जवाब, जांचे गए तथ्यों और असली तस्वीरों के साथ। कोई विज्ञापन नहीं।",
  "lang": "hi",
  "dir": "ltr",
  "start_url": "./",
@@ -28,7 +28,7 @@
    ]
   },
   {
-   "name": "ख़बर में",
+   "name": "खबर में",
    "url": "./#tab=daily",
    "icons": [
     {
@@ -39,7 +39,7 @@
    ]
   },
   {
-   "name": "खोजो",
+   "name": "एक्सप्लोर",
    "url": "./#tab=explore",
    "icons": [
     {
