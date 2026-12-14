@@ -31,6 +31,9 @@ links:
 - to: wifi
   type: home
   why: How does Wi-Fi travel through walls?
+- to: cloud-outages
+  type: surprise
+  why: How can one broken program far away stop planes taking off?
 sources:
 - International Energy Agency (IEA), Energy and AI (2025).
 - TeleGeography, Submarine Cable Map.
@@ -76,7 +79,7 @@ Companies also spread their servers around the planet so data doesn't have to tr
 
 Big companies don't only use the cloud to store photos. Many rent computing power by the hour. A small startup in Bengaluru can rent a thousand servers for a day to test a new app, then hand them back, without buying a single machine.
 
-Amazon Web Services began offering this kind of rental in 2006. Microsoft, Google and others followed. Today, many apps you use, from food delivery to online classes, run on rented cloud computers. When a cloud company has a big outage, thousands of websites can stop working at the same moment.
+Amazon Web Services began offering this kind of rental in 2006. Microsoft, Google and others followed. Today, many apps you use, from food delivery to online classes, run on rented cloud computers. When a cloud company has [a big outage](cloud-outages), thousands of websites can stop working at the same moment.
 
 ## The cost in electricity
 

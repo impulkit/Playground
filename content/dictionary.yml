@@ -1796,6 +1796,11 @@
   meaning: A plate or knob of bone that grows inside an animal's skin, like the bumps on a crocodile's back.
   icon: ''
   see: ankylosaurus-club
+- id: outage
+  word: outage
+  meaning: A time when a service, such as power, the internet or an app, stops working.
+  icon: ''
+  see: cloud-outages
 - id: oxidation
   word: oxidation
   meaning: A chemical change in which a substance joins with oxygen or loses electrons. Rusting and burning are both kinds of oxidation.
@@ -2129,6 +2134,11 @@
   word: recycle
   meaning: To turn used things into new things instead of throwing them away.
   icon: ''
+- id: redundancy
+  word: redundancy
+  meaning: Keeping spare copies of machines or data, so that if one fails another can take over.
+  icon: ''
+  see: cloud-outages
 - id: referendum
   word: referendum
   meaning: A vote in which all the voters of a place decide one question directly, usually yes or no.
@@ -2315,6 +2325,11 @@
   word: simile
   meaning: Comparing two things using "like" or "as", such as "brave as a lion".
   icon: ''
+- id: single-point-of-failure
+  word: single point of failure
+  meaning: One part of a system that, if it breaks, stops the whole system working.
+  icon: ''
+  see: cloud-outages
 - id: skeleton
   word: skeleton
   meaning: The frame of bones that holds up a body.
