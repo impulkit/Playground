@@ -1,0 +1,168 @@
+<!doctype html><html lang="en"><head><link rel="alternate" hreflang="en" href="https://kyun-rosy.vercel.app/q/cloud-outages/"><link rel="alternate" hreflang="hi" href="https://kyun-rosy.vercel.app/hi/q/cloud-outages/"><link rel="alternate" hreflang="x-default" href="https://kyun-rosy.vercel.app/q/cloud-outages/"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What happens when the cloud goes down? Explained simply | Kyun</title><meta name="description" content="Many companies no longer run all their own computers. They rent them from a few giant cloud companies, such as Amazon, Microsoft and Google. That is…"><link rel="canonical" href="https://kyun-rosy.vercel.app/q/cloud-outages/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Kyun"><meta property="og:title" content="What happens when the cloud goes down? Explained simply | Kyun"><meta property="og:description" content="Many companies no longer run all their own computers. They rent them from a few giant cloud companies, such as Amazon, Microsoft and Google. That is…">
+<meta property="og:image" content="https://kyun-rosy.vercel.app/og/news/cloud-outages.jpg"><meta property="og:url" content="https://kyun-rosy.vercel.app/q/cloud-outages/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../icon-192.png"><link rel="apple-touch-icon" href="../../apple-touch-icon.png"><meta name="theme-color" content="#ff7a1a">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "What happens when the cloud goes down?", "description": "Many companies no longer run all their own computers. They rent them from a few giant cloud companies, such as Amazon, Microsoft and Google. That is…", "inLanguage": "en", "url": "https://kyun-rosy.vercel.app/q/cloud-outages/", "mainEntityOfPage": "https://kyun-rosy.vercel.app/q/cloud-outages/", "isAccessibleForFree": true, "educationalLevel": "All ages, 8 and up", "learningResourceType": "Explainer", "about": "Inventions & Tech", "image": "https://kyun-rosy.vercel.app/og/tech.jpg", "author": {"@type": "Organization", "name": "Kyun", "url": "https://kyun-rosy.vercel.app/"}, "publisher": {"@type": "Organization", "name": "Kyun", "url": "https://kyun-rosy.vercel.app/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Subjects", "item": "https://kyun-rosy.vercel.app/topics/"}, {"@type": "ListItem", "position": 2, "name": "Inventions & Tech", "item": "https://kyun-rosy.vercel.app/topics/tech/"}, {"@type": "ListItem", "position": 3, "name": "What happens when the cloud goes down?", "item": "https://kyun-rosy.vercel.app/q/cloud-outages/"}]}]</script><style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;font:18px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;color:#1c1c1e;background:#f2f2f7}
+a{color:#e8590c}header{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;background:rgba(242,242,247,.86);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border-bottom:.5px solid #d1d1d6}
+.brand{display:flex;align-items:center;gap:8px;color:#1c1c1e;text-decoration:none;font-weight:800;font-size:20px}.logo{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;color:#fff;background:linear-gradient(145deg,#ffb340,#ff5f1f);font-size:18px}
+/*g2*/@supports (corner-shape: squircle) { .logo { corner-shape: squircle; border-radius: 16px; } }/*/g2*/
+.cta{background:#ff7a1a;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:9px 16px;border-radius:99px;white-space:nowrap}
+/*g2*/@supports (corner-shape: squircle) { .cta { corner-shape: round; } }/*/g2*/main{max-width:700px;margin:0 auto;padding:16px 16px 60px}
+nav.crumbs{font-size:14px;color:#6e6e73;margin:6px 0 10px}nav.crumbs a{color:#6e6e73}h1{font-size:clamp(30px,7vw,42px);line-height:1.12;letter-spacing:-.02em;margin:4px 0 12px}
+.hook{font-size:20px;color:#3a3a3c;margin:0 0 18px}h2{font-size:24px;line-height:1.2;margin:34px 0 8px;letter-spacing:-.01em}.card{background:#fff;border-radius:16px;padding:16px 18px;margin:22px 0}
+/*g2*/@supports (corner-shape: squircle) { .card { corner-shape: squircle; border-radius: 32px; } }/*/g2*/
+.card h2{margin-top:0;font-size:20px}.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0}.facts dt{color:#6e6e73}.facts dd{margin:0;font-weight:600}
+dfn{font-style:normal;text-decoration:underline dotted #e8590c 2px;text-underline-offset:3px;cursor:help}.wow{border-left:4px solid #ff7a1a}.list a{display:block;padding:10px 0;border-bottom:.5px solid #e5e5ea;text-decoration:none;color:#1c1c1e;font-weight:600}
+.list a small{display:block;color:#6e6e73;font-weight:400;font-size:15px}.app{display:block;text-align:center;margin:34px 0 0;background:#ff7a1a;color:#fff;text-decoration:none;font-weight:700;padding:15px;border-radius:14px;font-size:18px}
+/*g2*/@supports (corner-shape: squircle) { .app { corner-shape: squircle; border-radius: 28px; } }/*/g2*/
+.src{font-size:14px;color:#6e6e73}footer{max-width:700px;margin:0 auto;padding:0 16px 40px;color:#8e8e93;font-size:14px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.grid a{background:#fff;border-radius:14px;padding:14px;text-decoration:none;color:#1c1c1e;font-weight:700}
+/*g2*/@supports (corner-shape: squircle) { .grid a { corner-shape: squircle; border-radius: 28px; } }/*/g2*/.grid a small{display:block;color:#6e6e73;font-weight:400;font-size:14px;margin-top:4px}
+@media(prefers-color-scheme:dark){body{background:#000;color:#f2f2f7}header{background:rgba(0,0,0,.8);border-color:#38383a}.brand,.list a,.grid a{color:#f2f2f7}.card,.grid a{background:#1c1c1e}.hook{color:#d1d1d6}.list a{border-color:#38383a}}</style></head><body>
+<header><a class="brand" href="../../topics/"><span class="logo">?</span>Kyun</a><a class="cta" href="../../#s=cloud-outages">Open the app</a></header>
+<main><nav class="crumbs"><a href="../../topics/">Subjects</a> › <a href="../../topics/tech/">Inventions &amp; Tech</a></nav><h1>What happens when the cloud goes down?</h1><p class="hook">One small program on computers far away stops working, and hours later a passenger at an Indian airport is holding a boarding pass written by hand. Here is how that happens.</p><h2>The short answer</h2><p>Many companies no longer run all their own computers. They rent them from a few giant <a href="../../q/cloud-computing/">cloud</a> companies, such as Amazon, Microsoft and Google. That is cheaper and easier, but it means thousands of businesses share the same machines and the same software.</p><p>So when something breaks deep inside one cloud company, everything built on top of it can wobble at once. An airline cannot check in passengers. A shop cannot take orders. Nobody has to cut a cable or break in. A single bad line of code is often enough.</p><div class="card wow"><h2>Surprising but true</h2><p>In July 2024, the company CrowdStrike pulled back its faulty update just 78 minutes after sending it. Fixing the computers it had already crashed took days, because many had to be repaired one at a time, by hand.</p></div><h2>How it works</h2><p>Think of a big housing society where every flat gets water from one overhead tank. Each family has its own taps, buckets and kitchen. But if the pump for that one tank breaks, every tap in every flat goes dry together.</p><p>The cloud works in layers like that. An airline&#x27;s check-in counter runs an app. The app talks to a booking system. That system runs on rented <dfn title="A computer that stays switched on to store things and send them to other computers when they ask.">servers</dfn> in a <a href="../../q/data-centres/">data centre</a>. Those servers save and read information from a storage system. And the storage system is managed by small helper programs that keep each machine healthy.</p><p>If one of those bottom layers fails, every layer above it fails too, even though nothing is wrong with them. <dfn title="A person who designs and builds machines, bridges or other structures.">Engineers</dfn> call the hidden weak spot a <dfn title="One part of a system that, if it breaks, stops the whole system working.">single point of failure</dfn>.</p><p>To avoid this, cloud companies build in <dfn title="Keeping spare copies of machines or data, so that if one fails another can take over.">redundancy</dfn>, meaning spare copies of everything. Microsoft, for example, splits many of its regions into &quot;availability zones&quot;: groups of data centres, usually several kilometres apart and within 100 km, each with its own power, cooling and network. If a flood or fire hits one zone, the others carry on.</p><p>Spare copies protect you from a broken building. They do not always protect you from broken software. If the same faulty update reaches every copy, all the copies fail in the same way at the same moment.</p><div class="card list"><a href="../../q/cloud-computing/">What is the cloud?<small>Your photos in &quot;the cloud&quot; are not floating in the sky. They are sitting in a giant, humming, chilly building, probably hundreds of kilometres away.</small></a></div><h2>Where it came from</h2><p>Outages are as old as computers, but shared clouds made them bigger. One fault can now touch thousands of companies at once.</p><p>On 4 October 2021, a command run during routine maintenance cut Facebook&#x27;s data centres off from the rest of the <a href="../../q/internet-how/">internet</a>. Facebook, Instagram and WhatsApp went dark together for about six hours. Engineers could not fix it from their desks, because their own tools ran on the same broken network. A team went to a data centre in California to reset machines.</p><p>On 19 July 2024, the security company CrowdStrike sent a faulty update to its software on Windows computers. About 8.5 million of them crashed, under 1 percent of all Windows machines. But those few machines ran airports, banks and hospitals around the world.</p><p>On 20 October 2025, a fault in the system that helps computers find each other by name hit a major Amazon cloud region, in northern Virginia, USA. Apps such as Snapchat and Slack stumbled, and full recovery took more than 15 hours.</p><p>After each outage, the company writes a &quot;post-incident review&quot;. It explains what went wrong, minute by minute, and what will change so it does not happen again.</p><h2>India&#x27;s story</h2><p>On 19 July 2024, the CrowdStrike fault reached India&#x27;s <a href="../../q/airports/">airports</a>. IndiGo, the country&#x27;s largest airline, cancelled more than 280 flights. Check-in counters switched to manual mode, and some passengers were handed boarding passes written by hand. IndiGo set up &quot;war rooms&quot; at four big airports to sort out the mess.</p><p>Banks mostly held steady. The Reserve Bank of India (RBI) said only 10 banks and finance companies had minor problems. The stock exchanges and the State Bank of India said they were not affected.</p><p>India&#x27;s daily life now runs on IT systems. Train tickets, airline bookings, Aadhaar checks and <a href="../../q/upi-payments/">UPI payments</a> all depend on computers talking to each other. In March and April 2025, UPI had four outages in about three weeks. After the last one, NPCI, which runs UPI, met banks and payment apps to work out what went wrong.</p><div class="card list"><a href="../../q/upi-payments/">How does UPI send money in seconds?<small>A vegetable seller in Pune and a shop near the Eiffel Tower can both take payment the same way, by letting you scan a little square.</small></a></div><p>Indian rules now ask for backups. Since April 2024, the RBI has told banks to keep a backup computer site far enough away that one disaster cannot hit both. For their most important systems, they must practise switching to it at least every six months, running on the backup for a full working day.</p><h2>The numbers that matter</h2><ul><li>- <b>About 63 percent</b>: the share of world spending on rented cloud computers that went to Amazon, Microsoft and Google together in July to September 2025. Roughly six of every ten rupees spent went to just three companies.</li><li>- <b>78 minutes</b>: how fast CrowdStrike pulled back its faulty update in 2024. Repairing the machines that had already crashed took days.</li><li>- <b>More than 280</b>: IndiGo flights cancelled in India during that outage.</li><li>- <b>6 months</b>: the longest an Indian bank may go without practising a switch to its backup site for its most important systems.</li><li>- <b>Within 100 km</b>: how close Microsoft&#x27;s separate data centre groups in one region usually are. Close enough to share work quickly, far enough apart to survive a local disaster.</li></ul><h2>What people argue about</h2><p><b>A few big companies, or many small ones?</b> Some experts worry that so much depends on a handful of mostly American companies. One mistake there can hurt airlines, banks and hospitals across many countries at once. Others point out that these companies have more engineers, more backups and better security than most businesses could afford alone, and that outages are still rare.</p><p><b>One cloud, or two?</b> Some firms spread their systems across two cloud companies, so one can take over if the other fails. Supporters say it is safer. Critics say it doubles the cost and the work, and can add new ways for things to break.</p><p><b>Where should data live?</b> Since 2018, the RBI has required payment companies to store payment data on systems inside India. Some people want more data kept in India, for safety and control. Others say strict rules raise costs and can make it harder to use the best global services. <a href="../../q/cybersecurity/">Cybersecurity</a> experts are found on both sides.</p><h2>Myths and mix-ups</h2><p><b>&quot;An outage means hackers attacked.&quot;</b> Usually not. Most big outages come from a faulty update, a wrong setting or a bug. In the 2021 and 2024 outages above, the companies said no attack was involved.</p><p><b>&quot;The internet went down.&quot;</b> The internet itself rarely stops. What fails is one company&#x27;s service, which many apps happen to rely on. Other websites keep working fine.</p><p><b>&quot;The cloud keeps copies, so it can never fail.&quot;</b> Copies protect against a broken machine or building. A software fault can copy itself to every backup too.</p><h2>What it means for you</h2><p>When an <dfn title="A time when a service, such as power, the internet or an app, stops working.">outage</dfn> hits, people with a paper or screenshot copy of their ticket and PNR number cope best. A little cash helps if card machines and UPI stop for a while.</p><p>If an airline says your flight is cancelled, check its messages before rushing to the airport. Airlines usually offer a refund or a free move to another flight. And if one airline keeps getting into trouble, it helps to know <a href="../../q/airline-bust/">why airlines can go bust</a>.</p><p>Most of all, an outage is a reminder that the cloud is real machines run by real people. When those machines stumble, people fall back on the oldest backup of all: a pen and a piece of paper.</p><div class="card"><h2>Quick facts</h2><dl class="facts"><dt>Share of world spending on rented cloud computers that went to Amazon, Microsoft and Google together</dt><dd>about 63 percent (July to September 2025)</dd><dt>Windows computers crashed by a faulty CrowdStrike update in July 2024</dt><dd>about 8.5 million, under 1 percent of all</dd><dt>Time to pull back that faulty update</dt><dd>78 minutes. Time to repair every computer: days</dd><dt>IndiGo flights cancelled in India during the July 2024 outage</dt><dd>more than 280</dd><dt>Facebook, Instagram and WhatsApp went dark together in October 2021</dt><dd>for about 6 hours</dd><dt>RBI rule for banks</dt><dd>practise switching their most important systems to a backup site at least once every 6 months (in force from April 2024)</dd><dt>Distance between Microsoft&#x27;s separate data centre groups in one region</dt><dd>usually several kilometres apart, and usually within 100 km</dd></dl></div><div class="card"><h2>Myth or fact?</h2><p><b>Myth:</b> When a big website or app goes down, it must have been hacked.</p><p><b>Truth:</b> Most big outages are caused by mistakes, not attacks. A faulty update, a wrong setting or a bug in one program is far more common. In the big outages of 2021 and 2024 described here, the companies said no hackers were involved.</p></div><div class="card"><h2>Try this</h2><p>Draw your family&#x27;s morning as a chain of boxes, for example alarm, water, gas, bus, school. Draw an arrow from each box to every box that needs it. Now cross out one box. Which other boxes stop working? Is there any box with lots of arrows coming out of it? That box is your family&#x27;s single point of failure. Talk about what your family could do as a backup.</p></div><div class="card"><h2>Keep exploring</h2><div class="list"><a href="../../q/cloud-computing/">What is the cloud?<small>Where is &quot;the cloud&quot;, really?</small></a><a href="../../q/data-centres/">What is inside a data centre?<small>What keeps a data centre running through a power cut?</small></a><a href="../../q/airports/">How does an airport work?<small>How does an airport keep hundreds of flights moving every day?</small></a><a href="../../q/upi-payments/">How does UPI send money in seconds?<small>How does UPI send money in seconds?</small></a><a href="../../q/cybersecurity/">How do hackers break in, and how do we stop them?<small>How do hackers break in, and how do we stop them?</small></a><a href="../../q/airline-bust/">Why do airlines go bust?<small>Why can an airline with full planes still run out of money?</small></a></div></div><p class="src"><b>Sources:</b> Business Standard, &#x27;What is Microsoft Azure and how its outage disrupted IndiGo flights?&#x27;, 14 December 2026.; {&quot;Deccan Herald (with PTI inputs), &#x27;IndiGo flight cancellations&quot;: &quot;51,000 hit by Microsoft Azure outage&#x27;, 14 December 2026.&quot;}; GeekWire, &#x27;Microsoft restores Azure storage after outage disrupts flights, school software and business apps&#x27;, 13 December 2026.; Saudi Gazette (Agencies), &#x27;Major Indian airline cancels nearly 300 flights after Microsoft outage&#x27;, 14 December 2026.; The Tribune, &#x27;Chaos at airports as Microsoft outage grounds over 280 flights&#x27;, 20 July 2024.; ThePrint, &#x27;Microsoft outage disrupts IndiGo operations, nearly 300 flights cancelled, war rooms activated&#x27;, 19 July 2024.; IndiGo, press release &#x27;IndiGo working to minimize impact of global cloud software outage on flight operations&#x27;, 19 July 2024.; {&quot;Gulf News, &#x27;Crowdstrike outage&quot;: &quot;Indigo issues handwritten boarding passes, passenger&#x27;s post goes viral&#x27;, 19 July 2024.&quot;}; Reserve Bank of India, press release &#x27;Reserve Bank of India clarifies on impact of outage in Microsoft Services on its Regulated Entities&#x27;, 19 July 2024.; {&quot;Business Standard, &#x27;Microsoft outage&quot;: &quot;Indian flyers impacted, other services largely unaffected&#x27;, 19 July 2024.&quot;}; {&quot;Free Press Journal, &#x27;Microsoft Global Outage&quot;: &quot;Indian Financial System Remains Largely Unaffected&#x27;, 19 July 2024.&quot;}; Wikipedia, &#x27;2024 CrowdStrike-related IT outages&#x27;.; Wikipedia, &#x27;2021 Facebook outage&#x27;.; Meta Engineering, &#x27;More details about the October 4 outage&#x27;, 5 October 2021.; {&quot;ThousandEyes, &#x27;AWS outage analysis&quot;: &quot;October 20, 2025&#x27;.&quot;}; {&quot;TechInsights (Synergy Research Group data), &#x27;Cloud Market Share Trends&quot;: &quot;Big Three Together Hold 63%&#x27;, 19 November 2025.&quot;}; Microsoft Learn, &#x27;What are availability zones?&#x27;.; Reserve Bank of India, Master Direction on Information Technology Governance, Risk, Controls and Assurance Practices, 7 November 2023.; Business Standard, &#x27;NPCI meets major banks, UPI apps to discuss recent outages faced by network&#x27;, 15 April 2025.; Reserve Bank of India, circular &#x27;Storage of Payment System Data&#x27;, 6 April 2018.</p><a class="app" href="../../#s=cloud-outages">Read this in the Kyun app, with quizzes and more</a></main><footer>Kyun: big things, explained simply. For anyone curious, 8 to 80. Checked facts, real photos, no ads. <a href="../../privacy/" style="color:inherit">Privacy</a></footer><script>/* G2 corners where CSS corner-shape is missing (Safari, Firefox).
+   Chromium draws them natively from the @supports companions that tools/g2_corners.py adds to style.css.
+   Same rule here: a corner between 8px and 60px becomes a squircle (superellipse, exponent 4) of twice
+   that radius, which meets the edge with zero curvature, drawn with clip-path. clip-path also cuts the
+   element's box-shadow, so in these browsers G2 cards lose their (faint) shadow; there is no clean way
+   to keep both. */
+(function () {
+  var C = window.CSS;
+  if (!C || !C.supports || C.supports('corner-shape', 'squircle')) return;
+  if (!C.supports('clip-path', 'path("M0 0H1V1Z")')) return;
+  if (!window.ResizeObserver || !window.MutationObserver) return;
+
+  var MIN = 8, MAX = 60, STEPS = 24;
+  var STATE = /:(hover|active|focus|focus-visible|focus-within|visited|checked|disabled)\b/g;
+
+  function px(v) {
+    if (!v || v.indexOf('%') >= 0) return NaN;
+    return parseFloat(v);
+  }
+
+  function ruleQualifies(v) {
+    if (!v) return false;
+    if (/var\(|calc\(/.test(v)) return true;
+    var parts = v.split('/')[0].trim().split(/\s+/);
+    for (var i = 0; i < parts.length; i++) {
+      var n = px(parts[i]);
+      if (n >= MIN && n <= MAX) return true;
+    }
+    return false;
+  }
+
+  // Selectors of every rule that sets a qualifying radius (media rules included, corner-shape companions skipped).
+  function collect(rules, out) {
+    for (var i = 0; i < rules.length; i++) {
+      var r = rules[i];
+      if (r.conditionText && r.conditionText.indexOf('corner-shape') >= 0) continue;
+      if (r.cssRules && !r.selectorText) { collect(r.cssRules, out); continue; }
+      if (!r.selectorText || !r.style) continue;
+      var s = r.style;
+      if (!ruleQualifies(s.borderRadius || s.borderTopLeftRadius || s.borderTopRightRadius ||
+                         s.borderBottomRightRadius || s.borderBottomLeftRadius)) continue;
+      r.selectorText.split(',').forEach(function (p) {
+        p = p.trim();
+        if (!p || p.indexOf('::') >= 0 || /:(before|after)\b/.test(p)) return;
+        p = p.replace(STATE, '').trim();
+        if (!p) return;
+        try { document.querySelector(p); out.push(p); } catch (e) {}
+      });
+    }
+  }
+
+  var sels = [];
+  for (var i = 0; i < document.styleSheets.length; i++) {
+    try { collect(document.styleSheets[i].cssRules, sels); } catch (e) {}
+  }
+  if (!sels.length) return;
+  var SEL = sels.filter(function (s, i) { return sels.indexOf(s) === i; }).join(',');
+
+  function f2(n) { return Math.round(n * 100) / 100; }
+
+  // Full outline: straight edges joined by superellipse (exponent 4) corners of radius R[i].
+  function outline(R, w, h) {
+    var pts = [];
+    function corner(cx, cy, sx, sy, r, from) {
+      // from = 0: start on the vertical edge, end on the horizontal one; 1: the reverse.
+      for (var k = 0; k <= STEPS; k++) {
+        var t = ((from ? STEPS - k : k) / STEPS) * Math.PI / 2;
+        var a = r * Math.sqrt(Math.cos(t)), b = r * Math.sqrt(Math.sin(t));
+        pts.push([cx + sx * (r - a), cy + sy * (r - b)]);
+      }
+    }
+    corner(0, 0, 1, 1, R[0], 0);          // top-left: (0,R) -> (R,0)
+    corner(w, 0, -1, 1, R[1], 1);         // top-right: (w-R,0) -> (w,R)
+    corner(w, h, -1, -1, R[2], 0);        // bottom-right: (w,h-R) -> (w-R,h)
+    corner(0, h, 1, -1, R[3], 1);         // bottom-left: (R,h) -> (0,h-R)
+    return 'M' + pts.map(function (p) { return f2(p[0]) + ' ' + f2(p[1]); }).join('L') + 'Z';
+  }
+
+  function measure(el) {
+    var cs = getComputedStyle(el);
+    var r = [cs.borderTopLeftRadius, cs.borderTopRightRadius, cs.borderBottomRightRadius, cs.borderBottomLeftRadius].map(px);
+    var ok = false;
+    for (var i = 0; i < 4; i++) {
+      if (isNaN(r[i]) || r[i] > MAX) return null;
+      if (r[i] >= MIN) ok = true;
+    }
+    var w = el.offsetWidth, h = el.offsetHeight;
+    if (!ok || !w || !h) return null;
+    var R = r.map(function (x) { return 2 * x; });
+    // Scale down overlapping corners the way CSS does.
+    var f = 1, sides = [[R[0] + R[1], w], [R[3] + R[2], w], [R[0] + R[3], h], [R[1] + R[2], h]];
+    sides.forEach(function (s) { if (s[0] > s[1]) f = Math.min(f, s[1] / s[0]); });
+    return { R: R.map(function (x) { return x * f; }), w: w, h: h };
+  }
+
+  function paint(el, m) {
+    var st = el.style;
+    if (!m) return;
+    st.webkitClipPath = st.clipPath = 'path("' + outline(m.R, m.w, m.h) + '")';
+  }
+
+  var done = new WeakSet();
+
+  function run(els) {
+    els.forEach(function (el) { el.style.webkitClipPath = el.style.clipPath = ''; });
+    var ms = els.map(measure);              // read all, then write all: one layout pass
+    els.forEach(function (el, i) { paint(el, ms[i]); });
+  }
+
+  var ro = new ResizeObserver(function (entries) {
+    run(entries.map(function (e) { return e.target; }));
+  });
+
+  function watch(el) { if (!done.has(el)) { done.add(el); ro.observe(el); } }
+
+  var queued = false, full = false, touched = [];
+  function flush() {
+    queued = false;
+    if (full) {
+      full = false;
+      var list = document.querySelectorAll(SEL);
+      for (var i = 0; i < list.length; i++) watch(list[i]);
+    }
+    // A class change can change a radius without changing the size: redo those elements now.
+    var again = [];
+    touched.forEach(function (el) {
+      if (done.has(el)) again.push(el);
+      else if (el.matches && el.matches(SEL)) watch(el);
+    });
+    touched = [];
+    if (again.length) run(again);
+  }
+  function queue() { if (!queued) { queued = true; requestAnimationFrame(flush); } }
+
+  new MutationObserver(function (muts) {
+    for (var i = 0; i < muts.length; i++) {
+      if (muts[i].type === 'childList') full = true;
+      else if (touched.indexOf(muts[i].target) < 0) touched.push(muts[i].target);
+    }
+    queue();
+  }).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
+  full = true;
+  queue();
+})();
+</script></body></html>
