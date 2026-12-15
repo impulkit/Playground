@@ -394,6 +394,11 @@
   word: carbon dioxide
   meaning: A gas we breathe out. Plants take it in to make food.
   icon: ''
+- id: carbon-monoxide
+  word: carbon monoxide
+  meaning: A poisonous gas with no colour or smell, made when things burn without enough air. It stops the blood carrying oxygen.
+  icon: ''
+  see: coal-mine-blasts
 - id: carcass
   word: carcass
   meaning: The dead body of an animal.
@@ -1581,6 +1586,11 @@
   meaning: A space rock that lands on the ground.
   icon: ''
   see: meteorites
+- id: methane
+  word: methane
+  meaning: A gas with no colour or smell that seeps out of coal and rotting plants. It is the main gas in natural gas, and it can explode when mixed with air.
+  icon: ''
+  see: coal-mine-blasts
 - id: methanol
   word: methanol
   meaning: The simplest alcohol, also called wood alcohol. It is used in factories and fuels, and it is poisonous to drink.
@@ -2640,6 +2650,11 @@
   meaning: A harmful liquid that an animal injects into another animal with fangs, stings or spines.
   icon: ''
   see: snakes-venom
+- id: ventilation
+  word: ventilation
+  meaning: Moving fresh air into a space and stale or dirty air out of it, often with fans or open windows.
+  icon: ''
+  see: coal-mine-blasts
 - id: verdict
   word: verdict
   meaning: The decision at the end of a trial, such as whether someone is guilty or not guilty.

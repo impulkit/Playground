@@ -34,6 +34,9 @@ links:
 - to: electricity-made
   type: evidence
   why: घरों में बिजली कहां से आती है?
+- to: coal-mine-blasts
+  type: surprise
+  why: कोयला खदान में अचानक धमाका क्यों हो सकता है?
 sources:
 - UN News, 'COP31 ends without climate pact as UN chief warns there is "no ambiguity in the science"', 22 November 2026.
 - CBS News (via Yahoo News), 'U.N. climate summit ends without deal after contentious fossil fuel debate', 22 November 2026.

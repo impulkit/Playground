@@ -34,3 +34,9 @@
   bucket: environment and weather
   score: 25
   use_by: 2026-12-24
+- date: 2026-12-14
+  headline: "India and the US signed an interim trade deal on the sidelines of the G20 summit in Miami, meant to ease the tariffs that had strained ties"
+  angle: "Library already answers trade deals (trade-deal-making) and tariffs: better as a second news item on tariffs.md or trade-deal-making.md than a new entry; if a new entry, 'What is an interim trade deal?' only if distinct; economy bucket at its 30-day cap; seen KSL (AP) and Asianet in search results and The Hindu Morning Digest via TheReader.ai, 15 Dec 2026: open AP/The Hindu/PIB before writing"
+  bucket: economy and money
+  score: 28
+  use_by: 2026-12-21

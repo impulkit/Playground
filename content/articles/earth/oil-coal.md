@@ -91,4 +91,4 @@ Coal powered the [steam engines](steam-engine) of the Industrial Revolution, and
 
 Fossil fuels took millions of years to form, and we are using them up in a few centuries. Burning them releases [carbon dioxide](carbon-cycle) that was locked away underground, which is the main cause of [climate change](climate-change). It also makes smoke that dirties the air.
 
-That's why countries are building more [solar and wind power](renewable-energy). Coal mining has left its own marks too. In Jharia, fires that started in underground coal seams more than a century ago still smoulder beneath towns and roads.
+That's why countries are building more [solar and wind power](renewable-energy). [Coal mining](coal-mine-blasts) has left its own marks too. In Jharia, fires that started in underground coal seams more than a century ago still smoulder beneath towns and roads.
