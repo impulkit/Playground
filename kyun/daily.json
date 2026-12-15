@@ -3,6 +3,15 @@
  "site": "https://kyun-rosy.vercel.app/",
  "items": [
   {
+   "id": "coal-mine-blasts",
+   "date": "2026-12-16",
+   "title": "Why do coal mines explode?",
+   "headline": "An explosion in a West Bengal coal mine trapped dozens of miners underground",
+   "news": "Around 7 pm on Sunday 13 December 2026, an explosion, suspected to have been set off by methane gas, hit Chinakuri No. 3 Colliery, a mine of Eastern Coalfields Limited (ECL) at Kulti, near Asansol in West Bengal. Early counts of the workers trapped underground differed: ECL's chairman put the number at 51, and Chief Minister Suvendu Adhikari at 57. By Tuesday 15 December, rescuers had gone about 1.2 km into the mine, but poisonous and explosive gases slowed them, five rescuers fell ill, and officials chose a different route in. Late that night, the Chief Minister said rescuers had found four more bodies, taking the number of deaths to five, and that the Army and a mine rescue team from Australia would join the effort. He also said police had registered a case and arrested two people, while some workers alleged that the private company running the mine for ECL had pushed for more blasting, a claim that had not been tested. This entry explains why coal mines can explode, and how miners are kept safe.",
+   "hook": "Coal quietly breathes out an invisible gas. Mix it with air in just the wrong amount, add one spark, and a tunnel deep underground can fill with fire.",
+   "url": "https://kyun-rosy.vercel.app/#s=coal-mine-blasts"
+  },
+  {
    "id": "cloud-outages",
    "date": "2026-12-15",
    "title": "What happens when the cloud goes down?",
@@ -118,15 +127,6 @@
    "news": "On Tuesday 1 December 2026, Berkshire Hathaway announced from Omaha that Warren Buffett, its chairman emeritus, had \"passed away peacefully\" at the age of 96. He had stepped down as chief executive at the end of 2025, handing over to Greg Abel, and in September 2026 he stepped down as chairman; his son Howard Buffett was chairman of Berkshire's board. Abel wrote that \"History will record Warren as the greatest investor of all time.\" Under Buffett, Berkshire grew from a textile mill he took over in 1965 into a group of close to 200 businesses. He gave more than US$76 billion of Berkshire shares to charities, and his remaining Berkshire stock is to go to charity through his three children. This entry explains how he built his fortune and what his ideas changed for ordinary savers.",
    "hook": "As a boy in Omaha, Warren Buffett sold bottles of Coca-Cola door to door for a few cents each. Decades later, his company owned a big slice of Coca-Cola itself.",
    "url": "https://kyun-rosy.vercel.app/#s=buffett-investing"
-  },
-  {
-   "id": "parliament-size",
-   "date": "2026-12-03",
-   "title": "How big should a parliament be?",
-   "headline": "Parliament passed the bills to enlarge the Lok Sabha and start women's reservation",
-   "news": "On Thursday, 3 December 2026, the Rajya Sabha passed the Constitution (132nd Amendment) Bill by 177 votes to 65, with no abstentions, two days after the Lok Sabha had passed it by 363 to 166. Parliament also passed the two linked bills. The package raises the most seats the Lok Sabha can have to 850, gives every state the same 50% rise so each keeps its share until 2051, raises seats reserved for Scheduled Castes and Scheduled Tribes by half, and reserves a third of seats in the Lok Sabha and state assemblies for women. Home Minister Amit Shah told the House that southern states would not lose representation; opposition leaders said the bills were pushed through without consensus, and Kapil Sibal called it a \"men's reservation bill\". Before the President can sign it, at least half of the state legislatures must approve it. This entry explains why a country might grow its parliament, and what it gains and gives up.",
-   "hook": "A British MP speaks for about 1 lakh people. With 543 seats, an Indian MP in the Lok Sabha speaks for more than 25 lakh. So how many MPs is right?",
-   "url": "https://kyun-rosy.vercel.app/#s=parliament-size"
   }
  ]
 }
