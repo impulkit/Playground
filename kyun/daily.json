@@ -3,6 +3,15 @@
  "site": "https://kyun-rosy.vercel.app/",
  "items": [
   {
+   "id": "india-eu-trade-deal",
+   "date": "2026-12-17",
+   "title": "Why was India's EU deal so slow?",
+   "headline": "India and the European Union signed their long-awaited free trade deal",
+   "news": "On 16 December 2026 in Brussels, India's Commerce Minister Piyush Goyal and the EU's Trade Commissioner Maroš Šefčovič signed the free trade agreement between India and the European Union. Prime Minister Narendra Modi, European Council President António Costa and European Commission President Ursula von der Leyen were there. Talks began in 2007 and ended in January 2026, and the EU's member countries approved the signing on 9 December. The deal still needs the consent of the European Parliament, where trade committee chair Bernd Lange expects a vote in April or May 2027, and India must finish its own approval steps. Under the deal, India cuts or removes tariffs on about 96.6% of EU goods by value, and the EU does the same for almost 99% of Indian goods. This entry explains why the deal took so long and what it changes.",
+   "hook": "India and the European Union started talking about a trade deal in 2007. They needed about 19 years to agree, about as long as it takes a newborn baby to grow up and finish school.",
+   "url": "https://kyun-rosy.vercel.app/#s=india-eu-trade-deal"
+  },
+  {
    "id": "coal-mine-blasts",
    "date": "2026-12-16",
    "title": "Why do coal mines explode?",
@@ -118,15 +127,6 @@
    "news": "On Thursday 3 December 2026, the World Meteorological Organization (WMO), the United Nations' weather agency, said the El Niño in the Pacific Ocean had become the strongest since modern records began in 1950. It said sea temperatures in the central and eastern Pacific were forecast to average a record 3.6 °C above normal from December to February, that the event would peak in December and January, and that it was almost certain to last until at least March 2027. The US agency NOAA said that by its own analysis the event still fell short of a record, and reports noted that such comparisons depend on which measure is used. Days earlier, on 30 November, the India Meteorological Department said winter nights were likely to be warmer than normal over most of India, with shorter cold-wave spells over large parts of the northwest, and noted that very strong El Niño conditions were present in the Pacific. This entry explains how scientists measure an El Niño's strength, and why experts can disagree about a record.",
    "hook": "A stretch of the Pacific Ocean about twice the size of India warms by just 2 °C. That small number can shift rain, heat and food prices across the world.",
    "url": "https://kyun-rosy.vercel.app/#s=super-el-nino"
-  },
-  {
-   "id": "buffett-investing",
-   "date": "2026-12-03",
-   "title": "How did Warren Buffett get so rich?",
-   "headline": "Warren Buffett, the investor who built Berkshire Hathaway, died at 96",
-   "news": "On Tuesday 1 December 2026, Berkshire Hathaway announced from Omaha that Warren Buffett, its chairman emeritus, had \"passed away peacefully\" at the age of 96. He had stepped down as chief executive at the end of 2025, handing over to Greg Abel, and in September 2026 he stepped down as chairman; his son Howard Buffett was chairman of Berkshire's board. Abel wrote that \"History will record Warren as the greatest investor of all time.\" Under Buffett, Berkshire grew from a textile mill he took over in 1965 into a group of close to 200 businesses. He gave more than US$76 billion of Berkshire shares to charities, and his remaining Berkshire stock is to go to charity through his three children. This entry explains how he built his fortune and what his ideas changed for ordinary savers.",
-   "hook": "As a boy in Omaha, Warren Buffett sold bottles of Coca-Cola door to door for a few cents each. Decades later, his company owned a big slice of Coca-Cola itself.",
-   "url": "https://kyun-rosy.vercel.app/#s=buffett-investing"
   }
  ]
 }
