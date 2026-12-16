@@ -314,6 +314,11 @@
   meaning: Measurements of a person's body, such as fingerprints, face shape or the pattern in the eye, used to recognise who they are.
   icon: ''
   see: aadhaar
+- id: bloc
+  word: bloc
+  meaning: A group of countries that join together and act as one, for example in trade.
+  icon: ''
+  see: india-eu-trade-deal
 - id: blockade
   word: blockade
   meaning: When ships or soldiers stop people and goods from going into or out of a place.
@@ -390,6 +395,11 @@
   word: carbohydrate
   meaning: A food nutrient, found in rice, bread and sugar, that gives you energy.
   icon: ''
+- id: carbon-border-tax
+  word: carbon border tax
+  meaning: A charge on goods brought into a country, based on how much carbon dioxide was released while making them. Steel and cement often pay it.
+  icon: ''
+  see: india-eu-trade-deal
 - id: carbon-dioxide
   word: carbon dioxide
   meaning: A gas we breathe out. Plants take it in to make food.
@@ -687,6 +697,11 @@
   word: cyclone
   meaning: A huge spinning storm. Near India it is called a cyclone.
   icon: ''
+- id: deadlock
+  word: deadlock
+  meaning: When two sides are stuck and neither will give way, so nothing moves forward.
+  icon: ''
+  see: india-eu-trade-deal
 - id: decibel
   word: decibel
   meaning: A unit for measuring how loud a sound is. Every 10 decibels more means ten times as much sound energy.
@@ -1129,6 +1144,11 @@
   meaning: A machine that turns movement into electricity, usually by spinning magnets past coils of wire.
   icon: ''
   see: dams-power
+- id: generic-medicine
+  word: generic medicine
+  meaning: A copy of a medicine, made after the inventor's patent runs out. It works the same way but usually costs much less.
+  icon: ''
+  see: india-eu-trade-deal
 - id: geologist
   word: geologist
   meaning: A scientist who studies rocks and how the Earth is made.
@@ -2335,6 +2355,11 @@
   word: simile
   meaning: Comparing two things using "like" or "as", such as "brave as a lion".
   icon: ''
+- id: single-market
+  word: single market
+  meaning: A group of countries where goods, money, services and people can cross borders freely, with no tariffs between them.
+  icon: ''
+  see: india-eu-trade-deal
 - id: single-point-of-failure
   word: single point of failure
   meaning: One part of a system that, if it breaks, stops the whole system working.

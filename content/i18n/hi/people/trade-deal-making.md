@@ -35,6 +35,9 @@ links:
 - to: laws-made
   type: evidence
   why: भारत में कोई प्रस्ताव कानून कैसे बनता है?
+- to: india-eu-trade-deal
+  type: evidence
+  why: यूरोप के साथ भारत के व्यापार समझौते में करीब 19 साल क्यों लगे?
 sources:
 - CBS News (AP), 'Canada, India announce trade deal to reduce or eliminate nearly all tariffs', 12 December 2026.
 - Al Jazeera, 'India, Canada announce trade deal: How do they each gain?', 13 December 2026.

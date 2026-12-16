@@ -35,6 +35,9 @@ links:
 - to: laws-made
   type: evidence
   why: How does an idea become a law in India?
+- to: india-eu-trade-deal
+  type: evidence
+  why: Why did India's trade deal with Europe take about 19 years?
 sources:
 - CBS News (AP), 'Canada, India announce trade deal to reduce or eliminate nearly all tariffs', 12 December 2026.
 - Al Jazeera, 'India, Canada announce trade deal: How do they each gain?', 13 December 2026.

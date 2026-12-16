@@ -107,7 +107,7 @@ For decades after independence, India kept tariffs very high and bought few fore
 
 India's first free trade agreement was with Sri Lanka, signed in 1998. Deals with South Asian neighbours, ASEAN countries, South Korea and Japan followed between 2004 and 2011. Then came a pause. In 2019, India chose to stay out of RCEP, a huge trade bloc of 15 Asian and Pacific countries including China. It worried that cheap imports, especially of dairy and factory goods, could hurt Indian farmers and makers.
 
-From 2021, India began signing deals again, but with richer partners. It signed with Mauritius, the UAE and Australia, then four European countries called EFTA, the UK, Oman and [New Zealand](new-zealand). In January 2026 it also agreed a deal with the European Union, which still needed formal signing.
+From 2021, India began signing deals again, but with richer partners. It signed with Mauritius, the UAE and Australia, then four European countries called EFTA, the UK, Oman and [New Zealand](new-zealand). In January 2026 it also agreed a deal with the European Union, after [talks that dragged on for years](india-eu-trade-deal).
 
 In the New Zealand deal, India kept out milk, cheese and yoghurt, along with onions, sugar, spices and edible oils. India's dairy is made mostly by small farmers working together in groups like [Amul](amul). New Zealand apples can enter only in limited amounts, above a minimum price and in certain seasons, because [apple](apples) growers in Himachal Pradesh worried about competition.
 
