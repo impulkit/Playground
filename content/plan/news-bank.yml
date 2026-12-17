@@ -1,16 +1,4 @@
 - date: 2026-12-10
-  headline: "The Department of Telecommunications dropped the mandatory 1 January 2027 deadline for SIM binding, under which WhatsApp, Telegram and similar apps would stop working once the registered SIM was removed; apps must now bind 'to the extent feasible' and may take graded steps, and existing users can keep using them"
-  angle: "Why tie WhatsApp to your SIM card? (SIM binding, OTP sign-ups, mule accounts and cyber fraud vs convenience and privacy; library has morse-to-whatsapp, fake-news, no SIM entry; opened IANS 10 Dec 2026; seen Business Standard and The Week 10 Dec 2026 in search results: open before writing)"
-  bucket: business and technology
-  score: 29
-  use_by: 2026-12-18
-- date: 2026-12-11
-  headline: "Uzbekistan's Javokhir Sindarov won the World Chess Championship, taking the title from India's D. Gukesh"
-  angle: "How does a world chess title change hands? (match format, Candidates cycle, tiebreaks; library has India's chess champions, Grandmaster, chess-online: keep it on the championship itself; seen only The Hindu Morning Digest via TheReader.ai, 11 Dec 2026, and Daryo/Outlook game reports in search results: open FIDE/The Hindu/ESPN before writing)"
-  bucket: society, culture and sport
-  score: 29
-  use_by: 2026-12-18
-- date: 2026-12-10
   headline: "The West Bengal Assembly unanimously passed a resolution to rename the state 'Paschim Banga' in all languages"
   angle: "How does an Indian state change its name? (Article 3 and 4, Parliament's role, Orissa to Odisha 2011, Kerala name change; a resolution, not yet law; seen only The News Insight digest 11 Dec 2026 and search results: open The Hindu/Express before writing)"
   bucket: government, law and elections
@@ -46,3 +34,15 @@
   bucket: economy and money
   score: 26
   use_by: 2026-12-24
+- date: 2026-12-15
+  headline: "The US Food and Drug Administration approved Galleri, the first blood test meant to help spot many kinds of cancer early, for adults aged 50 and over"
+  angle: "Can a blood test find cancer early? (multi-cancer early detection, cell-free DNA, false positives vs missed cancers, screening in India; library check for cancer-screening first; foreign-only so far, Indian Express p8 17 Dec 2026: needs an India hook, e.g. Indian launch or ICMR comment; seen ASCO Post, Targeted Oncology, NBC in search results: open before writing)"
+  bucket: science, space and health
+  score: 30
+  use_by: 2026-12-29
+- date: 2026-12-15
+  headline: "Retail inflation rose to a 25-month high of 6.2% in November, driven by food and fuel prices"
+  angle: "How is inflation measured? (CPI basket, weights, base year, food vs core; library has inflation, inflation-target, weak-monsoon: only if a distinct angle; same thread as RBI rate hike 5 Dec 2026, cooldown until about 26 Dec; seen only NextIAS summary of The Hindu p1: open MoSPI/The Hindu before writing)"
+  bucket: economy and money
+  score: 27
+  use_by: 2026-12-29

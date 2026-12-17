@@ -461,10 +461,20 @@
   meaning: A sea animal with arms around its head, such as an octopus, squid or cuttlefish.
   icon: ''
   see: octopus-ink
+- id: challenger
+  word: challenger
+  meaning: The player who has earned the right to play the champion for a title.
+  icon: ''
+  see: chess-world-title
 - id: charge
   word: charge
   meaning: An amount of electricity carried by something.
   icon: ''
+- id: chess-engine
+  word: chess engine
+  meaning: A computer program that plays and studies chess. The best ones are far stronger than any human player.
+  icon: ''
+  see: chess-world-title
 - id: chiaroscuro
   word: chiaroscuro
   meaning: Strong contrast between light and dark in a painting or drawing, used to make shapes look solid.
@@ -2577,6 +2587,16 @@
   meaning: The push that moves a rocket or jet forward, made by forcing gas out of the back very fast.
   icon: ''
   see: rockets-how
+- id: tiebreak
+  word: tiebreak
+  meaning: Extra games or rules used to pick a winner when a match or contest ends level.
+  icon: ''
+  see: chess-world-title
+- id: time-control
+  word: time control
+  meaning: The rule for how much thinking time each player gets on the clock in a game.
+  icon: ''
+  see: chess-world-title
 - id: tissue
   word: tissue
   meaning: A group of similar cells working together, like muscle.

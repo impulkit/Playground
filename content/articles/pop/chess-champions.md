@@ -82,7 +82,7 @@ In 2025 Divya Deshmukh of Nagpur, then 19, won the Women's World Cup, beating Hu
 
 ## The class of 2024
 
-Inspired by Anand, thousands of Indian children joined chess clubs and online platforms. A wave of teenage grandmasters followed. Gukesh Dommaraju of Chennai won the Candidates Tournament in 2024 to earn a shot at the title.
+Inspired by Anand, thousands of Indian children joined chess clubs and online platforms. A wave of teenage grandmasters followed. Gukesh Dommaraju of Chennai won the Candidates Tournament in 2024, which earned him [a title match against the world champion](chess-world-title).
 
 In December 2024, in Singapore, he beat China's Ding Liren to become world champion at 18. Anand, by then mentoring young players at his own academy, had helped train many of them.
 
