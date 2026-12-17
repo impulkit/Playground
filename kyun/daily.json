@@ -3,6 +3,15 @@
  "site": "https://kyun-rosy.vercel.app/",
  "items": [
   {
+   "id": "chess-world-title",
+   "date": "2026-12-18",
+   "title": "How does a chess world title change hands?",
+   "headline": "Still in the news: Javokhir Sindarov beat D. Gukesh to win the world chess title",
+   "news": "On Thursday 10 December 2026, Uzbekistan's Javokhir Sindarov drew game 13 of the World Chess Championship match against India's D. Gukesh and won the title 7.5–5.5, with one game still unplayed. The 14-game match had begun on 24 November at the Fondation Martin Bodmer in Cologny, near Geneva in Switzerland. Sindarov, who turned 21 during the match, won three games and Gukesh won one, and the other nine were drawn. Sindarov had earned his place by winning the Candidates Tournament in Cyprus in April 2026, and he became the 19th undisputed world champion. The prize fund was 2.5 million US dollars, of which Sindarov received 1.45 million and Gukesh 1.05 million. This entry explains how the world title is defended and won.",
+   "hook": "The world chess champion does not have to win a big tournament to keep the crown. They only have to beat one player, over about three weeks of games.",
+   "url": "https://kyun-rosy.vercel.app/#s=chess-world-title"
+  },
+  {
    "id": "india-eu-trade-deal",
    "date": "2026-12-17",
    "title": "Why was India's EU deal so slow?",
@@ -118,15 +127,6 @@
    "news": "On Friday 4 December 2026, the Reserve Bank of India's Monetary Policy Committee raised the repo rate, the rate at which the RBI lends to banks, by 0.50 percentage points, from 5.50% to 6.00%. It was the second rise in a row, after a 0.25-point rise in October, and the biggest single rise since September 2022. Five of the six members voted for the bigger rise, while one member, Nagesh Kumar, wanted a smaller rise of 0.25 points. Governor Sanjay Malhotra said retail inflation had crossed the 6% upper limit, reaching 6.1% in October, and was expected to stay close to or above 6% for the next three quarters, so the committee had to \"act decisively\". The committee said the economy was still growing strongly, and it put its growth forecast for 2026-27 at 7.5%. This entry explains how a rise in the repo rate reaches the monthly loan payments families make, and the interest savers earn.",
    "hook": "The RBI never sends your family a bill. Yet when it changes one number in Mumbai, the monthly payment on a home loan can change within a few months.",
    "url": "https://kyun-rosy.vercel.app/#s=loan-emi"
-  },
-  {
-   "id": "super-el-nino",
-   "date": "2026-12-04",
-   "title": "What is a super El Niño?",
-   "headline": "UN weather agency said the El Niño under way had become the strongest on record",
-   "news": "On Thursday 3 December 2026, the World Meteorological Organization (WMO), the United Nations' weather agency, said the El Niño in the Pacific Ocean had become the strongest since modern records began in 1950. It said sea temperatures in the central and eastern Pacific were forecast to average a record 3.6 °C above normal from December to February, that the event would peak in December and January, and that it was almost certain to last until at least March 2027. The US agency NOAA said that by its own analysis the event still fell short of a record, and reports noted that such comparisons depend on which measure is used. Days earlier, on 30 November, the India Meteorological Department said winter nights were likely to be warmer than normal over most of India, with shorter cold-wave spells over large parts of the northwest, and noted that very strong El Niño conditions were present in the Pacific. This entry explains how scientists measure an El Niño's strength, and why experts can disagree about a record.",
-   "hook": "A stretch of the Pacific Ocean about twice the size of India warms by just 2 °C. That small number can shift rain, heat and food prices across the world.",
-   "url": "https://kyun-rosy.vercel.app/#s=super-el-nino"
   }
  ]
 }
