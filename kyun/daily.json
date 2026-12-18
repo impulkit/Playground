@@ -3,6 +3,15 @@
  "site": "https://kyun-rosy.vercel.app/",
  "items": [
   {
+   "id": "veto",
+   "date": "2026-12-19",
+   "title": "What is a veto?",
+   "headline": "The US Congress overrode President Trump's veto, making the Epstein files bill law",
+   "news": "On Thursday 17 December 2026, the US House of Representatives voted 415–5 and the Senate voted 98–1 to override President Donald Trump's veto of a second bill on releasing government files about Jeffrey Epstein, so the bill became law. Trump had vetoed it just before midnight on 16 December, saying the Justice Department had already released every document it could and that the bill would violate victims' privacy. It was the first veto override of his second term. The new law lets Epstein's victims, members of Congress and state attorneys general sue the Justice Department in federal court over records it holds back or blacks out. Attorney General Todd Blanche said the Justice Department would follow the parts of the law it sees as constitutional and would have to fight other parts in court. This entry explains how a veto works and how lawmakers can overrule one.",
+   "hook": "Hundreds of lawmakers can vote for a law, and one person can still say no. Then the lawmakers get one more chance to win.",
+   "url": "https://kyun-rosy.vercel.app/#s=veto"
+  },
+  {
    "id": "chess-world-title",
    "date": "2026-12-18",
    "title": "How does a chess world title change hands?",
@@ -118,15 +127,6 @@
    "news": "On Saturday 5 December 2026, Odisha Chief Minister Mohan Charan Majhi ordered a judicial inquiry, to be led by a retired High Court judge, into deaths from spurious liquor in the Simulia area of Balasore district. He also announced a mobile app for people to report illegal liquor trade. Many people in the Ada and Ishwarpur areas fell ill after drinking country liquor on the night of Wednesday 2 December; by Saturday, officials and news reports put the deaths at between 34 and 37, and about 95 people were still in hospital. Doctors treated patients for suspected methanol poisoning, and the state brought in the antidote fomepizole from outside Odisha. Police arrested several people, excise officials were suspended for negligence, the Crime Branch took over the investigation and police stepped up raids on illegal liquor in several districts. This entry explains why illegal liquor can be so dangerous, and why getting to hospital fast matters.",
    "hook": "A glass of illegal liquor can look exactly like the real thing. The danger is a different alcohol hiding inside, one the body turns into poison.",
    "url": "https://kyun-rosy.vercel.app/#s=toxic-liquor"
-  },
-  {
-   "id": "loan-emi",
-   "date": "2026-12-05",
-   "title": "Why do loan EMIs go up?",
-   "headline": "The RBI raised its main interest rate by half a percentage point, to 6%",
-   "news": "On Friday 4 December 2026, the Reserve Bank of India's Monetary Policy Committee raised the repo rate, the rate at which the RBI lends to banks, by 0.50 percentage points, from 5.50% to 6.00%. It was the second rise in a row, after a 0.25-point rise in October, and the biggest single rise since September 2022. Five of the six members voted for the bigger rise, while one member, Nagesh Kumar, wanted a smaller rise of 0.25 points. Governor Sanjay Malhotra said retail inflation had crossed the 6% upper limit, reaching 6.1% in October, and was expected to stay close to or above 6% for the next three quarters, so the committee had to \"act decisively\". The committee said the economy was still growing strongly, and it put its growth forecast for 2026-27 at 7.5%. This entry explains how a rise in the repo rate reaches the monthly loan payments families make, and the interest savers earn.",
-   "hook": "The RBI never sends your family a bill. Yet when it changes one number in Mumbai, the monthly payment on a home loan can change within a few months.",
-   "url": "https://kyun-rosy.vercel.app/#s=loan-emi"
   }
  ]
 }
