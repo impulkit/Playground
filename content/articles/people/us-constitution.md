@@ -66,7 +66,7 @@ It splits power into three branches:
 - **The President** carries out the laws.
 - **The Supreme Court** decides what the laws mean.
 
-Each branch can check the others, so no one gets too much power. This idea is called *checks and balances*. The President can [veto](?veto), or block, a law. Congress can overturn a veto with a two-thirds vote. The courts can strike down laws that break the Constitution.
+Each branch can check the others, so no one gets too much power. This idea is called *checks and balances*. The President can [veto](veto), or block, a law. Congress can overturn a veto with a two-thirds vote in both houses. The courts can strike down laws that break the Constitution.
 
 ## A hot summer in Philadelphia
 

@@ -190,6 +190,11 @@
   word: artery
   meaning: A tube that carries blood away from the heart to the rest of the body.
   icon: ''
+- id: assent
+  word: assent
+  meaning: Formal approval. In India, a bill becomes law only when the President, or a state's Governor, gives assent.
+  icon: ''
+  see: veto
 - id: asteroid
   word: asteroid
   meaning: A rocky object travelling around the Sun. Much smaller than a planet, from pebble-sized to hundreds of kilometres wide.
@@ -1841,6 +1846,11 @@
   meaning: A time when a service, such as power, the internet or an app, stops working.
   icon: ''
   see: cloud-outages
+- id: override
+  word: override
+  meaning: To overrule a decision. Lawmakers can override a veto if a big enough group of them votes for the law again.
+  icon: ''
+  see: veto
 - id: oxidation
   word: oxidation
   meaning: A chemical change in which a substance joins with oxygen or loses electrons. Rusting and burning are both kinds of oxidation.
@@ -2713,7 +2723,7 @@
   word: veto
   meaning: The power to reject a decision or a proposed law. It comes from a Latin word meaning 'I forbid'.
   icon: ''
-  see: congress-usa
+  see: veto
 - id: vibration
   word: vibration
   meaning: A quick back-and-forth shaking movement.
