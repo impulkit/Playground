@@ -23,6 +23,11 @@
   word: acceleration
   meaning: How quickly something speeds up or changes speed.
   icon: ''
+- id: acclamation
+  word: acclamation
+  meaning: Agreeing to something all together, out loud or by clapping, without counting votes.
+  icon: ''
+  see: un-secretary-general
 - id: acid
   word: acid
   meaning: A substance that tastes sour, like lemon juice or vinegar. Strong acids can burn.
@@ -1783,6 +1788,11 @@
   word: nocturnal
   meaning: Active at night and asleep during the day.
   icon: ''
+- id: nominate
+  word: nominate
+  meaning: To put someone forward as a candidate for a job, a prize or an election.
+  icon: ''
+  see: un-secretary-general
 - id: nucleus
   word: nucleus
   meaning: The centre of an atom, or the control centre of a cell.
@@ -2341,6 +2351,11 @@
   meaning: Art made by carving, shaping or building, like a statue.
   icon: ''
   see: sculpture
+- id: secretariat
+  word: secretariat
+  meaning: The office and staff who run the day-to-day work of a big organisation or government.
+  icon: ''
+  see: un-secretary-general
 - id: sediment
   word: sediment
   meaning: Bits of sand, mud and rock that settle in layers, often at the bottom of rivers, lakes and seas.
@@ -2464,6 +2479,11 @@
   meaning: A narrow strip of sea that joins two bigger seas, with land on both sides.
   icon: ''
   see: strait-of-hormuz
+- id: straw-poll
+  word: straw poll
+  meaning: An informal trial vote that shows which way people are leaning before the real decision.
+  icon: ''
+  see: un-secretary-general
 - id: stupa
   word: stupa
   meaning: A dome-shaped Buddhist monument, often built over holy relics such as ashes or belongings of the Buddha.

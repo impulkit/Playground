@@ -34,6 +34,9 @@ links:
 - to: borders-why
   type: surprise
   why: Why do countries fight over lines on a map?
+- to: un-secretary-general
+  type: deeper
+  why: How do 15 countries pick the person who runs the whole UN?
 sources:
 - United Nations, Charter of the United Nations, Chapters V and VII and Article 108.
 - United Nations Security Council, official website, Current Members, Voting System and Presidency pages.

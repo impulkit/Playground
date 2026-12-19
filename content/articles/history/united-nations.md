@@ -76,7 +76,7 @@ Every member country has a seat and one vote in the General Assembly, whether it
 
 [The Security Council](un-security-council) has 15 members and deals with threats to peace. Five of them are permanent: China, France, Russia, the UK and the USA, the main winners of the war in 1945. Each has a veto. India and several other countries argue the Council should change to reflect today's world, and this debate continues.
 
-The Secretary-General runs the UN's day-to-day work, from the headquarters beside the East River in [New York](new-york).
+[The Secretary-General](un-secretary-general) runs the UN's day-to-day work, from the headquarters beside the East River in [New York](new-york).
 
 ## More than meetings
 

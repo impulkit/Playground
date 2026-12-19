@@ -34,6 +34,9 @@ links:
 - to: borders-why
   type: surprise
   why: नक्शे पर खिंची लकीरों के लिए देश क्यों लड़ते हैं?
+- to: un-secretary-general
+  type: deeper
+  why: 15 देश मिलकर पूरे संयुक्त राष्ट्र के प्रमुख को कैसे चुनते हैं?
 sources:
 - United Nations, Charter of the United Nations, Chapters V and VII and Article 108.
 - United Nations Security Council, official website, Current Members, Voting System and Presidency pages.
