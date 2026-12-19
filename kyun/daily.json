@@ -3,6 +3,15 @@
  "site": "https://kyun-rosy.vercel.app/",
  "items": [
   {
+   "id": "un-secretary-general",
+   "date": "2026-12-20",
+   "title": "How is the UN chief chosen?",
+   "headline": "The UN Security Council failed to agree on a new UN chief and moved to name a caretaker",
+   "news": "On Friday 18 December 2026, the UN Security Council agreed in principle that a senior UN official should look after the organisation for a short time, because it had failed to choose a new Secretary-General. António Guterres's ten years in the job were due to end on 31 December. Seven candidates had run, and 11 informal straw polls since July produced no one backed by all five permanent members. The official put forward was Catherine Pollard of Guyana, a senior UN official in charge of management policy, for about two months that could be extended. Council members said they would consult their governments and meet again on Monday to make it formal. Reuters noted that no Secretary-General had ever before reached the end of a term without a replacement chosen. This entry explains how the UN's chief is chosen.",
+   "hook": "The UN's top job has no election and no campaign rally. It is decided by secret paper ballots, and a single red slip can end a candidate's hopes.",
+   "url": "https://kyun-rosy.vercel.app/#s=un-secretary-general"
+  },
+  {
    "id": "veto",
    "date": "2026-12-19",
    "title": "What is a veto?",
@@ -118,15 +127,6 @@
    "news": "On Friday 4 December 2026, SpiceJet said it had asked the government for permission to pause all its scheduled passenger flights from Saturday 5 December to 10 December, while still running some charter flights. It had flown no scheduled flights at all on Thursday 3 December, and news reports said it had only about six aircraft in working order. The airline said fuel costs linked to the West Asia crisis had more than doubled, said it was in active talks with possible investors, and said it hoped to restart on a revised schedule on 11 December, adding flights step by step. Earlier, the regulator DGCA had cut its approved flights from 66 to 20 a day. On 2 December a UK court ruled for aircraft leasing companies over unpaid rent and other dues on seven Boeing 737s; news reports put their claim at more than 100 million US dollars. Delhi airport told passengers to check with the airline before travelling, and some ticket holders said refunds were slow or unclear. This entry explains why airlines so often run short of money, and what passengers can do.",
    "hook": "An airline can fill every seat on every flight and still run out of money. Selling seats in the sky is one of the hardest ways to make a profit.",
    "url": "https://kyun-rosy.vercel.app/#s=airline-bust"
-  },
-  {
-   "id": "toxic-liquor",
-   "date": "2026-12-06",
-   "title": "Why can illegal liquor be deadly?",
-   "headline": "Odisha ordered a judicial inquiry after toxic liquor deaths in Balasore",
-   "news": "On Saturday 5 December 2026, Odisha Chief Minister Mohan Charan Majhi ordered a judicial inquiry, to be led by a retired High Court judge, into deaths from spurious liquor in the Simulia area of Balasore district. He also announced a mobile app for people to report illegal liquor trade. Many people in the Ada and Ishwarpur areas fell ill after drinking country liquor on the night of Wednesday 2 December; by Saturday, officials and news reports put the deaths at between 34 and 37, and about 95 people were still in hospital. Doctors treated patients for suspected methanol poisoning, and the state brought in the antidote fomepizole from outside Odisha. Police arrested several people, excise officials were suspended for negligence, the Crime Branch took over the investigation and police stepped up raids on illegal liquor in several districts. This entry explains why illegal liquor can be so dangerous, and why getting to hospital fast matters.",
-   "hook": "A glass of illegal liquor can look exactly like the real thing. The danger is a different alcohol hiding inside, one the body turns into poison.",
-   "url": "https://kyun-rosy.vercel.app/#s=toxic-liquor"
   }
  ]
 }
