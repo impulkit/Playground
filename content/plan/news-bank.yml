@@ -64,3 +64,15 @@
   bucket: government, law and elections
   score: 28
   use_by: 2027-01-02
+- date: 2026-12-18
+  headline: "A magnitude 7.4 earthquake struck off eastern Hokkaido, and Japan issued a week-long 'megaquake' advisory for 182 municipalities"
+  angle: "Can scientists warn us before a big earthquake? (forecasts vs predictions, aftershocks and foreshocks, Japan's advisory system, India's quake zones; library has earthquakes and tsunami entries: keep it on warnings; foreign-only, India hook weak; seen US News (AP) and Outlook India in search results, The Hindu Morning Digest via TheReader.ai 19 Dec 2026: open AP/JMA before writing)"
+  bucket: environment and weather
+  score: 27
+  use_by: 2026-12-28
+- date: 2026-12-19
+  headline: "The government listed a Bill to raise the foreign investment limit in public sector banks from 20% to 49% for the Winter Session"
+  angle: "Why does the government own banks? (bank nationalisation 1969 and 1980, FDI limits, privatisation debate; library check money-banks first; only publish once the Bill is introduced or passed; seen The Hindu Morning Digest via TheReader.ai, 19 Dec 2026: open The Hindu/PIB before writing)"
+  bucket: economy and money
+  score: 27
+  use_by: 2027-01-02

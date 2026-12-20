@@ -1965,6 +1965,11 @@
   meaning: Thinking carefully about big questions, like what is right and what is true.
   icon: ''
   see: philosophy-kids
+- id: phishing
+  word: phishing
+  meaning: A trick where criminals pretend to be a bank, shop or office in a call, message or fake website, so that you hand over passwords, codes or money.
+  icon: ''
+  see: otp-security
 - id: photosynthesis
   word: photosynthesis
   meaning: How plants use sunlight to turn air and water into food, letting out oxygen.
@@ -2386,6 +2391,11 @@
   meaning: A person or group that owns one or more shares, small pieces of a company, and so owns part of it.
   icon: ''
   see: company-board
+- id: sim-swap
+  word: SIM swap
+  meaning: A fraud where a criminal gets a phone company to move your mobile number onto a new SIM card, so your calls and text messages go to them.
+  icon: ''
+  see: otp-security
 - id: simile
   word: simile
   meaning: Comparing two things using "like" or "as", such as "brave as a lion".
@@ -2683,6 +2693,11 @@
   meaning: A wheel with blades that is spun round by moving wind, water or steam.
   icon: ''
   see: wind-turbines
+- id: two-factor-authentication
+  word: two-factor authentication
+  meaning: Proving who you are in two different ways, such as something you know (a password or PIN) and something you have (your phone).
+  icon: ''
+  see: otp-security
 - id: ultrasound
   word: ultrasound
   meaning: Sound too high for humans to hear, also used to see inside the body.

@@ -87,7 +87,7 @@ Computer passwords began in the early 1960s at the Massachusetts Institute of Te
 
 Even a strong password can be stolen, for example by a fake website that tricks you into typing it. So many services add a second check. After your password, you might need to enter a one-time code sent to your phone, or approve the login on another device.
 
-In India, one-time codes, or OTPs, protect bank logins and [UPI payments](upi-payments). Criminals sometimes phone people pretending to be from a bank and ask for the OTP. A real bank will never ask for it.
+In India, [one-time codes, or OTPs](otp-security), protect bank logins and [UPI payments](upi-payments). Criminals sometimes phone people pretending to be from a bank and ask for the OTP. A real bank will never ask for it.
 
 ## Remembering them all
 

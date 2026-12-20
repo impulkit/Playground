@@ -35,6 +35,9 @@ links:
 - to: algorithms
   type: deeper
   why: एल्गोरिदम असल में क्या होता है?
+- to: otp-security
+  type: home
+  why: कोई असली बैंक कभी ओटीपी क्यों नहीं मांगता?
 sources:
 - Computer History Museum, the first spam email (1978).
 - Kanich C. et al. (2008), "Spamalytics", University of California, San Diego, study of spam conversion rates.
