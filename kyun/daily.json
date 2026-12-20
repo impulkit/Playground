@@ -3,6 +3,15 @@
  "site": "https://kyun-rosy.vercel.app/",
  "items": [
   {
+   "id": "otp-security",
+   "date": "2026-12-21",
+   "title": "How does an OTP protect your money?",
+   "headline": "Hackers broke into Bank of Maharashtra's OTP system and took about ₹92 crore",
+   "news": "Between 14 and 17 December 2026, hackers broke into the systems of Bank of Maharashtra, a public sector bank based in Pune, and siphoned off about ₹92 crore, according to Pune Police. News reports said the bank's one-time password (OTP) system had been breached. The money taken included about ₹88 crore from the account of the Mukhya Mantri Gram Sadak Yojana, Maharashtra's rural roads scheme, and about ₹3.5 crore from an account of the Board of Control for Cricket in India (BCCI). The BCCI later said the bank had reversed the full amount debited from its account, which it put at ₹3.92 crore. Pune Police registered an FIR at its Cyber police station on the bank's complaint, and Commissioner Amitesh Kumar said investigators were working to trace the accused and recover the money. The bank told the stock exchanges it had faced a cyber security incident that it did not expect to have a material impact on its operations. Police described it as an intrusion into the bank's own system, and this entry explains how an OTP is meant to keep money safe.",
+   "hook": "Six digits that vanish in a few minutes stand between a thief and your bank account. Here is why that tiny code works so well, and when it does not.",
+   "url": "https://kyun-rosy.vercel.app/#s=otp-security"
+  },
+  {
    "id": "un-secretary-general",
    "date": "2026-12-20",
    "title": "How is the UN chief chosen?",
@@ -118,15 +127,6 @@
    "news": "On Friday 4 December 2026, Bitcoin's price fell as much as 6.8% to about 50,000 US dollars, its lowest in more than two years, and all cryptocurrencies together became worth less than 2 trillion dollars, Bloomberg reported. It linked the slide to fears that AI and quantum computing could threaten the codes that protect digital money. Later that day it dipped below 49,000 dollars, nearly 18% down in a week, and more than 1 billion dollars of borrowed bets were forcibly closed within 24 hours, The Block reported. The Block said the fall came after the US National Security Agency, on 2 December, urged national-security computer systems to speed up their move to post-quantum cryptography, and after nine Bitcoin developers said adding post-quantum signatures to Bitcoin was their \"top priority\". Over the weekend Bitcoin slid to about 41,000 dollars before climbing back above 48,000 dollars on Monday 7 December, still less than half its October 2025 record of more than 126,000 dollars, International Business Times reported. In India, one bitcoin was priced at about ₹44 lakh on Monday morning, The Sunday Guardian reported. This entry explains what gives Bitcoin a price at all, and why that price can crash and soar so hard.",
    "hook": "Bitcoin has no company, no factory and no boss. Its price is simply whatever the next buyer will pay, and that can change by thousands of dollars in a day.",
    "url": "https://kyun-rosy.vercel.app/#s=bitcoin-price"
-  },
-  {
-   "id": "airline-bust",
-   "date": "2026-12-07",
-   "title": "Why do airlines go bust?",
-   "headline": "SpiceJet said it would pause all its scheduled flights from 5 to 10 December amid a cash crunch",
-   "news": "On Friday 4 December 2026, SpiceJet said it had asked the government for permission to pause all its scheduled passenger flights from Saturday 5 December to 10 December, while still running some charter flights. It had flown no scheduled flights at all on Thursday 3 December, and news reports said it had only about six aircraft in working order. The airline said fuel costs linked to the West Asia crisis had more than doubled, said it was in active talks with possible investors, and said it hoped to restart on a revised schedule on 11 December, adding flights step by step. Earlier, the regulator DGCA had cut its approved flights from 66 to 20 a day. On 2 December a UK court ruled for aircraft leasing companies over unpaid rent and other dues on seven Boeing 737s; news reports put their claim at more than 100 million US dollars. Delhi airport told passengers to check with the airline before travelling, and some ticket holders said refunds were slow or unclear. This entry explains why airlines so often run short of money, and what passengers can do.",
-   "hook": "An airline can fill every seat on every flight and still run out of money. Selling seats in the sky is one of the hardest ways to make a profit.",
-   "url": "https://kyun-rosy.vercel.app/#s=airline-bust"
   }
  ]
 }
