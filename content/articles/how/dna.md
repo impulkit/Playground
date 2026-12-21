@@ -91,7 +91,7 @@ In India, the biologist Lalji Singh developed DNA fingerprinting methods at the 
 
 ## Reading the whole book
 
-In 2003, scientists from many countries finished the Human Genome Project. They had read nearly all the letters of human DNA, a job that took 13 years and cost billions of dollars. Today a person's whole DNA can be read in about a day, for a tiny fraction of that cost.
+In 2003, scientists from many countries finished the Human Genome Project. They had read nearly all the letters of human DNA, a job that took 13 years and cost billions of dollars. Today a person's whole DNA can be read in about a day, for a tiny fraction of that cost. Cheap DNA reading has even let scientists search the scraps of DNA in a blood sample for [early signs of cancer](cancer-blood-test).
 
 ## A code like a computer's
 

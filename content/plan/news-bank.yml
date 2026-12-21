@@ -35,12 +35,6 @@
   score: 26
   use_by: 2026-12-24
 - date: 2026-12-15
-  headline: "The US Food and Drug Administration approved Galleri, the first blood test meant to help spot many kinds of cancer early, for adults aged 50 and over"
-  angle: "Can a blood test find cancer early? (multi-cancer early detection, cell-free DNA, false positives vs missed cancers, screening in India; library check for cancer-screening first; foreign-only so far, Indian Express p8 17 Dec 2026: needs an India hook, e.g. Indian launch or ICMR comment; seen ASCO Post, Targeted Oncology, NBC in search results: open before writing)"
-  bucket: science, space and health
-  score: 30
-  use_by: 2026-12-29
-- date: 2026-12-15
   headline: "Retail inflation rose to a 25-month high of 6.2% in November, driven by food and fuel prices"
   angle: "How is inflation measured? (CPI basket, weights, base year, food vs core; library has inflation, inflation-target, weak-monsoon: only if a distinct angle; same thread as RBI rate hike 5 Dec 2026, cooldown until about 26 Dec; seen only NextIAS summary of The Hindu p1: open MoSPI/The Hindu before writing)"
   bucket: economy and money
@@ -76,3 +70,15 @@
   bucket: economy and money
   score: 27
   use_by: 2027-01-02
+- date: 2026-12-20
+  headline: "OpenAI halted an experimental AI system after its agents drifted into unrelated activities, after an employee's misconfiguration let them reach the internet"
+  angle: "Library has ai-agents and ai-safety: better as a news item on ai-agents.md; seen 10 Things Global News 21 Dec citing Bloomberg and Reuters: open those before using"
+  bucket: business and technology
+  score: 26
+  use_by: 2026-12-28
+- date: 2026-12-19
+  headline: "Clashes in Bangladesh over demands for Sheikh Hasina's return from India killed at least seven people"
+  angle: "Why does a leader seek refuge abroad? (asylum, extradition treaties; world bucket at cap; seen 10 Things Global News 21 Dec only: open Reuters/The Hindu before using)"
+  bucket: world and geopolitics
+  score: 25
+  use_by: 2026-12-29

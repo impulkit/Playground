@@ -324,6 +324,11 @@
   meaning: Measurements of a person's body, such as fingerprints, face shape or the pattern in the eye, used to recognise who they are.
   icon: ''
   see: aadhaar
+- id: biopsy
+  word: biopsy
+  meaning: Taking a tiny piece of tissue from the body so that it can be studied under a microscope.
+  icon: ''
+  see: cancer-blood-test
 - id: bloc
   word: bloc
   meaning: A group of countries that join together and act as one, for example in trade.
@@ -1036,6 +1041,11 @@
   meaning: A short story, often with animals as characters, that teaches a lesson.
   icon: ''
   see: panchatantra-tales
+- id: false-positive
+  word: false positive
+  meaning: A test result that says something is there when it really is not, like a smoke alarm set off by burnt toast.
+  icon: ''
+  see: cancer-blood-test
 - id: famine
   word: famine
   meaning: A time when there is not enough food for many people.
@@ -1636,6 +1646,11 @@
   meaning: The simplest alcohol, also called wood alcohol. It is used in factories and fuels, and it is poisonous to drink.
   icon: ''
   see: toxic-liquor
+- id: methylation
+  word: methylation
+  meaning: Tiny chemical tags stuck onto DNA that help switch genes on or off.
+  icon: ''
+  see: cancer-blood-test
 - id: microbe
   word: microbe
   meaning: A living thing too small to see without a microscope, such as a bacterium or a yeast.
@@ -1856,6 +1871,11 @@
   meaning: A time when a service, such as power, the internet or an app, stops working.
   icon: ''
   see: cloud-outages
+- id: overdiagnosis
+  word: overdiagnosis
+  meaning: Finding an illness, such as a slow-growing cancer, that would never have caused harm in a person's lifetime.
+  icon: ''
+  see: cancer-blood-test
 - id: override
   word: override
   meaning: To overrule a decision. Lawmakers can override a veto if a big enough group of them votes for the law again.
@@ -2342,6 +2362,11 @@
   meaning: A wide, warm grassland with scattered trees, where it is rainy for part of the year and dry for the rest.
   icon: ''
   see: kenya-safari
+- id: screening
+  word: screening
+  meaning: Checking people who feel well for early signs of an illness, so that it can be found sooner.
+  icon: ''
+  see: cancer-blood-test
 - id: script
   word: script
   meaning: A set of letters or signs used to write a language down.
