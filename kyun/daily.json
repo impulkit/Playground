@@ -3,6 +3,15 @@
  "site": "https://kyun-rosy.vercel.app/",
  "items": [
   {
+   "id": "cancer-blood-test",
+   "date": "2026-12-22",
+   "title": "Can a blood test find cancer early?",
+   "headline": "Still in the news: The US approved the first blood test that looks for many cancers at once",
+   "news": "On 15 December 2026, the US Food and Drug Administration approved Galleri, a blood test made by the American company GRAIL that looks for signs of many kinds of cancer at once, for adults aged 50 and over who have no signs of cancer. It was the first test of its kind to win FDA approval, and GRAIL set its price at 799 US dollars for people paying themselves. In a study of about 35,000 adults in the US and Canada, the test found 35% of the cancers that appeared within a year, and about 77% of its positive results were confirmed as cancer. A larger trial of more than 140,000 adults in Britain found 31.6% of cancers, and it did not meet its main goal of cutting the number of cancers found at a late stage. The FDA said a negative result does not rule out cancer and that people should keep up their routine screening, while GRAIL said a positive result must be checked with proper diagnostic tests. This entry explains how such blood tests work and what they can and cannot do.",
+   "hook": "Every day, worn-out cells in your body leave tiny scraps of DNA in your blood. Scientists are learning to read those scraps for early signs of cancer.",
+   "url": "https://kyun-rosy.vercel.app/#s=cancer-blood-test"
+  },
+  {
    "id": "otp-security",
    "date": "2026-12-21",
    "title": "How does an OTP protect your money?",
@@ -118,15 +127,6 @@
    "news": "On Thursday 3 December 2026, India's ambassador to the United Nations, Parvathaneni Harish, told a UN Security Council debate on safety at sea that 20 Indian sailors had been killed in attacks on merchant ships this year: 15 in West Asia and 5 in the Black Sea. Two more were missing in the Black Sea. He condemned attacks that week on two Liberian-flagged tankers in the Strait of Hormuz, MT Glasgow and MT Leader, which together had 12 Indian crew on board, and said attacks on shipping must stop at once. He said nearly 4,000 Indian seafarers had been brought home from the Gulf region and that India had set up a control room that runs 24 hours a day. The same day, a register kept by the International Maritime Organization counted 151 incidents involving ships and 26 seafarer deaths around Hormuz since the war involving Iran began on 28 February. Earlier that week, Iran's naval forces said several tankers had caught fire after hitting mines in the strait. This entry explains why so many of the world's sailors come from India, and who is meant to keep them safe.",
    "hook": "A ship can belong to a Greek company and fly the flag of Liberia. Yet there is a good chance someone steering it or running its engines grew up in India.",
    "url": "https://kyun-rosy.vercel.app/#s=indian-seafarers"
-  },
-  {
-   "id": "bitcoin-price",
-   "date": "2026-12-08",
-   "title": "Why does Bitcoin's price swing so wildly?",
-   "headline": "Bitcoin's price fell to its lowest in more than two years",
-   "news": "On Friday 4 December 2026, Bitcoin's price fell as much as 6.8% to about 50,000 US dollars, its lowest in more than two years, and all cryptocurrencies together became worth less than 2 trillion dollars, Bloomberg reported. It linked the slide to fears that AI and quantum computing could threaten the codes that protect digital money. Later that day it dipped below 49,000 dollars, nearly 18% down in a week, and more than 1 billion dollars of borrowed bets were forcibly closed within 24 hours, The Block reported. The Block said the fall came after the US National Security Agency, on 2 December, urged national-security computer systems to speed up their move to post-quantum cryptography, and after nine Bitcoin developers said adding post-quantum signatures to Bitcoin was their \"top priority\". Over the weekend Bitcoin slid to about 41,000 dollars before climbing back above 48,000 dollars on Monday 7 December, still less than half its October 2025 record of more than 126,000 dollars, International Business Times reported. In India, one bitcoin was priced at about ₹44 lakh on Monday morning, The Sunday Guardian reported. This entry explains what gives Bitcoin a price at all, and why that price can crash and soar so hard.",
-   "hook": "Bitcoin has no company, no factory and no boss. Its price is simply whatever the next buyer will pay, and that can change by thousands of dollars in a day.",
-   "url": "https://kyun-rosy.vercel.app/#s=bitcoin-price"
   }
  ]
 }
