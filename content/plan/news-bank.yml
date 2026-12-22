@@ -82,3 +82,21 @@
   bucket: world and geopolitics
   score: 25
   use_by: 2026-12-29
+- date: 2026-12-22
+  headline: "Opposition protests over tribal rights stalled Parliament for two days; the government agreed to a debate in both Houses next week"
+  angle: "What rights do India's tribal communities have over land and forests? (Fifth Schedule, PESA 1996, Forest Rights Act 2006, gram sabha consent; library has people-tribes-india and forests-india: keep it on the laws; strictly neutral, both sides; publish only after the debate has happened (Lok Sabha about 28 Dec, Rajya Sabha about 29 Dec), reporting what was said; seen The Week 22 Dec and Clarion India 22 Dec: open The Hindu/Indian Express before writing)"
+  bucket: government, law and elections
+  score: 29
+  use_by: 2027-01-05
+- date: 2026-12-21
+  headline: "SpaceX caught its Starship Super Heavy booster with the launch tower on Flight 16 and planned to catch the ship itself a day later"
+  angle: "Only if the ship catch on 22 Dec is confirmed by an opened source (would be the first full recovery of both stages): then a news item on reusable-rockets.md rather than a new entry; foreign-only, India hook weak; seen Teslarati 21 Dec"
+  bucket: science, space and health
+  score: 25
+  use_by: 2026-12-30
+- date: 2026-12-21
+  headline: "Tamil Nadu asked the Centre to withdraw survey and drilling clearance for Karnataka's proposed Mekedatu dam on the Cauvery"
+  angle: "Check library for Cauvery first; a letter, not a decision, so better on a day the Centre or the Supreme Court acts; seen Indian Opinion and Observer Voice digests 22 Dec only: open The Hindu before writing"
+  bucket: environment and weather
+  score: 24
+  use_by: 2027-01-05

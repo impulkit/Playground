@@ -556,6 +556,11 @@
   meaning: A stinging cell found in jellyfish, corals and sea anemones. It fires a tiny thread with venom.
   icon: ''
   see: jellyfish-sting
+- id: co-payment
+  word: co-payment
+  meaning: The share of a hospital bill that you agree to pay yourself, with the insurer paying the rest.
+  icon: ''
+  see: health-insurance-claims
 - id: coalition
   word: coalition
   meaning: A group of political parties that agree to work or govern together, usually because none of them is big enough alone.
@@ -1839,6 +1844,11 @@
   meaning: The gap between one note and the next note with the same name. The higher note vibrates twice as fast.
   icon: ''
   see: sitar-strings
+- id: ombudsman
+  word: ombudsman
+  meaning: An official who listens to complaints from the public about a company or office, for free, and decides what is fair.
+  icon: ''
+  see: health-insurance-claims
 - id: omnivore
   word: omnivore
   meaning: An animal that eats both plants and meat.
@@ -2090,6 +2100,11 @@
   word: potential energy
   meaning: Energy stored in something because of its position or shape.
   icon: ''
+- id: pre-existing
+  word: pre-existing
+  meaning: Already there before something began, such as an illness a person had before buying health insurance.
+  icon: ''
+  see: health-insurance-claims
 - id: precipitation
   word: precipitation
   meaning: Water falling from the sky as rain, snow, sleet or hail.
@@ -2103,6 +2118,11 @@
   word: prehistoric
   meaning: From the time before people wrote things down.
   icon: ''
+- id: premium
+  word: premium
+  meaning: The money you pay regularly, often every year, to keep an insurance policy going.
+  icon: ''
+  see: health-insurance-claims
 - id: pressure
   word: pressure
   meaning: How hard something presses on an area. Deep in the ocean, the weight of all the water above pushes very hard.
@@ -2807,6 +2827,11 @@
   meaning: A spinning whirl of air or water, like a whirlpool or the swirl of water going down a drain.
   icon: ''
   see: seeds-fly
+- id: waiting-period
+  word: waiting period
+  meaning: A set time after buying insurance during which some illnesses or treatments are not yet covered.
+  icon: ''
+  see: health-insurance-claims
 - id: wavelength
   word: wavelength
   meaning: The distance from the top of one wave to the top of the next. For light, a different wavelength means a different colour.

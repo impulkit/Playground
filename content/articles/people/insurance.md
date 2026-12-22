@@ -28,9 +28,9 @@ links:
 - to: universal-healthcare
   type: deeper
   why: Should everyone get free healthcare?
-- to: london
-  type: surprise
-  why: Why has London been a meeting place for the whole world?
+- to: health-insurance-claims
+  type: deeper
+  why: Why do some hospital bills go unpaid even with insurance?
 - to: money-pocket
   type: home
   why: How should you manage pocket money?
@@ -92,4 +92,4 @@ In some countries, the government provides health insurance for everyone, paid f
 
 When something goes wrong, you make a claim: you tell the insurer what happened and send evidence, such as photos, bills or a police report. The company checks the details and pays out if your policy covers that kind of loss.
 
-Insurers check claims carefully, because some people try to cheat. Lying to get insurance money is a crime. Reading the small print matters too. A policy might cover fire but not floods, or a stolen bike only if it was locked. Like any promise, insurance is only as good as its rules, and both sides need to understand them.
+Insurers check claims carefully, because some people try to cheat. Lying to get insurance money is a crime. Reading the small print matters too. A policy might cover fire but not floods, or a stolen bike only if it was locked. Health policies have their own small print, such as waiting periods and limits on room rent, which explain [why some hospital claims are refused](health-insurance-claims). Like any promise, insurance is only as good as its rules, and both sides need to understand them.
