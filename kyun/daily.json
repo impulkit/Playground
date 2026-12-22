@@ -3,6 +3,15 @@
  "site": "https://kyun-rosy.vercel.app/",
  "items": [
   {
+   "id": "health-insurance-claims",
+   "date": "2026-12-23",
+   "title": "Why do health insurers reject claims?",
+   "headline": "Health insurers rejected over 1.35 crore claims in five years, government told Parliament",
+   "news": "In a written reply in the Lok Sabha, reported on 21 December 2026, Minister of State for Finance Pankaj Chaudhary said health insurers had repudiated, or fully rejected, more than 1.35 crore claims between 2021-22 and 2025-26. That is about 9 of every 100 health claims made in those five years. Rejections rose from 16.37 lakh in 2021-22 to a peak of 36.40 lakh in 2023-24, then stood at 29.51 lakh in 2024-25 and 31.08 lakh in 2025-26. The minister, answering a question from MP M K Vishnu Prasad and citing data from the regulator IRDAI, said the main reasons were treatment not covered or still in a waiting period, cover that had run out, facts hidden when buying, and proven fraud. Over the same time, money paid for health insurance kept growing, rising about 15% in 2025-26 to about ₹1.35 lakh crore. This entry explains the rules that decide whether a claim is paid, and what families can do when one is refused.",
+   "hook": "A family can pay for health insurance every year and still get a letter saying the hospital bill will not be paid. The reason is usually in the small print.",
+   "url": "https://kyun-rosy.vercel.app/#s=health-insurance-claims"
+  },
+  {
    "id": "cancer-blood-test",
    "date": "2026-12-22",
    "title": "Can a blood test find cancer early?",
@@ -118,15 +127,6 @@
    "news": "In early December 2026, Telangana worked to contain an outbreak of the Nipah virus centred on Jagtial district, with cases also in neighbouring Karimnagar. Health teams traced more than 450 contacts in Jagtial alone, and the state's 9 December bulletin said about 400 people were in home quarantine and about 300 in hospital isolation. The Union Health Ministry sent outbreak response teams, and a mobile high-safety laboratory from the National Institute of Virology, Pune, was set up near Hyderabad to speed up testing. Officials said the illness may be linked to palm toddy that fruit bats had contaminated, and Jagtial and Karimnagar stopped toddy sales for a week while investigations went on. The 9 December state bulletin listed six people who had tested positive, five of whom had died. It also listed two deaths in Jagtial that were suspected but not confirmed, and news reports gave differing totals. This entry explains what the Nipah virus is, how it spreads and why doctors take it so seriously.",
    "hook": "A sip of sweet palm sap, a fruit a bat has nibbled, a sick relative's bedside. Nipah is rare, but it can reach the brain within days.",
    "url": "https://kyun-rosy.vercel.app/#s=nipah-virus"
-  },
-  {
-   "id": "indian-seafarers",
-   "date": "2026-12-09",
-   "title": "Why are so many sailors Indian?",
-   "headline": "India told the UN Security Council that 20 Indian sailors had been killed in attacks on ships this year",
-   "news": "On Thursday 3 December 2026, India's ambassador to the United Nations, Parvathaneni Harish, told a UN Security Council debate on safety at sea that 20 Indian sailors had been killed in attacks on merchant ships this year: 15 in West Asia and 5 in the Black Sea. Two more were missing in the Black Sea. He condemned attacks that week on two Liberian-flagged tankers in the Strait of Hormuz, MT Glasgow and MT Leader, which together had 12 Indian crew on board, and said attacks on shipping must stop at once. He said nearly 4,000 Indian seafarers had been brought home from the Gulf region and that India had set up a control room that runs 24 hours a day. The same day, a register kept by the International Maritime Organization counted 151 incidents involving ships and 26 seafarer deaths around Hormuz since the war involving Iran began on 28 February. Earlier that week, Iran's naval forces said several tankers had caught fire after hitting mines in the strait. This entry explains why so many of the world's sailors come from India, and who is meant to keep them safe.",
-   "hook": "A ship can belong to a Greek company and fly the flag of Liberia. Yet there is a good chance someone steering it or running its engines grew up in India.",
-   "url": "https://kyun-rosy.vercel.app/#s=indian-seafarers"
   }
  ]
 }
