@@ -16,18 +16,6 @@
   bucket: environment and weather
   score: 25
   use_by: 2026-12-24
-- date: 2026-12-14
-  headline: "India and the US signed an interim trade deal on the sidelines of the G20 summit in Miami, meant to ease the tariffs that had strained ties"
-  angle: "Library already answers trade deals (trade-deal-making) and tariffs: better as a second news item on tariffs.md or trade-deal-making.md than a new entry; if a new entry, 'What is an interim trade deal?' only if distinct; economy bucket at its 30-day cap; seen KSL (AP) and Asianet in search results and The Hindu Morning Digest via TheReader.ai, 15 Dec 2026: open AP/The Hindu/PIB before writing"
-  bucket: economy and money
-  score: 28
-  use_by: 2026-12-21
-- date: 2026-12-15
-  headline: "Trump rejected global rules for artificial intelligence at the G20 summit in Miami, as Xi Jinping and European leaders urged cooperation"
-  angle: "Who makes the rules for AI? (national laws vs global treaties, EU AI Act, why rules are hard to agree; library has ai-safety: keep it on rule-making; seen only The Standard HK and Havana Times briefs, 16 Dec 2026: open Reuters/BBC/The Hindu before writing)"
-  bucket: business and technology
-  score: 27
-  use_by: 2026-12-23
 - date: 2026-12-15
   headline: "IRDAI's new four-part motor insurance framework for private cars and two-wheelers took effect, following Supreme Court directions"
   angle: "Why is vehicle insurance compulsory? (third-party cover, Motor Vehicles Act, own-damage vs liability; check library for motor-insurance first; seen only Indian Opinion summary, 16 Dec 2026: open IRDAI/The Hindu/Express before writing)"
@@ -99,4 +87,16 @@
   angle: "Check library for Cauvery first; a letter, not a decision, so better on a day the Centre or the Supreme Court acts; seen Indian Opinion and Observer Voice digests 22 Dec only: open The Hindu before writing"
   bucket: environment and weather
   score: 24
+  use_by: 2027-01-05
+- date: 2026-12-22
+  headline: "SpaceX caught both stages of the same Starship flight with its launch tower for the first time, the ship about 22 hours after the booster"
+  angle: "Library has 'How do rockets land themselves?': better as a news item there than a new entry; foreign-only; seen 10 Things Global News and The Tech Pencil world report, 23 Dec 2026: open Reuters/AP/SpaceX before writing"
+  bucket: science, space and health
+  score: 27
+  use_by: 2026-12-31
+- date: 2026-12-22
+  headline: "The Jharkhand Assembly rejected the Constitution (132nd Amendment) Bill on delimitation by voice vote, as 22 states had ratified it"
+  angle: "Same thread as parliament-size (3 Dec) and women-seats (11 Dec): a smaller twist, better as a news item on parliament-size.md; strictly neutral, both sides; seen KhanList (The Hindu repost), ETV Bharat and UNI, 22-23 Dec 2026"
+  bucket: government, law and elections
+  score: 27
   use_by: 2027-01-05

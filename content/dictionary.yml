@@ -247,6 +247,11 @@
   meaning: Tiny living things made of a single cell. Some cause illness, but most are harmless and many are helpful.
   icon: ''
   see: microbes-friendly
+- id: bail
+  word: bail
+  meaning: Letting an arrested person go home while their case goes on, usually with a promise to come back to court.
+  icon: ''
+  see: tax-crime
 - id: bailout
   word: bailout
   meaning: Money or help given, often by a government, to rescue a company or bank that is about to fail.
@@ -742,6 +747,11 @@
   meaning: A way of writing parts of a whole using a dot, like 0.5 for a half.
   icon: ''
   see: decimals
+- id: decriminalise
+  word: decriminalise
+  meaning: To change a law so that breaking it is no longer a crime that can mean jail, and is usually punished with a fine instead.
+  icon: ''
+  see: tax-crime
 - id: deforestation
   word: deforestation
   meaning: Cutting down large areas of forest.
@@ -1958,6 +1968,11 @@
   meaning: The main group of riders in a cycle race, who ride close together to shelter from the wind.
   icon: ''
   see: cycling-tour
+- id: penalty
+  word: penalty
+  meaning: A punishment for breaking a rule, often an amount of money that must be paid.
+  icon: ''
+  see: tax-crime
 - id: pendulum
   word: pendulum
   meaning: A weight that swings back and forth from a fixed point.
@@ -2156,6 +2171,11 @@
   word: propeller
   meaning: Spinning blades that push a boat or plane forward.
   icon: ''
+- id: prosecution
+  word: prosecution
+  meaning: Taking someone to a criminal court, where a judge decides if they are guilty and how they should be punished.
+  icon: ''
+  see: tax-crime
 - id: protein
   word: protein
   meaning: One of the main building materials of living things. Muscles, skin, hair and spider silk are all made mostly of proteins.
@@ -2614,6 +2634,11 @@
   meaning: A rule that lets a fixed amount of a product into a country each year at a low or zero tax. Anything above that amount pays the normal tax.
   icon: ''
   see: trade-deal-making
+- id: tax-evasion
+  word: tax evasion
+  meaning: Cheating on purpose to avoid paying tax you owe, for example by hiding income or faking bills.
+  icon: ''
+  see: tax-crime
 - id: technology
   word: technology
   meaning: Tools and machines people invent to solve problems.

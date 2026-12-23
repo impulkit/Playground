@@ -34,6 +34,9 @@ links:
 - to: percentages
   type: surprise
   why: What does "per cent" really mean?
+- to: tax-crime
+  type: deeper
+  why: Should a mistake on a tax form ever mean jail?
 sources:
 - News On AIR (Prasar Bharati), 'India's gross GST collections rise 23% to ₹2.31 lakh crore in October', 1 November 2026.
 - Swarajya, 'India's GST collections surge 22.9 per cent to Rs 2.31 lakh crore in October', 1 November 2026.
@@ -118,7 +121,7 @@ For eight years, GST had four main rates: 5%, 12%, 18% and 28%. From 22 Septembe
 
 Supporters say GST joined India into one market. Goods move more freely, businesses file taxes online, and it is harder to hide sales. Collections have grown strongly over the years.
 
-Critics raise other points. Many states say they gave up the power to set their own taxes and now depend on the centre's decisions. When GST began, the centre promised to make up for any loss in state income for five years, and some states wanted that help to continue. Small businesses have said filing GST returns takes time and money. Some economists also ask why petrol, diesel and alcohol are still kept outside GST.
+Critics raise other points. Many states say they gave up the power to set their own taxes and now depend on the centre's decisions. When GST began, the centre promised to make up for any loss in state income for five years, and some states wanted that help to continue. Small businesses have said filing GST returns takes time and money. Some traders have also objected to tax officers' powers to raid and arrest, part of a wider debate about [when breaking a tax rule should be a crime](tax-crime). Some economists also ask why petrol, diesel and alcohol are still kept outside GST.
 
 Others welcome the 2025 rate cuts as simpler, while some states worry the lower rates could shrink their share of the money.
 
