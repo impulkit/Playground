@@ -3,6 +3,15 @@
  "site": "https://kyun-rosy.vercel.app/",
  "items": [
   {
+   "id": "tax-crime",
+   "date": "2026-12-24",
+   "title": "Should tax mistakes land people in jail?",
+   "headline": "The government asked Parliament to take away GST officers' power to arrest",
+   "news": "On Monday 21 December 2026, Finance Minister Nirmala Sitharaman introduced three bills in the Lok Sabha, the Central GST (Amendment) Bill, 2026, the Integrated GST (Amendment) Bill, 2026 and the Union Territory GST (Amendment) Bill, 2026. Following decisions of the GST Council's 57th meeting on 8 October 2026, they would take away GST officers' power to arrest by dropping Section 69 of the Central GST Act, raise the amount needed for a criminal case from ₹1 crore to ₹5 crore, and remove minimum jail terms. They would also cut the general penalty from ₹25,000 to ₹10,000 and stop notices for amounts under ₹10,000. On Wednesday 23 December she moved amendments to the three bills in the Lok Sabha, saying arrest powers should not stay with GST officials because their duty is to raise revenue, and that if the law is broken, enforcement agencies will act under the Bharatiya Nyaya Sanhita, India's main criminal law. The Lok Sabha was next to debate the bills before voting on them, so they had not been passed when this was written. This entry explains when breaking a tax rule is treated as a crime, and when it is only a fine.",
+   "hook": "A shopkeeper who types the wrong number on a tax form and a gang that sells fake bills worth crores both break tax rules. Should they be punished the same way?",
+   "url": "https://kyun-rosy.vercel.app/#s=tax-crime"
+  },
+  {
    "id": "health-insurance-claims",
    "date": "2026-12-23",
    "title": "Why do health insurers reject claims?",
@@ -118,15 +127,6 @@
    "news": "On Thursday, 10 December 2026, the assemblies of Gujarat, Odisha, Chhattisgarh, Uttarakhand and West Bengal approved the Constitution (132nd Amendment) Bill. That made 14 states, the half of India's 28 states that this kind of change needs. Parliament had passed the bill earlier in the month, by 363 to 166 in the Lok Sabha on 1 December and 177 to 65 in the Rajya Sabha on 3 December. It makes the Lok Sabha bigger and lets a third of seats there and in state assemblies be kept for women after the next redrawing of constituencies. Odisha's Chief Minister Mohan Charan Majhi said the first three days of December would be written in golden letters in India's constitutional history. Kerala's assembly rejected the bill as a \"threat to democracy\", and in Chhattisgarh, Congress leader Bhupesh Baghel said his party backed women's reservation but questioned the haste. Sources told the news agency PTI that the President was likely to sign it within a week. This entry explains what reserving seats for women means and why it is argued about.",
    "hook": "In India's first Lok Sabha in 1952, 22 members were women. In 2024, women still held fewer than one seat in seven. Reserved seats are one answer, and a hotly argued one.",
    "url": "https://kyun-rosy.vercel.app/#s=women-seats"
-  },
-  {
-   "id": "nipah-virus",
-   "date": "2026-12-10",
-   "title": "Why is the Nipah virus so dangerous?",
-   "headline": "Telangana worked to contain a Nipah virus outbreak in Jagtial and Karimnagar",
-   "news": "In early December 2026, Telangana worked to contain an outbreak of the Nipah virus centred on Jagtial district, with cases also in neighbouring Karimnagar. Health teams traced more than 450 contacts in Jagtial alone, and the state's 9 December bulletin said about 400 people were in home quarantine and about 300 in hospital isolation. The Union Health Ministry sent outbreak response teams, and a mobile high-safety laboratory from the National Institute of Virology, Pune, was set up near Hyderabad to speed up testing. Officials said the illness may be linked to palm toddy that fruit bats had contaminated, and Jagtial and Karimnagar stopped toddy sales for a week while investigations went on. The 9 December state bulletin listed six people who had tested positive, five of whom had died. It also listed two deaths in Jagtial that were suspected but not confirmed, and news reports gave differing totals. This entry explains what the Nipah virus is, how it spreads and why doctors take it so seriously.",
-   "hook": "A sip of sweet palm sap, a fruit a bat has nibbled, a sick relative's bedside. Nipah is rare, but it can reach the brain within days.",
-   "url": "https://kyun-rosy.vercel.app/#s=nipah-virus"
   }
  ]
 }
