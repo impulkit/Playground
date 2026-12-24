@@ -34,6 +34,9 @@ links:
 - to: indian-railways
   type: surprise
   why: भारत की रेलगाड़ियां आज भी सरकार ही क्यों चलाती है?
+- to: govt-banks
+  type: home
+  why: सरकार के पास इतने सारे बैंक क्यों हैं?
 sources:
 - Business Today, 'Centre approves Fairfax Financial's Rs 52,878 crore bid for 60.72% stake in IDBI Bank', 14 October 2026.
 - Deccan Herald, 'Canadian firm to buy IDBI Bank's 60% stake', 15 October 2026.

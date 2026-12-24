@@ -1785,6 +1785,11 @@
   word: mythology
   meaning: A collection of old stories about gods, heroes and how the world began.
   icon: ''
+- id: nationalise
+  word: nationalise
+  meaning: When a government takes over a company or industry from its private owners, so the state owns and runs it.
+  icon: ''
+  see: govt-banks
 - id: navigation
   word: navigation
   meaning: Finding your way from one place to another.

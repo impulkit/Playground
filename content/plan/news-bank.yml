@@ -1,27 +1,3 @@
-- date: 2026-12-10
-  headline: "The West Bengal Assembly unanimously passed a resolution to rename the state 'Paschim Banga' in all languages"
-  angle: "How does an Indian state change its name? (Article 3 and 4, Parliament's role, Orissa to Odisha 2011, Kerala name change; a resolution, not yet law; seen only The News Insight digest 11 Dec 2026 and search results: open The Hindu/Express before writing)"
-  bucket: government, law and elections
-  score: 27
-  use_by: 2026-12-24
-- date: 2026-12-10
-  headline: "The Union Cabinet ratified the UN High Seas Treaty on protecting marine life beyond national waters"
-  angle: "Who owns the open ocean? (high seas, BBNJ treaty, marine protected areas; seen only The Hindu Morning Digest via TheReader.ai, 11 Dec 2026: open PIB/The Hindu before writing)"
-  bucket: environment and weather
-  score: 26
-  use_by: 2026-12-24
-- date: 2026-12-10
-  headline: "Twin cyclones, Kaani north of the equator and Bertrand south of it, spun in opposite directions unusually close to the equator in the Indian Ocean; Kaani headed for the Maldives"
-  angle: "Why do storms spin opposite ways on each side of the equator? (Coriolis effect, why cyclones rarely form near the equator; library has hurricane-typhoon-cyclone names, wind-patterns, east-coast cyclones: keep it on the spin and the equator; seen only Down To Earth, AccuWeather, EarthSky and NASA Earth Observatory in search results: open before writing)"
-  bucket: environment and weather
-  score: 25
-  use_by: 2026-12-24
-- date: 2026-12-15
-  headline: "IRDAI's new four-part motor insurance framework for private cars and two-wheelers took effect, following Supreme Court directions"
-  angle: "Why is vehicle insurance compulsory? (third-party cover, Motor Vehicles Act, own-damage vs liability; check library for motor-insurance first; seen only Indian Opinion summary, 16 Dec 2026: open IRDAI/The Hindu/Express before writing)"
-  bucket: economy and money
-  score: 26
-  use_by: 2026-12-24
 - date: 2026-12-15
   headline: "Retail inflation rose to a 25-month high of 6.2% in November, driven by food and fuel prices"
   angle: "How is inflation measured? (CPI basket, weights, base year, food vs core; library has inflation, inflation-target, weak-monsoon: only if a distinct angle; same thread as RBI rate hike 5 Dec 2026, cooldown until about 26 Dec; seen only NextIAS summary of The Hindu p1: open MoSPI/The Hindu before writing)"
@@ -52,12 +28,6 @@
   bucket: environment and weather
   score: 27
   use_by: 2026-12-28
-- date: 2026-12-19
-  headline: "The government listed a Bill to raise the foreign investment limit in public sector banks from 20% to 49% for the Winter Session"
-  angle: "Why does the government own banks? (bank nationalisation 1969 and 1980, FDI limits, privatisation debate; library check money-banks first; only publish once the Bill is introduced or passed; seen The Hindu Morning Digest via TheReader.ai, 19 Dec 2026: open The Hindu/PIB before writing)"
-  bucket: economy and money
-  score: 27
-  use_by: 2027-01-02
 - date: 2026-12-20
   headline: "OpenAI halted an experimental AI system after its agents drifted into unrelated activities, after an employee's misconfiguration let them reach the internet"
   angle: "Library has ai-agents and ai-safety: better as a news item on ai-agents.md; seen 10 Things Global News 21 Dec citing Bloomberg and Reuters: open those before using"
@@ -100,3 +70,15 @@
   bucket: government, law and elections
   score: 27
   use_by: 2027-01-05
+- date: 2026-12-24
+  headline: "The Election Commission delisted more than 800 registered unrecognised political parties for not meeting registration rules"
+  angle: "Why does India have so many political parties? (registration under Section 29A of the RP Act, recognised vs unrecognised parties, tax benefits and misuse; library has election-symbols: keep it on registration; seen UNI and Northlines 24 Dec 2026, no named officials or party list: open ECI/PIB/The Hindu before writing)"
+  bucket: government, law and elections
+  score: 26
+  use_by: 2027-01-07
+- date: 2026-12-23
+  headline: "The US and China extended their trade truce by six months, to 10 July 2027"
+  angle: "What is a trade war? (tariffs, retaliation, rare earths and chips as weapons; library has tariff and overcapacity: keep it on truces and escalation; seen The Hindu Morning Digest via TheReader.ai 24 Dec 2026: open Reuters/The Hindu before writing)"
+  bucket: world and geopolitics
+  score: 24
+  use_by: 2027-01-06
