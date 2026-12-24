@@ -3,6 +3,15 @@
  "site": "https://kyun-rosy.vercel.app/",
  "items": [
   {
+   "id": "govt-banks",
+   "date": "2026-12-25",
+   "title": "Why does the government own banks?",
+   "headline": "A bill to let foreign investors own up to 49% of government banks goes to a committee of MPs",
+   "news": "On Thursday 24 December 2026, Finance Minister Nirmala Sitharaman introduced the Banking Corporate Governance Reforms Bill, 2026 in the Lok Sabha. It would let the government raise the limit on foreign investment in public sector banks from 20% to as much as 49%, and change the laws that set up the State Bank of India in 1955 and the nationalised banks in 1970 and 1980. It would also reshape bank boards, removing the seats kept for a worker director and an officer director, ending SBI's local boards, adding up to five independent directors including at least one woman, and allowing top bosses terms of up to 10 years. The government said the aim was stronger governance, more capital and new skills, while keeping ownership and control and the banks' public character. Earlier in the week, before the bill was introduced, BJP MP Shashank Mani Tripathi said the 49% limit meant no foreign bank could control them. In the Lok Sabha, opposition MPs worried it could weaken public ownership and lead to privatisation, and C. H. Venkatachalam of the All India Bank Employees' Association called it \"a prelude to privatisation\". The bill was not passed. It was sent to a committee of MPs for closer study (reports differed on which committee). This entry explains why India's government owns so many banks, and why outsiders' share in them has been capped.",
+   "hook": "For more than 50 years, most of the money Indians keep in banks has sat in banks the government owns. It began with a decision in July 1969.",
+   "url": "https://kyun-rosy.vercel.app/#s=govt-banks"
+  },
+  {
    "id": "tax-crime",
    "date": "2026-12-24",
    "title": "Should tax mistakes land people in jail?",
@@ -118,15 +127,6 @@
    "news": "On Thursday 10 December 2026, Israel's 120-seat parliament, the Knesset, approved a new government led by Gadi Eisenkot, a 66-year-old former military chief and leader of the Yashar party, ending Benjamin Netanyahu's time as prime minister after a total of 19 years in the job, longer than anyone else in Israel. The election on 27 October had left no group of parties with the 61 seats needed for a majority, and the Knesset vote was 58 for and 50 against. Al Jazeera reported that the Arab-led party Ra'am backed the government and Joint List members abstained, which let it take office without an absolute majority; The Jerusalem Post said Yashar had made a last-minute coalition deal with the party United Torah Judaism the day before. Eisenkot was sworn in as Israel's 15th prime minister, at the head of a minority government, and Netanyahu criticised the new government and vowed to return to power. This entry explains how a government can be formed when nobody wins a majority.",
    "hook": "In April 1999, India's government fell by a single vote. If just one member of the Lok Sabha had voted the other way, it would have survived.",
    "url": "https://kyun-rosy.vercel.app/#s=no-majority"
-  },
-  {
-   "id": "women-seats",
-   "date": "2026-12-11",
-   "title": "Why reserve seats for women?",
-   "headline": "Enough states approved the women's reservation amendment for it to go to the President",
-   "news": "On Thursday, 10 December 2026, the assemblies of Gujarat, Odisha, Chhattisgarh, Uttarakhand and West Bengal approved the Constitution (132nd Amendment) Bill. That made 14 states, the half of India's 28 states that this kind of change needs. Parliament had passed the bill earlier in the month, by 363 to 166 in the Lok Sabha on 1 December and 177 to 65 in the Rajya Sabha on 3 December. It makes the Lok Sabha bigger and lets a third of seats there and in state assemblies be kept for women after the next redrawing of constituencies. Odisha's Chief Minister Mohan Charan Majhi said the first three days of December would be written in golden letters in India's constitutional history. Kerala's assembly rejected the bill as a \"threat to democracy\", and in Chhattisgarh, Congress leader Bhupesh Baghel said his party backed women's reservation but questioned the haste. Sources told the news agency PTI that the President was likely to sign it within a week. This entry explains what reserving seats for women means and why it is argued about.",
-   "hook": "In India's first Lok Sabha in 1952, 22 members were women. In 2024, women still held fewer than one seat in seven. Reserved seats are one answer, and a hotly argued one.",
-   "url": "https://kyun-rosy.vercel.app/#s=women-seats"
   }
  ]
 }
