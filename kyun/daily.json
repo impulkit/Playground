@@ -3,6 +3,15 @@
  "site": "https://kyun-rosy.vercel.app/",
  "items": [
   {
+   "id": "online-safety-law",
+   "date": "2026-12-26",
+   "title": "What is an online safety law?",
+   "headline": "India asks the public for views on new online safety rules",
+   "news": "On Thursday 24 December 2026, India's IT Ministry released a consultation paper on online safety and asked the public to send views by 31 January 2027. Its ideas included removing child abuse material and private images shared without permission straight away, plus age checks and parental controls for children. It also suggested labels on AI-made content such as deepfakes, a way to switch off recommended feeds, and complaints that can go from the app to state and then national bodies. IT Minister Ashwini Vaishnaw said messaging apps such as WhatsApp should work with each other \"as far as technologically possible\". Officials said they would decide only after hearing views whether this needs a new law or changes to existing rules.",
+   "hook": "Every minute, people post far more videos, photos and messages than anyone could ever check. So who has to keep the harmful ones away from you, and who makes them do it?",
+   "url": "https://kyun-rosy.vercel.app/#s=online-safety-law"
+  },
+  {
    "id": "govt-banks",
    "date": "2026-12-25",
    "title": "Why does the government own banks?",
@@ -118,15 +127,6 @@
    "news": "The Ganga water-sharing treaty between India and Bangladesh, signed on 12 December 1996 for 30 years, ran out on 12 December 2026 without being renewed or replaced. The treaty had shared the river's flow at the Farakka Barrage in West Bengal during the dry months, 1 January to 31 May, and it could only be extended if both countries agreed. Bangladesh had written to India four times since June and proposed a new pact with a guarantee clause, a promised minimum share like the one in a 1977 deal. Its Water Resources Minister, Shahiduddin Chowdhury Anee, said there had been no new development and Dhaka was waiting for India's response. India's Jal Shakti Minister, C R Patil, had replied on 4 December by pointing to the two countries' Joint Rivers Commission, and Indian reports said India wanted any new deal to allow for the growing water needs of its own states, such as Bihar and West Bengal, and of the Kolkata port. This entry explains how countries share rivers that cross borders.",
    "hook": "A river does not stop at a border. So when the Ganga runs low in April, who decides how much flows on to Bangladesh, and how much India keeps?",
    "url": "https://kyun-rosy.vercel.app/#s=river-sharing"
-  },
-  {
-   "id": "no-majority",
-   "date": "2026-12-12",
-   "title": "What happens when no party wins a majority?",
-   "headline": "Israel's parliament voted in a minority government led by Gadi Eisenkot, ending Netanyahu's long rule",
-   "news": "On Thursday 10 December 2026, Israel's 120-seat parliament, the Knesset, approved a new government led by Gadi Eisenkot, a 66-year-old former military chief and leader of the Yashar party, ending Benjamin Netanyahu's time as prime minister after a total of 19 years in the job, longer than anyone else in Israel. The election on 27 October had left no group of parties with the 61 seats needed for a majority, and the Knesset vote was 58 for and 50 against. Al Jazeera reported that the Arab-led party Ra'am backed the government and Joint List members abstained, which let it take office without an absolute majority; The Jerusalem Post said Yashar had made a last-minute coalition deal with the party United Torah Judaism the day before. Eisenkot was sworn in as Israel's 15th prime minister, at the head of a minority government, and Netanyahu criticised the new government and vowed to return to power. This entry explains how a government can be formed when nobody wins a majority.",
-   "hook": "In April 1999, India's government fell by a single vote. If just one member of the Lok Sabha had voted the other way, it would have survived.",
-   "url": "https://kyun-rosy.vercel.app/#s=no-majority"
   }
  ]
 }
