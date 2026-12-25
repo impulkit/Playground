@@ -871,6 +871,11 @@
   meaning: A market where just two big companies sell most of something, so they face little competition.
   icon: ''
   see: airline-bust
+- id: duty-of-care
+  word: duty of care
+  meaning: A legal duty to take reasonable steps so that the people you serve, like customers or users, do not come to harm.
+  icon: ''
+  see: online-safety-law
 - id: dynasty
   word: dynasty
   meaning: A family of rulers in which power passes from parents to children, often for many generations.
@@ -1406,6 +1411,16 @@
   meaning: 'What happens when two waves meet: they can add up to make a bigger wave or cancel each other out.'
   icon: ''
   see: soap-bubbles-colours
+- id: intermediary
+  word: intermediary
+  meaning: In internet law, a company that carries or hosts other people's posts, messages or files, such as a social media app, a messaging app or a search engine.
+  icon: ''
+  see: online-safety-law
+- id: interoperability
+  word: interoperability
+  meaning: When different apps, machines or systems can work with each other, like being able to send a message from one chat app to someone using another.
+  icon: ''
+  see: online-safety-law
 - id: intertidal
   word: intertidal
   meaning: The part of the shore that is underwater at high tide and uncovered at low tide.
@@ -2363,6 +2378,11 @@
   meaning: The rules in a trade deal that decide which goods count as really made in a partner country, so goods from elsewhere cannot sneak in at the lower tax.
   icon: ''
   see: trade-deal-making
+- id: safe-harbour
+  word: safe harbour
+  meaning: A legal protection that means an internet company is not blamed for what its users post, as long as it follows certain rules, like removing unlawful material when properly told to.
+  icon: ''
+  see: online-safety-law
 - id: salinity
   word: salinity
   meaning: How salty water or soil is. When sea water pushes up a river, the salinity rises and can harm crops and drinking water.

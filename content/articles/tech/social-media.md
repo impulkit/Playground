@@ -38,6 +38,9 @@ links:
 - to: age-verification
   type: deeper
   why: How can an app tell how old you are?
+- to: online-safety-law
+  type: deeper
+  why: Who makes the rules that apps must follow to keep you safe?
 sources:
 - Office of the US Surgeon General (2023), Social Media and Youth Mental Health advisory.
 - US Federal Trade Commission, Children's Online Privacy Protection Rule (COPPA).

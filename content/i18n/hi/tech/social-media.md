@@ -38,6 +38,9 @@ links:
 - to: age-verification
   type: deeper
   why: ऐप को कैसे पता चलता है कि तुम्हारी उम्र कितनी है?
+- to: online-safety-law
+  type: deeper
+  why: यूजर्स की सुरक्षा के लिए ऐप को जो नियम मानने होते हैं, उन्हें कौन बनाता है?
 sources:
 - Office of the US Surgeon General (2023), Social Media and Youth Mental Health advisory.
 - US Federal Trade Commission, Children's Online Privacy Protection Rule (COPPA).

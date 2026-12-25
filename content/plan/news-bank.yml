@@ -18,7 +18,7 @@
   use_by: 2027-01-01
 - date: 2026-12-18
   headline: "NCPCR released draft guidelines for children online, with age bands and AI companions, infinite scroll and in-app purchases switched off for 13 to 15 year olds"
-  angle: "Should apps treat children differently? (age assurance, age bands, default settings; library has kids-social-media and app-safety: keep it on age-based design rules; it is a draft open for consultation, and NCPCR said it has no plan to ban social media for children; seen Vajiram and Ravi summary and TNI headlines, 19 Dec 2026: open The Indian Express/NCPCR before writing)"
+  angle: "Should apps treat children differently? (age assurance, age bands, default settings; library has kids-social-media and app-safety: keep it on age-based design rules; same thread as online-safety-law (26 Dec 2026, MeitY online safety paper): better as a news item there; it is a draft open for consultation, and NCPCR said it has no plan to ban social media for children; seen Vajiram and Ravi summary and TNI headlines, 19 Dec 2026: open The Indian Express/NCPCR before writing)"
   bucket: government, law and elections
   score: 28
   use_by: 2027-01-02
@@ -82,3 +82,9 @@
   bucket: world and geopolitics
   score: 24
   use_by: 2027-01-06
+- date: 2026-12-24
+  headline: "The Supreme Court used its Article 142 powers to order the appointment of a Scheduled Caste woman as a Delhi district judge"
+  angle: "What is Article 142? (the Supreme Court's power to do 'complete justice'; famous uses such as Ayodhya and Bhopal gas compensation; the debate over judicial overreach; library has supreme-courts: keep it on Article 142; seen The Tribune, Deccan Herald and The Federal in search results and Daily Jagran school-assembly headlines, 25 Dec 2026: open The Tribune/The Hindu before writing)"
+  bucket: government, law and elections
+  score: 28
+  use_by: 2027-01-07
