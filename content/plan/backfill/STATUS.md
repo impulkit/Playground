@@ -145,6 +145,7 @@ Earlier fact-check notes: womens-hockey left out Lovlina's boxing gold and the v
 - content/articles/wild/wild-zebra-stripes.md
 
 ## PAUSED by owner (2026-12-10): do not write any new units; no new batches. Units 83, 89 and 95 published 2026-12-10; no draft batches remain.
+Scheduled backfill runs since the pause find nothing to do and skip; owner notified once on 2026-12-26 (later runs stay silent until the pause is lifted here).
 
 ## Library units not written yet
 
