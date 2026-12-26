@@ -3,6 +3,15 @@
  "site": "https://kyun-rosy.vercel.app/",
  "items": [
   {
+   "id": "nuclear-liability",
+   "date": "2026-12-27",
+   "title": "Who pays for a nuclear accident?",
+   "headline": "India's new nuclear law came into force, opening the way for private companies to run atomic power plants",
+   "news": "On Thursday 24 December 2026, the Department of Atomic Energy issued a notification bringing the SHANTI Act, 2025 into force. The law replaces the Atomic Energy Act of 1962 and the Civil Liability for Nuclear Damage Act of 2010. It lets Indian private companies and joint ventures build, own and run nuclear power plants, with a licence from the government and a safety approval from the Atomic Energy Regulatory Board, while reprocessing used fuel, making heavy water and most enrichment stay with the central government. Private projects still had to wait for the detailed rules, which Union minister Jitendra Singh told Parliament were going through the last steps before being notified. The law also changed who pays after a nuclear accident, the question this entry explains.",
+   "hook": "A serious nuclear accident can force families from their homes for years. Countries write the rules on who pays long before anything goes wrong.",
+   "url": "https://kyun-rosy.vercel.app/#s=nuclear-liability"
+  },
+  {
    "id": "online-safety-law",
    "date": "2026-12-26",
    "title": "What is an online safety law?",
@@ -118,15 +127,6 @@
    "news": "On Saturday 12 December 2026 in Ottawa, India's Prime Minister Narendra Modi and Canada's Prime Minister Mark Carney announced that their countries had concluded negotiations on a free trade deal, called a Comprehensive Economic Partnership Agreement. Fresh talks had begun in March 2026 and took seven rounds, and the deal still has to be signed, which India expects in 2027. Canada will remove duties on 97.77% of its tariff lines for goods from India, covering 99.64% of their value, while India will cut tariffs on 84% of its tariff lines, covering 96.6% of trade value, some step by step over five to 10 years. India said it kept dairy, poultry and cereals out of the deal, and the economist Biswajit Dhar said India had agreed to let in a fixed amount of Canadian lentils without tax, though the amount had not been made public. Earlier talks were paused in 2023, and relations later sank sharply after the Canadian government alleged a link between Indian government agents and the 2023 killing of Hardeep Singh Nijjar, a Canadian Sikh separatist, which India rejected. This entry explains how a trade deal is made.",
    "hook": "A trade deal can list thousands of products one by one, each with its own tax and timetable. Some take months to agree. Others drag on for more than ten years.",
    "url": "https://kyun-rosy.vercel.app/#s=trade-deal-making"
-  },
-  {
-   "id": "river-sharing",
-   "date": "2026-12-13",
-   "title": "How do two countries share a river?",
-   "headline": "India and Bangladesh's 30-year Ganga water-sharing treaty ran out without a new deal",
-   "news": "The Ganga water-sharing treaty between India and Bangladesh, signed on 12 December 1996 for 30 years, ran out on 12 December 2026 without being renewed or replaced. The treaty had shared the river's flow at the Farakka Barrage in West Bengal during the dry months, 1 January to 31 May, and it could only be extended if both countries agreed. Bangladesh had written to India four times since June and proposed a new pact with a guarantee clause, a promised minimum share like the one in a 1977 deal. Its Water Resources Minister, Shahiduddin Chowdhury Anee, said there had been no new development and Dhaka was waiting for India's response. India's Jal Shakti Minister, C R Patil, had replied on 4 December by pointing to the two countries' Joint Rivers Commission, and Indian reports said India wanted any new deal to allow for the growing water needs of its own states, such as Bihar and West Bengal, and of the Kolkata port. This entry explains how countries share rivers that cross borders.",
-   "hook": "A river does not stop at a border. So when the Ganga runs low in April, who decides how much flows on to Bangladesh, and how much India keeps?",
-   "url": "https://kyun-rosy.vercel.app/#s=river-sharing"
   }
  ]
 }
