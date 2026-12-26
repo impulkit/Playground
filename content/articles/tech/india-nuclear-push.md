@@ -35,6 +35,9 @@ links:
 - to: kerala
   type: surprise
   why: Why do some of Kerala's beaches shine black?
+- to: nuclear-liability
+  type: deeper
+  why: Who pays if a nuclear plant has an accident?
 sources:
 - ETV Bharat, 'Unit 8 of Rajasthan Atomic Power Project has reached first criticality, announces PM Modi', 30 November 2026.
 - PSU Watch, 'Unit 8 of Rajasthan Atomic Power Project attains first criticality: DAE', 1 December 2026.
@@ -128,7 +131,7 @@ India also runs reactors bought from abroad. At Kudankulam, at the southern tip 
 
 **Nuclear or solar and wind?** [Solar panels](solar-panels) and wind turbines have become cheaper and quicker to build. Nuclear fans reply that the sun sets and the wind drops, while reactors run all night. Others say batteries and [energy storage](energy-storage) can fill that gap.
 
-**Private companies.** In December 2025, Parliament passed a law letting private firms build and run nuclear plants for the first time. Supporters expect faster building. Critics worry about how accident costs will be shared.
+**Private companies.** In December 2025, Parliament passed a law letting private firms build and run nuclear plants for the first time. Supporters expect faster building. Critics worry about [how accident costs will be shared](nuclear-liability).
 
 ## Myths and mix-ups
 

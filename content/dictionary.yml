@@ -610,6 +610,11 @@
   meaning: A ball of ice and dust from the edge of the solar system that grows a glowing tail near the Sun.
   icon: ''
   see: comets
+- id: compensation
+  word: compensation
+  meaning: Money paid to someone to make up for harm, loss or injury they suffered.
+  icon: ''
+  see: nuclear-liability
 - id: compost
   word: compost
   meaning: Dark, crumbly soil-like material made when food scraps, leaves and dung rot down. It feeds plants.
@@ -1544,6 +1549,11 @@
   meaning: A person who writes and edits dictionaries.
   icon: ''
   see: dictionaries
+- id: liability
+  word: liability
+  meaning: Being responsible by law for harm or damage, and so having to pay for it.
+  icon: ''
+  see: nuclear-liability
 - id: lift
   word: lift
   meaning: The upward push on a wing as it moves through air.
@@ -1834,6 +1844,11 @@
   meaning: Cooking and soaking dried corn in water mixed with lime (a mineral powder), which softens it and makes it more nourishing.
   icon: ''
   see: tacos
+- id: no-fault
+  word: no-fault
+  meaning: A rule that someone must pay for harm even if nobody can be shown to have been careless.
+  icon: ''
+  see: nuclear-liability
 - id: nocturnal
   word: nocturnal
   meaning: Active at night and asleep during the day.
@@ -2275,6 +2290,11 @@
   meaning: A part of a cell that catches a particular chemical or signal, like a lock that fits only certain keys.
   icon: ''
   see: nose-smell
+- id: recourse
+  word: recourse
+  meaning: A legal right to claim money back from someone else, for example a company whose faulty part caused a loss.
+  icon: ''
+  see: nuclear-liability
 - id: recycle
   word: recycle
   meaning: To turn used things into new things instead of throwing them away.
@@ -2532,6 +2552,11 @@
   meaning: A wobble that travels through air, water or solids. Your ears turn the wobble into what you hear.
   icon: sound
   see: sound-travel
+- id: special-drawing-rights
+  word: Special Drawing Rights
+  meaning: A money unit made by the International Monetary Fund that mixes several big currencies. Countries use it to set amounts in international agreements.
+  icon: ''
+  see: nuclear-liability
 - id: special-majority
   word: special majority
   meaning: A bigger-than-usual winning margin, such as two-thirds of the votes, needed for very important decisions like changing a constitution.

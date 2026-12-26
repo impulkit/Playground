@@ -88,3 +88,15 @@
   bucket: government, law and elections
   score: 28
   use_by: 2027-01-07
+- date: 2026-12-25
+  headline: "Finland said fighter jets had shot down what was highly likely an armed Russian Kh-101 cruise missile over central Finland on 23 December"
+  angle: "How does a country shoot down a missile? or What does NATO promise its members? (air defence, NATO Article 4 and 5; library has russia-ukraine and cold-war but no NATO entry; world bucket at cap; opened Al Jazeera 25 Dec and PBS/AP 25 Dec 2026)"
+  bucket: world and geopolitics
+  score: 29
+  use_by: 2027-01-01
+- date: 2026-12-28
+  headline: "Sheikh Hasina's Awami League said she would try to return to Bangladesh through the Petrapole-Benapole land border on Monday 28 December"
+  angle: "Only if the return actually happens: Why does a leader seek refuge abroad? (asylum, extradition; same thread as the 19 Dec Bangladesh clashes item; strictly neutral; opened Al Jazeera 26 Dec 2026; Bangladesh says she can return only by extradition)"
+  bucket: world and geopolitics
+  score: 27
+  use_by: 2027-01-04
