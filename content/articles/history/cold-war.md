@@ -66,7 +66,7 @@ The USA believed in elections and private businesses. The Soviet Union was ruled
 
 After 1945, Soviet troops stayed in the countries of eastern Europe they had freed from [Germany](germany), and communist governments took charge there. In 1946, Britain's Winston Churchill said an "iron curtain" had come down across Europe.
 
-The USA and western European countries formed a military alliance, NATO, in 1949. The Soviet Union and its allies formed the Warsaw Pact in 1955. Germany itself was split in two, and later its old capital was divided by the [Berlin Wall](berlin-wall).
+The USA and western European countries formed a military alliance, [NATO](nato), in 1949. The Soviet Union and its allies formed the Warsaw Pact in 1955. Germany itself was split in two, and later its old capital was divided by the [Berlin Wall](berlin-wall).
 
 ## The bomb
 

@@ -33,6 +33,9 @@ links:
 - to: india-oil
   type: surprise
   why: Where does India get its oil?
+- to: nato
+  type: deeper
+  why: What exactly do NATO's members promise each other?
 sources:
 - NPR, 'U.S.-mediated talks on ending Russia-Ukraine war begin in Abu Dhabi', 10 November 2026.
 - Associated Press via Anchorage Daily News, 'Russia and Ukraine hold nearly 4 hours of US-mediated talks in Abu Dhabi', 10 November 2026.
@@ -73,7 +76,7 @@ Fighting had already begun in 2014, when Russia took control of Crimea. Peace ta
 
 ## How it works: the main questions
 
-To understand the war, it helps to know what NATO is. NATO, the North Atlantic Treaty Organization, is a group of 32 countries in North America and Europe, set up in 1949. Its members promise that an attack on one will be treated as an attack on all. Several countries that were once part of the Soviet bloc joined it after the 1990s. Russia sees this as a danger at its door. Countries that joined say they wanted protection.
+To understand the war, it helps to know what NATO is. NATO, the North Atlantic Treaty Organization, is a group of countries in North America and Europe (32 by 2024), set up in 1949. Its members promise that an attack on one will be treated as an attack on all. Several countries that were once part of the Soviet bloc joined it after the 1990s. Russia sees this as a danger at its door. Countries that joined say they wanted protection.
 
 Now it helps to see what each side says it wants.
 
