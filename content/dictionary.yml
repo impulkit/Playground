@@ -214,6 +214,11 @@
   word: astronomer
   meaning: A scientist who studies stars, planets and space.
   icon: ''
+- id: asylum
+  word: asylum
+  meaning: Protection that a country gives to someone who has fled danger in their own country.
+  icon: ''
+  see: exile
 - id: atmosphere
   word: atmosphere
   meaning: The layer of gases that surrounds a planet, held in place by its gravity. Earth's atmosphere is the air we breathe.
@@ -691,6 +696,11 @@
   word: cornea
   meaning: The clear front window of your eye.
   icon: ''
+- id: coup
+  word: coup
+  meaning: A sudden, illegal takeover of a government, often by army officers.
+  icon: ''
+  see: exile
 - id: couplet
   word: couplet
   meaning: Two lines of poetry that go together, often with the same rhythm or rhyme.
@@ -1043,6 +1053,11 @@
   word: evolve
   meaning: To change slowly over many generations.
   icon: ''
+- id: exile
+  word: exile
+  meaning: Living outside your own country because you were forced to leave or it is not safe to go back.
+  icon: ''
+  see: exile
 - id: exoplanet
   word: exoplanet
   meaning: A planet that goes round a star other than our Sun.
@@ -1061,6 +1076,11 @@
   meaning: When every single one of a kind of living thing has died, that kind is extinct. Gone forever.
   icon: bone
   see: cheetah-return
+- id: extradition
+  word: extradition
+  meaning: When one country hands over a person wanted by the police or courts of another country.
+  icon: ''
+  see: exile
 - id: fable
   word: fable
   meaning: A short story, often with animals as characters, that teaches a lesson.

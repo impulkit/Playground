@@ -34,15 +34,9 @@
   bucket: business and technology
   score: 26
   use_by: 2026-12-28
-- date: 2026-12-19
-  headline: "Clashes in Bangladesh over demands for Sheikh Hasina's return from India killed at least seven people"
-  angle: "Why does a leader seek refuge abroad? (asylum, extradition treaties; world bucket at cap; seen 10 Things Global News 21 Dec only: open Reuters/The Hindu before using)"
-  bucket: world and geopolitics
-  score: 25
-  use_by: 2026-12-29
 - date: 2026-12-22
   headline: "Opposition protests over tribal rights stalled Parliament for two days; the government agreed to a debate in both Houses next week"
-  angle: "What rights do India's tribal communities have over land and forests? (Fifth Schedule, PESA 1996, Forest Rights Act 2006, gram sabha consent; library has people-tribes-india and forests-india: keep it on the laws; strictly neutral, both sides; publish only after the debate has happened (Lok Sabha about 28 Dec, Rajya Sabha about 29 Dec), reporting what was said; seen The Week 22 Dec and Clarion India 22 Dec: open The Hindu/Indian Express before writing)"
+  angle: "Lok Sabha debate held 28 Dec 2026 under Rule 193 (opened ETV Bharat live blog, Dainik Jagran English, NationPress 28 Dec; no minister reply seen yet); Rajya Sabha due 29 Dec; government bucket had 4 daily entries 22-27 Dec, so wait for a quieter government week. What rights do India's tribal communities have over land and forests? (Fifth Schedule, PESA 1996, Forest Rights Act 2006, gram sabha consent; library has people-tribes-india and forests-india: keep it on the laws; strictly neutral, both sides; publish only after the debate has happened (Lok Sabha about 28 Dec, Rajya Sabha about 29 Dec), reporting what was said; seen The Week 22 Dec and Clarion India 22 Dec: open The Hindu/Indian Express before writing)"
   bucket: government, law and elections
   score: 29
   use_by: 2027-01-05
@@ -88,9 +82,9 @@
   bucket: government, law and elections
   score: 28
   use_by: 2027-01-07
-- date: 2026-12-28
-  headline: "Sheikh Hasina's Awami League said she would try to return to Bangladesh through the Petrapole-Benapole land border on Monday 28 December"
-  angle: "Only if the return actually happens: Why does a leader seek refuge abroad? (asylum, extradition; same thread as the 19 Dec Bangladesh clashes item; strictly neutral; opened Al Jazeera 26 Dec 2026; Bangladesh says she can return only by extradition; India TV, Oneindia and Business Standard (search results, 27 Dec 2026) report she reached Kolkata on 27 Dec for a Petrapole crossing on Monday 28 Dec, with West Bengal police escorting her to the border: check what actually happened at the border before writing)"
-  bucket: world and geopolitics
-  score: 31
-  use_by: 2027-01-04
+- date: 2026-12-27
+  headline: "Amit Shah chaired talks with the Odisha and Chhattisgarh chief ministers on the Mahanadi water dispute; both agreed to await the tribunal"
+  angle: "How do Indian states share a river? (inter-state water tribunals, Mahanadi, Cauvery, Krishna; library has river-sharing (countries, 13 Dec 2026): keep it on states and tribunals; seen TNI Buzz Point 28 Dec only: open The Hindu/Indian Express before writing)"
+  bucket: environment and weather
+  score: 25
+  use_by: 2027-01-10

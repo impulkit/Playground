@@ -35,6 +35,9 @@ links:
 - to: constitution
   type: home
   why: What does India's Constitution say about you?
+- to: exile
+  type: deeper
+  why: Why do leaders who lose power so often end up living in another country?
 sources:
 - CP24 (AP), 'The winner of the 2026 Nobel Peace Prize has just been revealed', 9 October 2026.
 - UN News, 'Navi Pillay' (2026 Nobel Peace Prize report), 9 October 2026.
@@ -134,4 +137,4 @@ Thousands of Indian soldiers have served as UN [peacekeepers](peacekeepers), one
 
 When you post a letter abroad, board an international flight or call a cousin in another country, international rules are working in the background. The fish caught off India's coast, the medicines that cross borders and the safety of Indians working in the Gulf all depend on treaties.
 
-It also shapes people's lives in hard times. Rules for [refugees](refugees), for prisoners of war and for civilians caught in fighting exist because countries wrote them down after learning painful lessons. Pressure from other countries can matter too: the long campaign against apartheid helped bring [Nelson Mandela](nelson-mandela) out of prison and into his country's highest office.
+It also shapes people's lives in hard times. Rules for [refugees](refugees), for prisoners of war and for civilians caught in fighting exist because countries wrote them down after learning painful lessons. Treaties also decide whether one country must hand a wanted person back to another, which is why [leaders who flee abroad](exile) are not always sent home. Pressure from other countries can matter too: the long campaign against apartheid helped bring [Nelson Mandela](nelson-mandela) out of prison and into his country's highest office.
