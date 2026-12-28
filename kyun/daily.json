@@ -3,6 +3,15 @@
  "site": "https://kyun-rosy.vercel.app/",
  "items": [
   {
+   "id": "exile",
+   "date": "2026-12-29",
+   "title": "Why do leaders flee their own country?",
+   "headline": "Sheikh Hasina reached the Bangladesh border from India but turned back",
+   "news": "On Monday 28 December 2026, Sheikh Hasina, Bangladesh's former prime minister, walked to the zero line, the exact border, at the Petrapole crossing in West Bengal. She stood there for about five minutes, surrounded by Indian security forces, then turned back as stones were thrown from the Bangladesh side. Bangladesh's government, led by Prime Minister Tarique Rahman, says she can return only through the India–Bangladesh extradition treaty, after a court there sentenced her to death in her absence in November 2025, a verdict she calls politically motivated. Bangladesh has cancelled her diplomatic passport, and India's foreign ministry has said she would need a Bangladeshi travel document and that the extradition request is a legal matter. Hasina, who has lived in India since August 2024, said she wanted to restore people's rights and would try again. This entry explains why leaders who lose power often end up living in another country.",
+   "hook": "In ancient Athens, citizens could vote a leader out of the city for ten years by scratching his name on broken pottery.",
+   "url": "https://kyun-rosy.vercel.app/#s=exile"
+  },
+  {
    "id": "nato",
    "date": "2026-12-28",
    "title": "What does NATO promise its members?",
@@ -118,15 +127,6 @@
    "news": "Around 7 pm on Sunday 13 December 2026, an explosion, suspected to have been set off by methane gas, hit Chinakuri No. 3 Colliery, a mine of Eastern Coalfields Limited (ECL) at Kulti, near Asansol in West Bengal. Early counts of the workers trapped underground differed: ECL's chairman put the number at 51, and Chief Minister Suvendu Adhikari at 57. By Tuesday 15 December, rescuers had gone about 1.2 km into the mine, but poisonous and explosive gases slowed them, five rescuers fell ill, and officials chose a different route in. Late that night, the Chief Minister said rescuers had found four more bodies, taking the number of deaths to five, and that the Army and a mine rescue team from Australia would join the effort. He also said police had registered a case and arrested two people, while some workers alleged that the private company running the mine for ECL had pushed for more blasting, a claim that had not been tested. This entry explains why coal mines can explode, and how miners are kept safe.",
    "hook": "Coal quietly breathes out an invisible gas. Mix it with air in just the wrong amount, add one spark, and a tunnel deep underground can fill with fire.",
    "url": "https://kyun-rosy.vercel.app/#s=coal-mine-blasts"
-  },
-  {
-   "id": "cloud-outages",
-   "date": "2026-12-15",
-   "title": "What happens when the cloud goes down?",
-   "headline": "A global Microsoft cloud outage forced IndiGo to cancel hundreds of flights",
-   "news": "On Sunday night, 13 December 2026, a fault in Microsoft's Azure cloud storage hit services around the world and lasted about 11 hours. It knocked out systems that IndiGo, India's largest airline, uses for bookings and check-in. The civil aviation ministry said IndiGo cancelled 287 flights on Monday, about 12 percent of its flights that day. Civil Aviation Minister K. Rammohan Naidu said about 51,000 passengers were affected and about 35,000 were moved to other flights. In its first findings, Microsoft traced the problem to a program called the Host Agent (RDAgent), which looks after servers behind Azure Storage, and said it found no sign of a cyberattack. This entry explains why one fault inside one cloud company can stop planes and apps far away.",
-   "hook": "One small program on computers far away stops working, and hours later a passenger at an Indian airport is holding a boarding pass written by hand. Here is how that happens.",
-   "url": "https://kyun-rosy.vercel.app/#s=cloud-outages"
   }
  ]
 }
