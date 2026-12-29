@@ -615,6 +615,11 @@
   meaning: A ball of ice and dust from the edge of the solar system that grows a glowing tail near the Sun.
   icon: ''
   see: comets
+- id: communism
+  word: communism
+  meaning: A set of ideas in which the government or the community, not private owners, owns farms, factories and businesses. In practice, communist countries have usually been run by a single party.
+  icon: ''
+  see: us-cuba
 - id: compensation
   word: compensation
   meaning: Money paid to someone to make up for harm, loss or injury they suffered.
@@ -938,6 +943,16 @@
   word: element
   meaning: A pure substance made of only one kind of atom, like gold or oxygen.
   icon: ''
+- id: embargo
+  word: embargo
+  meaning: An official ban on trade with a particular country.
+  icon: ''
+  see: us-cuba
+- id: embassy
+  word: embassy
+  meaning: The office one country keeps in another country's capital, where its diplomats work.
+  icon: ''
+  see: us-cuba
 - id: embroidery
   word: embroidery
   meaning: Decorating cloth by sewing patterns with thread.

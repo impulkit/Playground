@@ -88,3 +88,15 @@
   bucket: environment and weather
   score: 25
   use_by: 2027-01-10
+- date: 2026-12-24
+  headline: "Trump signed a memorandum ordering reviews of how US companies move white-collar jobs abroad, and Indian IT shares slipped"
+  angle: "Why do companies send jobs to other countries? (offshoring vs outsourcing, GCCs, wage gaps and time zones; library has indian-it-industry: keep it on why offshoring happens and the debate; memo orders a 45-day CEA assessment and a 90-day review on federal contractors, no ban yet; better on the day a real rule or executive order follows; opened Outlook India (25 Dec), Business Today (28 Dec), Upstox (28 Dec))"
+  bucket: business and technology
+  score: 27
+  use_by: 2027-01-13
+- date: 2026-12-29
+  headline: "Parliament passed the National Anti-Doping (Amendment) Bill, with jail terms for those who supply banned drugs to athletes"
+  angle: "Why is doping banned in sport? (WADA code, NADA, how tests work, India's record on doping violations; library has sports-science, fairness: keep it on doping rules and testing; Rajya Sabha passed it 23 Dec 2026 (seen newsonair, Deccan Herald in search results), Lok Sabha about 28-29 Dec (seen allindia.news, enewsinsight digests 29 Dec): open The Hindu/PIB before writing)"
+  bucket: society, culture and sport
+  score: 25
+  use_by: 2027-01-12

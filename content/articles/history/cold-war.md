@@ -78,7 +78,7 @@ The same science powered new [nuclear power](nuclear-power) stations, but the we
 
 The scariest moment came in October 1962. The USA discovered that the Soviet Union was secretly placing nuclear missiles in Cuba, only about 150 km from Florida. US President John F. Kennedy surrounded Cuba with navy ships. For thirteen days, the world waited.
 
-Finally, Soviet leader Nikita Khrushchev agreed to remove the missiles. Secretly, the USA agreed to remove its own missiles from Turkey. Afterwards, the two sides set up a direct hotline so their leaders could talk quickly in a crisis.
+Finally, Soviet leader Nikita Khrushchev agreed to remove the missiles. Secretly, the USA agreed to remove its own missiles from Turkey. Afterwards, the two sides set up a direct hotline so their leaders could talk quickly in a crisis. The crisis also deepened [the quarrel between America and Cuba](us-cuba), which went on long after the missiles had gone.
 
 ## Racing for space
 
