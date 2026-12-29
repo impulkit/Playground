@@ -3,6 +3,15 @@
  "site": "https://kyun-rosy.vercel.app/",
  "items": [
   {
+   "id": "us-cuba",
+   "date": "2026-12-30",
+   "title": "Why are America and Cuba enemies?",
+   "headline": "US jets struck military sites in Havana, and Cuba cut its last diplomatic ties with the USA",
+   "news": "Before dawn on Monday 28 December 2026, US fighter jets struck a naval shipyard and military facility in Havana, Cuba's capital, named in news reports as the Granma Military-Industrial Company. President Donald Trump said, without giving evidence, that Cuba was building drones and missiles that threatened the USA, and added, \"We're not finished.\" Cuba denied having built or bought weapons to attack the USA; President Miguel Díaz-Canel called the attack an \"international crime\", and Cuba cut its remaining diplomatic ties and ordered American diplomats to leave. India's Ministry of External Affairs expressed deep concern and called for restraint, respect for sovereignty and a return to dialogue and diplomacy. At the request of Cuba, and then Russia and China, the UN Security Council held an emergency meeting on 29 December, where Secretary-General António Guterres said all concerned must step back from further military action, and Russia and China criticised the strikes. Reports called it the most significant known US military action against Cuba since the Bay of Pigs invasion of 1961, and this entry explains how the two neighbours became enemies.",
+   "hook": "Only about 150 km of sea separates Florida from Cuba. Yet for more than 60 years, the two neighbours have treated each other as rivals.",
+   "url": "https://kyun-rosy.vercel.app/#s=us-cuba"
+  },
+  {
    "id": "exile",
    "date": "2026-12-29",
    "title": "Why do leaders flee their own country?",
@@ -118,15 +127,6 @@
    "news": "On 16 December 2026 in Brussels, India's Commerce Minister Piyush Goyal and the EU's Trade Commissioner Maroš Šefčovič signed the free trade agreement between India and the European Union. Prime Minister Narendra Modi, European Council President António Costa and European Commission President Ursula von der Leyen were there. Talks began in 2007 and ended in January 2026, and the EU's member countries approved the signing on 9 December. The deal still needs the consent of the European Parliament, where trade committee chair Bernd Lange expects a vote in April or May 2027, and India must finish its own approval steps. Under the deal, India cuts or removes tariffs on about 96.6% of EU goods by value, and the EU does the same for almost 99% of Indian goods. This entry explains why the deal took so long and what it changes.",
    "hook": "India and the European Union started talking about a trade deal in 2007. They needed about 19 years to agree, about as long as it takes a newborn baby to grow up and finish school.",
    "url": "https://kyun-rosy.vercel.app/#s=india-eu-trade-deal"
-  },
-  {
-   "id": "coal-mine-blasts",
-   "date": "2026-12-16",
-   "title": "Why do coal mines explode?",
-   "headline": "An explosion in a West Bengal coal mine trapped dozens of miners underground",
-   "news": "Around 7 pm on Sunday 13 December 2026, an explosion, suspected to have been set off by methane gas, hit Chinakuri No. 3 Colliery, a mine of Eastern Coalfields Limited (ECL) at Kulti, near Asansol in West Bengal. Early counts of the workers trapped underground differed: ECL's chairman put the number at 51, and Chief Minister Suvendu Adhikari at 57. By Tuesday 15 December, rescuers had gone about 1.2 km into the mine, but poisonous and explosive gases slowed them, five rescuers fell ill, and officials chose a different route in. Late that night, the Chief Minister said rescuers had found four more bodies, taking the number of deaths to five, and that the Army and a mine rescue team from Australia would join the effort. He also said police had registered a case and arrested two people, while some workers alleged that the private company running the mine for ECL had pushed for more blasting, a claim that had not been tested. This entry explains why coal mines can explode, and how miners are kept safe.",
-   "hook": "Coal quietly breathes out an invisible gas. Mix it with air in just the wrong amount, add one spark, and a tunnel deep underground can fill with fire.",
-   "url": "https://kyun-rosy.vercel.app/#s=coal-mine-blasts"
   }
  ]
 }
