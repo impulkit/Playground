@@ -3,6 +3,15 @@
  "site": "https://kyun-rosy.vercel.app/",
  "items": [
   {
+   "id": "states-river-sharing",
+   "date": "2026-12-31",
+   "title": "How do Indian states share a river?",
+   "headline": "Odisha's cabinet approved a Mahanadi water deal with Chhattisgarh",
+   "news": "On 28 December 2026, Union Home Minister Amit Shah chaired a meeting in New Delhi with Odisha Chief Minister Mohan Charan Majhi, Chhattisgarh Chief Minister Vishnu Deo Sai and Jal Shakti Minister C R Patil on sharing the Mahanadi. The chairman of the Central Water Commission presented a water-sharing proposal worked out by a technical committee that he led, and both states said they would settle the dispute amicably and abide by the decision of the Mahanadi Water Disputes Tribunal, set up in 2018. On 30 December, the Odisha cabinet approved the commission's report and the agreement, and authorised its chief secretary to file an affidavit before the tribunal, saying in a statement that the deal safeguards the legitimate rights of Odisha's people. The detailed terms were not made public. Former chief minister Naveen Patnaik, president of the opposition Biju Janata Dal, asked the government to state its stand on Odisha's demands for 1.74 million acre-feet of water in the dry months and a halt to Chhattisgarh's barrages, while Chhattisgarh has long said it draws only its legitimate share. This entry explains how Indian states share rivers that cross their borders, and why such deals take so long.",
+   "hook": "The Kaveri rises in Karnataka and reaches the sea in Tamil Nadu. The tribunal that decided how much water crosses that border took almost 17 years.",
+   "url": "https://kyun-rosy.vercel.app/#s=states-river-sharing"
+  },
+  {
    "id": "us-cuba",
    "date": "2026-12-30",
    "title": "Why are America and Cuba enemies?",
@@ -118,15 +127,6 @@
    "news": "On Thursday 10 December 2026, Uzbekistan's Javokhir Sindarov drew game 13 of the World Chess Championship match against India's D. Gukesh and won the title 7.5–5.5, with one game still unplayed. The 14-game match had begun on 24 November at the Fondation Martin Bodmer in Cologny, near Geneva in Switzerland. Sindarov, who turned 21 during the match, won three games and Gukesh won one, and the other nine were drawn. Sindarov had earned his place by winning the Candidates Tournament in Cyprus in April 2026, and he became the 19th undisputed world champion. The prize fund was 2.5 million US dollars, of which Sindarov received 1.45 million and Gukesh 1.05 million. This entry explains how the world title is defended and won.",
    "hook": "The world chess champion does not have to win a big tournament to keep the crown. They only have to beat one player, over about three weeks of games.",
    "url": "https://kyun-rosy.vercel.app/#s=chess-world-title"
-  },
-  {
-   "id": "india-eu-trade-deal",
-   "date": "2026-12-17",
-   "title": "Why was India's EU deal so slow?",
-   "headline": "India and the European Union signed their long-awaited free trade deal",
-   "news": "On 16 December 2026 in Brussels, India's Commerce Minister Piyush Goyal and the EU's Trade Commissioner Maroš Šefčovič signed the free trade agreement between India and the European Union. Prime Minister Narendra Modi, European Council President António Costa and European Commission President Ursula von der Leyen were there. Talks began in 2007 and ended in January 2026, and the EU's member countries approved the signing on 9 December. The deal still needs the consent of the European Parliament, where trade committee chair Bernd Lange expects a vote in April or May 2027, and India must finish its own approval steps. Under the deal, India cuts or removes tariffs on about 96.6% of EU goods by value, and the EU does the same for almost 99% of Indian goods. This entry explains why the deal took so long and what it changes.",
-   "hook": "India and the European Union started talking about a trade deal in 2007. They needed about 19 years to agree, about as long as it takes a newborn baby to grow up and finish school.",
-   "url": "https://kyun-rosy.vercel.app/#s=india-eu-trade-deal"
   }
  ]
 }
