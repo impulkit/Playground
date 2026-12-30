@@ -82,12 +82,6 @@
   bucket: government, law and elections
   score: 28
   use_by: 2027-01-07
-- date: 2026-12-27
-  headline: "Amit Shah chaired talks with the Odisha and Chhattisgarh chief ministers on the Mahanadi water dispute; both agreed to await the tribunal"
-  angle: "How do Indian states share a river? (inter-state water tribunals, Mahanadi, Cauvery, Krishna; library has river-sharing (countries, 13 Dec 2026): keep it on states and tribunals; seen TNI Buzz Point 28 Dec only: open The Hindu/Indian Express before writing)"
-  bucket: environment and weather
-  score: 25
-  use_by: 2027-01-10
 - date: 2026-12-24
   headline: "Trump signed a memorandum ordering reviews of how US companies move white-collar jobs abroad, and Indian IT shares slipped"
   angle: "Why do companies send jobs to other countries? (offshoring vs outsourcing, GCCs, wage gaps and time zones; library has indian-it-industry: keep it on why offshoring happens and the debate; memo orders a 45-day CEA assessment and a 90-day review on federal contractors, no ban yet; better on the day a real rule or executive order follows; opened Outlook India (25 Dec), Business Today (28 Dec), Upstox (28 Dec))"
@@ -100,3 +94,21 @@
   bucket: society, culture and sport
   score: 25
   use_by: 2027-01-12
+- date: 2026-12-29
+  headline: "The Lok Sabha passed the Railways (Amendment) Bill, 2026, setting a legal framework for high-speed rail; the Rajya Sabha had passed it a day earlier"
+  angle: "Why does a bullet train need its own law? (library has bullet-trains, indian-railways: only if a distinct angle on rules, safety and land; government bucket near its cap; seen The Hindu Morning Digest via Beloud, 30 Dec 2026: open The Hindu/PIB before writing)"
+  bucket: government, law and elections
+  score: 27
+  use_by: 2027-01-12
+- date: 2026-12-30
+  headline: "Final voter lists after the Special Intensive Revision were published in more states; Jharkhand's roll fell to about 2.30 crore after about 45 lakh names were deleted"
+  angle: "Library has voter-list (news 23 Oct 2026): better as a news item there; the 21-state total of 80.4 crore to 71.8 crore was seen only in an AI-compiled digest (Indian Opinion, 30 Dec 2026): confirm with ECI/The Hindu before using; strictly neutral"
+  bucket: government, law and elections
+  score: 31
+  use_by: 2027-01-13
+- date: 2026-12-29
+  headline: "Heavy snow and avalanches cut off parts of Kashmir, Ladakh and Himachal; the Army and IAF evacuated stranded people"
+  angle: "Library has earth-avalanches ('What sets off an avalanche?'): better as a news item there, not led by deaths; seen Observer Voice and The Hindu Morning Digest via Beloud, 29-30 Dec 2026: open The Hindu/Indian Express before using"
+  bucket: environment and weather
+  score: 26
+  use_by: 2027-01-06

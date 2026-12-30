@@ -31,6 +31,9 @@ links:
 - to: great-rift-valley
   type: deeper
   why: जब ज़मीन खिंचकर अलग होने लगती है तो क्या होता है?
+- to: states-river-sharing
+  type: deeper
+  why: नर्मदा का पानी चार राज्यों के बीच कैसे बांटा गया?
 sources:
 - Government of India, Ministry of Jal Shakti, Narmada basin information.
 - Encyclopaedia Britannica, Narmada River.

@@ -31,6 +31,9 @@ links:
 - to: great-rift-valley
   type: deeper
   why: What happens when the ground starts to pull apart?
+- to: states-river-sharing
+  type: deeper
+  why: How was the Narmada's water shared out between four states?
 sources:
 - Government of India, Ministry of Jal Shakti, Narmada basin information.
 - Encyclopaedia Britannica, Narmada River.

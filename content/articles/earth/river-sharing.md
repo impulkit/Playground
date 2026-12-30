@@ -34,6 +34,9 @@ links:
 - to: game-theory
   type: deeper
   why: Can maths explain why sharing deals are so hard to agree?
+- to: states-river-sharing
+  type: home
+  why: How do Indian states share a river that crosses their borders?
 sources:
 - The Daily Star (Bangladesh), 'Talks on fresh Ganges treaty: Dhaka hopes for Delhi's positive response soon', 12 December 2026.
 - The Daily Star (Bangladesh), 'Dhaka pursues talks as Ganges treaty expires', 13 December 2026.

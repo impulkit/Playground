@@ -34,6 +34,9 @@ links:
 - to: game-theory
   type: deeper
   why: क्या गणित बता सकता है कि बंटवारे के सौदों पर सहमति इतनी मुश्किल क्यों होती है?
+- to: states-river-sharing
+  type: home
+  why: कई राज्यों से होकर बहने वाली नदी का पानी भारत के राज्य कैसे बांटते हैं?
 sources:
 - The Daily Star (Bangladesh), 'Talks on fresh Ganges treaty: Dhaka hopes for Delhi's positive response soon', 12 December 2026.
 - The Daily Star (Bangladesh), 'Dhaka pursues talks as Ganges treaty expires', 13 December 2026.
