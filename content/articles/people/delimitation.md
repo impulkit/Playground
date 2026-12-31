@@ -37,6 +37,9 @@ links:
 - to: parliament-size
   type: deeper
   why: Should India's Parliament have more MPs, and how many?
+- to: election-boundaries
+  type: deeper
+  why: How is an election map drawn?
 sources:
 - ThePrint (PTI), 'Winter session likely in first week of December; govt may push women's quota bill', 15 November 2026.
 - Outlook India, 'Parliament Winter Session Likely In First Week Of December As Delimitation Bill Faces Numbers Test', 15 November 2026.
@@ -83,7 +86,7 @@ The idea is simple: every MP should speak for roughly the same number of people.
 Delimitation has two big steps.
 
 1. **Share out the seats.** The [Lok Sabha](lok-sabha-rajya-sabha) has a fixed number of seats. These are divided among states by population. A state with more people gets more MPs. Articles 82 and 170 of the Constitution say this should be done after a census.
-2. **Draw the lines.** Inside each state, the land is cut into constituencies, each with about the same number of people. Some seats are kept for Scheduled Castes and Scheduled Tribes, as the entry on [reservation](reservation-india) explains.
+2. **Draw the lines.** Inside each state, the land is [cut into constituencies](election-boundaries), each with about the same number of people. Some seats are kept for Scheduled Castes and Scheduled Tribes, as the entry on [reservation](reservation-india) explains.
 
 The job is done by a Delimitation Commission, headed by a judge. Its final orders cannot be challenged in any court.
 

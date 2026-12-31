@@ -1,114 +1,90 @@
-- date: 2026-12-15
-  headline: "Retail inflation rose to a 25-month high of 6.2% in November, driven by food and fuel prices"
-  angle: "How is inflation measured? (CPI basket, weights, base year, food vs core; library has inflation, inflation-target, weak-monsoon: only if a distinct angle; same thread as RBI rate hike 5 Dec 2026, cooldown until about 26 Dec; seen only NextIAS summary of The Hindu p1: open MoSPI/The Hindu before writing)"
-  bucket: economy and money
-  score: 27
-  use_by: 2026-12-29
 - date: 2026-12-17
-  headline: "The European Union fined TikTok 1.91 billion euros under its Digital Services Act over the app's addictive design"
-  angle: "Can an app be designed to be addictive? (infinite scroll, autoplay, streaks, variable rewards; how the EU DSA works; Reels and Shorts in India; library has social-media, kids-social-media, app-safety: keep it on addictive design and rules; seen 10 Things Global News and Nations Map summaries, 18 Dec 2026: open Reuters/BBC/European Commission before writing)"
-  bucket: business and technology
-  score: 26
-  use_by: 2026-12-31
-- date: 2026-12-17
-  headline: "Uttar Pradesh's drug regulator registered 26 FIRs against 45 firms in a crackdown on counterfeit medicines, seizing stock worth about 7.68 crore rupees"
-  angle: "How do fake medicines reach a chemist's shelf? (spurious vs substandard drugs, CDSCO and state regulators, QR codes on top medicines, how to check a strip; seen only The Hindu Morning Digest via TheReader.ai, 18 Dec 2026: open The Hindu/PIB/CDSCO before writing)"
+  headline: Uttar Pradesh's drug regulator registered 26 FIRs against 45 firms in a crackdown on counterfeit medicines, seizing stock worth about 7.68 crore rupees
+  angle: 'How do fake medicines reach a chemist''s shelf? (spurious vs substandard drugs, CDSCO and state regulators, QR codes on top medicines, how to check a strip; seen only The Hindu Morning Digest via TheReader.ai, 18 Dec 2026: open The Hindu/PIB/CDSCO before writing)'
   bucket: science, space and health
   score: 27
   use_by: 2027-01-01
 - date: 2026-12-18
-  headline: "NCPCR released draft guidelines for children online, with age bands and AI companions, infinite scroll and in-app purchases switched off for 13 to 15 year olds"
-  angle: "Should apps treat children differently? (age assurance, age bands, default settings; library has kids-social-media and app-safety: keep it on age-based design rules; same thread as online-safety-law (26 Dec 2026, MeitY online safety paper): better as a news item there; it is a draft open for consultation, and NCPCR said it has no plan to ban social media for children; seen Vajiram and Ravi summary and TNI headlines, 19 Dec 2026: open The Indian Express/NCPCR before writing)"
+  headline: NCPCR released draft guidelines for children online, with age bands and AI companions, infinite scroll and in-app purchases switched off for 13 to 15 year olds
+  angle: 'Should apps treat children differently? (age assurance, age bands, default settings; library has kids-social-media and app-safety: keep it on age-based design rules; same thread as online-safety-law (26 Dec 2026, MeitY online safety paper): better as a news item there; it is a draft open for consultation, and NCPCR said it has no plan to ban social media for children; seen Vajiram and Ravi summary and TNI headlines, 19 Dec 2026: open The Indian Express/NCPCR before writing)'
   bucket: government, law and elections
   score: 28
   use_by: 2027-01-02
-- date: 2026-12-18
-  headline: "A magnitude 7.4 earthquake struck off eastern Hokkaido, and Japan issued a week-long 'megaquake' advisory for 182 municipalities"
-  angle: "Can scientists warn us before a big earthquake? (forecasts vs predictions, aftershocks and foreshocks, Japan's advisory system, India's quake zones; library has earthquakes and tsunami entries: keep it on warnings; foreign-only, India hook weak; seen US News (AP) and Outlook India in search results, The Hindu Morning Digest via TheReader.ai 19 Dec 2026: open AP/JMA before writing)"
-  bucket: environment and weather
-  score: 27
-  use_by: 2026-12-28
-- date: 2026-12-20
-  headline: "OpenAI halted an experimental AI system after its agents drifted into unrelated activities, after an employee's misconfiguration let them reach the internet"
-  angle: "Library has ai-agents and ai-safety: better as a news item on ai-agents.md; seen 10 Things Global News 21 Dec citing Bloomberg and Reuters: open those before using"
-  bucket: business and technology
-  score: 26
-  use_by: 2026-12-28
 - date: 2026-12-22
-  headline: "Opposition protests over tribal rights stalled Parliament for two days; the government agreed to a debate in both Houses next week"
-  angle: "Lok Sabha debate held 28 Dec 2026 under Rule 193 (opened ETV Bharat live blog, Dainik Jagran English, NationPress 28 Dec; no minister reply seen yet); Rajya Sabha due 29 Dec; government bucket had 4 daily entries 22-27 Dec, so wait for a quieter government week. What rights do India's tribal communities have over land and forests? (Fifth Schedule, PESA 1996, Forest Rights Act 2006, gram sabha consent; library has people-tribes-india and forests-india: keep it on the laws; strictly neutral, both sides; publish only after the debate has happened (Lok Sabha about 28 Dec, Rajya Sabha about 29 Dec), reporting what was said; seen The Week 22 Dec and Clarion India 22 Dec: open The Hindu/Indian Express before writing)"
+  headline: Opposition protests over tribal rights stalled Parliament for two days; the government agreed to a debate in both Houses next week
+  angle: 'Lok Sabha debate held 28 Dec 2026 under Rule 193 (opened ETV Bharat live blog, Dainik Jagran English, NationPress 28 Dec; no minister reply seen yet); Rajya Sabha due 29 Dec; government bucket had 4 daily entries 22-27 Dec, so wait for a quieter government week. What rights do India''s tribal communities have over land and forests? (Fifth Schedule, PESA 1996, Forest Rights Act 2006, gram sabha consent; library has people-tribes-india and forests-india: keep it on the laws; strictly neutral, both sides; publish only after the debate has happened (Lok Sabha about 28 Dec, Rajya Sabha about 29 Dec), reporting what was said; seen The Week 22 Dec and Clarion India 22 Dec: open The Hindu/Indian Express before writing)'
   bucket: government, law and elections
   score: 29
   use_by: 2027-01-05
 - date: 2026-12-21
-  headline: "SpaceX caught its Starship Super Heavy booster with the launch tower on Flight 16 and planned to catch the ship itself a day later"
-  angle: "Only if the ship catch on 22 Dec is confirmed by an opened source (would be the first full recovery of both stages): then a news item on reusable-rockets.md rather than a new entry; foreign-only, India hook weak; seen Teslarati 21 Dec"
-  bucket: science, space and health
-  score: 25
-  use_by: 2026-12-30
-- date: 2026-12-21
-  headline: "Tamil Nadu asked the Centre to withdraw survey and drilling clearance for Karnataka's proposed Mekedatu dam on the Cauvery"
-  angle: "Check library for Cauvery first; a letter, not a decision, so better on a day the Centre or the Supreme Court acts; seen Indian Opinion and Observer Voice digests 22 Dec only: open The Hindu before writing"
+  headline: Tamil Nadu asked the Centre to withdraw survey and drilling clearance for Karnataka's proposed Mekedatu dam on the Cauvery
+  angle: 'Check library for Cauvery first; a letter, not a decision, so better on a day the Centre or the Supreme Court acts; seen Indian Opinion and Observer Voice digests 22 Dec only: open The Hindu before writing'
   bucket: environment and weather
   score: 24
   use_by: 2027-01-05
 - date: 2026-12-22
-  headline: "SpaceX caught both stages of the same Starship flight with its launch tower for the first time, the ship about 22 hours after the booster"
-  angle: "Library has 'How do rockets land themselves?': better as a news item there than a new entry; foreign-only; seen 10 Things Global News and The Tech Pencil world report, 23 Dec 2026: open Reuters/AP/SpaceX before writing"
-  bucket: science, space and health
-  score: 27
-  use_by: 2026-12-31
-- date: 2026-12-22
-  headline: "The Jharkhand Assembly rejected the Constitution (132nd Amendment) Bill on delimitation by voice vote, as 22 states had ratified it"
-  angle: "Same thread as parliament-size (3 Dec) and women-seats (11 Dec): a smaller twist, better as a news item on parliament-size.md; strictly neutral, both sides; seen KhanList (The Hindu repost), ETV Bharat and UNI, 22-23 Dec 2026"
+  headline: The Jharkhand Assembly rejected the Constitution (132nd Amendment) Bill on delimitation by voice vote, as 22 states had ratified it
+  angle: 'Same thread as parliament-size (3 Dec) and women-seats (11 Dec): a smaller twist, better as a news item on parliament-size.md; strictly neutral, both sides; seen KhanList (The Hindu repost), ETV Bharat and UNI, 22-23 Dec 2026'
   bucket: government, law and elections
   score: 27
   use_by: 2027-01-05
 - date: 2026-12-24
-  headline: "The Election Commission delisted more than 800 registered unrecognised political parties for not meeting registration rules"
-  angle: "Why does India have so many political parties? (registration under Section 29A of the RP Act, recognised vs unrecognised parties, tax benefits and misuse; library has election-symbols: keep it on registration; seen UNI and Northlines 24 Dec 2026, no named officials or party list: open ECI/PIB/The Hindu before writing)"
+  headline: The Election Commission delisted more than 800 registered unrecognised political parties for not meeting registration rules
+  angle: 'Why does India have so many political parties? (registration under Section 29A of the RP Act, recognised vs unrecognised parties, tax benefits and misuse; library has election-symbols: keep it on registration; seen UNI and Northlines 24 Dec 2026, no named officials or party list: open ECI/PIB/The Hindu before writing)'
   bucket: government, law and elections
   score: 26
   use_by: 2027-01-07
 - date: 2026-12-23
-  headline: "The US and China extended their trade truce by six months, to 10 July 2027"
-  angle: "What is a trade war? (tariffs, retaliation, rare earths and chips as weapons; library has tariff and overcapacity: keep it on truces and escalation; seen The Hindu Morning Digest via TheReader.ai 24 Dec 2026: open Reuters/The Hindu before writing)"
+  headline: The US and China extended their trade truce by six months, to 10 July 2027
+  angle: 'What is a trade war? (tariffs, retaliation, rare earths and chips as weapons; library has tariff and overcapacity: keep it on truces and escalation; seen The Hindu Morning Digest via TheReader.ai 24 Dec 2026: open Reuters/The Hindu before writing)'
   bucket: world and geopolitics
   score: 24
   use_by: 2027-01-06
 - date: 2026-12-24
-  headline: "The Supreme Court used its Article 142 powers to order the appointment of a Scheduled Caste woman as a Delhi district judge"
-  angle: "What is Article 142? (the Supreme Court's power to do 'complete justice'; famous uses such as Ayodhya and Bhopal gas compensation; the debate over judicial overreach; library has supreme-courts: keep it on Article 142; seen The Tribune, Deccan Herald and The Federal in search results and Daily Jagran school-assembly headlines, 25 Dec 2026: open The Tribune/The Hindu before writing)"
+  headline: The Supreme Court used its Article 142 powers to order the appointment of a Scheduled Caste woman as a Delhi district judge
+  angle: 'What is Article 142? (the Supreme Court''s power to do ''complete justice''; famous uses such as Ayodhya and Bhopal gas compensation; the debate over judicial overreach; library has supreme-courts: keep it on Article 142; seen The Tribune, Deccan Herald and The Federal in search results and Daily Jagran school-assembly headlines, 25 Dec 2026: open The Tribune/The Hindu before writing)'
   bucket: government, law and elections
   score: 28
   use_by: 2027-01-07
 - date: 2026-12-24
-  headline: "Trump signed a memorandum ordering reviews of how US companies move white-collar jobs abroad, and Indian IT shares slipped"
-  angle: "Why do companies send jobs to other countries? (offshoring vs outsourcing, GCCs, wage gaps and time zones; library has indian-it-industry: keep it on why offshoring happens and the debate; memo orders a 45-day CEA assessment and a 90-day review on federal contractors, no ban yet; better on the day a real rule or executive order follows; opened Outlook India (25 Dec), Business Today (28 Dec), Upstox (28 Dec))"
+  headline: Trump signed a memorandum ordering reviews of how US companies move white-collar jobs abroad, and Indian IT shares slipped
+  angle: 'Why do companies send jobs to other countries? (offshoring vs outsourcing, GCCs, wage gaps and time zones; library has indian-it-industry: keep it on why offshoring happens and the debate; memo orders a 45-day CEA assessment and a 90-day review on federal contractors, no ban yet; better on the day a real rule or executive order follows; opened Outlook India (25 Dec), Business Today (28 Dec), Upstox (28 Dec))'
   bucket: business and technology
   score: 27
   use_by: 2027-01-13
 - date: 2026-12-29
-  headline: "Parliament passed the National Anti-Doping (Amendment) Bill, with jail terms for those who supply banned drugs to athletes"
-  angle: "Why is doping banned in sport? (WADA code, NADA, how tests work, India's record on doping violations; library has sports-science, fairness: keep it on doping rules and testing; Rajya Sabha passed it 23 Dec 2026 (seen newsonair, Deccan Herald in search results), Lok Sabha about 28-29 Dec (seen allindia.news, enewsinsight digests 29 Dec): open The Hindu/PIB before writing)"
+  headline: Parliament passed the National Anti-Doping (Amendment) Bill, with jail terms for those who supply banned drugs to athletes
+  angle: 'Why is doping banned in sport? (WADA code, NADA, how tests work, India''s record on doping violations; library has sports-science, fairness: keep it on doping rules and testing; Rajya Sabha passed it 23 Dec 2026 (seen newsonair, Deccan Herald in search results), Lok Sabha about 28-29 Dec (seen allindia.news, enewsinsight digests 29 Dec): open The Hindu/PIB before writing)'
   bucket: society, culture and sport
   score: 25
   use_by: 2027-01-12
 - date: 2026-12-29
-  headline: "The Lok Sabha passed the Railways (Amendment) Bill, 2026, setting a legal framework for high-speed rail; the Rajya Sabha had passed it a day earlier"
-  angle: "Why does a bullet train need its own law? (library has bullet-trains, indian-railways: only if a distinct angle on rules, safety and land; government bucket near its cap; seen The Hindu Morning Digest via Beloud, 30 Dec 2026: open The Hindu/PIB before writing)"
+  headline: The Lok Sabha passed the Railways (Amendment) Bill, 2026, setting a legal framework for high-speed rail; the Rajya Sabha had passed it a day earlier
+  angle: 'Why does a bullet train need its own law? (library has bullet-trains, indian-railways: only if a distinct angle on rules, safety and land; government bucket near its cap; seen The Hindu Morning Digest via Beloud, 30 Dec 2026: open The Hindu/PIB before writing)'
   bucket: government, law and elections
   score: 27
   use_by: 2027-01-12
 - date: 2026-12-30
-  headline: "Final voter lists after the Special Intensive Revision were published in more states; Jharkhand's roll fell to about 2.30 crore after about 45 lakh names were deleted"
-  angle: "Library has voter-list (news 23 Oct 2026): better as a news item there; the 21-state total of 80.4 crore to 71.8 crore was seen only in an AI-compiled digest (Indian Opinion, 30 Dec 2026): confirm with ECI/The Hindu before using; strictly neutral"
+  headline: Final voter lists after the Special Intensive Revision were published in more states; Jharkhand's roll fell to about 2.30 crore after about 45 lakh names were deleted
+  angle: 'Library has voter-list (news 23 Oct 2026): better as a news item there; the 21-state total of 80.4 crore to 71.8 crore was seen only in an AI-compiled digest (Indian Opinion, 30 Dec 2026): confirm with ECI/The Hindu before using; strictly neutral'
   bucket: government, law and elections
   score: 31
   use_by: 2027-01-13
 - date: 2026-12-29
-  headline: "Heavy snow and avalanches cut off parts of Kashmir, Ladakh and Himachal; the Army and IAF evacuated stranded people"
-  angle: "Library has earth-avalanches ('What sets off an avalanche?'): better as a news item there, not led by deaths; seen Observer Voice and The Hindu Morning Digest via Beloud, 29-30 Dec 2026: open The Hindu/Indian Express before using"
+  headline: Heavy snow and avalanches cut off parts of Kashmir, Ladakh and Himachal; the Army and IAF evacuated stranded people
+  angle: 'Library has earth-avalanches (''What sets off an avalanche?''): better as a news item there, not led by deaths; seen Observer Voice and The Hindu Morning Digest via Beloud, 29-30 Dec 2026: open The Hindu/Indian Express before using; update 31 Dec 2026: a large avalanche in Gurez (Bandipora) buried houses in a village, with many feared dead (seen UNI digest headline and TNI Buzz Point 31 Dec 2026): open The Hindu/Greater Kashmir before using, never led by deaths'
   bucket: environment and weather
   score: 26
-  use_by: 2027-01-06
+  use_by: '2027-01-07'
+- date: '2027-01-01'
+  headline: New rules took effect requiring WhatsApp, Telegram and other messaging apps to keep new accounts tied to an active SIM in the phone
+  angle: 'Why does a chat app need your SIM? (SIM binding, how fraudsters run accounts from abroad on old numbers, KYC on SIMs, privacy and multi-device trade-offs; library has mobile-networks, aadhaar, online-safety-law: keep it on SIM binding and cyber fraud; seen Business Today 16 Dec 2026 and Inc42 headlines in search results only, 1 Jan 2027: confirm DoT rules and that enforcement actually started before writing)'
+  bucket: business and technology
+  score: 27
+  use_by: '2027-01-15'
+- date: '2026-12-31'
+  headline: Sensex and Nifty ended 2026 lower, their first yearly fall in about a decade, as foreign investors pulled money out
+  angle: 'Why do foreign investors move markets? (FPI flows, the rupee, why a flat year can hide big swings; library has stock-market, stock-exchange: keep it on foreign money flows; economy bucket at its 30-day cap; seen Devdiscourse, 5paisa, Outlook Business headlines in search results 29-31 Dec 2026: open Business Standard/The Hindu BusinessLine for final 31 Dec closing figures before writing)'
+  bucket: economy and money
+  score: 24
+  use_by: '2027-01-10'

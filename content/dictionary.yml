@@ -677,6 +677,11 @@
   word: contaminate
   meaning: To make something dirty or harmful by adding something unwanted.
   icon: ''
+- id: contiguous
+  word: contiguous
+  meaning: Joined together in one piece, with no gaps, so you can walk from any part to any other part without leaving it.
+  icon: ''
+  see: election-boundaries
 - id: continent
   word: continent
   meaning: One of the seven huge areas of land on Earth, like Asia or Africa.
@@ -1224,6 +1229,11 @@
   meaning: A huge group of billions of stars held together by gravity.
   icon: ''
   see: galaxies
+- id: gazette
+  word: gazette
+  meaning: The government's official newspaper, where new laws and orders are printed so that everyone can know about them.
+  icon: ''
+  see: election-boundaries
 - id: gene
   word: gene
   meaning: A short stretch of DNA that carries the instructions for making one thing the body needs. Children get their genes from their parents.
@@ -1252,6 +1262,11 @@
   meaning: Heat that comes from deep inside the Earth, which people can use to warm homes or make electricity.
   icon: ''
   see: iceland
+- id: gerrymandering
+  word: gerrymandering
+  meaning: Drawing the borders of election areas on purpose to help one party or group win more seats than its votes deserve.
+  icon: ''
+  see: election-boundaries
 - id: germ
   word: germ
   meaning: A tiny living thing, like a bacterium or virus, that can make you ill.
