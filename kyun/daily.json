@@ -3,6 +3,15 @@
  "site": "https://kyun-rosy.vercel.app/",
  "items": [
   {
+   "id": "election-boundaries",
+   "date": "2027-01-01",
+   "title": "How is an election map drawn?",
+   "headline": "India set up a Delimitation Commission to redraw the map of its constituencies",
+   "news": "On Wednesday 30 December 2026, the Union Law Ministry set up a Delimitation Commission under the new Delimitation Act, 2026, led by retired Supreme Court judge Justice Satish Chandra Sharma. Chief Election Commissioner Gyanesh Kumar and the State Election Commissioners of the states concerned joined it as members, and it was given two years for its work. It was set up to redraw Lok Sabha and assembly constituencies using the 2011 Census, after new laws, signed by the President on 12 December, set the Lok Sabha to grow by about half, kept each state's share of seats the same until 2051 and reserved a third of seats for women. Telangana's Assembly passed a resolution against the Act, after Kerala and Karnataka, with Chief Minister Revanth Reddy saying the south faced injustice, while Tamil Nadu's M K Stalin said the law protected his state's share until 2051. The Supreme Court agreed to hear a challenge to the new laws on 6 January 2027. This entry explains how a commission like this draws the lines inside each state.",
+   "hook": "Move one line on a map by a few kilometres, and the very same votes can send a different person to Parliament.",
+   "url": "https://kyun-rosy.vercel.app/#s=election-boundaries"
+  },
+  {
    "id": "states-river-sharing",
    "date": "2026-12-31",
    "title": "How do Indian states share a river?",
@@ -118,15 +127,6 @@
    "news": "On Thursday 17 December 2026, the US House of Representatives voted 415–5 and the Senate voted 98–1 to override President Donald Trump's veto of a second bill on releasing government files about Jeffrey Epstein, so the bill became law. Trump had vetoed it just before midnight on 16 December, saying the Justice Department had already released every document it could and that the bill would violate victims' privacy. It was the first veto override of his second term. The new law lets Epstein's victims, members of Congress and state attorneys general sue the Justice Department in federal court over records it holds back or blacks out. Attorney General Todd Blanche said the Justice Department would follow the parts of the law it sees as constitutional and would have to fight other parts in court. This entry explains how a veto works and how lawmakers can overrule one.",
    "hook": "Hundreds of lawmakers can vote for a law, and one person can still say no. Then the lawmakers get one more chance to win.",
    "url": "https://kyun-rosy.vercel.app/#s=veto"
-  },
-  {
-   "id": "chess-world-title",
-   "date": "2026-12-18",
-   "title": "How does a chess world title change hands?",
-   "headline": "Still in the news: Javokhir Sindarov beat D. Gukesh to win the world chess title",
-   "news": "On Thursday 10 December 2026, Uzbekistan's Javokhir Sindarov drew game 13 of the World Chess Championship match against India's D. Gukesh and won the title 7.5–5.5, with one game still unplayed. The 14-game match had begun on 24 November at the Fondation Martin Bodmer in Cologny, near Geneva in Switzerland. Sindarov, who turned 21 during the match, won three games and Gukesh won one, and the other nine were drawn. Sindarov had earned his place by winning the Candidates Tournament in Cyprus in April 2026, and he became the 19th undisputed world champion. The prize fund was 2.5 million US dollars, of which Sindarov received 1.45 million and Gukesh 1.05 million. This entry explains how the world title is defended and won.",
-   "hook": "The world chess champion does not have to win a big tournament to keep the crown. They only have to beat one player, over about three weeks of games.",
-   "url": "https://kyun-rosy.vercel.app/#s=chess-world-title"
   }
  ]
 }
