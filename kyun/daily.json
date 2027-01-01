@@ -3,6 +3,15 @@
  "site": "https://kyun-rosy.vercel.app/",
  "items": [
   {
+   "id": "dark-patterns",
+   "date": "2027-01-02",
+   "title": "How do shopping apps trick you?",
+   "headline": "New rules took effect making online shops show a product's lowest price of the last 30 days next to any discount",
+   "news": "On 1 January 2027, India's Consumer Protection (E-Commerce) (Amendment) Rules, 2026 came into force, after the Department of Consumer Affairs notified them on 9 September 2026. From that day, online shops announcing a price cut had to show the 'prior price', the lowest price the product was offered at in the 30 days before. Platforms also had to follow India's 2023 guidelines on dark patterns, check themselves every year and display a certificate of compliance, label sponsored listings clearly and not twist search results. In late December 2026, Consumer Affairs Secretary Nidhi Khare said the rules would help prevent online fraud, adding, \"Consumer should not be a legal or a technical expert to find a dark pattern.\" The National Consumer Helpline received about 17.7 lakh complaints in 2025, and about 29 per cent of them were about online shopping, according to the Department of Consumer Affairs. This entry explains the design tricks these rules are aimed at.",
+   "hook": "A clock ticking down, a box already ticked, a fee that shows up only at the last step. None of these is an accident.",
+   "url": "https://kyun-rosy.vercel.app/#s=dark-patterns"
+  },
+  {
    "id": "election-boundaries",
    "date": "2027-01-01",
    "title": "How is an election map drawn?",
@@ -118,15 +127,6 @@
    "news": "On Friday 18 December 2026, the UN Security Council agreed in principle that a senior UN official should look after the organisation for a short time, because it had failed to choose a new Secretary-General. António Guterres's ten years in the job were due to end on 31 December. Seven candidates had run, and 11 informal straw polls since July produced no one backed by all five permanent members. The official put forward was Catherine Pollard of Guyana, a senior UN official in charge of management policy, for about two months that could be extended. Council members said they would consult their governments and meet again on Monday to make it formal. Reuters noted that no Secretary-General had ever before reached the end of a term without a replacement chosen. This entry explains how the UN's chief is chosen.",
    "hook": "The UN's top job has no election and no campaign rally. It is decided by secret paper ballots, and a single red slip can end a candidate's hopes.",
    "url": "https://kyun-rosy.vercel.app/#s=un-secretary-general"
-  },
-  {
-   "id": "veto",
-   "date": "2026-12-19",
-   "title": "What is a veto?",
-   "headline": "The US Congress overrode President Trump's veto, making the Epstein files bill law",
-   "news": "On Thursday 17 December 2026, the US House of Representatives voted 415–5 and the Senate voted 98–1 to override President Donald Trump's veto of a second bill on releasing government files about Jeffrey Epstein, so the bill became law. Trump had vetoed it just before midnight on 16 December, saying the Justice Department had already released every document it could and that the bill would violate victims' privacy. It was the first veto override of his second term. The new law lets Epstein's victims, members of Congress and state attorneys general sue the Justice Department in federal court over records it holds back or blacks out. Attorney General Todd Blanche said the Justice Department would follow the parts of the law it sees as constitutional and would have to fight other parts in court. This entry explains how a veto works and how lawmakers can overrule one.",
-   "hook": "Hundreds of lawmakers can vote for a law, and one person can still say no. Then the lawmakers get one more chance to win.",
-   "url": "https://kyun-rosy.vercel.app/#s=veto"
   }
  ]
 }
