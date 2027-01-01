@@ -124,6 +124,11 @@
   word: ancestor
   meaning: A person or animal from long ago that you are descended from.
   icon: ''
+- id: anchoring
+  word: anchoring
+  meaning: The brain's habit of judging a number, like a price, by comparing it with the first number it saw, even when that first number means nothing.
+  icon: ''
+  see: dark-patterns
 - id: anomaly
   word: anomaly
   meaning: How far something is from its normal or usual value. Weather scientists use it to say how much warmer or colder than normal it is.
@@ -648,6 +653,11 @@
   meaning: When everyone in a group accepts a decision, even if it is not their first choice. Nobody objects, so no vote is needed.
   icon: ''
   see: climate-summits
+- id: consent
+  word: consent
+  meaning: Saying clearly that you agree to something, such as letting an app use your information.
+  icon: ''
+  see: dark-patterns
 - id: conservator
   word: conservator
   meaning: A trained expert who studies, cleans and repairs old objects and artworks to keep them safe.
@@ -881,6 +891,11 @@
   meaning: The push of air or water against something moving through it, which slows it down.
   icon: ''
   see: swimming
+- id: drip-pricing
+  word: drip pricing
+  meaning: Showing a low price first and adding extra fees bit by bit, so the full price appears only at the last step.
+  icon: ''
+  see: dark-patterns
 - id: drought
   word: drought
   meaning: A long time with much less rain than usual.

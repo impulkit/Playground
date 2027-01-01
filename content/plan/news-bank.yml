@@ -88,3 +88,15 @@
   bucket: economy and money
   score: 24
   use_by: '2027-01-10'
+- date: '2027-01-01'
+  headline: RBI's digital fraud compensation framework took effect, letting victims of small online frauds claim up to 25,000 rupees from their bank
+  angle: 'Same thread as otp-security (21 Dec 2026), which already explains liability rules: better as a news item on otp-security.md; economy bucket at its 30-day cap; seen Business Today 29 Dec 2026 and Outlook Money headlines in search results, 2 Jan 2027: open RBI/Business Today before using'
+  bucket: economy and money
+  score: 29
+  use_by: '2027-01-09'
+- date: '2027-01-01'
+  headline: Madhya Pradesh said its Uniform Civil Code would come into force in January (the Act got presidential assent; 1 January commencement awaited a gazette notification)
+  angle: 'What is a Uniform Civil Code? (personal laws, Article 44, Goa, Uttarakhand 2025, Gujarat and Assam, tribal exemptions; check library first; publish only once MP notifies commencement, strictly neutral with each side; seen Deccan Chronicle 27 Dec, Free Press Journal 31 Dec, IANS via The Hawk 31 Dec and Social News XYZ 1 Jan 2027 ("this month"): confirm the gazette notification before writing; government bucket already has 2 in 7 days)'
+  bucket: government, law and elections
+  score: 30
+  use_by: '2027-01-16'

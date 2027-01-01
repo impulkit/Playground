@@ -34,6 +34,9 @@ links:
 - to: emoji-design
   type: surprise
   why: Who designs emojis?
+- to: dark-patterns
+  type: deeper
+  why: How do shopping apps trick you into tapping?
 sources:
 - Norman D. (1988, revised 2013) The Design of Everyday Things.
 - Apple, Human Interface Guidelines.
@@ -89,4 +92,4 @@ Text must contrast strongly with its background so people with weak eyesight can
 
 Big companies test designs on real people. In an A/B test, half the users see one version and half see another, and the company measures which one people use more. Even the shade of a button can be tested.
 
-Not every trick is kind. Some apps use "dark patterns": designs that push you into things you didn't mean to do, like a tiny "no thanks" link or an endless scroll that's hard to stop. Knowing how [apps are made](apps-made) helps you spot when a design is working for you, and when it's working on you.
+Not every trick is kind. Some apps use ["dark patterns"](dark-patterns): designs that push you into things you didn't mean to do, like a tiny "no thanks" link or an endless scroll that's hard to stop. Knowing how [apps are made](apps-made) helps you spot when a design is working for you, and when it's working on you.
