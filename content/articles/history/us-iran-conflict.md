@@ -32,6 +32,9 @@ links:
 - to: india-oil
   type: evidence
   why: Where does India get its oil?
+- to: ending-wars
+  type: deeper
+  why: Why is it so hard to end a war?
 - to: ancient-persia
   type: surprise
   why: What was the Persian Empire?

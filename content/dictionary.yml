@@ -196,6 +196,11 @@
   word: architecture
   meaning: The art and science of designing buildings.
   icon: ''
+- id: armistice
+  word: armistice
+  meaning: A formal agreement between the armies in a war to stop fighting. It pauses the war but does not settle the quarrel, which needs a peace treaty.
+  icon: ''
+  see: ending-wars
 - id: artery
   word: artery
   meaning: A tube that carries blood away from the heart to the rest of the body.
@@ -1699,6 +1704,11 @@
   word: mausoleum
   meaning: A large, grand building made as a tomb.
   icon: ''
+- id: mediator
+  word: mediator
+  meaning: A person or country that helps two sides in a quarrel talk to each other and reach a deal, without deciding for them.
+  icon: ''
+  see: ending-wars
 - id: medieval
   word: medieval
   meaning: From the Middle Ages, roughly the years 500 to 1500.
@@ -2636,6 +2646,11 @@
   word: spectrum
   meaning: All the colours of light, from red to violet, in order.
   icon: ''
+- id: spoiler
+  word: spoiler
+  meaning: In peace talks, a person or group that tries to wreck a peace deal, often with violence, because peace would cost them power or goals.
+  icon: ''
+  see: ending-wars
 - id: stamina
   word: stamina
   meaning: The strength to keep doing something hard for a long time.
@@ -2935,6 +2950,11 @@
   meaning: The decision at the end of a trial, such as whether someone is guilty or not guilty.
   icon: ''
   see: courts-judges
+- id: verification
+  word: verification
+  meaning: Checking that each side really does what it promised, for example by sending inspectors or observers.
+  icon: ''
+  see: ending-wars
 - id: vertebrate
   word: vertebrate
   meaning: An animal with a backbone, like a fish, bird or human.

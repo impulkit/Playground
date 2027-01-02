@@ -32,6 +32,9 @@ links:
 - to: india-oil
   type: evidence
   why: भारत अपना तेल किन देशों से मंगाता है?
+- to: ending-wars
+  type: deeper
+  why: युद्ध खत्म करना इतना मुश्किल क्यों है?
 - to: ancient-persia
   type: surprise
   why: प्राचीन फारस का साम्राज्य कैसा था?

@@ -58,7 +58,7 @@ myth:
 
 ## The short answer
 
-UN peacekeepers are soldiers, police and civilian experts sent by the United Nations to help countries move from war towards peace. They might watch over a ceasefire line, protect villagers, help refugees return home, clear landmines, train police or help run elections.
+UN peacekeepers are soldiers, police and civilian experts sent by the United Nations to help countries move from war towards peace. They might watch over a [ceasefire line](ending-wars), protect villagers, help refugees return home, clear landmines, train police or help run elections.
 
 The UN has no army of its own. Countries lend their troops and police for each mission, and they wear blue helmets or berets, which is why they are often called the "Blue Helmets". Peacekeepers are supposed to be neutral. They usually go only where the main sides in a conflict have agreed to let them in.
 
