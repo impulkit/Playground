@@ -3,6 +3,15 @@
  "site": "https://kyun-rosy.vercel.app/",
  "items": [
   {
+   "id": "ending-wars",
+   "date": "2027-01-03",
+   "title": "Why is it so hard to end a war?",
+   "headline": "The USA and Israel struck Iran again, and Iran fired back",
+   "news": "Early on Saturday 2 January 2027, the USA and Israel launched a large new wave of strikes on Iran, with explosions reported in Tehran, Mashhad and other cities; Gulf News called it the first such attack in more than three months. Israel's Prime Minister Gadi Eisenkot said diplomacy with Iran had been exhausted, and Iran's atomic energy body said the Fordow nuclear site was hit, though its nuclear safety regulator said nearby residents faced no risk of radiation. Iran's Revolutionary Guards said they fired back with missiles and drones at targets in Israel and at bases in Kuwait and Saudi Arabia. Reuters reported that Indian airlines cancelled at least 186 flights and that falling debris killed one Indian in Dubai. The war began on 28 February 2026; a ceasefire agreed on 8 April collapsed on 8 July, and Iran had said it would not hold talks until sanctions were lifted and the US naval blockade of its ports ended. This entry explains why wars are so hard to end, and why they often start again.",
+   "hook": "A war can start with a single order. Ending one can take years: the pause in the Korean War alone needed 158 meetings, and it is still not a peace.",
+   "url": "https://kyun-rosy.vercel.app/#s=ending-wars"
+  },
+  {
    "id": "dark-patterns",
    "date": "2027-01-02",
    "title": "How do shopping apps trick you?",
@@ -118,15 +127,6 @@
    "news": "Between 14 and 17 December 2026, hackers broke into the systems of Bank of Maharashtra, a public sector bank based in Pune, and siphoned off about ₹92 crore, according to Pune Police. News reports said the bank's one-time password (OTP) system had been breached. The money taken included about ₹88 crore from the account of the Mukhya Mantri Gram Sadak Yojana, Maharashtra's rural roads scheme, and about ₹3.5 crore from an account of the Board of Control for Cricket in India (BCCI). The BCCI later said the bank had reversed the full amount debited from its account, which it put at ₹3.92 crore. Pune Police registered an FIR at its Cyber police station on the bank's complaint, and Commissioner Amitesh Kumar said investigators were working to trace the accused and recover the money. The bank told the stock exchanges it had faced a cyber security incident that it did not expect to have a material impact on its operations. Police described it as an intrusion into the bank's own system, and this entry explains how an OTP is meant to keep money safe.",
    "hook": "Six digits that vanish in a few minutes stand between a thief and your bank account. Here is why that tiny code works so well, and when it does not.",
    "url": "https://kyun-rosy.vercel.app/#s=otp-security"
-  },
-  {
-   "id": "un-secretary-general",
-   "date": "2026-12-20",
-   "title": "How is the UN chief chosen?",
-   "headline": "The UN Security Council failed to agree on a new UN chief and moved to name a caretaker",
-   "news": "On Friday 18 December 2026, the UN Security Council agreed in principle that a senior UN official should look after the organisation for a short time, because it had failed to choose a new Secretary-General. António Guterres's ten years in the job were due to end on 31 December. Seven candidates had run, and 11 informal straw polls since July produced no one backed by all five permanent members. The official put forward was Catherine Pollard of Guyana, a senior UN official in charge of management policy, for about two months that could be extended. Council members said they would consult their governments and meet again on Monday to make it formal. Reuters noted that no Secretary-General had ever before reached the end of a term without a replacement chosen. This entry explains how the UN's chief is chosen.",
-   "hook": "The UN's top job has no election and no campaign rally. It is decided by secret paper ballots, and a single red slip can end a candidate's hopes.",
-   "url": "https://kyun-rosy.vercel.app/#s=un-secretary-general"
   }
  ]
 }
